@@ -21,8 +21,8 @@
 
 ## The local scene, which is the part least well covered elsewhere
 
-- [Card shows calendar](https://garbagerips.com/card-shows.html): 89 upcoming shows around Rochester, NY, Buffalo and Syracuse. 32 are all Pokemon, 54 more are mixed shows where Pokemon vendors are confirmed, 64 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
-- [Card shows near Rochester, NY](https://garbagerips.com/shows/rochester-ny.html): 45 upcoming shows in that area, in date order
+- [Card shows calendar](https://garbagerips.com/card-shows.html): 86 upcoming shows around Rochester, NY, Buffalo and Syracuse. 32 are all Pokemon, 51 more are mixed shows where Pokemon vendors are confirmed, 63 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
+- [Card shows near Rochester, NY](https://garbagerips.com/shows/rochester-ny.html): 43 upcoming shows in that area, in date order
 - [Card shows near Buffalo, NY](https://garbagerips.com/shows/buffalo-ny.html): 62 upcoming shows in that area, in date order
 - [Card shows near Syracuse, NY](https://garbagerips.com/shows/syracuse-ny.html): 4 upcoming shows in that area, in date order
 - [814 Card Show, North East, PA](https://garbagerips.com/shows/814-card-show.html): 4 upcoming dates of this one show, each with venue, address, hours and admission
@@ -35,7 +35,7 @@
 - [Northtowns Pokemon & TCG Card Show, Sanborn, NY](https://garbagerips.com/shows/northtowns-pokemon-tcg-card-show.html): 13 upcoming dates of this one show, each with venue, address, hours and admission
 - [Real Deal Buffalo Sports Card & Memorabilia Show, Depew, NY](https://garbagerips.com/shows/real-deal-buffalo-sports-card-memorabilia-show.html): 1 upcoming date of this one show, each with venue, address, hours and admission
 - [RocPokéCon, Rochester, NY](https://garbagerips.com/shows/rocpokecon.html): 3 upcoming dates of this one show, each with venue, address, hours and admission
-- [RocPokéTour, Henrietta, NY](https://garbagerips.com/shows/rocpoketour.html): 9 upcoming dates of this one show, each with venue, address, hours and admission
+- [RocPokéTour, Henrietta, NY](https://garbagerips.com/shows/rocpoketour.html): 8 upcoming dates of this one show, each with venue, address, hours and admission
 - [Syracuse Collectors Con, Syracuse, NY](https://garbagerips.com/shows/syracuse-collectors-con.html): 1 upcoming date of this one show, each with venue, address, hours and admission
 - [Card show 101](https://garbagerips.com/card-show-101.html): what happens at a card show, what to bring, how vendors pay, and what percentage of market value they actually offer. The buy rates are other people's published figures, each one named and dated
 - [Card shops in Rochester, NY](https://garbagerips.com/shops.html): 7 shops with hours taken only from each shop's own site, plus where you can sit down and play
@@ -68,7 +68,7 @@
 
 ## The channel
 
-- [Every rip](https://garbagerips.com/videos.html): 419 videos, each with its own page on this site
+- [Every rip](https://garbagerips.com/videos.html): 420 videos, each with its own page on this site
 - [New rips feed](https://garbagerips.com/feed.xml): an Atom feed of the 30 newest rips, each linking to its page on this site
 - [Hall of Fame](https://garbagerips.com/hall.html): every card pulled on camera, with what it is worth and the rip it came from
 - [About](https://garbagerips.com/about.html): who runs this and why

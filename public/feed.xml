@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-11-28T12:38:12Z</updated>
+  <updated>2026-11-29T11:52:06Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>Final Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/final-pack-struck-out-cool-connecting-art-saves-the-day-Gd6UpGZk1_o.html"/>
+    <id>https://garbagerips.com/rip/final-pack-struck-out-cool-connecting-art-saves-the-day-Gd6UpGZk1_o.html</id>
+    <published>2026-11-29T11:52:06Z</published>
+    <updated>2026-11-29T11:52:06Z</updated>
+    <summary>Closing out the box on pack nine! 🗑️🎨 Wrapping up the brand-new Pokémon Delta Reign Elite Trainer Box with the final pack straight to Rochester, NY!</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
+  </entry>
   <entry>
     <title>Pack #1 FIRST PACK MAGIC: Mew ex Pulled! 🔮✨</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/pack-1-first-pack-magic-mew-ex-pulled-LLB2uZckyUw.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-10-31T11:35:26Z</updated>
     <summary>Living up to the name once again! 🗑️💀 For Pack #10 of Pokémon Mega Evolution, it was straight to the bulk pile with zero hits.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-mega-evolution.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>We Pulled DARK TYRANITAR With the Gold Glitter Border! 🦖✨</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/we-pulled-dark-tyranitar-with-the-gold-glitter-border-H-u3HvtEFuI.html"/>
-    <id>https://garbagerips.com/rip/we-pulled-dark-tyranitar-with-the-gold-glitter-border-H-u3HvtEFuI.html</id>
-    <published>2026-10-30T10:47:38Z</published>
-    <updated>2026-10-30T10:47:38Z</updated>
-    <summary>THE KNOCK OUT BOX REDEEMS ITSELF IN A MASSIVE WAY! 🦖🔥 Pack #2 of the Pokémon 30th Celebration Knock Out Collection brought pure vintage nostalgia...</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
   </entry>
 </feed>

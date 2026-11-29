@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 351962,
+    "views": 352007,
     "subscribers": 453,
-    "videos": 419,
-    "readAt": "2026-11-28"
+    "videos": 420,
+    "readAt": "2026-11-29"
   },
-  "syncedAt": "2026-11-28",
+  "syncedAt": "2026-11-29",
   "videos": [
+    {
+      "id": "Gd6UpGZk1_o",
+      "title": "Final Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀",
+      "path": "rip/final-pack-struck-out-cool-connecting-art-saves-the-day-Gd6UpGZk1_o.html",
+      "published": "2026-11-29",
+      "publishedAt": "2026-11-29T11:52:06Z",
+      "duration": 24,
+      "views": 7,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "etb"
+      ],
+      "pulls": [],
+      "label": "Delta Reign ETB"
+    },
     {
       "id": "LLB2uZckyUw",
       "title": "Pack #1 FIRST PACK MAGIC: Mew ex Pulled! 🔮✨",
@@ -15,7 +34,7 @@
       "published": "2026-11-28",
       "publishedAt": "2026-11-28T12:38:12Z",
       "duration": 26,
-      "views": 7,
+      "views": 8,
       "vertical": true,
       "short": true,
       "sets": [],
@@ -31,7 +50,7 @@
       "published": "2026-11-27",
       "publishedAt": "2026-11-27T11:06:37Z",
       "duration": 20,
-      "views": 95,
+      "views": 106,
       "vertical": true,
       "short": true,
       "sets": [
@@ -53,7 +72,7 @@
       "published": "2026-11-26",
       "publishedAt": "2026-11-26T14:02:40Z",
       "duration": 25,
-      "views": 11,
+      "views": 12,
       "vertical": true,
       "short": true,
       "sets": [
@@ -162,7 +181,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1122,
+      "views": 1124,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1418,7 +1437,7 @@
       "published": "2026-09-24",
       "publishedAt": "2026-09-24T10:32:21Z",
       "duration": 24,
-      "views": 1294,
+      "views": 1296,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1697,7 +1716,7 @@
       "published": "2026-09-12",
       "publishedAt": "2026-09-12T10:37:02Z",
       "duration": 24,
-      "views": 1076,
+      "views": 1077,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2140,7 +2159,7 @@
       "published": "2026-08-26",
       "publishedAt": "2026-08-26T12:28:00Z",
       "duration": 20,
-      "views": 1220,
+      "views": 1221,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2382,7 +2401,7 @@
       "published": "2026-08-19",
       "publishedAt": "2026-08-19T13:34:36Z",
       "duration": 20,
-      "views": 1137,
+      "views": 1138,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3145,7 +3164,7 @@
       "published": "2026-07-28",
       "publishedAt": "2026-07-28T12:15:26Z",
       "duration": 25,
-      "views": 1008,
+      "views": 1009,
       "vertical": true,
       "short": true,
       "sets": [
@@ -4551,7 +4570,7 @@
       "published": "2026-07-05",
       "publishedAt": "2026-07-05T23:53:31Z",
       "duration": 23,
-      "views": 816,
+      "views": 817,
       "vertical": true,
       "short": true,
       "sets": [
@@ -10631,7 +10650,7 @@
       "published": "2026-04-09",
       "publishedAt": "2026-04-09T23:48:00Z",
       "duration": 19,
-      "views": 299,
+      "views": 300,
       "vertical": true,
       "short": true,
       "sets": [
