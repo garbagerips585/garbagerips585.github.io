@@ -138,12 +138,12 @@
     "information does not exist in machine-readable form because it does not",
     "exist in advance at all. Nobody knows, including the retailers."
   ],
-  "weekOf": "2026-11-23",
-  "weekEnds": "2026-11-29",
-  "compiled": "2026-11-23",
+  "weekOf": "2026-11-30",
+  "weekEnds": "2026-12-06",
+  "compiled": "2026-11-30",
   "source": {
     "name": "Community restock trackers",
-    "read": "2026-11-23",
+    "read": "2026-11-30",
     "note": "Stock tracking communities the owner follows, passed on as they were written. Not an announcement from any retailer, and not this site's own findings.",
     "url": null
   },
@@ -206,11 +206,55 @@
       "retailer": "pokemon-center",
       "channel": "online",
       "confidence": "pattern",
-      "what": "Be on alert for a Pokemon Center drop. The trackers say multiple 30th Celebration products are loaded on the backend, and they will pass on any sign of a drop ahead of time.",
+      "what": "Be on alert for a Pokemon Center drop. The trackers say multiple 30th Celebration products are still loaded on the backend, and they will pass on any sign of a drop ahead of time.",
       "when": "The most common drop days are Monday to Wednesday, 11am to 2pm Eastern. That is a pattern people have noticed, not a schedule Pokemon Center publishes.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-25"
+        "from": "2026-11-30",
+        "to": "2026-12-02"
+      },
+      "expires": null,
+      "notes": null
+    },
+    {
+      "retailer": "best-buy",
+      "channel": "store",
+      "confidence": "expected",
+      "what": "30th Celebration ex Tins, Binder Collections and Unova Heavy Hitters will stock nationwide on Friday, the trackers say.",
+      "when": "Friday, December 4, nationwide, by the trackers' report.",
+      "window": {
+        "from": "2026-12-04",
+        "to": "2026-12-04"
+      },
+      "expires": null,
+      "notes": [
+        "December 4 is the release date The Pokemon Company gives the 30th Celebration Binder Collection. The day each shop puts things out is the trackers' report, not a date the shop has published.",
+        "The trackers say they will post a full list of stock counts for Friday's items midweek. That is their measurement rather than ours and we have not checked it."
+      ]
+    },
+    {
+      "retailer": "target",
+      "channel": "store",
+      "confidence": "expected",
+      "what": "30th Celebration ex Tins, Binder Collections and Unova Heavy Hitters will release in store on Friday, the trackers say. Select stores may sell them earlier.",
+      "when": "Friday, December 4, by the trackers' report. Select stores may be earlier.",
+      "window": {
+        "from": "2026-12-04",
+        "to": "2026-12-04"
+      },
+      "expires": null,
+      "notes": [
+        "December 4 is the release date The Pokemon Company gives the 30th Celebration Binder Collection. The day each shop puts things out is the trackers' report, not a date the shop has published."
+      ]
+    },
+    {
+      "retailer": "barnesandnoble",
+      "channel": "store",
+      "confidence": "expected",
+      "what": "Select stores will be restocking a variety of 30th Celebration products, including Ultra-Premium Collections, the trackers say. Some stores will sell 30th Celebration Binder Collections and Unova Heavy Hitters before Friday's release date.",
+      "when": "Select stores, no day given. Some may sell Friday's items early.",
+      "window": {
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": null
@@ -219,11 +263,11 @@
       "retailer": "costco",
       "channel": "store",
       "confidence": "expected",
-      "what": "A second wave of Ascended Heroes Mini Tins and 30th Celebration Elite Trainer Boxes and Booster Bundles is starting to hit select warehouses, the trackers say. They do not expect 30th Celebration UPCs until early December, and say any source claiming warehouses already have it in the system is misleading you.",
-      "when": "No day given. Select warehouses only. Costco does not publish restock days.",
+      "what": "30th Celebration Ultra-Premium Collections and Figure Collections are expected to start arriving at warehouses as early as the end of the week, the trackers say. Select regions are still receiving Ascended Heroes Mini Tins and 30th Celebration Elite Trainer Boxes and Booster Bundles.",
+      "when": "As early as the end of the week, select regions. Costco does not publish restock days.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": [
@@ -234,11 +278,11 @@
       "retailer": "best-buy",
       "channel": "store",
       "confidence": "pattern",
-      "what": "More 30th Celebration and Delta Reign products, Unova Poster Collections, Destined Rivals 3-Pack Blisters and Charizard ex Boxes are expected to restock in store this week, the trackers say.",
-      "when": "No day given. This week.",
+      "what": "More 30th Celebration and Delta Reign products, Unova Poster Collections, Destined Rivals 3-Pack Blisters and Charizard ex Boxes are expected to restock in store through the week, the trackers say.",
+      "when": "No day given. Through the week.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": [
@@ -249,24 +293,11 @@
       "retailer": "target",
       "channel": "store",
       "confidence": "expected",
-      "what": "Target's Black Friday deals include 30th Celebration Booster Bundles, Figure Collections, Battle Decks and Large Tins, the trackers say. Some stores may stock them earlier.",
-      "when": "Saturday, November 28, by the trackers' read of the Black Friday schedule. That is their report, not a date we have seen Target publish.",
-      "window": {
-        "from": "2026-11-28",
-        "to": "2026-11-28"
-      },
-      "expires": null,
-      "notes": null
-    },
-    {
-      "retailer": "target",
-      "channel": "store",
-      "confidence": "expected",
-      "what": "Select stores will also have Delta Reign products and 30th Celebration products through the week, the trackers say.",
+      "what": "Expect Delta Reign products and 30th Celebration products to restock in store through the week as well, the trackers say.",
       "when": "Store by store. Target does not publish restock days.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": null
@@ -275,11 +306,11 @@
       "retailer": "walmart",
       "channel": "store",
       "confidence": "pattern",
-      "what": "Stores will keep putting out display shelves of 30th Celebration Mini Tins, roughly 200 per store, the trackers say. Iono's Bellibolt Boxes will also be stocking in store, with the packs inside changed to Chaos Rising and Perfect Order.",
+      "what": "Stores will keep putting out display shelves of 30th Celebration Mini Tins and Iono's Bellibolt Boxes, the trackers say, with the packs inside the Bellibolt Boxes changed to Chaos Rising and Perfect Order.",
       "when": "No day given. Store by store.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": null
@@ -291,8 +322,8 @@
       "what": "Clubs are expected to start stocking 30th Celebration Mini Tin 4-Packs this week, the trackers say, with each club putting them out on a random day of the manager's choosing.",
       "when": "No set day. Club by club, at the manager's call. That is the trackers' expectation, not a date Sam's Club has published.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": null
@@ -301,11 +332,11 @@
       "retailer": "target",
       "channel": "online",
       "confidence": "pattern",
-      "what": "The trackers say a lot of 30th Celebration and Delta Reign products are loaded on Target's backend.",
+      "what": "The trackers say tons of 30th Celebration and Delta Reign products are loaded on Target's backend.",
       "when": "No date. A backend listing is something the trackers watch from outside, not a schedule Target publishes.",
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-11-29"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "expires": null,
       "notes": null
@@ -315,12 +346,12 @@
       "channel": "online",
       "confidence": "pattern",
       "what": "The trackers are expecting the usual Walmart Wednesday raffle, but no products are loaded for it yet.",
-      "when": "Wednesday, November 25, if it follows the pattern. Walmart Wednesday is a pattern people have noticed rather than a timetable Walmart publishes.",
+      "when": "Wednesday, December 2, if it follows the pattern. Walmart Wednesday is a pattern people have noticed rather than a timetable Walmart publishes.",
       "window": {
-        "from": "2026-11-25",
-        "to": "2026-11-25"
+        "from": "2026-12-02",
+        "to": "2026-12-02"
       },
-      "expires": "2026-11-25",
+      "expires": "2026-12-02",
       "notes": null
     }
   ]
