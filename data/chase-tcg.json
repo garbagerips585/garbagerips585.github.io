@@ -1,10 +1,10 @@
 {
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "source": "TCGplayer market prices, cards from the Pokemon TCG API",
   "sets": {
     "151": {
       "tcgSet": "SV: Scarlet & Violet 151",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/502552",
         "2": "https://www.tcgplayer.com/product/502553",
@@ -217,7 +217,7 @@
     },
     "pitch-black": {
       "tcgSet": "ME05: Pitch Black",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/704758",
         "2": "https://www.tcgplayer.com/product/704759",
@@ -343,7 +343,7 @@
     },
     "chaos-rising": {
       "tcgSet": "ME04: Chaos Rising",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/693561",
         "2": "https://www.tcgplayer.com/product/693502",
@@ -471,7 +471,7 @@
     },
     "perfect-order": {
       "tcgSet": "ME03: Perfect Order",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/684397",
         "2": "https://www.tcgplayer.com/product/684398",
@@ -601,7 +601,7 @@
     },
     "ascended-heroes": {
       "tcgSet": "ME: Ascended Heroes",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/676852",
         "2": "https://www.tcgplayer.com/product/676993",
@@ -609,17 +609,17 @@
         "4": "https://www.tcgplayer.com/product/676994",
         "5": "https://www.tcgplayer.com/product/676995",
         "6": "https://www.tcgplayer.com/product/676996",
-        "7": "https://www.tcgplayer.com/product/676857",
+        "7": "https://www.tcgplayer.com/product/676997",
         "8": "https://www.tcgplayer.com/product/675820",
         "9": "https://www.tcgplayer.com/product/676859",
         "10": "https://www.tcgplayer.com/product/675822",
-        "11": "https://www.tcgplayer.com/product/677000",
+        "11": "https://www.tcgplayer.com/product/676860",
         "12": "https://www.tcgplayer.com/product/677001",
         "13": "https://www.tcgplayer.com/product/677002",
-        "14": "https://www.tcgplayer.com/product/676863",
+        "14": "https://www.tcgplayer.com/product/675826",
         "15": "https://www.tcgplayer.com/product/677004",
         "16": "https://www.tcgplayer.com/product/675828",
-        "17": "https://www.tcgplayer.com/product/677006",
+        "17": "https://www.tcgplayer.com/product/676866",
         "18": "https://www.tcgplayer.com/product/676867",
         "19": "https://www.tcgplayer.com/product/677008",
         "20": "https://www.tcgplayer.com/product/676869",
@@ -639,22 +639,22 @@
         "34": "https://www.tcgplayer.com/product/677020",
         "35": "https://www.tcgplayer.com/product/677021",
         "36": "https://www.tcgplayer.com/product/677022",
-        "37": "https://www.tcgplayer.com/product/677023",
+        "37": "https://www.tcgplayer.com/product/675849",
         "38": "https://www.tcgplayer.com/product/675850",
         "39": "https://www.tcgplayer.com/product/676884",
         "40": "https://www.tcgplayer.com/product/677025",
         "41": "https://www.tcgplayer.com/product/675853",
         "42": "https://www.tcgplayer.com/product/675854",
         "43": "https://www.tcgplayer.com/product/675855",
-        "44": "https://www.tcgplayer.com/product/676888",
+        "44": "https://www.tcgplayer.com/product/675856",
         "45": "https://www.tcgplayer.com/product/677029",
         "46": "https://www.tcgplayer.com/product/675858",
         "47": "https://www.tcgplayer.com/product/675859",
         "48": "https://www.tcgplayer.com/product/675860",
-        "49": "https://www.tcgplayer.com/product/677031",
+        "49": "https://www.tcgplayer.com/product/676891",
         "50": "https://www.tcgplayer.com/product/677032",
         "51": "https://www.tcgplayer.com/product/676893",
-        "52": "https://www.tcgplayer.com/product/675864",
+        "52": "https://www.tcgplayer.com/product/676894",
         "53": "https://www.tcgplayer.com/product/677035",
         "54": "https://www.tcgplayer.com/product/676896",
         "55": "https://www.tcgplayer.com/product/676897",
@@ -683,7 +683,7 @@
         "78": "https://www.tcgplayer.com/product/676913",
         "79": "https://www.tcgplayer.com/product/675891",
         "80": "https://www.tcgplayer.com/product/676914",
-        "81": "https://www.tcgplayer.com/product/676915",
+        "81": "https://www.tcgplayer.com/product/675893",
         "82": "https://www.tcgplayer.com/product/676916",
         "83": "https://www.tcgplayer.com/product/676917",
         "84": "https://www.tcgplayer.com/product/675896",
@@ -693,22 +693,22 @@
         "88": "https://www.tcgplayer.com/product/677061",
         "89": "https://www.tcgplayer.com/product/675901",
         "90": "https://www.tcgplayer.com/product/676922",
-        "91": "https://www.tcgplayer.com/product/676923",
+        "91": "https://www.tcgplayer.com/product/677063",
         "92": "https://www.tcgplayer.com/product/676924",
         "93": "https://www.tcgplayer.com/product/676925",
         "94": "https://www.tcgplayer.com/product/676926",
         "95": "https://www.tcgplayer.com/product/676927",
-        "96": "https://www.tcgplayer.com/product/677068",
+        "96": "https://www.tcgplayer.com/product/676928",
         "97": "https://www.tcgplayer.com/product/676929",
-        "98": "https://www.tcgplayer.com/product/675910",
+        "98": "https://www.tcgplayer.com/product/676930",
         "99": "https://www.tcgplayer.com/product/676931",
         "100": "https://www.tcgplayer.com/product/676932",
-        "101": "https://www.tcgplayer.com/product/676933",
+        "101": "https://www.tcgplayer.com/product/677073",
         "102": "https://www.tcgplayer.com/product/675914",
         "103": "https://www.tcgplayer.com/product/676935",
         "104": "https://www.tcgplayer.com/product/677076",
         "105": "https://www.tcgplayer.com/product/677077",
-        "106": "https://www.tcgplayer.com/product/676938",
+        "106": "https://www.tcgplayer.com/product/677078",
         "107": "https://www.tcgplayer.com/product/675919",
         "108": "https://www.tcgplayer.com/product/677079",
         "109": "https://www.tcgplayer.com/product/677080",
@@ -735,24 +735,24 @@
         "130": "https://www.tcgplayer.com/product/676955",
         "131": "https://www.tcgplayer.com/product/676956",
         "132": "https://www.tcgplayer.com/product/676957",
-        "133": "https://www.tcgplayer.com/product/677098",
+        "133": "https://www.tcgplayer.com/product/676958",
         "134": "https://www.tcgplayer.com/product/676959",
         "135": "https://www.tcgplayer.com/product/675947",
-        "136": "https://www.tcgplayer.com/product/676960",
+        "136": "https://www.tcgplayer.com/product/677100",
         "137": "https://www.tcgplayer.com/product/675949",
         "138": "https://www.tcgplayer.com/product/676961",
         "139": "https://www.tcgplayer.com/product/675951",
         "140": "https://www.tcgplayer.com/product/677102",
         "141": "https://www.tcgplayer.com/product/676963",
         "142": "https://www.tcgplayer.com/product/675954",
-        "143": "https://www.tcgplayer.com/product/676964",
+        "143": "https://www.tcgplayer.com/product/677104",
         "144": "https://www.tcgplayer.com/product/677105",
         "145": "https://www.tcgplayer.com/product/675957",
         "146": "https://www.tcgplayer.com/product/677106",
-        "147": "https://www.tcgplayer.com/product/677107",
+        "147": "https://www.tcgplayer.com/product/676967",
         "148": "https://www.tcgplayer.com/product/677108",
         "149": "https://www.tcgplayer.com/product/675961",
-        "150": "https://www.tcgplayer.com/product/676969",
+        "150": "https://www.tcgplayer.com/product/675962",
         "151": "https://www.tcgplayer.com/product/677110",
         "152": "https://www.tcgplayer.com/product/675964",
         "153": "https://www.tcgplayer.com/product/677111",
@@ -761,23 +761,23 @@
         "156": "https://www.tcgplayer.com/product/675968",
         "157": "https://www.tcgplayer.com/product/677115",
         "158": "https://www.tcgplayer.com/product/677116",
-        "159": "https://www.tcgplayer.com/product/675971",
+        "159": "https://www.tcgplayer.com/product/676977",
         "160": "https://www.tcgplayer.com/product/675972",
         "161": "https://www.tcgplayer.com/product/677118",
         "162": "https://www.tcgplayer.com/product/675974",
         "163": "https://www.tcgplayer.com/product/677119",
         "164": "https://www.tcgplayer.com/product/675976",
         "165": "https://www.tcgplayer.com/product/676980",
-        "166": "https://www.tcgplayer.com/product/675978",
+        "166": "https://www.tcgplayer.com/product/677121",
         "167": "https://www.tcgplayer.com/product/675979",
         "168": "https://www.tcgplayer.com/product/677122",
         "169": "https://www.tcgplayer.com/product/677123",
         "170": "https://www.tcgplayer.com/product/677124",
         "171": "https://www.tcgplayer.com/product/675983",
         "172": "https://www.tcgplayer.com/product/675984",
-        "173": "https://www.tcgplayer.com/product/676986",
-        "174": "https://www.tcgplayer.com/product/677127",
-        "175": "https://www.tcgplayer.com/product/676988",
+        "173": "https://www.tcgplayer.com/product/677126",
+        "174": "https://www.tcgplayer.com/product/675986",
+        "175": "https://www.tcgplayer.com/product/677128",
         "176": "https://www.tcgplayer.com/product/677129",
         "177": "https://www.tcgplayer.com/product/676990",
         "178": "https://www.tcgplayer.com/product/677131",
@@ -902,7 +902,7 @@
     },
     "black-bolt": {
       "tcgSet": "SV: Black Bolt",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/642624",
         "2": "https://www.tcgplayer.com/product/642625",
@@ -1080,7 +1080,7 @@
     },
     "celebrations": {
       "tcgSet": "Celebrations",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/250300",
         "2": "https://www.tcgplayer.com/product/250301",
@@ -1111,7 +1111,7 @@
     },
     "chilling-reign": {
       "tcgSet": "SWSH06: Chilling Reign",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/241648",
         "2": "https://www.tcgplayer.com/product/241649",
@@ -1290,6 +1290,7 @@
         "175": "https://www.tcgplayer.com/product/241757",
         "176": "https://www.tcgplayer.com/product/241767",
         "177": "https://www.tcgplayer.com/product/241768",
+        "178": "https://www.tcgplayer.com/product/241771",
         "179": "https://www.tcgplayer.com/product/241772",
         "180": "https://www.tcgplayer.com/product/241779",
         "181": "https://www.tcgplayer.com/product/241788",
@@ -1349,7 +1350,7 @@
     },
     "crown-zenith": {
       "tcgSet": "SWSH: Crown Zenith",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/478033",
         "2": "https://www.tcgplayer.com/product/478042",
@@ -1515,7 +1516,7 @@
     },
     "destined-rivals": {
       "tcgSet": "SV10: Destined Rivals",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/632829",
         "2": "https://www.tcgplayer.com/product/632830",
@@ -1765,7 +1766,7 @@
     },
     "journey-together": {
       "tcgSet": "SV09: Journey Together",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/623428",
         "2": "https://www.tcgplayer.com/product/623429",
@@ -1961,7 +1962,7 @@
     },
     "mega-evolution": {
       "tcgSet": "ME01: Mega Evolution",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/654340",
         "2": "https://www.tcgplayer.com/product/654341",
@@ -2155,7 +2156,7 @@
     },
     "obsidian-flames": {
       "tcgSet": "SV03: Obsidian Flames",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/509637",
         "2": "https://www.tcgplayer.com/product/509653",
@@ -2391,7 +2392,7 @@
     },
     "paldea-evolved": {
       "tcgSet": "SV02: Paldea Evolved",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/497412",
         "2": "https://www.tcgplayer.com/product/497413",
@@ -2676,7 +2677,7 @@
     },
     "paldean-fates": {
       "tcgSet": "SV: Paldean Fates",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/534132",
         "2": "https://www.tcgplayer.com/product/534133",
@@ -2927,7 +2928,7 @@
     },
     "paradox-rift": {
       "tcgSet": "SV04: Paradox Rift",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/523584",
         "2": "https://www.tcgplayer.com/product/523585",
@@ -3199,7 +3200,7 @@
     },
     "phantasmal-flames": {
       "tcgSet": "ME02: Phantasmal Flames",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/662205",
         "2": "https://www.tcgplayer.com/product/662164",
@@ -3335,7 +3336,7 @@
     },
     "pokemon-go": {
       "tcgSet": "Pokemon GO",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/274433",
         "2": "https://www.tcgplayer.com/product/274434",
@@ -3429,7 +3430,7 @@
     },
     "prismatic-evolutions": {
       "tcgSet": "SV: Prismatic Evolutions",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/610637",
         "2": "https://www.tcgplayer.com/product/610638",
@@ -3615,7 +3616,7 @@
     },
     "rebel-clash": {
       "tcgSet": "SWSH02: Rebel Clash",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/213071",
         "2": "https://www.tcgplayer.com/product/213072",
@@ -3830,7 +3831,7 @@
     },
     "scarlet-violet": {
       "tcgSet": "SV01: Scarlet & Violet Base Set",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/487828",
         "2": "https://www.tcgplayer.com/product/487831",
@@ -3889,7 +3890,6 @@
         "55": "https://www.tcgplayer.com/product/487903",
         "56": "https://www.tcgplayer.com/product/487905",
         "57": "https://www.tcgplayer.com/product/487906",
-        "58": "https://www.tcgplayer.com/product/487908",
         "59": "https://www.tcgplayer.com/product/487910",
         "60": "https://www.tcgplayer.com/product/487912",
         "61": "https://www.tcgplayer.com/product/487913",
@@ -4094,86 +4094,12 @@
     },
     "shining-fates": {
       "tcgSet": "Shining Fates",
-      "checked": "2026-11-29",
-      "links": {
-        "1": "https://www.tcgplayer.com/product/232348",
-        "2": "https://www.tcgplayer.com/product/232349",
-        "3": "https://www.tcgplayer.com/product/232352",
-        "4": "https://www.tcgplayer.com/product/232355",
-        "5": "https://www.tcgplayer.com/product/232358",
-        "6": "https://www.tcgplayer.com/product/232364",
-        "7": "https://www.tcgplayer.com/product/232367",
-        "8": "https://www.tcgplayer.com/product/232372",
-        "9": "https://www.tcgplayer.com/product/232376",
-        "10": "https://www.tcgplayer.com/product/232380",
-        "11": "https://www.tcgplayer.com/product/232381",
-        "12": "https://www.tcgplayer.com/product/232386",
-        "13": "https://www.tcgplayer.com/product/232389",
-        "14": "https://www.tcgplayer.com/product/232392",
-        "15": "https://www.tcgplayer.com/product/232394",
-        "16": "https://www.tcgplayer.com/product/232398",
-        "17": "https://www.tcgplayer.com/product/232402",
-        "18": "https://www.tcgplayer.com/product/232406",
-        "19": "https://www.tcgplayer.com/product/232407",
-        "20": "https://www.tcgplayer.com/product/232409",
-        "21": "https://www.tcgplayer.com/product/232414",
-        "22": "https://www.tcgplayer.com/product/232418",
-        "23": "https://www.tcgplayer.com/product/232419",
-        "24": "https://www.tcgplayer.com/product/232424",
-        "25": "https://www.tcgplayer.com/product/232427",
-        "26": "https://www.tcgplayer.com/product/232430",
-        "27": "https://www.tcgplayer.com/product/232433",
-        "28": "https://www.tcgplayer.com/product/232438",
-        "29": "https://www.tcgplayer.com/product/232446",
-        "30": "https://www.tcgplayer.com/product/232448",
-        "31": "https://www.tcgplayer.com/product/232455",
-        "32": "https://www.tcgplayer.com/product/232459",
-        "33": "https://www.tcgplayer.com/product/232463",
-        "34": "https://www.tcgplayer.com/product/232467",
-        "35": "https://www.tcgplayer.com/product/232468",
-        "36": "https://www.tcgplayer.com/product/232470",
-        "37": "https://www.tcgplayer.com/product/232475",
-        "38": "https://www.tcgplayer.com/product/232478",
-        "39": "https://www.tcgplayer.com/product/232484",
-        "40": "https://www.tcgplayer.com/product/232490",
-        "41": "https://www.tcgplayer.com/product/232497",
-        "42": "https://www.tcgplayer.com/product/232505",
-        "43": "https://www.tcgplayer.com/product/232509",
-        "44": "https://www.tcgplayer.com/product/232512",
-        "45": "https://www.tcgplayer.com/product/232515",
-        "46": "https://www.tcgplayer.com/product/232519",
-        "47": "https://www.tcgplayer.com/product/232520",
-        "48": "https://www.tcgplayer.com/product/232522",
-        "49": "https://www.tcgplayer.com/product/232523",
-        "50": "https://www.tcgplayer.com/product/232524",
-        "51": "https://www.tcgplayer.com/product/232526",
-        "52": "https://www.tcgplayer.com/product/232528",
-        "53": "https://www.tcgplayer.com/product/232530",
-        "54": "https://www.tcgplayer.com/product/232532",
-        "55": "https://www.tcgplayer.com/product/232534",
-        "56": "https://www.tcgplayer.com/product/232547",
-        "57": "https://www.tcgplayer.com/product/232540",
-        "58": "https://www.tcgplayer.com/product/232546",
-        "59": "https://www.tcgplayer.com/product/232536",
-        "60": "https://www.tcgplayer.com/product/232545",
-        "61": "https://www.tcgplayer.com/product/232544",
-        "62": "https://www.tcgplayer.com/product/232543",
-        "63": "https://www.tcgplayer.com/product/232542",
-        "64": "https://www.tcgplayer.com/product/232541",
-        "65": "https://www.tcgplayer.com/product/232539",
-        "66": "https://www.tcgplayer.com/product/232538",
-        "67": "https://www.tcgplayer.com/product/232537",
-        "68": "https://www.tcgplayer.com/product/232535",
-        "69": "https://www.tcgplayer.com/product/232533",
-        "70": "https://www.tcgplayer.com/product/232531",
-        "71": "https://www.tcgplayer.com/product/232529",
-        "72": "https://www.tcgplayer.com/product/232527",
-        "73": "https://www.tcgplayer.com/product/232525"
-      }
+      "checked": "2026-11-30",
+      "links": {}
     },
     "shrouded-fable": {
       "tcgSet": "SV: Shrouded Fable",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/562155",
         "2": "https://www.tcgplayer.com/product/562160",
@@ -4278,7 +4204,7 @@
     },
     "stellar-crown": {
       "tcgSet": "SV07: Stellar Crown",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/567227",
         "2": "https://www.tcgplayer.com/product/567228",
@@ -4459,7 +4385,7 @@
     },
     "surging-sparks": {
       "tcgSet": "SV08: Surging Sparks",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/589939",
         "2": "https://www.tcgplayer.com/product/589940",
@@ -4717,7 +4643,7 @@
     },
     "temporal-forces": {
       "tcgSet": "SV05: Temporal Forces",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/542646",
         "2": "https://www.tcgplayer.com/product/542647",
@@ -4941,7 +4867,7 @@
     },
     "twilight-masquerade": {
       "tcgSet": "SV06: Twilight Masquerade",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/550045",
         "2": "https://www.tcgplayer.com/product/550046",
@@ -5173,7 +5099,7 @@
     },
     "white-flare": {
       "tcgSet": "SV: White Flare",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/642290",
         "2": "https://www.tcgplayer.com/product/642291",
@@ -5352,7 +5278,7 @@
     },
     "silver-tempest": {
       "tcgSet": "SWSH12: Silver Tempest",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/451620",
         "2": "https://www.tcgplayer.com/product/451621",
@@ -5573,7 +5499,7 @@
     },
     "30th-celebration": {
       "tcgSet": "ME: 30th Celebration",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/716435",
         "2": "https://www.tcgplayer.com/product/716436",
@@ -5740,7 +5666,7 @@
     },
     "delta-reign": {
       "tcgSet": "ME06: Delta Reign",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "links": {
         "1": "https://www.tcgplayer.com/product/727563",
         "2": "https://www.tcgplayer.com/product/727564",
