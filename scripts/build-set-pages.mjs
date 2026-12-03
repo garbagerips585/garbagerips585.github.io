@@ -2498,7 +2498,12 @@ for (const v of videos) {
     const per = openedBySet.get(sid);
     if (!per.has(prod)) per.set(prod, { numbered: [], loose: 0 });
     const rec = per.get(prod);
-    if (v.boxNumber) rec.numbered.push({ n: v.boxNumber, published: v.published });
+    // ONLY UNDER THE BOX'S OWN SET. A box is numbered within its own set
+    // (boxSet when a pack crossed sets, else the first set tag), so a
+    // Twilight Masquerade pack out of Surging Sparks ex Premium Collection 2
+    // must not tell the Twilight Masquerade guide it opened two of them, and a
+    // multi-set whole-box video is one set's box, not every set's.
+    if (v.boxNumber && (v.boxSet || (v.sets || [])[0]) === sid) rec.numbered.push({ n: v.boxNumber, published: v.published });
     if (LOOSE_PACK.test(prod)) {
       rec.loose += (v.sets || []).length === 1 && v.packs > 0 ? v.packs : 1;
     }

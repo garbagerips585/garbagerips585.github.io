@@ -433,6 +433,15 @@ const videos = uploads
       // This does NOT loosen the typed-only rule. The number still has to be
       // typed by him; it just no longer has to be typed in one particular file.
       ...((manual.boxNumber ?? log.boxNumber) ? { boxNumber: manual.boxNumber ?? log.boxNumber } : {}),
+      // WHOSE BOX A CROSS-SET PACK CAME OUT OF, 3 December 2026. The owner asked
+      // for every box numbered so /luck.html can say how many of each product
+      // were opened. Some boxes hold packs of two sets: the Mega Zygarde ex
+      // Premium Collection is six Perfect Order packs then two Phantasmal Flames,
+      // a Poke Ball Tin is three sets. `sets` stays the PACK's set (the set
+      // guides and pack art read it); boxSet names the set the BOX is counted
+      // and labeled under, so packs 7 and 8 join box 1 instead of inventing a
+      // Phantasmal Flames box. Overrides only: the sheet has no column for it.
+      ...(manual.boxSet ? { boxSet: manual.boxSet } : {}),
       ...((manual.packNumber ?? log.packNumber) ? { packNumber: manual.packNumber ?? log.packNumber } : {}),
       ...(log.greatest ? { greatest: true } : {}),
       ...(log.hofRank != null ? { hofRank: log.hofRank } : {}),

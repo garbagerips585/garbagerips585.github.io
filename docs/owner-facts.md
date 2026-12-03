@@ -22,6 +22,17 @@ a marketplace.
   blurb, tags) and data/hits.json (the card) BEFORE running scripts/sync-youtube.mjs, which reads both when it
   writes public/data/videos.json. overrides.json is loaded and mutated rather than rebuilt, which is what makes
   it durable; an entry typed into the sheet-derived manual file is dropped on the next import.
+- A box number is a SERIAL, per product and set, in the order the boxes were opened (the owner, 3 December
+  2026: "make sure we number them accordingly, that way we know how many of each type of product we actually
+  opened"). Every box on the channel carries one, in data/overrides.json, so /luck.html counts boxes exactly
+  and a set guide's "what we have opened" counts them. A new box gets the next number for its product and set.
+  Where the workbook's Box # named a product instead (the Ascended Heroes "Meganium Box #2"), the override
+  wins and the cell stays as he typed it.
+- A box holding packs of more than one set (Poke Ball Tins, the Mega Zygarde and Mega Greninja ex Premium
+  Collections, the Archaludon ex Box, the Lumiose City Mini Tin) carries `boxSet` in data/overrides.json on
+  the packs whose set differs from the box's: the set the box is counted and labeled under. `sets` stays the
+  pack's own set. Without it a Phantasmal Flames pack out of a Perfect Order box reads as a Phantasmal
+  Flames box on the stats page and the set guide.
 - data/hits.json rows that came from the workbook are rebuilt per video by import-sheet.mjs. A wrong workbook
   row is fixed in the workbook and re-imported (docs/video.md, "FIX THESE IN THE SHEET").
 - Which printing a hit is follows the rarity he typed: docs/set-pages.md.

@@ -72,6 +72,7 @@ import {
 // they fixed also needed the VERB to agree, which no helper can do for you.
 import { esc, shortDate, moneyCompact, count, plural, clipMeta} from "../shared/format.mjs";
 import { labelFor } from "../shared/taxonomy.mjs";
+import { ownLineProduct } from "../shared/riplabel.mjs";
 // THE PRICE CHAIN AND THE PRICE SENTENCE BOTH COME OUT OF SHARED MODULES AND
 // NEITHER IS RESTATED HERE. shared/graded-price.mjs exists because five
 // builders each held a private copy of the PSA 10 lookup and the site
@@ -756,6 +757,57 @@ let boxNoType = 0;
   }
 }
 
+/* ------------------------------------------- boxes, EXACT, where every box is numbered
+ *
+ * THE FLOOR ABOVE WAS THE BEST THIS DATA COULD DO UNTIL 3 December 2026, when
+ * the owner answered the question it was waiting on. Asked whether three 30th
+ * Celebration ex boxes should number 1, 2 and 3: "yes go through and look back
+ * at all videos and make sure we number them accordingly, that way we know how
+ * many of each type of product we actually opened too in our overall stats
+ * page". So every box now carries a SERIAL in boxNumber, counted per product
+ * and set in the order they were opened, and a box's count is the number of
+ * distinct boxes rather than a guess from repeated pack positions.
+ *
+ * THE KEY IS THE BOX, NOT THE PACK. A Poke Ball Tin is a Perfect Order, a
+ * Surging Sparks and a Twilight Masquerade pack; the Mega Zygarde ex Premium
+ * Collection ends on two Phantasmal Flames packs. `sets` on those rips is the
+ * pack's set, so the key reads boxSet first (data/overrides.json), which names
+ * the set the box is counted under. A product that is nobody's set's (the
+ * First Partner line, shared/riplabel.mjs ownLineProduct) is keyed by its own
+ * name. A whole-box video with neither a box nor a pack number (the Collector
+ * Chest) is one box on its own.
+ *
+ * EXACT ONLY WHERE IT CAN BE. A kind with even one rip that states a pack but
+ * no box falls back to the floor and the card says "at least" again, so a new
+ * box that nobody has numbered yet cannot quietly be folded into an old one.
+ */
+const boxExact = new Map();
+{
+  const keys = new Map();
+  const open = new Set();
+  for (const v of videos) {
+    for (const tag of v.products || []) {
+      if (looseTag(tag)) continue;
+      if (!keys.has(tag)) keys.set(tag, new Set());
+      const own = ownLineProduct(v);
+      let k;
+      if (Number.isFinite(v.boxNumber)) {
+        k = own ? `own|${own.name}|${v.boxNumber}` : `${v.boxSet || (v.sets || [])[0] || "?"}|${v.boxNumber}`;
+      } else if (!Number.isFinite(v.packNumber)) {
+        k = `video|${v.id}`;
+      } else { open.add(tag); continue; }
+      keys.get(tag).add(k);
+    }
+  }
+  for (const [tag, set] of keys) if (!open.has(tag)) boxExact.set(tag, set.size);
+  for (const [tag, n] of boxExact) boxFloor.set(tag, n);
+}
+// "PACKS IN THEM" ONLY WHERE A BOX ALWAYS HOLDS THE SAME NUMBER. PRODUCT_TO_PACKS
+// says a blister is 3 and a UPC 16, but the channel has opened 2-pack blisters
+// and an 18-pack Costco UPC, so box count times the usual size would be wrong
+// the moment the count became exact. An ETB is 9 and a booster bundle 6.
+const FIXED_BOX = new Set(["etb", "bundle", "booster-box"]);
+
 const boxCensus = (() => {
   const coord = new Map();
   for (const v of videos) {
@@ -800,7 +852,7 @@ const boxCensus = (() => {
     if (packsIn(v)) packRipsByTag.set(t, (packRipsByTag.get(t) || 0) + 1);
   }
   for (const [tag, f] of boxFloor) {
-    if (!PACK_CAPACITY[tag]) continue;
+    if (!PACK_CAPACITY[tag] || !FIXED_BOX.has(tag)) continue;
     capBoxes += f;
     capPacks += f * PACK_CAPACITY[tag];
     capFilmed += filmedByTag.get(tag) || 0;
@@ -886,7 +938,8 @@ const prodRows = [...byProductVol.values()].map((e) => ({
   ...e,
   label: labelFor("products", e.key) || e.key,
   boxes: looseTag(e.key) ? 0 : boxFloor.get(e.key) || 0,
-  capacity: PACK_CAPACITY[e.key] ?? null,
+  boxesExact: boxExact.has(e.key),
+  capacity: FIXED_BOX.has(e.key) ? PACK_CAPACITY[e.key] ?? null : null,
   rate: e.judged ? pct(e.hits, e.judged) : null,
   bestRaw: best(e.raw, (c) => c.raw),
   bestPsa: best(e.psa, (c) => c.psa),
@@ -1853,7 +1906,7 @@ const prodCard = (r, rank) => {
           <dl class="pc-nums">
             <div><dt>Rips</dt><dd>${r.vids}</dd></div>
             <div><dt>Packs<em>ripped</em></dt><dd>${r.packVids ? `${r.packs}<em>over ${r.packVids} rip${r.packVids === 1 ? "" : "s"}</em>` : '<span class="pc-none">none say</span>'}</dd></div>
-            ${r.boxes ? `<div><dt>Boxes<em>at least</em></dt><dd>${r.boxes}${r.capacity ? `<em>${r.boxes * r.capacity} packs in them</em>` : ""}</dd></div>` : ""}
+            ${r.boxes ? `<div><dt>Boxes<em>${r.boxesExact ? "opened" : "at least"}</em></dt><dd>${r.boxes}${r.capacity ? `<em>${r.boxes * r.capacity} packs in them</em>` : ""}</dd></div>` : ""}
             <div><dt>Hits</dt><dd>${r.hits}</dd></div>
           </dl>
           <p class="pc-rate">${
@@ -1959,11 +2012,18 @@ ${tierChips.map((t) => `          <div class="luck-chip"><b>${t.n}</b><span>${t.
             See the boxFloor note in this builder for the whole argument. */ ""}<b>Rips are videos, packs are packs, and
         boxes are neither.</b> An elite trainer box holds ${PACK_CAPACITY.etb || 9} packs and this channel films them one at
         a time, so ${(prodRows.find((r) => r.key === "etb") || { vids: 0 }).vids} elite trainer box rips are nothing like
-        ${(prodRows.find((r) => r.key === "etb") || { vids: 0 }).vids} boxes. Packs is packs ripped on camera. Boxes is a
-        floor: if pack 1 turns up in three videos of the same product and set then three boxes were opened.${
+        ${(prodRows.find((r) => r.key === "etb") || { vids: 0 }).vids} boxes${
+          boxExact.has("etb") ? `: they came out of ${boxExact.get("etb")}` : ""
+        }. Packs is packs ripped on camera. ${
+          prodRows.every((r) => !r.boxes || r.boxesExact)
+            ? `Boxes is every box opened on camera, counted one at a time: each one carries its own number in our log, so
+        the videos out of one box count once.`
+            : `Boxes is a count where every box of a kind is numbered, and a floor (marked "at least") where it is not: if pack 1
+        turns up in three videos of the same product and set then three boxes were opened.`
+        }${
           boxCensus.capBoxes
-            ? ` Across the kinds whose pack count is published, those boxes hold ${boxCensus.capPacks} packs between them and
-        the rips of them count ${boxCensus.capFilmed}. <b>Those are two different quantities and neither is the other:</b>
+            ? ` Across elite trainer boxes and booster bundles, which always hold the same number of packs, those boxes hold ${boxCensus.capPacks} packs between them and
+        the rips of them count ${boxCensus.capFilmed}. ${boxCensus.capPacks === boxCensus.capFilmed ? "" : "<b>Those are two different quantities and neither is the other:</b>"}
         ${
           /* AND ZERO IS THE THIRD CASE, WHICH IS THE ONE THAT SHIPPED. The note
              that used to sit here worked out that 1 needs its own clause and
@@ -1973,7 +2033,13 @@ ${tierChips.map((t) => `          <div class="luck-chip"><b>${t.n}</b><span>${t.
              a pack count today, so the whole second half of the sentence is
              false and does not render. */ ""
         }${
-          boxCensus.capRips - boxCensus.capPackRips === 0
+          /* AND EQUAL IS A FOURTH CASE, the day every box came out exact: 126
+             held, 126 ripped, and the clause below said "that difference" about
+             a difference of zero. */ ""
+        }${
+          boxCensus.capPacks === boxCensus.capFilmed
+            ? `They match: every one of those boxes was ripped all the way through on camera.`
+            : boxCensus.capRips - boxCensus.capPackRips === 0
             ? `that difference is packs not opened on camera yet.`
             : `some of the difference is packs not opened on camera yet, and some is packs opened in ${
                 boxCensus.capRips - boxCensus.capPackRips === 1
@@ -2395,7 +2461,7 @@ if (contradictions.length) {
 // EVERY CENSUS THIS BUILDER TAKES IS PRINTED, because the numbers in the
 // comments above WILL go stale and the run is the copy that cannot. If one of
 // these lines starts saying something different, the page already is.
-console.log(`  boxes: at least ${boxCensus.boxes} from repeated pack positions across ${prodRows.filter((r) => r.boxes).length} product kinds`);
+console.log(`  boxes: ${boxCensus.boxes} across ${prodRows.filter((r) => r.boxes).length} product kinds; exact (every box numbered) for ${[...boxExact.keys()].join(", ") || "none"}, a floor for ${prodRows.filter((r) => r.boxes && !r.boxesExact).map((r) => r.key).join(", ") || "none"}`);
 console.log(`    Box # is not a serial: ${boxCensus.collisions} (type, set, box, pack) coordinates carry ${boxCensus.collisionRips} extra rip(s)`);
 console.log(`    capacity published for ${Object.keys(PACK_CAPACITY).length} product kinds; ${boxCensus.noCapacityTags.length} tag(s) in use have none: ${boxCensus.noCapacityTags.join(", ") || "none"}`);
 console.log(`    those boxes hold ${boxCensus.capPacks} packs, the rips of them count ${boxCensus.capFilmed}, a gap of ${boxCensus.capPacks - boxCensus.capFilmed}`);

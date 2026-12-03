@@ -171,7 +171,11 @@ export function ripLabel(v, setName, desc) {
     return own.name;
   }
 
-  const setId = (v.sets || [])[0];
+  // THE BOX'S SET, NOT THE PACK'S, when the two differ (boxSet, set only in
+  // data/overrides.json). Pack 7 of the Mega Zygarde ex Premium Collection is a
+  // Phantasmal Flames pack out of "Perfect Order ex Premium Collection 1", and
+  // the label names the product, so it reads the same as packs 1 to 6.
+  const setId = v.boxSet || (v.sets || [])[0];
   const prodId = (v.products || [])[0];
   if (!setId || !prodId) return null;
 

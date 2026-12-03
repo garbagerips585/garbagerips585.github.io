@@ -10,7 +10,13 @@
     "real content.",
     "",
     "Only kj7532tb0_I needs it. That is the channel's first video, uploaded before",
-    "the vertical workflow settled."
+    "the vertical workflow settled.",
+    "",
+    "BOX NUMBERS ARE SERIALS, per product and set in the order opened, on the",
+    "owner's say-so of 3 December 2026; every box carries one so /luck.html can count",
+    "boxes exactly. boxSet sits on a pack whose set is not its box's (a Poke Ball Tin,",
+    "the Mega Zygarde ex Premium Collection's Phantasmal Flames packs) and names the",
+    "set the box is counted and labeled under. See docs/owner-facts.md."
   ],
   "kj7532tb0_I": {
     "pillarboxed": true,
@@ -23,7 +29,9 @@
     ],
     "products": [
       "upc"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "TN7_ZsuRQSI": {
     "sets": [
@@ -89,7 +97,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 5. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "nBKJMnw9L2Y": {
     "sets": [
@@ -97,7 +107,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 5. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "u9zpVOVsWyg": {
     "sets": [
@@ -105,7 +117,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "m9K7hpyjn04": {
     "sets": [
@@ -114,7 +128,9 @@
     ],
     "products": [
       "knock-out"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "41vJCIdzYkw": {
     "sets": [
@@ -123,7 +139,9 @@
     ],
     "products": [
       "knock-out"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "l6RPdGNs7uE": {
     "sets": [
@@ -132,7 +150,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "mbzWBfNI-Qs": {
     "blurb": "Opening Korean Crimson Haze booster packs, testing international pack luck. Korean print. Full garbage plate energy applied. Garbage rips or overseas heat?",
@@ -151,7 +171,9 @@
     "sets": [
       "phantasmal-flames",
       "mega-evolution"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "E5Wz7X1VMeY": {
     "sets": [
@@ -231,7 +253,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "chaos-rising",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. This pack is a Perfect Order pack out of the Mega Greninja ex Premium Collection, whose packs 1 to 6 are Chaos Rising (its description: \"Pack #7 of the Mega Greninja ex Premium Collection delivered our very first Perfect Order pack\" / \"Pack #8 of the Mega Greninja ex Premium Collection\"), so boxSet is chaos-rising and it joins Chaos Rising ex Premium Collection 1."
   },
   "znsnYB6boh4": {
     "sets": [
@@ -263,7 +288,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "chaos-rising",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. This pack is a Perfect Order pack out of the Mega Greninja ex Premium Collection, whose packs 1 to 6 are Chaos Rising (its description: \"Pack #7 of the Mega Greninja ex Premium Collection delivered our very first Perfect Order pack\" / \"Pack #8 of the Mega Greninja ex Premium Collection\"), so boxSet is chaos-rising and it joins Chaos Rising ex Premium Collection 1."
   },
   "ndzNjhARITQ": {
     "sets": [
@@ -295,7 +323,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. This pack is a Phantasmal Flames pack out of the Mega Zygarde ex Premium Collection, whose packs 1 to 6 are Perfect Order (its description: \"Our FIRST Phantasmal Flames pack. The Perfect Order packs are officially done\" / \"the final two packs of the Mega Zygarde ex Premium Collection\"), so boxSet is perfect-order and it joins that box."
   },
   "3dAQ-PS0fpU": {
     "sets": [
@@ -303,7 +334,10 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. Pack 2 of the Lumiose City Mini Tin, whose pack 1 is Perfect Order (description: \"the Lumiose City Mini Tin journey comes to a crashing end\"; pack 1: \"cracking into the Lumiose City Mini Tin and starting with Perfect Order\"), so boxSet is perfect-order."
   },
   "JfHlnrlX6S0": {
     "sets": [
@@ -335,7 +369,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. This pack is a Phantasmal Flames pack out of the Mega Zygarde ex Premium Collection, whose packs 1 to 6 are Perfect Order (its description: \"Our FIRST Phantasmal Flames pack. The Perfect Order packs are officially done\" / \"the final two packs of the Mega Zygarde ex Premium Collection\"), so boxSet is perfect-order and it joins that box."
   },
   "m41IeIUpqRI": {
     "sets": [
@@ -343,7 +380,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "SQ-_tTDutFA": {
     "sets": [
@@ -383,7 +422,10 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. A Poke Ball Tin holds one pack each of three sets, opened in order: Perfect Order, then Surging Sparks, then Twilight Masquerade (the first tin's pack 2 is titled \"Poke Ball Tin Part 2\"). boxSet is perfect-order, the set of pack 1, so the three packs count as one tin."
   },
   "XxYqEIFgWvg": {
     "sets": [
@@ -423,7 +465,10 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. A Poke Ball Tin holds one pack each of three sets, opened in order: Perfect Order, then Surging Sparks, then Twilight Masquerade (the first tin's pack 2 is titled \"Poke Ball Tin Part 2\"). boxSet is perfect-order, the set of pack 1, so the three packs count as one tin."
   },
   "rUOMBBOjrXI": {
     "sets": [
@@ -439,7 +484,9 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "RP08BTumj2U": {
     "sets": [
@@ -463,7 +510,9 @@
     ],
     "sets": [
       "ascended-heroes"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "DTBxGFtTOc8": {
     "sets": [
@@ -479,7 +528,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 5. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "xGmQaLcx-c8": {
     "sets": [
@@ -511,7 +562,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 5. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "x3gI4dEKNMs": {
     "sets": [
@@ -527,7 +580,9 @@
     ],
     "sets": [
       "ascended-heroes"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "LvWz0hfaQVE": {
     "sets": [
@@ -543,7 +598,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "rlJDEb0q1d0": {
     "sets": [
@@ -559,7 +616,10 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. A Poke Ball Tin holds one pack each of three sets, opened in order: Perfect Order, then Surging Sparks, then Twilight Masquerade (the first tin's pack 2 is titled \"Poke Ball Tin Part 2\"). boxSet is perfect-order, the set of pack 1, so the three packs count as one tin."
   },
   "M7NqqhR8V4M": {
     "products": [
@@ -576,7 +636,10 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. A Poke Ball Tin holds one pack each of three sets, opened in order: Perfect Order, then Surging Sparks, then Twilight Masquerade (the first tin's pack 2 is titled \"Poke Ball Tin Part 2\"). boxSet is perfect-order, the set of pack 1, so the three packs count as one tin."
   },
   "EJ0AKqX2a_Q": {
     "sets": [
@@ -584,7 +647,9 @@
     ],
     "products": [
       "poke-ball-tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "msETNgFSWD0": {
     "sets": [
@@ -707,7 +772,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "w3dQBhumsug": {
     "sets": [
@@ -715,7 +782,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "7nGg08wavGM": {
     "sets": [
@@ -723,7 +792,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "na2bRZxxTHU": {
     "sets": [
@@ -731,7 +802,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "Mhz1-_ppwJA": {
     "sets": [
@@ -755,7 +828,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "r4WG2IWWyKc": {
     "sets": [
@@ -763,7 +838,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "zhE5GzB2Dns": {
     "sets": [
@@ -771,7 +848,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "qKiLbaLhdp8": {
     "sets": [
@@ -779,7 +858,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. The workbook's Box # was 1, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "QKYrh9l8BYA": {
     "sets": [
@@ -795,7 +876,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "vqp2qrq1hls": {
     "sets": [
@@ -811,7 +894,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "4gBo585VhEI": {
     "sets": [
@@ -827,7 +912,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "goGNPoBWQ-g": {
     "sets": [
@@ -843,7 +930,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. The workbook's Box # was 2, which named which Meganium or Emboar box it was (the titles' \"Box #2\"), not its place among all Ascended Heroes ex boxes; this override wins and the workbook cell is left as he typed it."
   },
   "u7xNNfIBEjg": {
     "sets": [
@@ -867,7 +956,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. This pack is a Phantasmal Flames pack out of the Mega Zygarde ex Premium Collection, whose packs 1 to 6 are Perfect Order (its description: \"Our FIRST Phantasmal Flames pack. The Perfect Order packs are officially done\" / \"the final two packs of the Mega Zygarde ex Premium Collection\"), so boxSet is perfect-order and it joins that box."
   },
   "tuX1t8p29Ik": {
     "sets": [
@@ -883,7 +975,10 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxSet": "perfect-order",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1. This pack is a Phantasmal Flames pack out of the Mega Zygarde ex Premium Collection, whose packs 1 to 6 are Perfect Order (its description: \"Our FIRST Phantasmal Flames pack. The Perfect Order packs are officially done\" / \"the final two packs of the Mega Zygarde ex Premium Collection\"), so boxSet is perfect-order and it joins that box."
   },
   "R4TUGTf0Eb4": {
     "sets": [
@@ -891,7 +986,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "sS0fvyss7IM": {
     "sets": [
@@ -899,7 +996,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "_3gRDHTv1lQ": {
     "products": [
@@ -907,7 +1006,9 @@
     ],
     "sets": [
       "perfect-order"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "XjM6y2L7v1c": {
     "sets": [
@@ -931,7 +1032,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "xCDigA8yq1Y": {
     "sets": [
@@ -939,7 +1042,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "lcxUwIjlqZY": {
     "products": [
@@ -947,7 +1052,9 @@
     ],
     "sets": [
       "perfect-order"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "0pRHwsEwo3g": {
     "products": [
@@ -955,7 +1062,9 @@
     ],
     "sets": [
       "perfect-order"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "EKTgIGCiET4": {
     "sets": [
@@ -979,7 +1088,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "1Kd_E966_4k": {
     "sets": [
@@ -987,7 +1098,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "RLYq43B1KX0": {
     "products": [
@@ -995,7 +1108,9 @@
     ],
     "sets": [
       "perfect-order"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "BiBdyozoD_Q": {
     "sets": [
@@ -1003,7 +1118,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "POLXPV2ZpXA": {
     "products": [
@@ -1011,7 +1128,9 @@
     ],
     "sets": [
       "perfect-order"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "7qgnakc3__c": {
     "sets": [
@@ -1019,7 +1138,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "l_vpvsLXG50": {
     "sets": [
@@ -1027,7 +1148,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "23RED_g8uOE": {
     "sets": [
@@ -1035,7 +1158,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "qUzKnP4zmjM": {
     "sets": [
@@ -1043,7 +1168,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "vW8lkXEx3Ao": {
     "sets": [
@@ -1051,7 +1178,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "16GEn7wSyuk": {
     "sets": [
@@ -1059,7 +1188,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "i_YeXB489EY": {
     "sets": [
@@ -1067,7 +1198,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "wtUPdMnZ_S8": {
     "sets": [
@@ -1075,7 +1208,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "Y6rNMk6_kFs": {
     "sets": [
@@ -1083,7 +1218,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "iPxD2pp1zHo": {
     "sets": [
@@ -1091,7 +1228,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "jAkffPVM-JA": {
     "sets": [
@@ -1099,7 +1238,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "c-5u5X8BT_Y": {
     "sets": [
@@ -1107,7 +1248,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "JPzh3KWw084": {
     "sets": [
@@ -1115,7 +1258,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "xJyZLladJ0Q": {
     "sets": [
@@ -1123,7 +1268,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "APS_RnpORC8": {
     "sets": [
@@ -1131,7 +1278,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "kcmXPW6_Odo": {
     "sets": [
@@ -1139,7 +1288,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "xrJFDqGZjOs": {
     "sets": [
@@ -1147,7 +1298,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "CT5t8mKeZUw": {
     "sets": [
@@ -1155,7 +1308,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "W2eIV9tya84": {
     "sets": [
@@ -1163,7 +1318,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "2wZwMWDlxP0": {
     "sets": [
@@ -1171,7 +1328,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "hbUa4l-xono": {
     "sets": [
@@ -1187,7 +1346,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "c7J6-dTu4jo": {
     "sets": [
@@ -1195,7 +1356,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "dFIdg1ZRxDM": {
     "sets": [
@@ -1203,7 +1366,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "CP7sMGF3p3M": {
     "sets": [
@@ -1211,7 +1376,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "25YT9cNRpqk": {
     "sets": [
@@ -1275,7 +1442,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "1dkor9FBy7s": {
     "sets": [
@@ -1283,7 +1452,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "FlMsxjakWcs": {
     "sets": [
@@ -1291,7 +1462,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "1zqH_hRYFvo": {
     "sets": [
@@ -1315,7 +1488,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "lo_VtHulsWc": {
     "sets": [
@@ -1331,7 +1506,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "uIAcSD4quE8": {
     "sets": [
@@ -1339,7 +1516,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "76YEF7mdqvk": {
     "sets": [
@@ -1347,7 +1526,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "5FJZOamuxs8": {
     "sets": [
@@ -1355,7 +1536,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "auKzs0g2LL8": {
     "sets": [
@@ -1371,7 +1554,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "484NOQA1r8Q": {
     "sets": [
@@ -1387,7 +1572,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "uGRqBM2AOag": {
     "sets": [
@@ -1395,7 +1582,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "LFpa9K2DA6Q": {
     "sets": [
@@ -1403,7 +1592,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "bh8OGK_jE2Y": {
     "sets": [
@@ -1419,7 +1610,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "gq4wUMrTrB0": {
     "sets": [
@@ -1435,7 +1628,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "OMpbKBu38rk": {
     "sets": [
@@ -1451,7 +1646,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "GK_IadR7G1g": {
     "sets": [
@@ -1467,7 +1664,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "UqZn1J9vVGc": {
     "sets": [
@@ -1475,7 +1674,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "DMJYnQE8shY": {
     "sets": [
@@ -1483,7 +1684,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "C4IPzbJZlHw": {
     "sets": [
@@ -1491,7 +1694,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "d0ux4nsMixw": {
     "sets": [
@@ -1523,7 +1728,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Q09fPPjWf8A": {
     "sets": [
@@ -1539,7 +1746,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "YQ2-iIhbOSY": {
     "sets": [
@@ -1547,7 +1756,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "9UfyaoGCEZ8": {
     "sets": [
@@ -1571,7 +1782,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Qf2PmYHL8Xw": {
     "sets": [
@@ -1579,7 +1792,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "4qNvWCkNb9w": {
     "sets": [
@@ -1643,7 +1858,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4."
   },
   "EPqUqzrAc30": {
     "sets": [
@@ -1660,7 +1877,9 @@
     "sets": [
       "destined-rivals",
       "mega-evolution"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "QXS1W_L2qbs": {
     "sets": [
@@ -1720,7 +1939,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "sdZx0lmq2mQ": {
     "sets": [
@@ -1728,7 +1949,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "KEK0q0PgN_I": {
     "sets": [
@@ -1744,7 +1967,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "-la8PgoBkCw": {
     "sets": [
@@ -1761,7 +1986,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "LGzHC-k4vh0": {
     "sets": [
@@ -1769,7 +1996,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "8SX0B-7WM8A": {
     "sets": [
@@ -1777,7 +2006,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "J0Gy0iIz3ok": {
     "sets": [
@@ -1786,7 +2017,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "HbSOpODafEw": {
     "sets": [
@@ -1794,7 +2027,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "NzWUDxXwnPI": {
     "sets": [
@@ -1810,7 +2045,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "dQaN_4yqS0w": {
     "sets": [
@@ -1826,7 +2063,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "S_2SHhBqlH8": {
     "sets": [
@@ -1843,7 +2082,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "hVS0VH-nfVM": {
     "sets": [
@@ -1867,7 +2108,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "JjTm-bYLhGE": {
     "sets": [
@@ -1876,7 +2119,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 4."
   },
   "fFbWjWLD1N4": {
     "sets": [
@@ -1884,7 +2129,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "39Rh6NJPK9M": {
     "sets": [
@@ -1892,7 +2139,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "K5RKQlNhvl8": {
     "sets": [
@@ -1908,7 +2157,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "J-Gqbe3jPn4": {
     "sets": [
@@ -1924,7 +2175,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "4z82NZ7QCJY": {
     "sets": [
@@ -1933,7 +2186,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "tlOeWpJhJ1E": {
     "sets": [
@@ -1941,7 +2196,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "IuNgQ6IWdVc": {
     "sets": [
@@ -1957,7 +2214,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "nCIpRxwMMBE": {
     "sets": [
@@ -1981,7 +2240,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "OTKn4mNzQ7I": {
     "sets": [
@@ -1989,7 +2250,9 @@
     ],
     "products": [
       "bundle"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "fZk7D5Wd0Eg": {
     "sets": [
@@ -1997,7 +2260,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "ac3pK3zh0DE": {
     "sets": [
@@ -2006,7 +2271,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "i9htInhtbCw": {
     "sets": [
@@ -2030,7 +2297,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "f5fYeGx1neA": {
     "sets": [
@@ -2038,7 +2307,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "-Xu2ulrwynY": {
     "sets": [
@@ -2064,7 +2335,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "GLM2VLIWZGo": {
     "sets": [
@@ -2074,7 +2347,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "dQpRfkoUPWI": {
     "sets": [
@@ -2098,7 +2373,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "VYyrgZDkOFY": {
     "sets": [
@@ -2114,7 +2391,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "igNbRZX5e_0": {
     "sets": [
@@ -2122,7 +2401,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "5BnjVE-BN70": {
     "sets": [
@@ -2171,7 +2452,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "qlu2os83uos": {
     "sets": [
@@ -2180,7 +2463,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "mDDuc-YDvbw": {
     "sets": [
@@ -2197,7 +2482,9 @@
     ],
     "products": [
       "collection-box"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "wHaIoWhy7XE": {
     "sets": [
@@ -2213,7 +2500,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "yjBNG5dvopc": {
     "sets": [
@@ -2229,7 +2518,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "tKOXv-qSYTo": {
     "sets": [
@@ -2245,7 +2536,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "lByjKSw3s-U": {
     "sets": [
@@ -2261,7 +2554,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "mxwjJ0oXyUQ": {
     "sets": [
@@ -2277,7 +2572,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "W-aWk5zDYlw": {
     "sets": [
@@ -2293,7 +2590,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "B5--7Dh5OEA": {
     "sets": [
@@ -2309,7 +2608,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "SJQCui3NGWw": {
     "sets": [
@@ -2325,7 +2626,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Jtqb7ZpQXos": {
     "sets": [
@@ -2341,7 +2644,9 @@
     ],
     "products": [
       "etb"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "j6O6KdblfeY": {
     "sets": [
@@ -2351,7 +2656,9 @@
     ],
     "products": [
       "ex-premium"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "NWaiWG7vknM": {
     "sets": [
@@ -2367,7 +2674,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "XaXGDiOpGJs": {
     "sets": [
@@ -2407,7 +2716,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "F9mAQqKd6r8": {
     "sets": [
@@ -2417,7 +2728,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "brj3GukGFAE": {
     "sets": [
@@ -2498,7 +2811,9 @@
     ],
     "products": [
       "tin"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "3dKWTVbCH3I": {
     "sets": [
@@ -2543,7 +2858,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "cmV6P3ssh2g": {
     "sets": [
@@ -2552,7 +2869,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "SOCAXif6Mzs": {
     "sets": [
@@ -2560,7 +2879,9 @@
     ],
     "products": [
       "blister"
-    ]
+    ],
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Prq7KI6j1Vk": {
     "sets": [
@@ -2817,7 +3138,9 @@
   },
   "pRN-3vPPVq8": {
     "packNumber": 1,
-    "packNumberWhy": "The owner, 22 September 2026: \"30th Celebration Greninja ex Tin, Pack #1, Hit yes, Hisuian Zorua - Single Gole Star - Illustration Rare, 30th Celebration\". Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title after a regex published eight rips as \"Chaos Rising ETB #2\" and invented an ETB #9 that never existed. NOTHING ELSE NEEDED AN OVERRIDE, WHICH IS NEW FOR A 30th RIP. The three blister packs all had to be forced to `blister` because he wrote \"Tech Sticker Collection\" and the taxonomy reads \"Collection\" as collection-box; this one he called a TIN and the taxonomy derived `tin` on its own, so the derived tag and his words already agree. No hasHit either: a hit is answered by its data/hits.json row."
+    "packNumberWhy": "The owner, 22 September 2026: \"30th Celebration Greninja ex Tin, Pack #1, Hit yes, Hisuian Zorua - Single Gole Star - Illustration Rare, 30th Celebration\". Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title after a regex published eight rips as \"Chaos Rising ETB #2\" and invented an ETB #9 that never existed. NOTHING ELSE NEEDED AN OVERRIDE, WHICH IS NEW FOR A 30th RIP. The three blister packs all had to be forced to `blister` because he wrote \"Tech Sticker Collection\" and the taxonomy reads \"Collection\" as collection-box; this one he called a TIN and the taxonomy derived `tin` on its own, so the derived tag and his words already agree. No hasHit either: a hit is answered by its data/hits.json row.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "v6i7wZBVCYg": {
     "packNumber": 15,
@@ -2827,7 +3150,9 @@
   },
   "iJHcRxYHa5g": {
     "packNumber": 2,
-    "packNumberWhy": "The owner, 24 September 2026: \"Pokémon 30th Celebration Greninja ex Tin, Pack #2, Hit yes, Jirachi ex - Double Black Star - Double Rare , 30th Celebration\". Pack 2 of the same Greninja ex Tin he opened Pack #1 of on the 22nd. Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. Same as Pack #1, he called it a TIN and the taxonomy derives `tin` on its own, so no product override. No hasHit either: a hit is answered by its data/hits.json row."
+    "packNumberWhy": "The owner, 24 September 2026: \"Pokémon 30th Celebration Greninja ex Tin, Pack #2, Hit yes, Jirachi ex - Double Black Star - Double Rare , 30th Celebration\". Pack 2 of the same Greninja ex Tin he opened Pack #1 of on the 22nd. Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. Same as Pack #1, he called it a TIN and the taxonomy derives `tin` on its own, so no product override. No hasHit either: a hit is answered by its data/hits.json row.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Tw9MXA8Mh_o": {
     "packNumber": 3,
@@ -2837,7 +3162,9 @@
   },
   "5TKvy9CVPww": {
     "packNumber": 3,
-    "packNumberWhy": "The owner, 26 September 2026: \"30th Celebration Greninja ex Tin,  Pack #3, hit yes, Sneasel - Classic Collection\". Pack 3 of the same Greninja ex Tin as Pack #1 (22 September) and Pack #2 (iJHcRxYHa5g, 24 September). Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. He calls it a TIN and the taxonomy derives `tin` on its own, so no product override. No hasHit: a hit is answered by its data/hits.json row."
+    "packNumberWhy": "The owner, 26 September 2026: \"30th Celebration Greninja ex Tin,  Pack #3, hit yes, Sneasel - Classic Collection\". Pack 3 of the same Greninja ex Tin as Pack #1 (22 September) and Pack #2 (iJHcRxYHa5g, 24 September). Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. He calls it a TIN and the taxonomy derives `tin` on its own, so no product override. No hasHit: a hit is answered by its data/hits.json row.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "_05-vifve-4": {
     "packNumber": 9,
@@ -2850,7 +3177,9 @@
     "packNumber": 4,
     "hasHit": false,
     "packNumberWhy": "The owner, 28 September 2026: \"30th Celebration Greninja ex Tin , Pack #4, No hit, 30th Celebration\". Pack 4 of the same Greninja ex Tin as Pack #1 (22 September), Pack #2 (iJHcRxYHa5g) and Pack #3 (5TKvy9CVPww). Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. He calls it a TIN and the taxonomy derives `tin` on its own; on 26 September he confirmed it is the ex Tin, on shelves September 16.",
-    "hasHitWhy": "\"No hit\" is his own word and the whole source. The description agrees (\"we got our first official Garbage Rip from the set\"), which is corroboration, not the source. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall."
+    "hasHitWhy": "\"No hit\" is his own word and the whole source. The description agrees (\"we got our first official Garbage Rip from the set\"), which is corroboration, not the source. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "j9WH5F22YUA": {
     "packNumber": 14,
@@ -2858,7 +3187,9 @@
   },
   "No311h8Ps-I": {
     "packNumber": 5,
-    "packNumberWhy": "The owner, 30 September 2026: \"30th Celebration Greninja ex Tin, Pack #5, hit yes, Scraggy - Single Gold Star - Illustration Rare\". Pack 5 of the same Greninja ex Tin as Pack #1 (22 September), Pack #2 (iJHcRxYHa5g), Pack #3 (5TKvy9CVPww) and Pack #4 (CdwJMIt6br4), and the last one: on 28 September he said the ex Tin holds 5 packs. Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row."
+    "packNumberWhy": "The owner, 30 September 2026: \"30th Celebration Greninja ex Tin, Pack #5, hit yes, Scraggy - Single Gold Star - Illustration Rare\". Pack 5 of the same Greninja ex Tin as Pack #1 (22 September), Pack #2 (iJHcRxYHa5g), Pack #3 (5TKvy9CVPww) and Pack #4 (CdwJMIt6br4), and the last one: on 28 September he said the ex Tin holds 5 packs. Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "xgiGQfjOYQ8": {
     "packNumber": 12,
@@ -2870,7 +3201,9 @@
     "packNumber": 1,
     "hasHit": false,
     "packNumberWhy": "The owner, 2 October 2026: \"30th Celebration Knock Out Collection, Pack #1, Hit no , 30th Celebration\". Pack 1 of a 30th Celebration Knock Out Collection, which holds 2 packs (data/pack-counts-current.json). Typed by him, which is the only way a pack number may be set: riplabel.mjs refuses to read one out of a title. The taxonomy already derives knock-out and 30th-celebration from the title, so no product or set override.",
-    "hasHitWhy": "\"Hit no\" is his own word and the whole source. The title agrees (\"No Hit BUT Master Set WIN!\"), which is corroboration, not the source. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall."
+    "hasHitWhy": "\"Hit no\" is his own word and the whole source. The title agrees (\"No Hit BUT Master Set WIN!\"), which is corroboration, not the source. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "_9Cc1U43S5A": {
     "packNumber": 15,
@@ -2896,7 +3229,9 @@
     "sets": [
       "30th-celebration"
     ],
-    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set."
+    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "MUTiE4hsMsM": {
     "packNumber": 2,
@@ -2904,7 +3239,9 @@
     "sets": [
       "30th-celebration"
     ],
-    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set."
+    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "oZJLsfkxlmo": {
     "packNumber": 16,
@@ -2922,7 +3259,9 @@
     "sets": [
       "30th-celebration"
     ],
-    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set."
+    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "UyK9H44SW2w": {
     "packNumber": 13,
@@ -2938,7 +3277,9 @@
     "sets": [
       "30th-celebration"
     ],
-    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned because the title names no set at all."
+    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned because the title names no set at all.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "gXDLCLsEydg": {
     "packNumber": 16,
@@ -2954,7 +3295,9 @@
     "sets": [
       "30th-celebration"
     ],
-    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned because the title names no set at all."
+    "setsWhy": "The owner named one set, \"30th Celebration\". Pinned because the title names no set at all.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "79QR-6lfFMs": {
     "packNumber": 8,
@@ -3038,7 +3381,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 20 October 2026: \"FIRST PACK MAGIC IS BACK! 🐺✨ Kicking off the brand-new Pokémon 30th Celebration Sylveon ex Box (Pack #1), we avoided the bulk pile straight to Rochester, NY with the stunning Lycanroc Illustration Rare (Single Gold Star)!\" Pack 1 of the 30th Celebration Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "Cq7h-CpH6qI": {
     "packNumber": 15,
@@ -3056,7 +3401,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 22 October 2026: \"BACK-TO-BACK HITS AND AN ABSOLUTE NOSTALGIA BANGER! 🌙✨ Pack #2 of the Pokémon 30th Celebration Sylveon ex Box brought pure heat straight to Rochester, NY with the stunning Darkrai & Cresselia LEGEND (Top Half #99/102) from the Classic Collection!\" Pack 2 of the 30th Celebration Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "46KBIMb72AM": {
     "packNumber": 16,
@@ -3074,7 +3421,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 24 October 2026: \"3 PACKS, 3 MASSIVE HITS! 🐭🌈 Pack #3 of the Pokémon 30th Celebration Sylveon ex Box kept the heater going straight to Rochester, NY with the Maushold Illustration Rare (Single Gold Star)!\" Pack 3 of the 30th Celebration Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "XHs2nFVn-Gk": {
     "packNumber": 17,
@@ -3090,7 +3439,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 26 October 2026: \"4 PACKS, 4 HITS—A COMPLETE CLEAN SWEEP! 🧬🔥 Pack #4 of the Pokémon 30th Celebration Sylveon ex Box finished strong straight to Rochester, NY with the sick-looking Mewtwo ex Double Rare (Double Black Star)!\" Pack 4 of the 30th Celebration Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "J0Msw3ASZKQ": {
     "packNumber": 9,
@@ -3110,7 +3461,9 @@
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 28 October 2026: \"The bulk pile gets the knockout on pack one! 🥊🗑️ Kicking off the Pokémon 30th Celebration Knock Out Collection (Pack #1), we didn't hit anything—a classic garbage rip straight to Rochester, NY!\" Pack 1 of the 30th Celebration Knock Out Collection. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "-w4IhbVkH3k": {
     "packNumber": 19,
@@ -3126,7 +3479,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 2 November 2026: \"just fill in the missing ones from the video descriptions\", so the video's own description is the source, on his say-so. The video description, 30 October 2026: \"THE KNOCK OUT BOX REDEEMS ITSELF IN A MASSIVE WAY! 🦖🔥 Pack #2 of the Pokémon 30th Celebration Knock Out Collection brought pure vintage nostalgia straight to Rochester, NY with the legendary Dark Tyranitar from the Classic Collection!\" Pack 2 of the 30th Celebration Knock Out Collection. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "kAuIvKbEYw8": {
     "boxNumber": 2,
@@ -3192,7 +3547,9 @@
     ],
     "packNumberWhy": "The owner, 7 November 2026: \"sync all new videos and read titles and descriptions to figure out what I ripped and what hits I got\", so the video's own description is the source, on his say-so. The video description, 5 November 2026: \"Fed straight to Trubbish! 🗑️💀 Starting off the Pokémon Archaludon ex Box with Pack #1—a booster of Surging Sparks—and it was an absolute zero-hit garbage rip straight to Rochester, NY!\" Pack 1 of the Archaludon ex Box; the description says this pack is \"a booster of Surging Sparks\". Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to read the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Surging Sparks, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Surging Sparks, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "jCOfh3__6-U": {
     "packNumber": 1,
@@ -3200,7 +3557,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 7 November 2026: \"sync all new videos and read titles and descriptions to figure out what I ripped and what hits I got\", so the video's own description is the source, on his say-so. The video description, 6 November 2026: \"PACK ONE COMES THROUGH WITH THE TRIPPY HEAT! 🌈🐭 Starting off another Pokémon 30th Celebration Knock Out Collection with Pack #1, and we completely avoided the bulk pile straight to Rochester, NY!\" Pack 1 of a second 30th Celebration Knock Out Collection (\"Starting off another\"; the first ran tgqmJLdrK70 and H-u3HvtEFuI). Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "8Rq81W27eys": {
     "packNumber": 2,
@@ -3208,7 +3567,9 @@
       "surging-sparks"
     ],
     "packNumberWhy": "The owner, 7 November 2026: \"sync all new videos and read titles and descriptions to figure out what I ripped and what hits I got\", so the video's own description is the source, on his say-so. The video description, 7 November 2026: \"PACK TWO BRINGS THE ULTIMATE COZY HEAT! 🦥✨ Pack #2 of the Pokémon Archaludon ex Box redeemed the box in a huge way straight to Rochester, NY with one of my all-time favorite cards: the Slakoth Illustration Rare (Single Gold Star)!\" Pack 2 of the Archaludon ex Box (pack 1 is 4wt9xuZ-VV0, a Surging Sparks booster). Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Surging Sparks: the description names no set, but the hit (Slakoth IR) is printed only there and pack 1 of the same box was a Surging Sparks booster. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Surging Sparks: the description names no set, but the hit (Slakoth IR) is printed only there and pack 1 of the same box was a Surging Sparks booster. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
   },
   "ImL4P9zX8pg": {
     "packNumber": 1,
@@ -3216,7 +3577,9 @@
       "delta-reign"
     ],
     "packNumberWhy": "The owner, 9 November 2026: \"please do a youtube sync and make sure to read titles and description to determine if i got a hit or not and if I did log it correctly for the site\", so the video's own description is the source, on his say-so. The video description, 9 November 2026: \"FIRST PACK MAGIC ON THE BRAND NEW SET! 🦑✨ Kicking off the hunt in Pokémon Delta Reign with Pack #1 of the Elite Trainer Box straight to Rochester, NY! ... Pack #1 came out swinging with the Mega Malamar ex (Double Silver Star Ultra Rare)!\" Pack 1 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title (Mega Malamar ex) can never add the Mega Evolution set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title (Mega Malamar ex) can never add the Mega Evolution set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Y8F071922WQ": {
     "packNumber": 2,
@@ -3226,7 +3589,9 @@
     ],
     "packNumberWhy": "The owner, 9 November 2026: \"please do a youtube sync and make sure to read titles and description to determine if i got a hit or not and if I did log it correctly for the site\", so the video's own description is the source, on his say-so. The video description, 8 November 2026: \"No official ultra-rare hits, but this set never misses! 🔮✨ Pack #2 of the Pokémon 30th Celebration Knock Out Collection sent us back to the bulk pile, but not before pulling the stunning Mew base card straight to Rochester, NY!\" Pack 2 of the second 30th Celebration Knock Out Collection (pack 1 is jCOfh3__6-U, \"Starting off another\"). Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy: \"No official ultra-rare hits\" and \"sent us back to the bulk pile\". The Mew is a base card (Rare), which this site does not count as a hit. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "B4A-HNC-F6M": {
     "packNumber": 3,
@@ -3236,7 +3601,10 @@
     ],
     "packNumberWhy": "The owner, 11 November 2026: \"do a new youtube sync, add in any hits from the descriptions\", so the video's own description is the source, on his say-so. The video description, 11 November 2026: \"Living up to the name once again! 🗑️💀 Moving on to Pack #3 of the Pokémon Archaludon ex Box—this time tearing into Twilight Masquerade—and it delivered a classic garbage rip straight to Rochester, NY! Zero hits out of this pack, so the bulk pile grows.\" Pack 3 of the Archaludon ex Box (packs 1 and 2 are 4wt9xuZ-VV0 and 8Rq81W27eys); this pack is a Twilight Masquerade booster. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to read the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Twilight Masquerade, named in the description. Pinned so the box name can never add a second set."
+    "setsWhy": "Twilight Masquerade, named in the description. Pinned so the box name can never add a second set.",
+    "boxNumber": 2,
+    "boxSet": "surging-sparks",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. This pack is a Twilight Masquerade pack out of the Archaludon ex Box, whose packs 1 and 2 are Surging Sparks (description of pack 3: \"Pack #3 of the Pokemon Archaludon ex Box, this time tearing into Twilight Masquerade\"), so boxSet is surging-sparks."
   },
   "klo7rTgTJkE": {
     "boxNumber": 3,
@@ -3276,7 +3644,9 @@
     ],
     "packNumberWhy": "The owner, 13 November 2026: \"do another youtube sync and mark any hits from the descriptions\", so the video's own description is the source, on his say-so. The video description, 13 November 2026: \"Moving right along with the Pokémon Delta Reign Elite Trainer Box on Pack #2 straight to Rochester, NY, and it was a direct feed to the bulk pile!\" Pack 2 of the Delta Reign Elite Trainer Box (pack 1 is ImL4P9zX8pg). Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy: \"a direct feed to the bulk pile\" and \"still hunting that epic Mega Rayquaza ex SIR and Raikou ex SIR\". Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so the box name can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so the box name can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "UZTMn49g5bY": {
     "boxNumber": 3,
@@ -3300,7 +3670,10 @@
     "sets": [
       "twilight-masquerade"
     ],
-    "setsWhy": "The owner, 16 November 2026, asked which set pack 4 was: \"pack 4 was TM\". Twilight Masquerade."
+    "setsWhy": "The owner, 16 November 2026, asked which set pack 4 was: \"pack 4 was TM\". Twilight Masquerade.",
+    "boxNumber": 2,
+    "boxSet": "surging-sparks",
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2. This pack is a Twilight Masquerade pack out of the Archaludon ex Box, whose packs 1 and 2 are Surging Sparks (description of pack 3: \"Pack #3 of the Pokemon Archaludon ex Box, this time tearing into Twilight Masquerade\"), so boxSet is surging-sparks."
   },
   "3BHt2DzI3xY": {
     "boxNumber": 4,
@@ -3322,7 +3695,9 @@
       "delta-reign"
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 17 November 2026: \"Pack #3 brought pure volcano heat! ... Moving right along with the brand-new Pokémon Delta Reign Elite Trainer Box straight to Rochester, NY! We avoided Trubbish's bin this time and pulled the incredible Magmortar Illustration Rare (Single Gold Star)!\" Pack 3 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "_690yz1HUSQ": {
     "boxNumber": 4,
@@ -3348,7 +3723,9 @@
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 19 November 2026: \"Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #4 straight to Rochester, NY, and it delivered a certified garbage rip! Zero hits out of this pack\" Pack 4 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "0952Fy9Fuj0": {
     "boxNumber": 4,
@@ -3370,7 +3747,9 @@
       "delta-reign"
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 21 November 2026: \"Continuing through the brand-new Pokémon Delta Reign Elite Trainer Box straight to Rochester, NY! We kept Trubbish at bay this time and pulled the Mega Malamar ex (Double Black Star Double Rare)! ... zero garbage rips on pack five\" Pack 5 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "r7bjDlZdeiI": {
     "boxNumber": 2,
@@ -3390,7 +3769,9 @@
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 23 November 2026: \"Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #6 straight to Rochester, NY! Zero hits out of this one\" Pack 6 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "E36QL3kJn70": {
     "boxNumber": 2,
@@ -3408,7 +3789,9 @@
       "delta-reign"
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 25 November 2026: \"Continuing through the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #7 straight to Rochester, NY! You can't make this up—we pulled the Heat Rotom ex!\" Pack 7 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "piCIenk9Fvc": {
     "boxNumber": 2,
@@ -3428,7 +3811,9 @@
     ],
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 27 November 2026: \"Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #8 straight to Rochester, NY! Zero hits out of this one\" Pack 8 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "LLB2uZckyUw": {
     "packNumber": 1,
@@ -3436,7 +3821,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 28 November 2026: \"Kicking off the brand-new Pokémon Sylveon ex Box on Pack #1 straight to Rochester, NY! Trubbish goes hungry right out of the gate because we hit the Mew ex (Double Black Star Double Rare)!\" Pack 1 of a second Sylveon ex Box (the first was opened 20 to 26 October). Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration. This description says only \"Sylveon ex Box\", but the next pack of the same box (tsFevqibisk, 30 November 2026) reads \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 ... After that Mew ex first pack magic\", so it is the same 30th Celebration box. Pinned because the auto tagger found no set here."
+    "setsWhy": "30th Celebration. This description says only \"Sylveon ex Box\", but the next pack of the same box (tsFevqibisk, 30 November 2026) reads \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 ... After that Mew ex first pack magic\", so it is the same 30th Celebration box. Pinned because the auto tagger found no set here.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "tsFevqibisk": {
     "packNumber": 2,
@@ -3446,7 +3833,9 @@
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 30 November 2026: \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 straight to Rochester, NY! After that Mew ex first pack magic, this one cooled off with zero hits\" Pack 2 of the second Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "9xkCkswbaPI": {
     "packNumber": 3,
@@ -3454,7 +3843,9 @@
       "30th-celebration"
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 2 December 2026: \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #3 straight to Rochester, NY! Trubbish stays hungry once again because we pulled the stunning Moltres Illustration Rare (Single Gold Star)!\" Pack 3 of the second Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 3."
   },
   "Gd6UpGZk1_o": {
     "packNumber": 9,
@@ -3464,7 +3855,9 @@
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 29 November 2026: \"Closing out the box on pack nine! ... Wrapping up the brand-new Pokémon Delta Reign Elite Trainer Box with the final pack straight to Rochester, NY! No ultra rare hit to finish things off today, but we did pull one of the awesome connecting artwork trainer cards\" Pack 9, the last of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall. The connecting-art trainer card is not a hit: the description says \"No ultra rare hit\", names no card or rarity, and the title says \"Final Pack Struck Out\".",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "ezUVuFQQpLg": {
     "packNumber": 1,
@@ -3474,7 +3867,9 @@
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 1 December 2026: \"Kicking off a brand-new Pokémon Delta Reign 3-Pack Blister on Pack #1 straight to Rochester, NY! Zero hits out of this opening pack\" Pack 1 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   },
   "Cz7mjcDWURs": {
     "packNumber": 2,
@@ -3482,6 +3877,8 @@
       "delta-reign"
     ],
     "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 3 December 2026: \"Continuing through the brand-new Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled the gorgeous Enamorus Illustration Rare (Single Gold Star)!\" Pack 2 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
-    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
   }
 }

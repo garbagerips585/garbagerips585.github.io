@@ -25,9 +25,10 @@
         "blister"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
-      "label": "Delta Reign Blister - Pack 2"
+      "label": "Delta Reign Blister 1 - Pack 2"
     },
     {
       "id": "9xkCkswbaPI",
@@ -36,7 +37,7 @@
       "published": "2026-12-02",
       "publishedAt": "2026-12-02T12:19:20Z",
       "duration": 28,
-      "views": 1028,
+      "views": 1029,
       "vertical": true,
       "short": true,
       "sets": [
@@ -46,9 +47,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 3,
       "packNumber": 3,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 3"
+      "label": "30th Celebration ex Premium Collection 3 - Pack 3"
     },
     {
       "id": "ezUVuFQQpLg",
@@ -68,9 +70,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
-      "label": "Delta Reign Blister - Pack 1"
+      "label": "Delta Reign Blister 1 - Pack 1"
     },
     {
       "id": "tsFevqibisk",
@@ -90,9 +93,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 3,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 2"
+      "label": "30th Celebration ex Premium Collection 3 - Pack 2"
     },
     {
       "id": "Gd6UpGZk1_o",
@@ -112,9 +116,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 9,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 9"
+      "label": "Delta Reign ETB 1 - Pack 9"
     },
     {
       "id": "LLB2uZckyUw",
@@ -133,9 +138,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 3,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 1"
+      "label": "30th Celebration ex Premium Collection 3 - Pack 1"
     },
     {
       "id": "VwR1b0CJOjc",
@@ -155,9 +161,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 8,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 8"
+      "label": "Delta Reign ETB 1 - Pack 8"
     },
     {
       "id": "piCIenk9Fvc",
@@ -198,9 +205,10 @@
         "etb"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 7,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 7"
+      "label": "Delta Reign ETB 1 - Pack 7"
     },
     {
       "id": "E36QL3kJn70",
@@ -242,9 +250,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 6,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 6"
+      "label": "Delta Reign ETB 1 - Pack 6"
     },
     {
       "id": "r7bjDlZdeiI",
@@ -285,9 +294,10 @@
         "etb"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 5,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 5"
+      "label": "Delta Reign ETB 1 - Pack 5"
     },
     {
       "id": "0952Fy9Fuj0",
@@ -329,9 +339,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 4,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 4"
+      "label": "Delta Reign ETB 1 - Pack 4"
     },
     {
       "id": "_690yz1HUSQ",
@@ -373,9 +384,10 @@
         "etb"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 3"
+      "label": "Delta Reign ETB 1 - Pack 3"
     },
     {
       "id": "3BHt2DzI3xY",
@@ -417,9 +429,11 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 2,
+      "boxSet": "surging-sparks",
       "packNumber": 4,
       "packs": 1,
-      "label": "Twilight Masquerade ex Premium Collection - Pack 4"
+      "label": "Surging Sparks ex Premium Collection 2 - Pack 4"
     },
     {
       "id": "UZTMn49g5bY",
@@ -461,9 +475,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 2"
+      "label": "Delta Reign ETB 1 - Pack 2"
     },
     {
       "id": "M8M6lA0pL9E",
@@ -505,9 +520,11 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 2,
+      "boxSet": "surging-sparks",
       "packNumber": 3,
       "packs": 1,
-      "label": "Twilight Masquerade ex Premium Collection - Pack 3"
+      "label": "Surging Sparks ex Premium Collection 2 - Pack 3"
     },
     {
       "id": "klo7rTgTJkE",
@@ -549,9 +566,10 @@
         "etb"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
-      "label": "Delta Reign ETB - Pack 1"
+      "label": "Delta Reign ETB 1 - Pack 1"
     },
     {
       "id": "Y8F071922WQ",
@@ -571,9 +589,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 3,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 2"
+      "label": "30th Celebration Knock Out Collection 3 - Pack 2"
     },
     {
       "id": "8Rq81W27eys",
@@ -592,9 +611,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
-      "label": "Surging Sparks ex Premium Collection - Pack 2"
+      "label": "Surging Sparks ex Premium Collection 2 - Pack 2"
     },
     {
       "id": "jCOfh3__6-U",
@@ -613,9 +633,10 @@
         "knock-out"
       ],
       "pulls": [],
+      "boxNumber": 3,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 1"
+      "label": "30th Celebration Knock Out Collection 3 - Pack 1"
     },
     {
       "id": "4wt9xuZ-VV0",
@@ -635,9 +656,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 2,
       "packNumber": 1,
       "packs": 1,
-      "label": "Surging Sparks ex Premium Collection - Pack 1"
+      "label": "Surging Sparks ex Premium Collection 2 - Pack 1"
     },
     {
       "id": "heFRq2yODvQ",
@@ -768,9 +790,10 @@
         "knock-out"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 2"
+      "label": "30th Celebration Knock Out Collection 2 - Pack 2"
     },
     {
       "id": "-w4IhbVkH3k",
@@ -811,9 +834,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 2,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 1"
+      "label": "30th Celebration Knock Out Collection 2 - Pack 1"
     },
     {
       "id": "J0Msw3ASZKQ",
@@ -854,9 +878,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 4,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 4"
+      "label": "30th Celebration ex Premium Collection 2 - Pack 4"
     },
     {
       "id": "XHs2nFVn-Gk",
@@ -896,9 +921,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 3,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 3"
+      "label": "30th Celebration ex Premium Collection 2 - Pack 3"
     },
     {
       "id": "46KBIMb72AM",
@@ -939,9 +965,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 2"
+      "label": "30th Celebration ex Premium Collection 2 - Pack 2"
     },
     {
       "id": "Cq7h-CpH6qI",
@@ -982,9 +1009,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 2,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 1"
+      "label": "30th Celebration ex Premium Collection 2 - Pack 1"
     },
     {
       "id": "8FyM47w2nto",
@@ -1155,9 +1183,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 4,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 4"
+      "label": "30th Celebration ex Premium Collection 1 - Pack 4"
     },
     {
       "id": "gXDLCLsEydg",
@@ -1197,9 +1226,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 3"
+      "label": "30th Celebration ex Premium Collection 1 - Pack 3"
     },
     {
       "id": "UyK9H44SW2w",
@@ -1239,9 +1269,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 2"
+      "label": "30th Celebration ex Premium Collection 1 - Pack 2"
     },
     {
       "id": "oZJLsfkxlmo",
@@ -1282,9 +1313,10 @@
         "ex-premium"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration ex Premium Collection - Pack 1"
+      "label": "30th Celebration ex Premium Collection 1 - Pack 1"
     },
     {
       "id": "XUPRTrC_bMc",
@@ -1325,9 +1357,10 @@
         "knock-out"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 2"
+      "label": "30th Celebration Knock Out Collection 1 - Pack 2"
     },
     {
       "id": "_9Cc1U43S5A",
@@ -1368,9 +1401,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration Knock Out Collection - Pack 1"
+      "label": "30th Celebration Knock Out Collection 1 - Pack 1"
     },
     {
       "id": "xgiGQfjOYQ8",
@@ -1411,9 +1445,10 @@
         "tin"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 5,
       "packs": 1,
-      "label": "30th Celebration Tin - Pack 5"
+      "label": "30th Celebration Tin 1 - Pack 5"
     },
     {
       "id": "j9WH5F22YUA",
@@ -1454,9 +1489,10 @@
       ],
       "pulls": [],
       "hasHit": false,
+      "boxNumber": 1,
       "packNumber": 4,
       "packs": 1,
-      "label": "30th Celebration Tin - Pack 4"
+      "label": "30th Celebration Tin 1 - Pack 4"
     },
     {
       "id": "_05-vifve-4",
@@ -1498,9 +1534,10 @@
         "tin"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
-      "label": "30th Celebration Tin - Pack 3"
+      "label": "30th Celebration Tin 1 - Pack 3"
     },
     {
       "id": "Tw9MXA8Mh_o",
@@ -1541,9 +1578,10 @@
         "tin"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
-      "label": "30th Celebration Tin - Pack 2"
+      "label": "30th Celebration Tin 1 - Pack 2"
     },
     {
       "id": "v6i7wZBVCYg",
@@ -1584,9 +1622,10 @@
         "tin"
       ],
       "pulls": [],
+      "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
-      "label": "30th Celebration Tin - Pack 1"
+      "label": "30th Celebration Tin 1 - Pack 1"
     },
     {
       "id": "Qe4h_y9NaQ8",
@@ -2483,10 +2522,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 9,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Pitch Black ETB - Pack 9"
+      "label": "Pitch Black ETB 1 - Pack 9"
     },
     {
       "id": "_RuAmy2dGL8",
@@ -2964,10 +3004,11 @@
         }
       ],
       "boxNumber": 1,
+      "boxSet": "chaos-rising",
       "packNumber": 8,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection 1 - Pack 8"
+      "label": "Chaos Rising ex Premium Collection 1 - Pack 8"
     },
     {
       "id": "znsnYB6boh4",
@@ -3105,10 +3146,11 @@
         }
       ],
       "boxNumber": 1,
+      "boxSet": "chaos-rising",
       "packNumber": 7,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection 1 - Pack 7"
+      "label": "Chaos Rising ex Premium Collection 1 - Pack 7"
     },
     {
       "id": "ndzNjhARITQ",
@@ -3246,10 +3288,11 @@
         }
       ],
       "boxNumber": 2,
+      "boxSet": "perfect-order",
       "packNumber": 8,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Phantasmal Flames ex Premium Collection 2 - Pack 8"
+      "label": "Perfect Order ex Premium Collection 2 - Pack 8"
     },
     {
       "id": "019sIQP5PwA",
@@ -3316,10 +3359,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
+      "boxSet": "perfect-order",
       "packNumber": 2,
       "openingType": "Mini Tin",
       "packs": 1,
-      "label": "Chaos Rising Tin - Pack 2"
+      "label": "Perfect Order Tin 1 - Pack 2"
     },
     {
       "id": "JfHlnrlX6S0",
@@ -3457,10 +3502,11 @@
         }
       ],
       "boxNumber": 2,
+      "boxSet": "perfect-order",
       "packNumber": 7,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Phantasmal Flames ex Premium Collection 2 - Pack 7"
+      "label": "Perfect Order ex Premium Collection 2 - Pack 7"
     },
     {
       "id": "LGGJhVyJwDc",
@@ -3527,10 +3573,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Mini Tin",
       "packs": 1,
-      "label": "Perfect Order Tin - Pack 1"
+      "label": "Perfect Order Tin 1 - Pack 1"
     },
     {
       "id": "yrfwnJKXRgo",
@@ -3729,10 +3776,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
+      "boxSet": "perfect-order",
       "packNumber": 3,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Twilight Masquerade Poke Ball Tin - Pack 3"
+      "label": "Perfect Order Poke Ball Tin 2 - Pack 3"
     },
     {
       "id": "EtFK6nFW6IQ",
@@ -3943,10 +3992,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
+      "boxSet": "perfect-order",
       "packNumber": 2,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Surging Sparks Poke Ball Tin - Pack 2"
+      "label": "Perfect Order Poke Ball Tin 2 - Pack 2"
     },
     {
       "id": "X0KK70SjzEM",
@@ -4053,10 +4104,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Perfect Order Poke Ball Tin - Pack 1"
+      "label": "Perfect Order Poke Ball Tin 2 - Pack 1"
     },
     {
       "id": "STMGjXcUAm4",
@@ -4157,11 +4209,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 5,
       "packNumber": 4,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 4"
+      "label": "Ascended Heroes ex Premium Collection 5 - Pack 4"
     },
     {
       "id": "9CpAz0MxnTE",
@@ -4231,11 +4283,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 5,
       "packNumber": 3,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 3"
+      "label": "Ascended Heroes ex Premium Collection 5 - Pack 3"
     },
     {
       "id": "DTBxGFtTOc8",
@@ -4302,11 +4354,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 4,
       "packNumber": 4,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 4"
+      "label": "Ascended Heroes ex Premium Collection 4 - Pack 4"
     },
     {
       "id": "xGmQaLcx-c8",
@@ -4370,11 +4422,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 5,
       "packNumber": 2,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 2"
+      "label": "Ascended Heroes ex Premium Collection 5 - Pack 2"
     },
     {
       "id": "u9zpVOVsWyg",
@@ -4407,11 +4459,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 4,
       "packNumber": 3,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 3"
+      "label": "Ascended Heroes ex Premium Collection 4 - Pack 3"
     },
     {
       "id": "iV0h672wrGA",
@@ -4475,11 +4527,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 5,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 1"
+      "label": "Ascended Heroes ex Premium Collection 5 - Pack 1"
     },
     {
       "id": "MCe_0kpYnwE",
@@ -4546,11 +4598,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 4,
       "packNumber": 2,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 2"
+      "label": "Ascended Heroes ex Premium Collection 4 - Pack 2"
     },
     {
       "id": "x3gI4dEKNMs",
@@ -4617,11 +4669,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 4,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 1"
+      "label": "Ascended Heroes ex Premium Collection 4 - Pack 1"
     },
     {
       "id": "LvWz0hfaQVE",
@@ -4685,10 +4737,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
+      "boxSet": "perfect-order",
       "packNumber": 3,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Twilight Masquerade Poke Ball Tin - Pack 3"
+      "label": "Perfect Order Poke Ball Tin 1 - Pack 3"
     },
     {
       "id": "rlJDEb0q1d0",
@@ -4758,10 +4812,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
+      "boxSet": "perfect-order",
       "packNumber": 2,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Surging Sparks Poke Ball Tin - Pack 2"
+      "label": "Perfect Order Poke Ball Tin 1 - Pack 2"
     },
     {
       "id": "M7NqqhR8V4M",
@@ -4879,10 +4935,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Poke Ball Tin",
       "packs": 1,
-      "label": "Perfect Order Poke Ball Tin - Pack 1"
+      "label": "Perfect Order Poke Ball Tin 1 - Pack 1"
     },
     {
       "id": "xNGxOuMpSiw",
@@ -5336,11 +5393,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 3,
       "packNumber": 4,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 4"
+      "label": "Ascended Heroes ex Premium Collection 3 - Pack 4"
     },
     {
       "id": "cz75wI3fz7k",
@@ -5404,11 +5461,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 2,
       "packNumber": 4,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 4"
+      "label": "Ascended Heroes ex Premium Collection 2 - Pack 4"
     },
     {
       "id": "w3dQBhumsug",
@@ -5441,11 +5498,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 3,
       "packNumber": 3,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 3"
+      "label": "Ascended Heroes ex Premium Collection 3 - Pack 3"
     },
     {
       "id": "Mhz1-_ppwJA",
@@ -5512,11 +5569,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 2,
       "packNumber": 3,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 3"
+      "label": "Ascended Heroes ex Premium Collection 2 - Pack 3"
     },
     {
       "id": "n4iGQVPBtfE",
@@ -5549,11 +5606,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 3,
       "packNumber": 2,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 2"
+      "label": "Ascended Heroes ex Premium Collection 3 - Pack 2"
     },
     {
       "id": "dqC9lAiWeaE",
@@ -5617,11 +5674,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 2"
+      "label": "Ascended Heroes ex Premium Collection 2 - Pack 2"
     },
     {
       "id": "r4WG2IWWyKc",
@@ -5651,11 +5708,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 3,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 1"
+      "label": "Ascended Heroes ex Premium Collection 3 - Pack 1"
     },
     {
       "id": "QKYrh9l8BYA",
@@ -5725,11 +5782,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 1,
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 1 - Pack 1"
+      "label": "Ascended Heroes ex Premium Collection 2 - Pack 1"
     },
     {
       "id": "vqp2qrq1hls",
@@ -5793,11 +5850,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 4"
+      "label": "Ascended Heroes ex Premium Collection 1 - Pack 4"
     },
     {
       "id": "4gBo585VhEI",
@@ -5867,11 +5924,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 3"
+      "label": "Ascended Heroes ex Premium Collection 1 - Pack 3"
     },
     {
       "id": "goGNPoBWQ-g",
@@ -5935,11 +5992,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 2"
+      "label": "Ascended Heroes ex Premium Collection 1 - Pack 2"
     },
     {
       "id": "u7xNNfIBEjg",
@@ -6003,11 +6060,11 @@
           "typed": false
         }
       ],
-      "boxNumber": 2,
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 1,
-      "label": "Ascended Heroes ex Premium Collection 2 - Pack 1"
+      "label": "Ascended Heroes ex Premium Collection 1 - Pack 1"
     },
     {
       "id": "urvau7lIwC0",
@@ -6037,10 +6094,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
+      "boxSet": "perfect-order",
       "packNumber": 8,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Phantasmal Flames ex Premium Collection - Pack 8"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 8"
     },
     {
       "id": "bpm7cSVXNiM",
@@ -6107,10 +6166,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
+      "boxSet": "perfect-order",
       "packNumber": 7,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Phantasmal Flames ex Premium Collection - Pack 7"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 7"
     },
     {
       "id": "tuX1t8p29Ik",
@@ -6175,10 +6236,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 6"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 6"
     },
     {
       "id": "R4TUGTf0Eb4",
@@ -6208,10 +6270,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 6"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 6"
     },
     {
       "id": "XjM6y2L7v1c",
@@ -6279,10 +6342,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 5"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 5"
     },
     {
       "id": "udV4EBssAj0",
@@ -6315,10 +6379,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 5"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 5"
     },
     {
       "id": "0vpWimyqJIE",
@@ -6386,10 +6451,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 4"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 4"
     },
     {
       "id": "xCDigA8yq1Y",
@@ -6419,10 +6485,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 4"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 4"
     },
     {
       "id": "EKTgIGCiET4",
@@ -6484,10 +6551,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 3"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 3"
     },
     {
       "id": "-5rVYfdxRJw",
@@ -6517,10 +6585,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 3"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 3"
     },
     {
       "id": "-eQ-tG_cj_0",
@@ -6582,10 +6651,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 2"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 2"
     },
     {
       "id": "1Kd_E966_4k",
@@ -6615,10 +6685,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 2"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 2"
     },
     {
       "id": "POLXPV2ZpXA",
@@ -6648,10 +6719,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ex Premium Collection Box",
       "packs": 1,
-      "label": "Perfect Order ex Premium Collection - Pack 1"
+      "label": "Perfect Order ex Premium Collection 1 - Pack 1"
     },
     {
       "id": "BiBdyozoD_Q",
@@ -6684,10 +6756,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 1"
+      "label": "Chaos Rising Booster Bundle 2 - Pack 1"
     },
     {
       "id": "l_vpvsLXG50",
@@ -6720,10 +6793,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 6"
+      "label": "Perfect Order Booster Bundle 2 - Pack 6"
     },
     {
       "id": "7qgnakc3__c",
@@ -6753,10 +6827,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 5"
+      "label": "Perfect Order Booster Bundle 2 - Pack 5"
     },
     {
       "id": "qUzKnP4zmjM",
@@ -6789,10 +6864,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 4"
+      "label": "Perfect Order Booster Bundle 2 - Pack 4"
     },
     {
       "id": "23RED_g8uOE",
@@ -6822,10 +6898,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 6"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 6"
     },
     {
       "id": "16GEn7wSyuk",
@@ -6858,10 +6935,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 5"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 5"
     },
     {
       "id": "vW8lkXEx3Ao",
@@ -6894,10 +6972,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 6"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 6"
     },
     {
       "id": "wtUPdMnZ_S8",
@@ -6930,10 +7009,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 3"
+      "label": "Perfect Order Booster Bundle 2 - Pack 3"
     },
     {
       "id": "i_YeXB489EY",
@@ -6963,10 +7043,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 4"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 4"
     },
     {
       "id": "iPxD2pp1zHo",
@@ -6996,10 +7077,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 5"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 5"
     },
     {
       "id": "Y6rNMk6_kFs",
@@ -7032,10 +7114,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 2"
+      "label": "Perfect Order Booster Bundle 2 - Pack 2"
     },
     {
       "id": "c-5u5X8BT_Y",
@@ -7068,10 +7151,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 3"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 3"
     },
     {
       "id": "jAkffPVM-JA",
@@ -7104,10 +7188,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 4"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 4"
     },
     {
       "id": "xJyZLladJ0Q",
@@ -7137,10 +7222,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 2"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 2"
     },
     {
       "id": "JPzh3KWw084",
@@ -7170,10 +7256,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 1"
+      "label": "Perfect Order Booster Bundle 2 - Pack 1"
     },
     {
       "id": "kcmXPW6_Odo",
@@ -7203,10 +7290,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 3"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 3"
     },
     {
       "id": "APS_RnpORC8",
@@ -7236,10 +7324,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Chaos Rising Booster Bundle - Pack 1"
+      "label": "Chaos Rising Booster Bundle 1 - Pack 1"
     },
     {
       "id": "CT5t8mKeZUw",
@@ -7269,10 +7358,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 9,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 9"
+      "label": "Prismatic Evolutions ETB 1 - Pack 9"
     },
     {
       "id": "xrJFDqGZjOs",
@@ -7302,10 +7392,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 2"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 2"
     },
     {
       "id": "2wZwMWDlxP0",
@@ -7335,10 +7426,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 8,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 8"
+      "label": "Prismatic Evolutions ETB 1 - Pack 8"
     },
     {
       "id": "W2eIV9tya84",
@@ -7371,10 +7463,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 1"
+      "label": "Ascended Heroes Booster Bundle 2 - Pack 1"
     },
     {
       "id": "Q26NJsmeVko",
@@ -7407,10 +7500,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 7,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 7"
+      "label": "Prismatic Evolutions ETB 1 - Pack 7"
     },
     {
       "id": "hbUa4l-xono",
@@ -7476,10 +7570,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 9,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 9"
+      "label": "Perfect Order ETB 1 - Pack 9"
     },
     {
       "id": "c7J6-dTu4jo",
@@ -7509,10 +7604,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 6"
+      "label": "Prismatic Evolutions ETB 1 - Pack 6"
     },
     {
       "id": "25YT9cNRpqk",
@@ -7581,10 +7677,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 6"
+      "label": "Journey Together Booster Bundle 2 - Pack 6"
     },
     {
       "id": "HS0sPhhG3jo",
@@ -7821,10 +7918,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 8,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 8"
+      "label": "Perfect Order ETB 1 - Pack 8"
     },
     {
       "id": "t_okfWNQ4BQ",
@@ -7857,10 +7955,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 5"
+      "label": "Prismatic Evolutions ETB 1 - Pack 5"
     },
     {
       "id": "1zqH_hRYFvo",
@@ -7926,10 +8025,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 5"
+      "label": "Journey Together Booster Bundle 2 - Pack 5"
     },
     {
       "id": "vZT6BI7EcQM",
@@ -7962,10 +8062,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 7,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 7"
+      "label": "Perfect Order ETB 1 - Pack 7"
     },
     {
       "id": "yJujjKbIVFg",
@@ -8033,11 +8134,12 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "greatest": true,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 4"
+      "label": "Prismatic Evolutions ETB 1 - Pack 4"
     },
     {
       "id": "lo_VtHulsWc",
@@ -8103,10 +8205,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 4"
+      "label": "Journey Together Booster Bundle 2 - Pack 4"
     },
     {
       "id": "uIAcSD4quE8",
@@ -8136,10 +8239,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 6"
+      "label": "Perfect Order ETB 1 - Pack 6"
     },
     {
       "id": "auKzs0g2LL8",
@@ -8205,10 +8309,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 3"
+      "label": "Prismatic Evolutions ETB 1 - Pack 3"
     },
     {
       "id": "484NOQA1r8Q",
@@ -8274,10 +8379,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 6"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 6"
     },
     {
       "id": "uGRqBM2AOag",
@@ -8310,10 +8416,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 3"
+      "label": "Journey Together Booster Bundle 2 - Pack 3"
     },
     {
       "id": "2OFpV33VzpU",
@@ -8343,10 +8450,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 5"
+      "label": "Perfect Order ETB 1 - Pack 5"
     },
     {
       "id": "bh8OGK_jE2Y",
@@ -8414,10 +8522,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 2"
+      "label": "Prismatic Evolutions ETB 1 - Pack 2"
     },
     {
       "id": "gq4wUMrTrB0",
@@ -8483,10 +8592,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 5"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 5"
     },
     {
       "id": "YqaeisWumvQ",
@@ -8516,10 +8626,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 2"
+      "label": "Journey Together Booster Bundle 2 - Pack 2"
     },
     {
       "id": "OMpbKBu38rk",
@@ -8584,10 +8695,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 4"
+      "label": "Perfect Order ETB 1 - Pack 4"
     },
     {
       "id": "hCI0HSfly1c",
@@ -8617,10 +8729,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Prismatic Evolutions ETB - Pack 1"
+      "label": "Prismatic Evolutions ETB 1 - Pack 1"
     },
     {
       "id": "GK_IadR7G1g",
@@ -8687,10 +8800,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 4"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 4"
     },
     {
       "id": "C4IPzbJZlHw",
@@ -8720,10 +8834,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 1"
+      "label": "Journey Together Booster Bundle 2 - Pack 1"
     },
     {
       "id": "DMJYnQE8shY",
@@ -8756,10 +8871,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 3"
+      "label": "Perfect Order ETB 1 - Pack 3"
     },
     {
       "id": "A38u-diwmvw",
@@ -8894,10 +9010,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 3"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 3"
     },
     {
       "id": "3gpbmrouFEw",
@@ -8927,10 +9044,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 2"
+      "label": "Perfect Order ETB 1 - Pack 2"
     },
     {
       "id": "Q09fPPjWf8A",
@@ -9026,10 +9144,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 2"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 2"
     },
     {
       "id": "oAdG2xms9Ko",
@@ -9062,10 +9181,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Perfect Order ETB - Pack 1"
+      "label": "Perfect Order ETB 1 - Pack 1"
     },
     {
       "id": "Vbqy14CESN4",
@@ -9161,10 +9281,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Ascended Heroes Booster Bundle - Pack 1"
+      "label": "Ascended Heroes Booster Bundle 1 - Pack 1"
     },
     {
       "id": "tTxItGrPfUw",
@@ -9436,9 +9557,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 4,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Ascended Heroes Tin"
+      "label": "Ascended Heroes Tin 4"
     },
     {
       "id": "QXS1W_L2qbs",
@@ -9512,9 +9634,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Destined Rivals Tin"
+      "label": "Destined Rivals Tin 1"
     },
     {
       "id": "KEK0q0PgN_I",
@@ -9581,9 +9704,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 3,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Ascended Heroes Tin"
+      "label": "Ascended Heroes Tin 3"
     },
     {
       "id": "-la8PgoBkCw",
@@ -9649,9 +9773,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Prismatic Evolutions Tin"
+      "label": "Prismatic Evolutions Tin 1"
     },
     {
       "id": "LGzHC-k4vh0",
@@ -9684,10 +9809,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 6"
+      "label": "Journey Together Booster Bundle 1 - Pack 6"
     },
     {
       "id": "XjFoToaom6k",
@@ -9728,9 +9854,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Victini Illustration Collection",
       "packs": 4,
-      "label": "Black Bolt Collection Box"
+      "label": "Black Bolt Collection Box 1"
     },
     {
       "id": "J0Gy0iIz3ok",
@@ -9770,9 +9897,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Black Bolt Tin"
+      "label": "Black Bolt Tin 2"
     },
     {
       "id": "8SX0B-7WM8A",
@@ -9805,9 +9933,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Poster Collection",
       "packs": 3,
-      "label": "Prismatic Evolutions Collection Box"
+      "label": "Prismatic Evolutions Collection Box 2"
     },
     {
       "id": "NzWUDxXwnPI",
@@ -9875,9 +10004,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Ascended Heroes Tin"
+      "label": "Ascended Heroes Tin 2"
     },
     {
       "id": "dQaN_4yqS0w",
@@ -9943,10 +10073,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 5"
+      "label": "Journey Together Booster Bundle 1 - Pack 5"
     },
     {
       "id": "S_2SHhBqlH8",
@@ -10015,10 +10146,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 6"
+      "label": "Perfect Order Booster Bundle 1 - Pack 6"
     },
     {
       "id": "hVS0VH-nfVM",
@@ -10089,9 +10221,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "2 Pack Blister",
       "packs": 2,
-      "label": "Silver Tempest Blister"
+      "label": "Silver Tempest Blister 1"
     },
     {
       "id": "VP1UXW3MrGU",
@@ -10124,10 +10257,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 4"
+      "label": "Journey Together Booster Bundle 1 - Pack 4"
     },
     {
       "id": "U91JWMsUHAU",
@@ -10191,10 +10325,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 5"
+      "label": "Perfect Order Booster Bundle 1 - Pack 5"
     },
     {
       "id": "JjTm-bYLhGE",
@@ -10240,9 +10375,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 4,
       "openingType": "First Partner Illustration Collection (Series 1)",
       "packs": 3,
-      "label": "First Partner Illustration Collection (Series 1)"
+      "label": "First Partner Illustration Collection (Series 1) Box 4"
     },
     {
       "id": "K5RKQlNhvl8",
@@ -10307,10 +10443,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 3"
+      "label": "Journey Together Booster Bundle 1 - Pack 3"
     },
     {
       "id": "J-Gqbe3jPn4",
@@ -10377,10 +10514,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 4"
+      "label": "Perfect Order Booster Bundle 1 - Pack 4"
     },
     {
       "id": "4z82NZ7QCJY",
@@ -10427,10 +10565,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 3,
       "packNumber": 3,
       "openingType": "First Partner Illustration Collection (Series 1)",
       "packs": 3,
-      "label": "First Partner Illustration Collection (Series 1) - Pack 3"
+      "label": "First Partner Illustration Collection (Series 1) Box 3 - Pack 3"
     },
     {
       "id": "yMTuhasZsZ4",
@@ -10463,10 +10602,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 2"
+      "label": "Journey Together Booster Bundle 1 - Pack 2"
     },
     {
       "id": "IuNgQ6IWdVc",
@@ -10529,10 +10669,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 3"
+      "label": "Perfect Order Booster Bundle 1 - Pack 3"
     },
     {
       "id": "nCIpRxwMMBE",
@@ -10596,10 +10737,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Journey Together Booster Bundle - Pack 1"
+      "label": "Journey Together Booster Bundle 1 - Pack 1"
     },
     {
       "id": "8Nbj7wLBgrc",
@@ -10629,10 +10771,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 2"
+      "label": "Perfect Order Booster Bundle 1 - Pack 2"
     },
     {
       "id": "KGj2ZTDLcrA",
@@ -10699,10 +10842,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 3,
       "packNumber": 1,
       "openingType": "First Partners Deluxe Pin Collection",
       "packs": 5,
-      "label": "Ascended Heroes Collection Box - Pack 1"
+      "label": "Ascended Heroes Collection Box 3 - Pack 1"
     },
     {
       "id": "OTKn4mNzQ7I",
@@ -10732,10 +10876,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Booster Bundle",
       "packs": 1,
-      "label": "Perfect Order Booster Bundle - Pack 1"
+      "label": "Perfect Order Booster Bundle 1 - Pack 1"
     },
     {
       "id": "i9htInhtbCw",
@@ -10809,10 +10954,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ex Box",
       "packs": 4,
-      "label": "Surging Sparks ex Premium Collection - Pack 1"
+      "label": "Surging Sparks ex Premium Collection 1 - Pack 1"
     },
     {
       "id": "-fOEh7wMmkE",
@@ -10845,9 +10991,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Tech Sticker Collection",
       "packs": 3,
-      "label": "Ascended Heroes Collection Box"
+      "label": "Ascended Heroes Collection Box 2"
     },
     {
       "id": "MFBINfOTwZ8",
@@ -10943,10 +11090,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "Tech Sticker Collection",
       "packs": 3,
-      "label": "Prismatic Evolutions Collection Box - Pack 1"
+      "label": "Prismatic Evolutions Collection Box 1 - Pack 1"
     },
     {
       "id": "g9RQqx9da6Q",
@@ -10993,9 +11141,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "ex Box",
       "packs": 4,
-      "label": "Paradox Rift ex Premium Collection"
+      "label": "Paradox Rift ex Premium Collection 1"
     },
     {
       "id": "7culUDeVb5Y",
@@ -11110,10 +11259,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "packNumber": 1,
       "openingType": "Tin",
       "packs": 4,
-      "label": "Phantasmal Flames Tin - Pack 1"
+      "label": "Phantasmal Flames Tin 2 - Pack 1"
     },
     {
       "id": "VYyrgZDkOFY",
@@ -11183,9 +11333,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Tech Sticker Collection",
       "packs": 3,
-      "label": "Ascended Heroes Collection Box"
+      "label": "Ascended Heroes Collection Box 1"
     },
     {
       "id": "N3bs0HjmrKY",
@@ -11251,9 +11402,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "3 Pack Blister",
       "packs": 3,
-      "label": "Perfect Order Blister"
+      "label": "Perfect Order Blister 1"
     },
     {
       "id": "LKSHOUDN-i4",
@@ -11283,9 +11435,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Ascended Heroes Tin"
+      "label": "Ascended Heroes Tin 1"
     },
     {
       "id": "_ccErXVzURs",
@@ -11467,10 +11620,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "packNumber": 2,
       "openingType": "First Partner Illustration Collection (Series 1)",
       "packs": 3,
-      "label": "First Partner Illustration Collection (Series 1) - Pack 2"
+      "label": "First Partner Illustration Collection (Series 1) Box 2 - Pack 2"
     },
     {
       "id": "PnbibBm1E64",
@@ -11578,9 +11732,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 3,
       "openingType": "2 Pack Blister",
       "packs": 2,
-      "label": "Phantasmal Flames Blister"
+      "label": "Phantasmal Flames Blister 3"
     },
     {
       "id": "JVrd7EVB2_8",
@@ -11626,10 +11781,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "First Partner Illustration Collection (Series 1)",
       "packs": 3,
-      "label": "First Partner Illustration Collection (Series 1) - Pack 1"
+      "label": "First Partner Illustration Collection (Series 1) Box 1 - Pack 1"
     },
     {
       "id": "wHaIoWhy7XE",
@@ -11692,10 +11848,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 9,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 9"
+      "label": "Ascended Heroes ETB 1 - Pack 9"
     },
     {
       "id": "yjBNG5dvopc",
@@ -11759,10 +11916,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 8,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 8"
+      "label": "Ascended Heroes ETB 1 - Pack 8"
     },
     {
       "id": "tKOXv-qSYTo",
@@ -11826,10 +11984,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 7,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 7"
+      "label": "Ascended Heroes ETB 1 - Pack 7"
     },
     {
       "id": "lByjKSw3s-U",
@@ -11892,10 +12051,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 6,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 6"
+      "label": "Ascended Heroes ETB 1 - Pack 6"
     },
     {
       "id": "mxwjJ0oXyUQ",
@@ -11961,10 +12121,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 5,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 5"
+      "label": "Ascended Heroes ETB 1 - Pack 5"
     },
     {
       "id": "W-aWk5zDYlw",
@@ -12027,10 +12188,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 4,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 4"
+      "label": "Ascended Heroes ETB 1 - Pack 4"
     },
     {
       "id": "B5--7Dh5OEA",
@@ -12094,10 +12256,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 3,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 3"
+      "label": "Ascended Heroes ETB 1 - Pack 3"
     },
     {
       "id": "SJQCui3NGWw",
@@ -12160,10 +12323,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 2,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 2"
+      "label": "Ascended Heroes ETB 1 - Pack 2"
     },
     {
       "id": "Jtqb7ZpQXos",
@@ -12230,10 +12394,11 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "packNumber": 1,
       "openingType": "ETB",
       "packs": 1,
-      "label": "Ascended Heroes ETB - Pack 1"
+      "label": "Ascended Heroes ETB 1 - Pack 1"
     },
     {
       "id": "j6O6KdblfeY",
@@ -12280,9 +12445,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "ex Premium Collection Box",
       "packs": 8,
-      "label": "Journey Together ex Premium Collection"
+      "label": "Journey Together ex Premium Collection 1"
     },
     {
       "id": "NWaiWG7vknM",
@@ -12348,9 +12514,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "2 Pack Blister",
       "packs": 2,
-      "label": "Ascended Heroes Blister"
+      "label": "Ascended Heroes Blister 2"
     },
     {
       "id": "XaXGDiOpGJs",
@@ -12553,9 +12720,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "2 Pack Blister",
       "packs": 2,
-      "label": "Ascended Heroes Blister"
+      "label": "Ascended Heroes Blister 1"
     },
     {
       "id": "F9mAQqKd6r8",
@@ -12603,9 +12771,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Tin",
       "packs": 4,
-      "label": "Phantasmal Flames Tin"
+      "label": "Phantasmal Flames Tin 1"
     },
     {
       "id": "brj3GukGFAE",
@@ -12678,9 +12847,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Pokémon Day 2026 Collection",
       "packs": 3,
-      "label": "Phantasmal Flames Blister"
+      "label": "Phantasmal Flames Blister 2"
     },
     {
       "id": "AqZBxDu2wkc",
@@ -12987,9 +13157,10 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Mini Tin",
       "packs": 2,
-      "label": "Black Bolt Tin"
+      "label": "Black Bolt Tin 1"
     },
     {
       "id": "3dKWTVbCH3I",
@@ -13182,9 +13353,10 @@
           "typed": false
         }
       ],
+      "boxNumber": 2,
       "openingType": "3 Pack Blister",
       "packs": 1,
-      "label": "Journey Together Blister"
+      "label": "Journey Together Blister 2"
     },
     {
       "id": "cmV6P3ssh2g",
@@ -13224,10 +13396,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "2 Pack Blister",
       "notes": "All the packs are on the first set. Move some across the Packs columns if they came from different sets.",
       "packs": 2,
-      "label": "Phantasmal Flames Blister"
+      "label": "Phantasmal Flames Blister 1"
     },
     {
       "id": "SOCAXif6Mzs",
@@ -13260,9 +13433,10 @@
           "typed": false
         }
       ],
+      "boxNumber": 1,
       "openingType": "3 Pack Blister",
       "packs": 1,
-      "label": "Journey Together Blister"
+      "label": "Journey Together Blister 1"
     },
     {
       "id": "Prq7KI6j1Vk",
@@ -13439,10 +13613,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 2,
       "openingType": "Knock Out Collection",
       "notes": "All the packs are on the first set. Move some across the Packs columns if they came from different sets.",
       "packs": 2,
-      "label": "Surging Sparks Knock Out Collection"
+      "label": "Surging Sparks Knock Out Collection 2"
     },
     {
       "id": "41vJCIdzYkw",
@@ -13479,10 +13654,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "Knock Out Collection",
       "notes": "All the packs are on the first set. Move some across the Packs columns if they came from different sets.",
       "packs": 2,
-      "label": "Surging Sparks Knock Out Collection"
+      "label": "Surging Sparks Knock Out Collection 1"
     },
     {
       "id": "EOFAhFwJKqw",
@@ -13557,10 +13733,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "ex Box",
       "notes": "All the packs are on the first set. Move some across the Packs columns if they came from different sets.",
       "packs": 4,
-      "label": "Mega Evolution ex Premium Collection"
+      "label": "Mega Evolution ex Premium Collection 1"
     },
     {
       "id": "TN7_ZsuRQSI",
@@ -13676,10 +13853,11 @@
           "typed": true
         }
       ],
+      "boxNumber": 1,
       "openingType": "UPC",
       "notes": "All the packs are on the first set. Move some across the Packs columns if they came from different sets.",
       "packs": 18,
-      "label": "Phantasmal Flames UPC"
+      "label": "Phantasmal Flames UPC 1"
     }
   ]
 }
