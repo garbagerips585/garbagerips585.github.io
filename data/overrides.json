@@ -3429,5 +3429,59 @@
     "packNumberWhy": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 27 November 2026: \"Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #8 straight to Rochester, NY! Zero hits out of this one\" Pack 8 of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
     "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+  },
+  "LLB2uZckyUw": {
+    "packNumber": 1,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 28 November 2026: \"Kicking off the brand-new Pokémon Sylveon ex Box on Pack #1 straight to Rochester, NY! Trubbish goes hungry right out of the gate because we hit the Mew ex (Double Black Star Double Rare)!\" Pack 1 of a second Sylveon ex Box (the first was opened 20 to 26 October). Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "30th Celebration. This description says only \"Sylveon ex Box\", but the next pack of the same box (tsFevqibisk, 30 November 2026) reads \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 ... After that Mew ex first pack magic\", so it is the same 30th Celebration box. Pinned because the auto tagger found no set here."
+  },
+  "tsFevqibisk": {
+    "packNumber": 2,
+    "hasHit": false,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 30 November 2026: \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 straight to Rochester, NY! After that Mew ex first pack magic, this one cooled off with zero hits\" Pack 2 of the second Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+  },
+  "9xkCkswbaPI": {
+    "packNumber": 3,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 2 December 2026: \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #3 straight to Rochester, NY! Trubbish stays hungry once again because we pulled the stunning Moltres Illustration Rare (Single Gold Star)!\" Pack 3 of the second Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set."
+  },
+  "Gd6UpGZk1_o": {
+    "packNumber": 9,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 29 November 2026: \"Closing out the box on pack nine! ... Wrapping up the brand-new Pokémon Delta Reign Elite Trainer Box with the final pack straight to Rochester, NY! No ultra rare hit to finish things off today, but we did pull one of the awesome connecting artwork trainer cards\" Pack 9, the last of a Delta Reign Elite Trainer Box. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall. The connecting-art trainer card is not a hit: the description says \"No ultra rare hit\", names no card or rarity, and the title says \"Final Pack Struck Out\".",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+  },
+  "ezUVuFQQpLg": {
+    "packNumber": 1,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 1 December 2026: \"Kicking off a brand-new Pokémon Delta Reign 3-Pack Blister on Pack #1 straight to Rochester, NY! Zero hits out of this opening pack\" Pack 1 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
+  },
+  "Cz7mjcDWURs": {
+    "packNumber": 2,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 3 December 2026: \"Continuing through the brand-new Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled the gorgeous Enamorus Illustration Rare (Single Gold Star)!\" Pack 2 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set."
   }
 }

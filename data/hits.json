@@ -2850,6 +2850,39 @@
         "hallOfFame": false,
         "handNote": "The owner, 27 November 2026: \"do another youtube sync and add hits from descriptions\". The video description, 25 November 2026: \"Continuing through the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #7 straight to Rochester, NY! You can't make this up—we pulled the Heat Rotom ex!\" Delta Reign prints Heat Rotom ex twice, 023 Double Rare and 119 Ultra Rare, and the description does not say which. The owner, 27 November 2026, asked which printing after watching the video: \"023\". Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
       }
+    ],
+    "LLB2uZckyUw": [
+      {
+        "card": "Mew ex",
+        "set": "30th-celebration",
+        "setName": "30th Celebration",
+        "rarity": "Double Rare",
+        "number": "066",
+        "hallOfFame": false,
+        "handNote": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 28 November 2026: \"Trubbish goes hungry right out of the gate because we hit the Mew ex (Double Black Star Double Rare)!\" 30th Celebration prints Mew ex three times, 066 Double Rare, 152 Special Illustration Rare and 158 Futuristic Rare; the description says \"Double Black Star Double Rare\", so this is 066. The set comes from the next pack of the same box, see setsWhy in data/overrides.json. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
+    ],
+    "9xkCkswbaPI": [
+      {
+        "card": "Moltres",
+        "set": "30th-celebration",
+        "setName": "30th Celebration",
+        "rarity": "Illustration Rare",
+        "number": "130",
+        "hallOfFame": false,
+        "handNote": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 2 December 2026: \"Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #3 straight to Rochester, NY! Trubbish stays hungry once again because we pulled the stunning Moltres Illustration Rare (Single Gold Star)!\" 30th Celebration prints Moltres twice, 011 Common and 130 Illustration Rare; the description says \"Illustration Rare (Single Gold Star)\", so this is 130. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
+    ],
+    "Cz7mjcDWURs": [
+      {
+        "card": "Enamorus",
+        "set": "delta-reign",
+        "setName": "Delta Reign",
+        "rarity": "Illustration Rare",
+        "number": "110",
+        "hallOfFame": false,
+        "handNote": "The owner, 3 December 2026: \"do another youtube sync and add hits from descriptions\", so the video's own description is the source, on his say-so. The video description, 3 December 2026: \"Continuing through the brand-new Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled the gorgeous Enamorus Illustration Rare (Single Gold Star)!\" Delta Reign prints Enamorus twice, 048 Uncommon and 110 Illustration Rare; the description says \"Illustration Rare (Single Gold Star)\", so this is 110. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
     ]
   }
 }

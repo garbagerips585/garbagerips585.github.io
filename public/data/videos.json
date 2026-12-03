@@ -3,38 +3,19 @@
   "channel": {
     "views": 353607,
     "subscribers": 459,
-    "videos": 423,
+    "videos": 424,
     "readAt": "2026-12-03"
   },
   "syncedAt": "2026-12-03",
   "videos": [
     {
-      "id": "9xkCkswbaPI",
-      "title": "The Legendary Bird IRs in 30th Celebration Are Unreal! 🔥👀",
-      "path": "rip/the-legendary-bird-irs-in-30th-celebration-are-unreal-9xkCkswbaPI.html",
-      "published": "2026-12-02",
-      "publishedAt": "2026-12-02T12:19:20Z",
-      "duration": 28,
-      "views": 1008,
-      "vertical": true,
-      "short": true,
-      "sets": [
-        "30th-celebration"
-      ],
-      "products": [
-        "ex-premium"
-      ],
-      "pulls": [],
-      "label": "30th Celebration ex Premium Collection"
-    },
-    {
-      "id": "ezUVuFQQpLg",
-      "title": "Delta Reign 3-Pack Blister Pack #1 Was Pure Bulk! 🚮👀",
-      "path": "rip/delta-reign-3-pack-blister-pack-1-was-pure-bulk-ezUVuFQQpLg.html",
-      "published": "2026-12-01",
-      "publishedAt": "2026-12-01T12:35:00Z",
-      "duration": 21,
-      "views": 551,
+      "id": "Cz7mjcDWURs",
+      "title": "Delta Reign 3-Pack Blister Pack #2 Delivered an Enamorus IR! 🏹👀",
+      "path": "rip/delta-reign-3-pack-blister-pack-2-delivered-an-enamorus-ir-Cz7mjcDWURs.html",
+      "published": "2026-12-03",
+      "publishedAt": "2026-12-03T12:36:15Z",
+      "duration": 23,
+      "views": 324,
       "vertical": true,
       "short": true,
       "sets": [
@@ -44,7 +25,52 @@
         "blister"
       ],
       "pulls": [],
-      "label": "Delta Reign Blister"
+      "packNumber": 2,
+      "packs": 1,
+      "label": "Delta Reign Blister - Pack 2"
+    },
+    {
+      "id": "9xkCkswbaPI",
+      "title": "The Legendary Bird IRs in 30th Celebration Are Unreal! 🔥👀",
+      "path": "rip/the-legendary-bird-irs-in-30th-celebration-are-unreal-9xkCkswbaPI.html",
+      "published": "2026-12-02",
+      "publishedAt": "2026-12-02T12:19:20Z",
+      "duration": 28,
+      "views": 1028,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [],
+      "packNumber": 3,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection - Pack 3"
+    },
+    {
+      "id": "ezUVuFQQpLg",
+      "title": "Delta Reign 3-Pack Blister Pack #1 Was Pure Bulk! 🚮👀",
+      "path": "rip/delta-reign-3-pack-blister-pack-1-was-pure-bulk-ezUVuFQQpLg.html",
+      "published": "2026-12-01",
+      "publishedAt": "2026-12-01T12:35:00Z",
+      "duration": 21,
+      "views": 564,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "blister"
+      ],
+      "pulls": [],
+      "hasHit": false,
+      "packNumber": 1,
+      "packs": 1,
+      "label": "Delta Reign Blister - Pack 1"
     },
     {
       "id": "tsFevqibisk",
@@ -63,7 +89,10 @@
         "ex-premium"
       ],
       "pulls": [],
-      "label": "30th Celebration ex Premium Collection"
+      "hasHit": false,
+      "packNumber": 2,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection - Pack 2"
     },
     {
       "id": "Gd6UpGZk1_o",
@@ -82,7 +111,10 @@
         "etb"
       ],
       "pulls": [],
-      "label": "Delta Reign ETB"
+      "hasHit": false,
+      "packNumber": 9,
+      "packs": 1,
+      "label": "Delta Reign ETB - Pack 9"
     },
     {
       "id": "LLB2uZckyUw",
@@ -94,11 +126,16 @@
       "views": 9,
       "vertical": true,
       "short": true,
-      "sets": [],
+      "sets": [
+        "30th-celebration"
+      ],
       "products": [
         "ex-premium"
       ],
-      "pulls": []
+      "pulls": [],
+      "packNumber": 1,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection - Pack 1"
     },
     {
       "id": "VwR1b0CJOjc",
@@ -259,7 +296,7 @@
       "published": "2026-11-20",
       "publishedAt": "2026-11-20T11:12:20Z",
       "duration": 26,
-      "views": 1113,
+      "views": 1114,
       "vertical": true,
       "short": true,
       "sets": [
@@ -326,7 +363,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 989,
+      "views": 990,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1860,7 +1897,7 @@
       "published": "2026-09-08",
       "publishedAt": "2026-09-08T10:10:05Z",
       "duration": 21,
-      "views": 1594,
+      "views": 1595,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3080,7 +3117,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1053,
+      "views": 1057,
       "vertical": true,
       "short": true,
       "sets": [
