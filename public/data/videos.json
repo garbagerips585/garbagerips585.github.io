@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 352074,
-    "subscribers": 454,
-    "videos": 422,
-    "readAt": "2026-12-02"
+    "views": 353607,
+    "subscribers": 459,
+    "videos": 423,
+    "readAt": "2026-12-03"
   },
-  "syncedAt": "2026-12-02",
+  "syncedAt": "2026-12-03",
   "videos": [
+    {
+      "id": "9xkCkswbaPI",
+      "title": "The Legendary Bird IRs in 30th Celebration Are Unreal! 🔥👀",
+      "path": "rip/the-legendary-bird-irs-in-30th-celebration-are-unreal-9xkCkswbaPI.html",
+      "published": "2026-12-02",
+      "publishedAt": "2026-12-02T12:19:20Z",
+      "duration": 28,
+      "views": 1008,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [],
+      "label": "30th Celebration ex Premium Collection"
+    },
     {
       "id": "ezUVuFQQpLg",
       "title": "Delta Reign 3-Pack Blister Pack #1 Was Pure Bulk! 🚮👀",
@@ -15,7 +34,7 @@
       "published": "2026-12-01",
       "publishedAt": "2026-12-01T12:35:00Z",
       "duration": 21,
-      "views": 467,
+      "views": 551,
       "vertical": true,
       "short": true,
       "sets": [
@@ -416,7 +435,7 @@
       "published": "2026-11-12",
       "publishedAt": "2026-11-12T13:06:31Z",
       "duration": 26,
-      "views": 1438,
+      "views": 1442,
       "vertical": true,
       "short": true,
       "sets": [
@@ -613,7 +632,7 @@
       "published": "2026-11-03",
       "publishedAt": "2026-11-03T11:11:19Z",
       "duration": 28,
-      "views": 31,
+      "views": 32,
       "vertical": true,
       "short": true,
       "sets": [
@@ -702,7 +721,7 @@
       "published": "2026-10-30",
       "publishedAt": "2026-10-30T10:47:38Z",
       "duration": 28,
-      "views": 41,
+      "views": 42,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1216,7 +1235,7 @@
       "published": "2026-10-06",
       "publishedAt": "2026-10-06T10:11:26Z",
       "duration": 28,
-      "views": 2541,
+      "views": 2542,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3061,7 +3080,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1043,
+      "views": 1053,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3618,7 +3637,7 @@
       "published": "2026-07-19",
       "publishedAt": "2026-07-19T23:55:38Z",
       "duration": 21,
-      "views": 685,
+      "views": 686,
       "vertical": true,
       "short": true,
       "sets": [
@@ -7363,7 +7382,7 @@
       "published": "2026-05-27",
       "publishedAt": "2026-05-27T10:37:39Z",
       "duration": 22,
-      "views": 1869,
+      "views": 1870,
       "vertical": true,
       "short": true,
       "sets": [
