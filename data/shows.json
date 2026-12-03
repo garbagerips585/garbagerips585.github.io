@@ -61,7 +61,7 @@
     "REGIONS drive the filter chips: roc, buffalo, syracuse.",
     "VENDORS. A show may carry `vendors`: [{ name, confirmed }]. `name` must match a vendor in data/vendors.json EXACTLY (trimmed, case-insensitive) -- it is a foreign key, so renaming a vendor there fails this build until the shows are updated too. `confirmed` is REQUIRED and must be a non-empty sentence saying who confirmed it and when; it prints under that vendor's name. A name with no listing, a missing or blank `confirmed`, a duplicate vendor or a null entry all FAIL the build, because a confirmed vendor that silently does not render is a typo shaped like a correct build."
   ],
-  "checked": "2026-11-07",
+  "checked": "2026-12-03",
   "sources": [
     {
       "name": "Shake & Break 716's Western New York card show calendar",
@@ -1973,29 +1973,278 @@
       "blurb": "A separate series from the same organizer's Saturday card and memorabilia show at the same hall. This one is the Pokemon and TCG day."
     },
     {
-      "id": "rocpoketour-2027-01-02",
-      "name": "RocPokéTour",
-      "date": "2027-01-02",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
+      "id": "rpc-tcg-monthly-2027-01-09",
+      "name": "RPC TCG Monthly",
+      "date": "2027-01-09",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
       "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
       "organiser": "RocPokéCon",
       "organiserUrl": "https://www.rocpokecon.com",
       "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
       "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
       "vendors": [
         {
           "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
         }
-      ],
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-02-20",
+      "name": "RPC TCG Monthly",
+      "date": "2027-02-20",
       "start": "10:00",
-      "end": "17:00"
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rocpokecon-2027-03-06",
+      "name": "RocPokéCon",
+      "date": "2027-03-06",
+      "venue": "Gordon Field House at RIT",
+      "address": "149 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "blurb": "One of the three big RocPokéCon convention dates in 2027, in the Gordon Field House rather than the monthly room. The October 2026 show was billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027. The 10:00am to 4:00pm hours and free entry are printed under the monthly shows, so they are not copied onto the conventions, which have had their own hours and admission. None is given until they publish them.",
+      "pokemon": true,
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-04-17",
+      "name": "RPC TCG Monthly",
+      "date": "2027-04-17",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-05-29",
+      "name": "RPC TCG Monthly",
+      "date": "2027-05-29",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rocpokecon-2027-06-05",
+      "name": "RocPokéCon",
+      "date": "2027-06-05",
+      "venue": "Gordon Field House at RIT",
+      "address": "149 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "blurb": "One of the three big RocPokéCon convention dates in 2027, in the Gordon Field House rather than the monthly room. The October 2026 show was billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027. The 10:00am to 4:00pm hours and free entry are printed under the monthly shows, so they are not copied onto the conventions, which have had their own hours and admission. None is given until they publish them.",
+      "pokemon": true,
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-07-17",
+      "name": "RPC TCG Monthly",
+      "date": "2027-07-17",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-08-21",
+      "name": "RPC TCG Monthly",
+      "date": "2027-08-21",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-09-25",
+      "name": "RPC TCG Monthly",
+      "date": "2027-09-25",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rocpokecon-2027-10-30",
+      "name": "RocPokéCon",
+      "date": "2027-10-30",
+      "venue": "Gordon Field House at RIT",
+      "address": "149 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "blurb": "One of the three big RocPokéCon convention dates in 2027, in the Gordon Field House rather than the monthly room. The October 2026 show was billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027. The 10:00am to 4:00pm hours and free entry are printed under the monthly shows, so they are not copied onto the conventions, which have had their own hours and admission. None is given until they publish them.",
+      "pokemon": true,
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
+    },
+    {
+      "id": "rpc-tcg-monthly-2027-11-20",
+      "name": "RPC TCG Monthly",
+      "date": "2027-11-20",
+      "start": "10:00",
+      "end": "16:00",
+      "venue": "CIMS Building at RIT",
+      "address": "78 Lomb Memorial Drive, Rochester, NY 14623",
+      "city": "Rochester, NY",
+      "region": "roc",
+      "admission": "Free",
+      "blurb": "The RocPokéCon team's monthly card and collectibles show at RIT, in the CIMS Building, held every month they are not running one of their three big conventions. Pokemon, Magic, One Piece, Riftbound and Lorcana.",
+      "organiser": "RocPokéCon",
+      "organiserUrl": "https://www.rocpokecon.com",
+      "url": "https://www.rocpokecon.com",
+      "source": "the promoter's own \"Complete 2027\" email, with its RPC TCG Monthly \"Save the dates! 2026/2027\" flyer, sent to the channel by the owner on 3 December 2026",
+      "sourceNote": "SUPERSEDES THE SEPTEMBER 2026 FLYER. The promoter's email announcing the full 2027 lineup moves almost every monthly date and the monthly venue: the September RocPokéTour flyer had them at the RIT Inn, 10am to 5pm, on January 2, February 7, April 18, May 29, July 17, August 21, September 26 and November 27, with a June 12 convention at the Gene Polisseni Center. This email has the monthlies at the CIMS Building at RIT, the Center for Innovation in Manufacturing and Sustainability, 78 Lomb Memorial Dr, on Saturdays 10:00am to 4:00pm with free entry, billed as RPC TCG Monthly, and the June convention on June 5 at the Gordon Field House. The email says it holds a monthly show every month it does not hold a larger RocPokéCon. December reads \"HAPPY HOLIDAYS\", so there is no December show. The flyer prints no year per row: it runs January through November under a 2026/2027 heading, after the 2026 shows, so they are read as 2027, and every one of those dates is a Saturday in 2027.",
+      "pkmn": "some",
+      "pkmnWhy": "The flyer bills it for Pokemon, MTG, One Piece, Riftbound and Lorcana, so Pokemon is one of five games named rather than the whole show.",
+      "vendors": [
+        {
+          "name": "RocPokéCon",
+          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\". A statement about their own shows in general, not a per-date confirmation."
+        }
+      ]
     },
     {
       "id": "pokekon-rochester-2027-01-09",
@@ -2056,31 +2305,6 @@
       "pkmnWhy": "The organizer confirmed it directly, and we are at this one most months: the same Pokemon vendors are there every time."
     },
     {
-      "id": "rocpoketour-2027-02-07",
-      "name": "RocPokéTour",
-      "date": "2027-02-07",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
-    },
-    {
       "id": "collectorfest-jcc-2027-02-14",
       "name": "CollectorFest Monthly",
       "date": "2027-02-14",
@@ -2120,28 +2344,6 @@
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
     },
     {
-      "id": "rocpokecon-2027-03-06",
-      "name": "RocPokéCon",
-      "date": "2027-03-06",
-      "venue": "Gordon Field House at RIT",
-      "address": "149 Lomb Memorial Drive, Rochester, NY 14623",
-      "city": "Rochester, NY",
-      "region": "roc",
-      "blurb": "One of the four big RocPokéCon convention dates on the RocPokéTour calendar, in an arena rather than the hotel. The October 2026 show is billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "DATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pokemon": true,
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ]
-    },
-    {
       "id": "northtowns-pkmn-2027-03-14",
       "name": "Northtowns Pokemon & TCG Card Show",
       "date": "2027-03-14",
@@ -2176,31 +2378,6 @@
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
     },
     {
-      "id": "rocpoketour-2027-04-18",
-      "name": "RocPokéTour",
-      "date": "2027-04-18",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
-    },
-    {
       "id": "northtowns-pkmn-2027-05-02",
       "name": "Northtowns Pokemon & TCG Card Show",
       "date": "2027-05-02",
@@ -2218,31 +2395,6 @@
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
     },
     {
-      "id": "rocpoketour-2027-05-29",
-      "name": "RocPokéTour",
-      "date": "2027-05-29",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
-    },
-    {
       "id": "northtowns-pkmn-2027-06-06",
       "name": "Northtowns Pokemon & TCG Card Show",
       "date": "2027-06-06",
@@ -2258,53 +2410,6 @@
       "source": "wnycardshows (Shake & Break 716), read 5 September 2026",
       "blurb": "A separate series from the same organizer's Saturday card and memorabilia show at the same hall. This one is the Pokemon and TCG day.",
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
-    },
-    {
-      "id": "rocpokecon-2027-06-12",
-      "name": "RocPokéCon",
-      "date": "2027-06-12",
-      "venue": "Gene Polisseni Center at RIT",
-      "address": "200 Lomb Memorial Drive, Rochester, NY 14623",
-      "city": "Rochester, NY",
-      "region": "roc",
-      "blurb": "One of the four big RocPokéCon convention dates on the RocPokéTour calendar, in an arena rather than the hotel. The October 2026 show is billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "DATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pokemon": true,
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ]
-    },
-    {
-      "id": "rocpoketour-2027-07-17",
-      "name": "RocPokéTour",
-      "date": "2027-07-17",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
     },
     {
       "id": "northtowns-pkmn-2027-07-18",
@@ -2341,31 +2446,6 @@
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
     },
     {
-      "id": "rocpoketour-2027-08-21",
-      "name": "RocPokéTour",
-      "date": "2027-08-21",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
-    },
-    {
       "id": "northtowns-pkmn-2027-09-12",
       "name": "Northtowns Pokemon & TCG Card Show",
       "date": "2027-09-12",
@@ -2381,31 +2461,6 @@
       "source": "wnycardshows (Shake & Break 716), read 5 September 2026",
       "blurb": "A separate series from the same organizer's Saturday card and memorabilia show at the same hall. This one is the Pokemon and TCG day.",
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
-    },
-    {
-      "id": "rocpoketour-2027-09-26",
-      "name": "RocPokéTour",
-      "date": "2027-09-26",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
     },
     {
       "id": "northtowns-pkmn-2027-10-03",
@@ -2425,28 +2480,6 @@
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
     },
     {
-      "id": "rocpokecon-2027-10-30",
-      "name": "RocPokéCon",
-      "date": "2027-10-30",
-      "venue": "Gordon Field House at RIT",
-      "address": "149 Lomb Memorial Drive, Rochester, NY 14623",
-      "city": "Rochester, NY",
-      "region": "roc",
-      "blurb": "One of the four big RocPokéCon convention dates on the RocPokéTour calendar, in an arena rather than the hotel. The October 2026 show is billed at 300+ tables, which is the closest thing there is to an idea of the scale.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "DATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pokemon": true,
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ]
-    },
-    {
       "id": "northtowns-pkmn-2027-11-14",
       "name": "Northtowns Pokemon & TCG Card Show",
       "date": "2027-11-14",
@@ -2462,31 +2495,6 @@
       "source": "wnycardshows (Shake & Break 716), read 5 September 2026",
       "blurb": "A separate series from the same organizer's Saturday card and memorabilia show at the same hall. This one is the Pokemon and TCG day.",
       "dateNote": "Read straight off sites.google.com/view/wnycardshows on 5 September 2026, date by date. THE 2027 RUN WAS WRONG HERE UNTIL THEN and the shape of the error is why it is worth recording: every date this file held was the THIRD Sunday of its month, which is a pattern, not a schedule. The organiser's list is irregular -- first, second or third Sunday depending on the month -- so nine of the twelve were off by up to two weeks. Only December was not a third Sunday here, which suggests December was the one date somebody actually had and the other eleven were counted forward from it; February and July matched by coincidence, because the real date happened to fall on a third Sunday. Do not regenerate these from a rule. Re-read them."
-    },
-    {
-      "id": "rocpoketour-2027-11-27",
-      "name": "RocPokéTour",
-      "date": "2027-11-27",
-      "venue": "RIT Inn & Conference Center",
-      "address": "5257 West Henrietta Road, Henrietta, NY 14467",
-      "city": "Henrietta",
-      "region": "roc",
-      "blurb": "A monthly RocPokéTour card show at the RIT Inn, run by the RocPokéCon team between their four big convention dates.",
-      "organiser": "RocPokéCon",
-      "organiserUrl": "https://www.rocpokecon.com",
-      "url": "https://www.rocpokecon.com",
-      "source": "the promoter's own RocPokéTour flyer, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026",
-      "sourceNote": "HOURS FOUND 8 OCTOBER 2026: 10:00 to 17:00. The organizer's own monthly vendor page, rocpokecon.com/vendor-monthly, says \"doors open at 10am\" and \"The show ends at 5pm\", and Shake & Break 716's calendar lists every one of these dates at 10am-5pm at the RIT Inn. The organizer's own name for the series there is \"RPC TCG Monthly\". Admission is still published nowhere, so none is given.\nDATE AND VENUE ONLY, WHICH IS EVERYTHING THE FLYER SAYS. It is headed \"SAVE THE DATES! 2026/2027\" and ends \"More information coming soon!\", so there are no times, no admission, no table count and no vendor list for any of these yet, and none is invented here. ROCPOKECON.COM DOES NOT CARRY THEM: checked 13 September 2026, its home page still advertises June 13th 2026, which has been and gone, and its tickets page holds the 31 October show and nothing else. So this flyer is the only source that exists for these dates and the site is not a second one. THE YEARS ARE READ OFF THE SEQUENCE rather than printed on the flyer: it runs October 31 through November 27 in month order under a \"2026/2027\" heading, so October and November are 2026 and January through November are 2027. December is deliberately absent -- the flyer prints \"HAPPY HOLIDAYS\" in that row instead of a venue, so there is no December show to look for.",
-      "pkmn": "some",
-      "pkmnWhy": "RocPokéCon run it and the series is branded RocPokéTour over Pokemon artwork, which is a Pokemon promoter's own monthly series. But the flyer's own words for these dates are \"monthly card shows\", not an all-Pokemon billing, and nothing else has been announced, so this is the evidence mark and not the all-Pokemon one. It moves to pokemon:true the moment they bill one as all-Pokemon.",
-      "vendors": [
-        {
-          "name": "RocPokéCon",
-          "confirmed": "They run it. The owner, 4 September 2026: \"Yes RocPokeCon are vendors at their own shows including the next one on Halloween\" -- a statement about their own shows in general, made before these dates were announced, and these are their own shows. IT IS NOT A PER-DATE CONFIRMATION and nothing about the RocPokéTour format is published yet, so if the monthly ones turn out to run differently from the conventions this is the row to correct."
-        }
-      ],
-      "start": "10:00",
-      "end": "17:00"
     },
     {
       "id": "northtowns-pkmn-2027-12-12",

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garbage Rips 585//Card shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rpc-tcg-monthly-2027-02-20@garbagerips.com
+DTSTAMP:20261203T000000Z
+DTSTART:20270220T150000Z
+DTEND:20270220T210000Z
+SUMMARY:RPC TCG Monthly
+LOCATION:CIMS Building at RIT\, 78 Lomb Memorial Drive\, Rochester\, NY 146
+ 23
+DESCRIPTION:Admission: Free\nDetails: https://garbagerips.com/card-shows.ht
+ ml#s-rpc-tcg-monthly-2027-02-20
+URL:https://garbagerips.com/card-shows.html#s-rpc-tcg-monthly-2027-02-20
+END:VEVENT
+END:VCALENDAR

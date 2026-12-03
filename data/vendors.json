@@ -119,13 +119,13 @@
       "name": "RocPokéCon",
       "area": "Rochester, NY",
       "sells": "Vendors at their own show and at other local ones",
-      "blurb": "They run the biggest Pokemon card show in Rochester, NY, and they vend at it and at other shows around the area. From October 2026 they add a monthly one, the RocPokéTour: four big convention dates a year in an RIT arena with the rest at the RIT Inn, thirteen dates out to November 2027 and every one of them on the card shows page.",
-      "shows": "RocPokéCon and the monthly RocPokéTour shows, plus other local ones",
+      "blurb": "They run the biggest Pokemon card show in Rochester, NY, and they vend at it and at other shows around the area. In 2027 they hold three big conventions at RIT's Gordon Field House and a free monthly show, RPC TCG Monthly, in RIT's CIMS Building every other month of the year, and every one of those dates is on the card shows page.",
+      "shows": "RocPokéCon and the monthly RPC TCG Monthly shows, plus other local ones",
       "links": "https://linktr.ee/rocpokecon",
-      "flyer": "rocpokecon-rocpoketour.jpg",
+      "flyer": "rpc-tcg-monthly-2027.jpg",
       "flyerW": 440,
-      "flyerH": 550,
-      "flyerNote": "Their RocPokéTour save-the-dates, posted by @rocpokecon on Instagram and sent to the channel by the owner on 13 September 2026. THIS IS THE CLEAN COPY OF IT: the first one that arrived was a screenshot of the post with the platform's own like, comment and share controls burned over the artwork, and this one is the flyer itself, full bleed, with all fourteen rows legible. DATE AND VENUE ONLY IS ALL IT CARRIES -- it ends \"More information coming soon!\", so there are no times, no admission and no table counts on it, and none are published anywhere else either: rocpokecon.com was checked on 13 September and its home page still advertised June 13th 2026. December is not a missing row, it reads HAPPY HOLIDAYS instead of a venue."
+      "flyerH": 549,
+      "flyerNote": "Their RPC TCG Monthly save-the-dates for 2026/2027, from the promoter's \"Complete 2027\" email, sent to the channel by the owner on 3 December 2026. Cropped out of a phone screenshot of the email, so it is the flyer alone and none of the mail app around it. It replaces their September RocPokéTour flyer, whose monthly dates and venue this one changes. December is not a missing row, it reads HAPPY HOLIDAYS instead of a venue."
     },
     {
       "name": "ROC_TCG",
