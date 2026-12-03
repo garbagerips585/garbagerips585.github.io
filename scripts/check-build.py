@@ -2311,6 +2311,7 @@ _pk_vids = (_read_json("public/data/videos.json") or {}).get("videos") or []
 _pk_ov = _read_json("data/overrides.json") or {}
 _pk_desc = _read_json("data/descriptions.json") if os.path.exists("data/descriptions.json") else {}
 _pk_groups = {}
+_pk_cover = {}
 _pk_count = 0
 for _v in _pk_vids:
     _o = _pk_ov.get(_v.get("id")) if isinstance(_pk_ov.get(_v.get("id")), dict) else {}
@@ -2319,12 +2320,18 @@ for _v in _pk_vids:
         continue
     _pk_count += 1
     _label = _v.get("label") or ""
-    if _re.search(r"Pack\s+\d+$", _label):
-        _key = _re.sub(r"\s*-?\s*Pack\s+\d+$", "", _label)
+    if _re.search(r"Packs?\s+\d+(?:\s+(?:and|to)\s+\d+)?$", _label):
+        _key = _re.sub(r"\s*-?\s*Packs?\s+\d+(?:\s+(?:and|to)\s+\d+)?$", "", _label)
     else:
         _key = " / ".join([str((_v.get("sets") or ["?"])[0]), str((_v.get("products") or ["?"])[0]),
                            f"box {_o.get('boxNumber', _v.get('boxNumber')) or '-'}"])
     _pk_groups.setdefault(_key, []).append((_pn, str(_v.get("published") or ""), _v.get("id")))
+    # A LOOSE-PACK RIP OPENING SEVERAL PACKS COVERS THE RUN AFTER ITS NUMBER
+    # (the first Paradox Rift video is packs 1 and 2), so the hole test below
+    # must not call pack 2 missing. Recorded per key, read at the hole test.
+    _np = _v.get("packs")
+    if str((_v.get("products") or [""])[0]).endswith("-pack") and isinstance(_np, int) and _np > 1:
+        _pk_cover.setdefault(_key, set()).update(range(_pn + 1, _pn + _np))
     _said = {int(_x) for _x in _re.findall(r"\bPack\s*#?\s*(\d{1,2})\b", (_pk_desc or {}).get(_v.get("id")) or "", flags=_re.I)}
     if _said and _pn not in _said and _said != {_pn + 1}:
         _advise("packs", f'{_v.get("id")} ({_v.get("published")}) is logged as "{_label or _key}", pack {_pn}, '
@@ -2339,7 +2346,7 @@ for _key, _g in sorted(_pk_groups.items()):
             f"Pack {_pn} is on {len(_ids)} rips: {', '.join(_ids)}" for _pn, _ids in sorted(_dups.items()))
             + ". Two boxes of one product need a Box # each, or one of these is mistyped.")
     _have = sorted(_by)
-    _holes = [_x for _x in range(_have[0], _have[-1] + 1) if _x not in _by]
+    _holes = [_x for _x in range(_have[0], _have[-1] + 1) if _x not in _by and _x not in _pk_cover.get(_key, set())]
     if _holes:
         _advise("packs", f'"{_key}": has packs {", ".join(map(str, _have))} and no pack '
                          f'{", ".join(map(str, _holes))}.')

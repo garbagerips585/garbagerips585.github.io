@@ -227,6 +227,14 @@ export function ripLabel(v, setName, desc) {
   const pack = v.packNumber;
   if (box && pack) return `${set} ${product} ${box} - Pack ${pack}`;
   if (box) return `${set} ${product} ${box}`;
+  // LOOSE PACKS OPENED TWO AT A TIME read as the run they are: the first
+  // Paradox Rift video opens packs 1 and 2, and "- Pack 1" alone made pack 2
+  // look missing. Loose packs only: a box rip's pack count is the box's
+  // contents, not a run of single-pack numbers.
+  const n = Number(v.packs);
+  if (pack && /-pack$/.test(prodId) && n > 1) {
+    return `${set} ${product} - Packs ${pack}${n === 2 ? " and " : " to "}${pack + n - 1}`;
+  }
   if (pack) return `${set} ${product} - Pack ${pack}`;
 
   return `${set} ${product}`;

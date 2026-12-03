@@ -33,6 +33,12 @@ a marketplace.
   the packs whose set differs from the box's: the set the box is counted and labeled under. `sets` stays the
   pack's own set. Without it a Phantasmal Flames pack out of a Perfect Order box reads as a Phantasmal
   Flames box on the stats page and the set guide.
+- `packsOpened` in data/overrides.json is how many packs a video opened, when the owner says so outside the
+  workbook (the first Paradox Rift video is packs 1 and 2). It beats the sheet's count the way packNumber
+  does. A loose-pack rip with packNumber p and packsOpened n is labeled "Packs p and p+1" (or "p to q") and
+  covers that run in check-build's gap test. Do NOT re-import the workbook to carry such a fact: as of
+  3 December 2026 a re-import of the unchanged file strips dozens of hand-pinned set tags from
+  data/overrides.json and duplicates hit rows, because the workbook predates them.
 - data/hits.json rows that came from the workbook are rebuilt per video by import-sheet.mjs. A wrong workbook
   row is fixed in the workbook and re-imported (docs/video.md, "FIX THESE IN THE SHEET").
 - Which printing a hit is follows the rarity he typed: docs/set-pages.md.

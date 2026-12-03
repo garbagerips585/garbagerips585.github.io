@@ -1895,7 +1895,11 @@
     ],
     "sets": [
       "paradox-rift"
-    ]
+    ],
+    "packNumber": 1,
+    "packsOpened": 2,
+    "packNumberWhy": "The owner, 3 December 2026, on the Paradox Rift single packs logged as Pack 1 and Pack 4 with nothing between: \"Pack 1 and 2 were in same video, and then Pack 3 and 4 in same video together i think, maybe watch the videos back and see if you can\". Watched back the same day. This video (3 February 2026, 1:15) opens TWO Paradox Rift Single Pack Blisters back to back: the second blister sits on the table at 0:11 and its pack is torn at 0:44, after the first pack's cards (Pineco, Rika, Iron Moth) are shown. So it is packs 1 and 2. The workbook row says one pack and no Pack #; this override wins.",
+    "packsOpenedWhy": "Two packs, from watching it back on his instruction: see packNumberWhy."
   },
   "iIgTusrqVtg": {
     "sets": [
@@ -2778,7 +2782,9 @@
     ],
     "products": [
       "single-pack"
-    ]
+    ],
+    "packNumber": 3,
+    "packNumberWhy": "The owner, 3 December 2026, on the Paradox Rift single packs logged as Pack 1 and Pack 4 with nothing between: \"Pack 1 and 2 were in same video, and then Pack 3 and 4 in same video together i think, maybe watch the videos back and see if you can\". Watched back the same day. This video (22 February 2026, 0:20) opens one Paradox Rift Sleeved Booster, so it is pack 3, not the \"1\" the workbook carries. Pack 4 (IuNgQ6IWdVc, 13 April 2026, 0:19) is also one pack, one blister, and its description counts the run the same way: \"Pack #1... Pack #2... Pack #3... Now Pack #4.\" So 3 and 4 were separate videos, not one."
   },
   "LROQ-vFl4Hs": {
     "sets": [
@@ -2860,7 +2866,9 @@
       "blister"
     ],
     "boxNumber": 2,
-    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2."
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 2.",
+    "packsOpened": 3,
+    "packsOpenedWhy": "The owner, 3 December 2026: \"any videos you are unsure of what i open just watch them in chrome\". The workbook logged one pack for this video while its own description says \"Three packs\", so it was watched back the same day. This video (12 February 2026, 0:42) opens a Journey Together 3-Pack Blister with the Scrafty promo and tears all three packs: the first before 0:11, the second at 0:17 (Volcanion ex at 0:28), the third at 0:31. Three packs."
   },
   "cmV6P3ssh2g": {
     "sets": [
@@ -2881,7 +2889,9 @@
       "blister"
     ],
     "boxNumber": 1,
-    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
+    "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1.",
+    "packsOpened": 3,
+    "packsOpenedWhy": "The owner, 3 December 2026: \"any videos you are unsure of what i open just watch them in chrome\". The workbook logged one pack for this video while its own description says \"Three packs\", so it was watched back the same day. This video (10 February 2026, 0:46) opens a Journey Together 3-Pack Blister with the Yanmega promo and tears all three packs: the Lillie and Clefairy pack at 0:09, the Cinderace pack at 0:20, the third at 0:32. Three packs."
   },
   "Prq7KI6j1Vk": {
     "sets": [

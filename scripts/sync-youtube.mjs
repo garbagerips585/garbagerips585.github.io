@@ -412,6 +412,23 @@ const videos = uploads
       ...(log.packsOpened ? { packsOpened: log.packsOpened } : {}),
       ...(log.packsStated ? { packsStated: true } : {}),
       ...(log.setPacks ? { setPacks: log.setPacks } : {}),
+      // HOW MANY PACKS, FROM THE OWNER OUTSIDE THE SHEET, 3 December 2026. The
+      // Paradox Rift run: the owner said the first video held two packs, and
+      // watching it confirmed two single-pack blisters opened back to back. The
+      // workbook could carry that ("Paradox Rift - 2 Packs"), but re-importing
+      // it today would strip dozens of hand pins it predates, so the count goes
+      // where pack numbers already go when they arrive another way. Same
+      // precedence: the override wins, the sheet stands behind it. A one-set
+      // cell's per-set count follows it so the two can never disagree.
+      ...(manual.packsOpened
+        ? {
+            packsOpened: manual.packsOpened,
+            packsStated: true,
+            ...(log.setPacks && log.setPacks.length === 1
+              ? { setPacks: [{ ...log.setPacks[0], packs: manual.packsOpened, typed: true }] }
+              : {}),
+          }
+        : {}),
       // WHICH ONE OF THESE, AND WHICH PACK OUT OF IT. Both spread like `packs`
       // above, so a video with neither carries neither KEY, not a null and not
       // a zero. Every reader is written as "show it if it is there", and the

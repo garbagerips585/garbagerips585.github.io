@@ -1919,7 +1919,8 @@ const noScanHits = showableHits.length && hits.some((h) => !h.img);
   // order. Six tiles off the front of a nine pack run would show packs 1 to 6
   // to somebody who just watched pack 9.
   const boxOf = (x) => {
-    const m = /^(.+?) - Pack \d+$/.exec(x.label || "");
+    // "- Packs 1 and 2" too: a loose-pack rip that opened two (shared/riplabel.mjs).
+    const m = /^(.+?) - Packs? \d+(?: (?:and|to) \d+)?$/.exec(x.label || "");
     return m ? m[1] : null;
   };
   const myBox = boxOf(v);
@@ -1927,7 +1928,7 @@ const noScanHits = showableHits.length && hits.some((h) => !h.img);
   // OFF THE LABEL, NOT OFF packNumber. The two agree on all 55 videos that have
   // either today, but the label is what the grouping above is keyed on, so
   // reading the order from a second field is a way for them to disagree later.
-  const packNo = (x) => Number((/ - Pack (\d+)$/.exec(x.label || "") || [])[1] || 0);
+  const packNo = (x) => Number((/ - Packs? (\d+)(?: (?:and|to) \d+)?$/.exec(x.label || "") || [])[1] || 0);
   const sameBox = [
     ...boxMates.filter((x) => packNo(x) > packNo(v)).sort((a, b) => packNo(a) - packNo(b)),
     ...boxMates.filter((x) => packNo(x) < packNo(v)).sort((a, b) => packNo(b) - packNo(a)),
@@ -2405,7 +2406,9 @@ ${MENU}
           pack twice. The owner's words, site punctuation.
         */ ""}<p class="rip-meta">${
           v.label
-            ? esc(v.label.replace(/ - Pack (\d+)$/, (_m, n) => (/Pack$/i.test(v.label.slice(0, -_m.length)) ? ` #${n}` : `, pack ${n}`))) + " &bull; "
+            ? esc(v.label
+                .replace(/ - Packs (\d+ (?:and|to) \d+)$/, (_m, r) => (/Pack$/i.test(v.label.slice(0, -_m.length)) ? `s #${r}` : `, packs ${r}`))
+                .replace(/ - Pack (\d+)$/, (_m, n) => (/Pack$/i.test(v.label.slice(0, -_m.length)) ? ` #${n}` : `, pack ${n}`))) + " &bull; "
             : ""
         }${shortDate(v.published)}${v.views ? " &bull; " + niceViews(v.views) : ""}${!v.label && v.openingType ? " &bull; " + esc(v.openingType) : ""}</p>
         ${/* THE SELLER CREDIT, DIRECTLY UNDER THE DATE LINE AND ABOVE THE PACK.

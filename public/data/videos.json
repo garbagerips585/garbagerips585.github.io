@@ -2,7 +2,7 @@
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
     "views": 353607,
-    "subscribers": 459,
+    "subscribers": 460,
     "videos": 424,
     "readAt": "2026-12-03"
   },
@@ -37,7 +37,7 @@
       "published": "2026-12-02",
       "publishedAt": "2026-12-02T12:19:20Z",
       "duration": 28,
-      "views": 1029,
+      "views": 1031,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3159,7 +3159,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1057,
+      "views": 1056,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13013,10 +13013,10 @@
           "typed": false
         }
       ],
-      "packNumber": 1,
+      "packNumber": 3,
       "openingType": "Single Booster Pack",
       "packs": 1,
-      "label": "Paradox Rift Pack - Pack 1"
+      "label": "Paradox Rift Pack - Pack 3"
     },
     {
       "id": "LROQ-vFl4Hs",
@@ -13343,19 +13343,19 @@
       ],
       "hitCard": "Volcanion ex - Double Black Star - Double Rare",
       "hasHit": true,
-      "packsOpened": 1,
+      "packsOpened": 3,
       "packsStated": true,
       "setPacks": [
         {
           "set": "journey-together",
           "name": "journey together",
-          "packs": 1,
-          "typed": false
+          "packs": 3,
+          "typed": true
         }
       ],
       "boxNumber": 2,
       "openingType": "3 Pack Blister",
-      "packs": 1,
+      "packs": 3,
       "label": "Journey Together Blister 2"
     },
     {
@@ -13423,19 +13423,19 @@
       ],
       "hitCard": "Ruffian - Double Silver Star - Ultra Rare",
       "hasHit": true,
-      "packsOpened": 1,
+      "packsOpened": 3,
       "packsStated": true,
       "setPacks": [
         {
           "set": "journey-together",
           "name": "journey together",
-          "packs": 1,
-          "typed": false
+          "packs": 3,
+          "typed": true
         }
       ],
       "boxNumber": 1,
       "openingType": "3 Pack Blister",
-      "packs": 1,
+      "packs": 3,
       "label": "Journey Together Blister 1"
     },
     {
@@ -13681,19 +13681,20 @@
       ],
       "hitCard": "Tsareena ex - Double Black Star - Double Rare",
       "hasHit": true,
-      "packsOpened": 1,
+      "packsOpened": 2,
       "packsStated": true,
       "setPacks": [
         {
           "set": "paradox-rift",
           "name": "paradox rift",
-          "packs": 1,
-          "typed": false
+          "packs": 2,
+          "typed": true
         }
       ],
+      "packNumber": 1,
       "openingType": "Single Booster Pack",
-      "packs": 1,
-      "label": "Paradox Rift Pack"
+      "packs": 2,
+      "label": "Paradox Rift Pack - Packs 1 and 2"
     },
     {
       "id": "l6RPdGNs7uE",
