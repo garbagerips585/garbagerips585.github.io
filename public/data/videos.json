@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 353607,
-    "subscribers": 460,
-    "videos": 424,
-    "readAt": "2026-12-03"
+    "views": 354063,
+    "subscribers": 463,
+    "videos": 425,
+    "readAt": "2026-12-04"
   },
-  "syncedAt": "2026-12-03",
+  "syncedAt": "2026-12-04",
   "videos": [
+    {
+      "id": "sGBGGJIh5r8",
+      "title": "30th Celebration Sylveon ex Box Pack #4 🎈 | DRIFLOON ILLUSTRATION RARE! ✨",
+      "path": "rip/30th-celebration-sylveon-ex-box-pack-4-drifloon-illustration-sGBGGJIh5r8.html",
+      "published": "2026-12-04",
+      "publishedAt": "2026-12-04T10:05:30Z",
+      "duration": 29,
+      "views": 632,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [],
+      "label": "30th Celebration ex Premium Collection"
+    },
     {
       "id": "Cz7mjcDWURs",
       "title": "Delta Reign 3-Pack Blister Pack #2 Delivered an Enamorus IR! 🏹👀",
@@ -15,7 +34,7 @@
       "published": "2026-12-03",
       "publishedAt": "2026-12-03T12:36:15Z",
       "duration": 23,
-      "views": 324,
+      "views": 350,
       "vertical": true,
       "short": true,
       "sets": [
@@ -37,7 +56,7 @@
       "published": "2026-12-02",
       "publishedAt": "2026-12-02T12:19:20Z",
       "duration": 28,
-      "views": 1031,
+      "views": 1047,
       "vertical": true,
       "short": true,
       "sets": [
@@ -59,7 +78,7 @@
       "published": "2026-12-01",
       "publishedAt": "2026-12-01T12:35:00Z",
       "duration": 21,
-      "views": 564,
+      "views": 565,
       "vertical": true,
       "short": true,
       "sets": [
@@ -306,7 +325,7 @@
       "published": "2026-11-20",
       "publishedAt": "2026-11-20T11:12:20Z",
       "duration": 26,
-      "views": 1114,
+      "views": 1113,
       "vertical": true,
       "short": true,
       "sets": [
@@ -396,7 +415,7 @@
       "published": "2026-11-16",
       "publishedAt": "2026-11-16T12:40:10Z",
       "duration": 25,
-      "views": 62,
+      "views": 63,
       "vertical": true,
       "short": true,
       "sets": [
@@ -890,7 +909,7 @@
       "published": "2026-10-25",
       "publishedAt": "2026-10-25T12:18:00Z",
       "duration": 25,
-      "views": 62,
+      "views": 63,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1216,7 +1235,7 @@
       "published": "2026-10-10",
       "publishedAt": "2026-10-10T11:06:39Z",
       "duration": 27,
-      "views": 1159,
+      "views": 1160,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1259,7 +1278,7 @@
       "published": "2026-10-08",
       "publishedAt": "2026-10-08T10:31:36Z",
       "duration": 27,
-      "views": 994,
+      "views": 995,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3159,7 +3178,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1056,
+      "views": 1057,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3549,7 +3568,7 @@
       "published": "2026-07-22",
       "publishedAt": "2026-07-22T12:25:38Z",
       "duration": 20,
-      "views": 696,
+      "views": 697,
       "vertical": true,
       "short": true,
       "sets": [
@@ -5687,7 +5706,7 @@
       "published": "2026-06-22",
       "publishedAt": "2026-06-22T10:05:09Z",
       "duration": 21,
-      "views": 597,
+      "views": 598,
       "vertical": true,
       "short": true,
       "sets": [
@@ -10615,7 +10634,7 @@
       "published": "2026-04-13",
       "publishedAt": "2026-04-13T23:04:01Z",
       "duration": 19,
-      "views": 1151,
+      "views": 1152,
       "vertical": true,
       "short": true,
       "sets": [
@@ -12992,7 +13011,7 @@
       "published": "2026-02-22",
       "publishedAt": "2026-02-22T16:35:00Z",
       "duration": 20,
-      "views": 351,
+      "views": 352,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13329,7 +13348,7 @@
       "published": "2026-02-12",
       "publishedAt": "2026-02-12T12:52:06Z",
       "duration": 42,
-      "views": 948,
+      "views": 949,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13409,7 +13428,7 @@
       "published": "2026-02-10",
       "publishedAt": "2026-02-10T12:23:10Z",
       "duration": 46,
-      "views": 851,
+      "views": 852,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13667,7 +13686,7 @@
       "published": "2026-02-03",
       "publishedAt": "2026-02-03T12:40:34Z",
       "duration": 75,
-      "views": 241,
+      "views": 242,
       "vertical": true,
       "short": false,
       "sets": [
