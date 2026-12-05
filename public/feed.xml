@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-12-04T10:05:30Z</updated>
+  <updated>2026-12-05T12:28:23Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>Blister Pack #3 Struck Out: Just a &quot;Custom Vest&quot; Trainer Card! 🦺😂</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/blister-pack-3-struck-out-just-a-custom-vest-trainer-card-lGov_BhEOlA.html"/>
+    <id>https://garbagerips.com/rip/blister-pack-3-struck-out-just-a-custom-vest-trainer-card-lGov_BhEOlA.html</id>
+    <published>2026-12-05T12:28:23Z</published>
+    <updated>2026-12-05T12:28:23Z</updated>
+    <summary>Closing out the blister in the bulk bin! 🗑️🦺 Wrapping up the Pokémon Delta Reign 3-Pack Blister on Pack #3 straight to Rochester, NY!</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
+  </entry>
   <entry>
     <title>30th Celebration Sylveon ex Box Pack #4 🎈 | DRIFLOON ILLUSTRATION RARE! ✨</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/30th-celebration-sylveon-ex-box-pack-4-drifloon-illustration-sGBGGJIh5r8.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-11-06T11:02:29Z</updated>
     <summary>PACK ONE COMES THROUGH WITH THE TRIPPY HEAT! 🌈🐭 Starting off another Pokémon 30th Celebration Knock Out Collection with Pack #1, and we completely...</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>Trubbish Feasts on Pack #1 of the Archaludon ex Box! 🗑️⚡</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/trubbish-feasts-on-pack-1-of-the-archaludon-ex-box-4wt9xuZ-VV0.html"/>
-    <id>https://garbagerips.com/rip/trubbish-feasts-on-pack-1-of-the-archaludon-ex-box-4wt9xuZ-VV0.html</id>
-    <published>2026-11-05T12:58:22Z</published>
-    <updated>2026-11-05T12:58:22Z</updated>
-    <summary>Fed straight to Trubbish! 🗑️💀 Starting off the Pokémon Archaludon ex Box with Pack #1, a booster of Surging Sparks, and it was an absolute zero-hit...</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-surging-sparks.jpg?v=2"/>
   </entry>
 </feed>
