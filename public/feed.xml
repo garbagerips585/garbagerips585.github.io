@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-12-07T11:04:18Z</updated>
+  <updated>2026-12-08T11:09:02Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>Pack #2 Missed a Hit, But Pulled Tomokazu Komiya Pikachu Art! 🎨⚡</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/pack-2-missed-a-hit-but-pulled-tomokazu-komiya-pikachu-art-6S5dylLsUVo.html"/>
+    <id>https://garbagerips.com/rip/pack-2-missed-a-hit-but-pulled-tomokazu-komiya-pikachu-art-6S5dylLsUVo.html</id>
+    <published>2026-12-08T11:09:02Z</published>
+    <updated>2026-12-08T11:09:02Z</updated>
+    <summary>No ultra rare hits on Pack #2, but the card art still came through! 🎨⚡ Cracking into Pack #2 of the Pokémon 30th Celebration Greninja ex Box straight to...</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
+  </entry>
   <entry>
     <title>Pack #1 Missed a Hit, But Pulled Incredible Shinji Kanda Art! 🎨💎</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/pack-1-missed-a-hit-but-pulled-incredible-shinji-kanda-art-6C_5wukuywg.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-11-09T11:04:25Z</updated>
     <summary>FIRST PACK MAGIC ON THE BRAND NEW SET! 🦑✨ Kicking off the hunt in Pokémon Delta Reign with Pack #1 of the Elite Trainer Box straight to Rochester, NY!</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>Zero &quot;Hits&quot; But We Pulled This GORGEOUS Mew! 🔮✨</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/zero-hits-but-we-pulled-this-gorgeous-mew-Y8F071922WQ.html"/>
-    <id>https://garbagerips.com/rip/zero-hits-but-we-pulled-this-gorgeous-mew-Y8F071922WQ.html</id>
-    <published>2026-11-08T12:39:07Z</published>
-    <updated>2026-11-08T12:39:07Z</updated>
-    <summary>No official ultra-rare hits, but this set never misses! 🔮✨ Pack #2 of the Pokémon 30th Celebration Knock Out Collection sent us back to the bulk pile,...</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
   </entry>
 </feed>

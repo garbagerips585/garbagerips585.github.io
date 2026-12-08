@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 356945,
+    "views": 358092,
     "subscribers": 465,
-    "videos": 428,
-    "readAt": "2026-12-07"
+    "videos": 429,
+    "readAt": "2026-12-08"
   },
-  "syncedAt": "2026-12-07",
+  "syncedAt": "2026-12-08",
   "videos": [
+    {
+      "id": "6S5dylLsUVo",
+      "title": "Pack #2 Missed a Hit, But Pulled Tomokazu Komiya Pikachu Art! 🎨⚡",
+      "path": "rip/pack-2-missed-a-hit-but-pulled-tomokazu-komiya-pikachu-art-6S5dylLsUVo.html",
+      "published": "2026-12-08",
+      "publishedAt": "2026-12-08T11:09:02Z",
+      "duration": 24,
+      "views": 6,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [],
+      "label": "30th Celebration ex Premium Collection"
+    },
     {
       "id": "6C_5wukuywg",
       "title": "Pack #1 Missed a Hit, But Pulled Incredible Shinji Kanda Art! 🎨💎",
@@ -15,7 +34,7 @@
       "published": "2026-12-07",
       "publishedAt": "2026-12-07T11:04:18Z",
       "duration": 19,
-      "views": 850,
+      "views": 865,
       "vertical": true,
       "short": true,
       "sets": [
@@ -34,7 +53,7 @@
       "published": "2026-12-06",
       "publishedAt": "2026-12-06T13:32:16Z",
       "duration": 24,
-      "views": 873,
+      "views": 992,
       "vertical": true,
       "short": true,
       "sets": [
@@ -53,7 +72,7 @@
       "published": "2026-12-05",
       "publishedAt": "2026-12-05T12:28:23Z",
       "duration": 22,
-      "views": 1029,
+      "views": 1030,
       "vertical": true,
       "short": true,
       "sets": [
@@ -72,7 +91,7 @@
       "published": "2026-12-04",
       "publishedAt": "2026-12-04T10:05:30Z",
       "duration": 29,
-      "views": 1013,
+      "views": 1015,
       "vertical": true,
       "short": true,
       "sets": [
@@ -113,7 +132,7 @@
       "published": "2026-12-02",
       "publishedAt": "2026-12-02T12:19:20Z",
       "duration": 28,
-      "views": 1100,
+      "views": 1102,
       "vertical": true,
       "short": true,
       "sets": [
@@ -360,7 +379,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1131,
+      "views": 1132,
       "vertical": true,
       "short": true,
       "sets": [
@@ -427,7 +446,7 @@
       "published": "2026-11-18",
       "publishedAt": "2026-11-18T11:39:11Z",
       "duration": 20,
-      "views": 990,
+      "views": 991,
       "vertical": true,
       "short": true,
       "sets": [
@@ -632,7 +651,7 @@
       "published": "2026-11-09",
       "publishedAt": "2026-11-09T11:04:25Z",
       "duration": 28,
-      "views": 1067,
+      "views": 1068,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1292,7 +1311,7 @@
       "published": "2026-10-10",
       "publishedAt": "2026-10-10T11:06:39Z",
       "duration": 27,
-      "views": 1160,
+      "views": 1166,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3235,7 +3254,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1058,
+      "views": 1060,
       "vertical": true,
       "short": true,
       "sets": [
@@ -6394,7 +6413,7 @@
       "published": "2026-06-13",
       "publishedAt": "2026-06-13T11:00:20Z",
       "duration": 23,
-      "views": 933,
+      "views": 934,
       "vertical": true,
       "short": true,
       "sets": [
@@ -11145,7 +11164,7 @@
       "published": "2026-04-07",
       "publishedAt": "2026-04-07T10:12:00Z",
       "duration": 42,
-      "views": 1242,
+      "views": 1243,
       "vertical": true,
       "short": true,
       "sets": [
