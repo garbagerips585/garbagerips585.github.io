@@ -1,6 +1,6 @@
 {
   "_readme": "Best RAW guide value of any card pulled in each rip, keyed by YouTube id. Written by scripts/build-pages.mjs, which resolves the hits; read by scripts/build-proto.mjs to order the home page's Greatest Hits shelf. Do not hand-edit: it is regenerated on every build.",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "videos": {
     "kj7532tb0_I": 7.96,
     "TN7_ZsuRQSI": 8.88,
@@ -216,6 +216,9 @@
     "5qVuq9Ig5tQ": 0.33,
     "LLB2uZckyUw": 1.04,
     "9xkCkswbaPI": 2.55,
-    "Cz7mjcDWURs": 1.87
+    "Cz7mjcDWURs": 1.87,
+    "sGBGGJIh5r8": 1.39,
+    "lSSGSM0VoQs": 2.55,
+    "g2k3CxnjG94": 8.54
   }
 }

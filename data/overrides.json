@@ -3890,5 +3890,71 @@
     "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
     "boxNumber": 1,
     "boxNumberWhy": "The owner, 3 December 2026, asked whether three 30th Celebration ex boxes should number 1, 2 and 3: \"yes go through and look back at all videos and make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own titles and descriptions. Box 1."
+  },
+  "sGBGGJIh5r8": {
+    "packNumber": 4,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 4 December 2026: \"Keeping the hit streak alive on pack four! 🎈👻 Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #4 straight to Rochester, NY! Trubbish stays hungry yet again because we pulled the epic Drifloon Illustration Rare (Single Gold Star)! The artwork on this card is a wild nod to Drifloon's notoriously dark Pokédex lore—definitely worth looking up if you're into creepy Pokémon trivia. Zero garbage rips on pack four—LET'S GO! 🎸🤘\" Pack 4 of a 30th Celebration Sylveon ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 3: the Sylveon ex Box whose packs 1 to 3 are LLB2uZckyUw, tsFevqibisk and 9xkCkswbaPI."
+  },
+  "lSSGSM0VoQs": {
+    "packNumber": 1,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 6 December 2026: \"First pack magic strikes again! 🔥🦅 Kicking off the Pokémon 30th Celebration Greninja ex Box on Pack #1 straight to Rochester, NY! Trubbish goes hungry right out of the gate because we pulled another Legendary Bird—the stunning Moltres Illustration Rare (Single Gold Star)! The artwork on these 30th Celebration Legendary Bird IRs is unreal. Zero garbage rips to start off this box—LET'S GO! 🎸🤘\" Pack 1 of a 30th Celebration Greninja ex Box. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 4: a new Greninja ex Box, the fourth 30th Celebration ex box opened, after box 3 finished with sGBGGJIh5r8."
+  },
+  "6S5dylLsUVo": {
+    "packNumber": 2,
+    "hasHit": false,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 8 December 2026: \"No ultra rare hits on Pack #2, but the card art still came through! 🎨⚡ Cracking into Pack #2 of the Pokémon 30th Celebration Greninja ex Box straight to Rochester, NY! Trubbish gets fed today since we didn't pull a hit, but we still pulled the dope 30th Celebration Pikachu illustrated by legendary Pokémon TCG artist Tomokazu Komiya! His signature hand-drawn style makes even a common card feel like a gem—let's go! 🎸🤘\" Pack 2 of a 30th Celebration Greninja ex Box. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 4, the Greninja ex Box begun in lSSGSM0VoQs."
+  },
+  "lGov_BhEOlA": {
+    "packNumber": 3,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 5 December 2026: \"Closing out the blister in the bulk bin! 🗑️🦺 Wrapping up the Pokémon Delta Reign 3-Pack Blister on Pack #3 straight to Rochester, NY! Zero ultra rare hits to finish off the blister—just a \"Custom Vest\" trainer card and plenty of fresh bulk keeping Trubbish well-fed today. Onto the next opening—let’s go! 🎸🤘\" Pack 3 of a Delta Reign 3-Pack Blister, closing it out. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 1, the blister whose packs 1 and 2 are ezUVuFQQpLg and Cz7mjcDWURs."
+  },
+  "6C_5wukuywg": {
+    "packNumber": 1,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 7 December 2026: \"Kicking off a fresh bundle with some incredible card art! 🎨💎 Cracking into Pack #1 of the Pokémon Delta Reign Booster Bundle straight to Rochester, NY! No ultra rare hits to start things off so Trubbish gets an early snack, but we pulled the dope new Sableye illustrated by one of my all-time favorite Pokémon artists, Shinji Kanda! That psychedelic art style hits every single time—let’s go! 🎸🤘\" Pack 1 of a Delta Reign Booster Bundle. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 1: the first Delta Reign Booster Bundle on the channel."
+  },
+  "g2k3CxnjG94": {
+    "packNumber": 2,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 9 December 2026: \"do a new youtube sycn and add any hits from descriptions or titles that you can\", so the video's own description is the source, on his say-so. The video description, 9 December 2026: \"Bouncing back with a massive cuteness overload on pack two! 🌿✨ Continuing through the Pokémon Delta Reign Booster Bundle on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we hit one of the cutest Illustration Rares in the whole set—the ultra cute Sprigatito Illustration Rare (Single Gold Star)! Zero garbage rips on pack two—LET'S GO! 🎸🤘\" Pack 2 of a Delta Reign Booster Bundle. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 1, the bundle begun in 6C_5wukuywg."
   }
 }

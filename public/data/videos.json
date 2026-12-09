@@ -1,40 +1,21 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 358092,
+    "views": 358248,
     "subscribers": 465,
-    "videos": 429,
-    "readAt": "2026-12-08"
+    "videos": 430,
+    "readAt": "2026-12-09"
   },
-  "syncedAt": "2026-12-08",
+  "syncedAt": "2026-12-09",
   "videos": [
     {
-      "id": "6S5dylLsUVo",
-      "title": "Pack #2 Missed a Hit, But Pulled Tomokazu Komiya Pikachu Art! 🎨⚡",
-      "path": "rip/pack-2-missed-a-hit-but-pulled-tomokazu-komiya-pikachu-art-6S5dylLsUVo.html",
-      "published": "2026-12-08",
-      "publishedAt": "2026-12-08T11:09:02Z",
-      "duration": 24,
-      "views": 6,
-      "vertical": true,
-      "short": true,
-      "sets": [
-        "30th-celebration"
-      ],
-      "products": [
-        "ex-premium"
-      ],
-      "pulls": [],
-      "label": "30th Celebration ex Premium Collection"
-    },
-    {
-      "id": "6C_5wukuywg",
-      "title": "Pack #1 Missed a Hit, But Pulled Incredible Shinji Kanda Art! 🎨💎",
-      "path": "rip/pack-1-missed-a-hit-but-pulled-incredible-shinji-kanda-art-6C_5wukuywg.html",
-      "published": "2026-12-07",
-      "publishedAt": "2026-12-07T11:04:18Z",
-      "duration": 19,
-      "views": 865,
+      "id": "g2k3CxnjG94",
+      "title": "This Sprigatito Illustration Rare Is Too Cute! 🐱✨",
+      "path": "rip/this-sprigatito-illustration-rare-is-too-cute-g2k3CxnjG94.html",
+      "published": "2026-12-09",
+      "publishedAt": "2026-12-09T14:42:19Z",
+      "duration": 23,
+      "views": 921,
       "vertical": true,
       "short": true,
       "sets": [
@@ -44,16 +25,19 @@
         "bundle"
       ],
       "pulls": [],
-      "label": "Delta Reign Booster Bundle"
+      "boxNumber": 1,
+      "packNumber": 2,
+      "packs": 1,
+      "label": "Delta Reign Booster Bundle 1 - Pack 2"
     },
     {
-      "id": "lSSGSM0VoQs",
-      "title": "FIRST PACK MAGIC: Moltres Illustration Rare Pulled! 🔥🦅",
-      "path": "rip/first-pack-magic-moltres-illustration-rare-pulled-lSSGSM0VoQs.html",
-      "published": "2026-12-06",
-      "publishedAt": "2026-12-06T13:32:16Z",
+      "id": "6S5dylLsUVo",
+      "title": "Pack #2 Missed a Hit, But Pulled Tomokazu Komiya Pikachu Art! 🎨⚡",
+      "path": "rip/pack-2-missed-a-hit-but-pulled-tomokazu-komiya-pikachu-art-6S5dylLsUVo.html",
+      "published": "2026-12-08",
+      "publishedAt": "2026-12-08T11:09:02Z",
       "duration": 24,
-      "views": 992,
+      "views": 9,
       "vertical": true,
       "short": true,
       "sets": [
@@ -63,7 +47,56 @@
         "ex-premium"
       ],
       "pulls": [],
-      "label": "30th Celebration ex Premium Collection"
+      "hasHit": false,
+      "boxNumber": 4,
+      "packNumber": 2,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection 4 - Pack 2"
+    },
+    {
+      "id": "6C_5wukuywg",
+      "title": "Pack #1 Missed a Hit, But Pulled Incredible Shinji Kanda Art! 🎨💎",
+      "path": "rip/pack-1-missed-a-hit-but-pulled-incredible-shinji-kanda-art-6C_5wukuywg.html",
+      "published": "2026-12-07",
+      "publishedAt": "2026-12-07T11:04:18Z",
+      "duration": 19,
+      "views": 1035,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "bundle"
+      ],
+      "pulls": [],
+      "hasHit": false,
+      "boxNumber": 1,
+      "packNumber": 1,
+      "packs": 1,
+      "label": "Delta Reign Booster Bundle 1 - Pack 1"
+    },
+    {
+      "id": "lSSGSM0VoQs",
+      "title": "FIRST PACK MAGIC: Moltres Illustration Rare Pulled! 🔥🦅",
+      "path": "rip/first-pack-magic-moltres-illustration-rare-pulled-lSSGSM0VoQs.html",
+      "published": "2026-12-06",
+      "publishedAt": "2026-12-06T13:32:16Z",
+      "duration": 24,
+      "views": 1012,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [],
+      "boxNumber": 4,
+      "packNumber": 1,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection 4 - Pack 1"
     },
     {
       "id": "lGov_BhEOlA",
@@ -72,7 +105,7 @@
       "published": "2026-12-05",
       "publishedAt": "2026-12-05T12:28:23Z",
       "duration": 22,
-      "views": 1030,
+      "views": 1032,
       "vertical": true,
       "short": true,
       "sets": [
@@ -82,7 +115,11 @@
         "blister"
       ],
       "pulls": [],
-      "label": "Delta Reign Blister"
+      "hasHit": false,
+      "boxNumber": 1,
+      "packNumber": 3,
+      "packs": 1,
+      "label": "Delta Reign Blister 1 - Pack 3"
     },
     {
       "id": "sGBGGJIh5r8",
@@ -91,7 +128,7 @@
       "published": "2026-12-04",
       "publishedAt": "2026-12-04T10:05:30Z",
       "duration": 29,
-      "views": 1015,
+      "views": 1014,
       "vertical": true,
       "short": true,
       "sets": [
@@ -101,7 +138,10 @@
         "ex-premium"
       ],
       "pulls": [],
-      "label": "30th Celebration ex Premium Collection"
+      "boxNumber": 3,
+      "packNumber": 4,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection 3 - Pack 4"
     },
     {
       "id": "Cz7mjcDWURs",
@@ -379,7 +419,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1132,
+      "views": 1133,
       "vertical": true,
       "short": true,
       "sets": [
@@ -401,7 +441,7 @@
       "published": "2026-11-20",
       "publishedAt": "2026-11-20T11:12:20Z",
       "duration": 26,
-      "views": 1114,
+      "views": 1115,
       "vertical": true,
       "short": true,
       "sets": [
@@ -897,7 +937,7 @@
       "published": "2026-10-29",
       "publishedAt": "2026-10-29T10:38:21Z",
       "duration": 22,
-      "views": 313,
+      "views": 314,
       "vertical": true,
       "short": true,
       "sets": [
@@ -963,7 +1003,7 @@
       "published": "2026-10-26",
       "publishedAt": "2026-10-26T10:04:04Z",
       "duration": 25,
-      "views": 1093,
+      "views": 1094,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1442,7 +1482,7 @@
       "published": "2026-10-04",
       "publishedAt": "2026-10-04T12:49:12Z",
       "duration": 20,
-      "views": 1027,
+      "views": 1028,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1596,7 +1636,7 @@
       "published": "2026-09-27",
       "publishedAt": "2026-09-27T11:44:28Z",
       "duration": 21,
-      "views": 1153,
+      "views": 1154,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1793,7 +1833,7 @@
       "published": "2026-09-18",
       "publishedAt": "2026-09-18T10:20:24Z",
       "duration": 23,
-      "views": 955,
+      "views": 957,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2117,7 +2157,7 @@
       "published": "2026-09-04",
       "publishedAt": "2026-09-04T10:20:25Z",
       "duration": 21,
-      "views": 1170,
+      "views": 1171,
       "vertical": true,
       "short": true,
       "sets": [
@@ -5643,7 +5683,7 @@
       "published": "2026-06-24",
       "publishedAt": "2026-06-24T10:20:17Z",
       "duration": 21,
-      "views": 254,
+      "views": 255,
       "vertical": true,
       "short": true,
       "sets": [
@@ -7398,7 +7438,7 @@
       "published": "2026-05-30",
       "publishedAt": "2026-05-30T11:52:02Z",
       "duration": 18,
-      "views": 1136,
+      "views": 1137,
       "vertical": true,
       "short": true,
       "sets": [
@@ -8734,7 +8774,7 @@
       "published": "2026-05-11",
       "publishedAt": "2026-05-11T10:02:05Z",
       "duration": 38,
-      "views": 103,
+      "views": 104,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13221,7 +13261,7 @@
       "published": "2026-02-18",
       "publishedAt": "2026-02-18T16:00:21Z",
       "duration": 40,
-      "views": 1543,
+      "views": 1544,
       "vertical": true,
       "short": true,
       "sets": [
@@ -13842,7 +13882,7 @@
       "published": "2026-02-01",
       "publishedAt": "2026-02-01T21:33:00Z",
       "duration": 134,
-      "views": 1410,
+      "views": 1411,
       "vertical": true,
       "short": false,
       "sets": [
