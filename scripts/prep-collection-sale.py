@@ -63,7 +63,7 @@ def clean(s):
 # ("owner-reported", "unverified from photo", "(provisional)", "apparent",
 # "seal integrity unverified"). Those were notes to self, and on a vendor page
 # they read as red flags about the cards rather than about the catalog. Vendors
-# inspect the lot in person at pickup, so the page states what each item is and
+# inspect the lot in person at pickup or delivery, so the page states what each item is and
 # drops the hedge words. The pricing notes keep any real caveat that changes value.
 _HEDGE_PART = re.compile(r"verif|unconfirmed|pending|provisional|assumed|presumed|unverified|"
                          r"not independently|from (?:front )?photo|integrity|matched by|glare", re.I)
@@ -498,7 +498,7 @@ s["C7"] = "Fan content. Not affiliated with The Pokemon Company."
 s["C7"].font = Font(name=F, size=8, color=KEY, italic=True)
 
 s.merge_cells("B9:E9")
-s["B9"] = "SOLD AS ONE LOT ONLY   |   LOCAL PICKUP IN ROCHESTER, NY"
+s["B9"] = "SOLD AS ONE LOT ONLY   |   LOCAL PICKUP OR DELIVERY"
 s["B9"].font = Font(name=F, bold=True, size=12, color=ON)
 s["B9"].alignment = Alignment(horizontal="center", vertical="center")
 for c in "BCDE":
@@ -583,7 +583,8 @@ notes = [
     ("Sold comps", "Real completed sales of the same item. Last sold, low, median and high come from them. Every sale is on the Sold Comps tab with its link."),
     ("Market value", "A reference point for negotiation, not an asking price."),
     ("Whole lot only", "Offers are for the entire collection. Offers on single items or part of the collection will not be accepted."),
-    ("Make an offer", "Use the form on the collection page, or reply to the message this file came with. Pickup is local, in Rochester, NY; you are welcome to look everything over in person first."),
+    ("Pickup or delivery", "Pick it up in Rochester, NY, or I can pack it up and bring it to you anywhere in the Rochester, NY, Syracuse or Buffalo areas. No shipping. You are welcome to look everything over in person before any sale is agreed, and I can send higher-res photos of anything first."),
+    ("Make an offer", "Use the form on the collection page, then send me a message either way so I know where you stand."),
 ]
 for lab, t in notes:
     r += 1

@@ -220,6 +220,9 @@ ${MENU}
         where they exist. Sort it, filter it, download it, then make one offer for the whole lot.</p>
       <p class="cs-lot"><b>Sold as one lot only.</b> The collection is not being split up: offers are for all
         ${S.items.toLocaleString()} items together, and offers on single cards or part of the collection will not be accepted.</p>
+      <p class="cs-lot"><b>Local pickup or local delivery.</b> Pick it up in Rochester, NY, or I can pack it up and
+        bring it to you anywhere in the Rochester, NY, Syracuse or Buffalo areas. You are welcome to look everything over in
+        person before any sale is agreed, and I can send higher-res photos of anything you want a closer look at.</p>
       <div class="cs-total">
         <p class="cs-stat big"><span>Total market value</span><b>${fm(S.total)}</b></p>
         <p class="cs-stat"><span>Items</span><b>${S.items.toLocaleString()}</b></p>
@@ -296,15 +299,15 @@ ${MENU}
         <h2>Make an offer on the whole lot</h2>
         <p>One offer for all ${S.items.toLocaleString()} items, ${fm(S.total)} in listed market value. The collection
           sells as a single lot, so there are no offers on individual items. Your offer comes straight to me by email.
-          Local pickup only, in Rochester, NY: no shipping.</p>
+          Local pickup in Rochester, NY, or local delivery in the Rochester, NY, Syracuse or Buffalo areas. No shipping.</p>
         <form class="cs-form" id="csForm">
           <label>Your name<input name="name" required autocomplete="name"></label>
           <label>Business name <small>(optional)</small><input name="business" autocomplete="organization"></label>
           <label>Email<input name="email" type="email" required autocomplete="email"></label>
           <label>Phone <small>(optional)</small><input name="phone" type="tel" autocomplete="tel"></label>
           <label>Your offer for the whole lot, in US dollars<input name="offer" inputmode="decimal" required></label>
-          <label>Payment method and timing<input name="payment" placeholder="e.g. cash at pickup"></label>
-          <label>When you could pick it up<input name="pickup" placeholder="e.g. this Saturday afternoon"></label>
+          <label>Payment method and timing<input name="payment" placeholder="e.g. cash on pickup or delivery"></label>
+          <label>Pickup or delivery, and when<input name="pickup" placeholder="e.g. deliver to Syracuse, this Saturday"></label>
           <label class="wide">Anything else<textarea name="message" placeholder="Conditions, inspection, questions"></textarea></label>
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="wide"><button type="submit" class="btn btn-sky">Send my offer</button></div>
