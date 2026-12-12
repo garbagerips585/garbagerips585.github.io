@@ -1,0 +1,35 @@
+[
+ {
+  "id": "SLAB-002-02",
+  "unit": 39.72,
+  "basis": "Last CGC 9.5 sale",
+  "note": "Priced at the most recent CGC 9.5 sale, $39.72 on March 21, 2026. CGC 9.5 sales are few; earlier ones were $21.50 and $32.99 in 2024."
+ },
+ {
+  "id": "SLAB-002-03",
+  "unit": 281.0,
+  "basis": "Median of the last 3 CGC 10 sales",
+  "variant": "Standard release; Alternate Art Secret Rare",
+  "note": "The last three CGC 10 sales were $267.44 (Dec 12), $281 (Dec 3) and $329 (Nov 4), 2026."
+ },
+ {
+  "id": "SLAB-007-02",
+  "unit": 73.0,
+  "basis": "Median of the last 4 PSA 10 sales",
+  "note": "Recent PSA 10 sales: $74.34 (Dec 11), $71 and $48 (Sep 5), with one outlier at $152.50 (Nov 5)."
+ },
+ {
+  "id": "SEALED-0030",
+  "unit": 75.0,
+  "basis": "PriceCharting (Costco 2-pack)",
+  "src": "https://www.pricecharting.com/game/pokemon-perfect-order/perfect-order-2-pack",
+  "note": "Eleven sales of this 2-pack from Dec 1 to 11, 2026 ran $60 to $89.99, median $75."
+ },
+ {
+  "id": "SEALED-0031",
+  "unit": 75.0,
+  "basis": "PriceCharting (Costco 2-pack)",
+  "src": "https://www.pricecharting.com/game/pokemon-perfect-order/perfect-order-2-pack",
+  "note": "Eleven sales of this 2-pack from Dec 1 to 11, 2026 ran $60 to $89.99, median $75."
+ }
+]

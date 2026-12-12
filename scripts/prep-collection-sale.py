@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prepare the vendor collection-sale data from the owner's master workbook.
 
-    python3 scripts/prep-collection-sale.py <master.xlsx> <verify-dir> [photos-dir]
+    python3 scripts/prep-collection-sale.py <master.xlsx> data/collection-sale/research [photos-dir]
 
 ONE-OFF AND TEMPORARY. The owner is selling his personal collection (December
 2026) and sends a hidden link to vendors. This reads his master workbook plus
@@ -89,6 +89,10 @@ def tidy(s, field):
     out = re.sub(r";\s*\)", ")", out)
     out = re.sub(r"\s{2,}", " ", out).strip(" ;,")
     return out
+
+
+def fm_(n):
+    return f"${n:,.2f}"
 
 
 def num(v):
@@ -210,10 +214,19 @@ for m in master:
         src = v.get("sourceUrl") or ""
         note = clean(v.get("note"))
     else:
-        unit = num(v.get("estimateUSD")) if v and num(v.get("estimateUSD")) else old
+        # An unresolved item takes, in order: the hand-reviewed estimate, the
+        # researcher's reading for the stated identity, then the workbook's.
+        # Its link is shown only when it is PriceCharting, TCGplayer or eBay;
+        # a third-party listing site or a retailer's asking price is not a
+        # source a vendor can check a value against.
+        unit = (num(v.get("estimateUSD")) or num(v.get("unitUSD")) if v else None) or old
         status = "estimate"
-        src = (v.get("sourceUrl") if v and v.get("estimateUSD") and v.get("sourceUrl") else None) or wb_src or ""
-        basis = (f"{src_name(src)} estimate" if src else "Owner estimate")
+        STD = ("pricecharting.com", "tcgplayer.com", "ebay.com")
+        cand = [u for u in ((v or {}).get("sourceUrl"), wb_src)
+                if u and host(u) in STD and "/search" not in u and "/sch/" not in u]
+        src = cand[0] if cand else ""
+        basis = ("eBay asking price (live listing, not a sale)" if host(src) == "ebay.com"
+                 else f"{src_name(src)} estimate" if src else "Estimate; no recorded sales")
         note = clean(v.get("note")) if v else ""
     # The researchers' notes are internal (old sources, tolerances, checks for
     # the owner). Only the rewritten vendor notes are published; none at all
@@ -264,6 +277,78 @@ for m in master:
         "contents": contents.get(i),
         "was": old if abs((unit or 0) - old) > 0.005 else None,
     })
+
+# ---- final consistency passes (12 December 2026 release checks) ----------
+# 1. A guide price far from the item's own recent sales is the first thing a
+#    vendor checks. With 3+ matching sales in the last 365 days and the guide
+#    outside 0.65x to 1.55x of their median, the median of those sales is used.
+_cut = (datetime.date.fromisoformat(CHECKED) - datetime.timedelta(days=365)).isoformat()
+n_median = 0
+for it in items:
+    rec = [c["p"] for c in it["comps"] if c["d"] and c["d"] >= _cut]
+    if len(rec) >= 3 and (it["unit"] or 0) >= 10:
+        med = round(statistics.median(rec), 2)
+        r = it["unit"] / med if med else 1
+        # Raw sales mix played and near-mint copies, so for raw cards the rule
+        # only ever raises a guide that sits below them; slab and sealed sales
+        # are like for like and move the price either way.
+        if r < 0.65 or (r > 1.55 and it["cat"] in ("Graded slab", "Sealed")):
+            guide = it["unit"]
+            it["unit"] = med
+            it["basis"] = f"Median of {len(rec)} recent sales"
+            it["status"], it["checked"] = "checked", CHECKED
+            lead = f"Priced at the median of the last {len(rec)} sales ({fm_(min(rec))} to {fm_(max(rec))}); the {it['srcName'] or 'guide'} price is {fm_(guide)}."
+            it["note"] = lead
+            n_median += 1
+
+# 2. Identical items carry one price: the re-checked one, then the one with
+#    the most sales behind it.
+_groups = defaultdict(list)
+for it in items:
+    _groups[(it["cat"], it["name"], it["set"], it["no"], it["lang"], it["variant"], it["grade"])].append(it)
+n_dupfix = 0
+for g in _groups.values():
+    if len(g) > 1 and len({x["unit"] for x in g}) > 1:
+        best = max(g, key=lambda x: (x["status"] == "checked", x["nComps"], x["checked"] or ""))
+        for x in g:
+            if x is not best:
+                for k in ("unit", "basis", "src", "srcName", "status", "checked"):
+                    x[k] = best[k]
+                n_dupfix += 1
+
+# 3. The independent audit of the 40 most valuable items wins where it found
+#    a material error.
+_af = os.path.join(VDIR, "audit-top40-result.json")
+n_audit = 0
+if os.path.exists(_af):
+    _by = {it["id"]: it for it in items}
+    for a in json.load(open(_af)):
+        it = _by.get(a.get("id"))
+        if it and a.get("verdict") == "fix" and num(a.get("suggestedUnit")):
+            it["unit"] = num(a["suggestedUnit"])
+            it["basis"] = clean(a.get("basis")) or it["basis"]
+            if a.get("sourceUrl"):
+                it["src"], it["srcName"] = a["sourceUrl"], src_name(a["sourceUrl"])
+            it["status"], it["checked"] = "checked", CHECKED
+            n_audit += 1
+
+# 4. Hand fixes (applied last) from the release checks, each with its evidence.
+_mf = os.path.join(VDIR, "manual-fixes.json")
+if os.path.exists(_mf):
+    _by = {it["id"]: it for it in items}
+    for mfix in json.load(open(_mf)):
+        it = _by.get(mfix["id"])
+        if it:
+            for k in ("unit", "basis", "note", "variant", "src"):
+                if k in mfix:
+                    it[k] = mfix[k]
+            if "src" in mfix:
+                it["srcName"] = src_name(mfix["src"])
+            if "unit" in mfix:
+                it["status"], it["checked"] = "checked", CHECKED
+
+for it in items:
+    it["total"] = round((it["unit"] or 0) * it["qty"], 2)
 
 items.sort(key=lambda x: -x["total"])
 total = round(sum(x["total"] for x in items), 2)
@@ -343,15 +428,15 @@ r = 12
 for k, v in summary["byCat"].items():
     s.cell(row=r, column=2, value=k).font = B_FONT
     s.cell(row=r, column=3, value=v["units"]).font = B_FONT
-    c = s.cell(row=r, column=4, value=f"=SUMIFS(Catalog!$K:$K,Catalog!$B:$B,B{r})")
+    c = s.cell(row=r, column=4, value=round(v["value"], 2))
     c.number_format, c.font = MONEY, B_FONT
-    c = s.cell(row=r, column=5, value=f"=D{r}/$C$5")
+    c = s.cell(row=r, column=5, value=round(v["value"] / total, 4) if total else 0)
     c.number_format, c.font = "0.0%", B_FONT
     r += 1
 s.cell(row=r, column=2, value="Total").font = Font(name="Arial", bold=True)
-c = s.cell(row=r, column=4, value=f"=SUM(D12:D{r-1})")
+c = s.cell(row=r, column=4, value=total)
 c.number_format, c.font = MONEY, Font(name="Arial", bold=True)
-s["C5"] = "=SUM(Catalog!K:K)"
+s["C5"] = total
 s["C5"].number_format = MONEY
 r += 2
 notes = [
@@ -389,7 +474,7 @@ for n_, it in enumerate(items, 2):
     for col, v in enumerate(vals, 1):
         cell = c_.cell(row=n_, column=col, value=v)
         cell.font = B_FONT
-    c_.cell(row=n_, column=11, value=f"=J{n_}*L{n_}")
+    c_.cell(row=n_, column=11, value=it["total"])
     for col in (11, 12, 17, 19, 20, 21):
         c_.cell(row=n_, column=col).number_format = MONEY
     link(c_.cell(row=n_, column=15), it["src"], it["srcName"] or "Source")
@@ -410,10 +495,7 @@ tot = end + 2
 c_.cell(row=tot, column=10, value="Total").font = Font(name="Arial", bold=True)
 cc = c_.cell(row=tot, column=11, value=f"=SUBTOTAL(109,K2:K{end})")
 cc.number_format, cc.font = MONEY, Font(name="Arial", bold=True)
-c_.cell(row=tot, column=12, value="(follows your filters)").font = SUB
-s["C5"] = f"=SUM(Catalog!K2:K{end})"
-for rr in range(12, 12 + len(summary["byCat"])):
-    s.cell(row=rr, column=4).value = f"=SUMIFS(Catalog!$K$2:$K${end},Catalog!$B$2:$B${end},B{rr})"
+c_.cell(row=tot, column=12, value="Total of the rows your filters show (Excel or Google Sheets)").font = SUB
 
 # Sold comps
 d_ = x.create_sheet("Sold Comps")
@@ -438,8 +520,8 @@ header(e_, 1, ["Set", "Units", "Market value"], [40, 10, 16])
 sets = sorted({it["set"] for it in items if it["set"]})
 for n_, st in enumerate(sets, 2):
     e_.cell(row=n_, column=1, value=st).font = B_FONT
-    e_.cell(row=n_, column=2, value=f'=SUMIFS(Catalog!$J$2:$J${end},Catalog!$D$2:$D${end},A{n_})').font = B_FONT
-    c = e_.cell(row=n_, column=3, value=f'=SUMIFS(Catalog!$K$2:$K${end},Catalog!$D$2:$D${end},A{n_})')
+    e_.cell(row=n_, column=2, value=sum(i["qty"] for i in items if i["set"] == st)).font = B_FONT
+    c = e_.cell(row=n_, column=3, value=round(sum(i["total"] for i in items if i["set"] == st), 2))
     c.number_format, c.font = MONEY, B_FONT
 t3 = Table(displayName="BySet", ref=f"A1:C{len(sets) + 1}")
 t3.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=True)
@@ -468,4 +550,4 @@ o_.cell(row=9, column=3).number_format = MONEY
 x.save(os.path.join(OUT, "Garbage-Rips-585-Collection.xlsx"))
 print(f"items {len(items)}  total ${total:,.2f} (workbook ${summary['workbookTotal']:,.2f})  "
       f"re-checked {summary['checked']} (${summary['checkedValue']:,.2f})  with comps {summary['withComps']}  "
-      f"comps {summary['comps']}  dropped wrong links {len(wrong_link)}  shared TCGplayer links dropped {len(shared_tcg)}")
+      f"comps {summary['comps']}  median-priced {n_median}  dup-aligned {n_dupfix}  audit fixes {n_audit}  dropped wrong links {len(wrong_link)}  shared TCGplayer links dropped {len(shared_tcg)}")

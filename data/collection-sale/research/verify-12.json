@@ -1,0 +1,2046 @@
+[
+ {
+  "id": "VINT-040-07",
+  "read": "2026-12-12",
+  "comps": [],
+  "status": "unresolved",
+  "unitUSD": null,
+  "basis": "None (no allowed-source price)",
+  "sourceUrl": "https://www.ebay.com/itm/335235149057",
+  "note": "Japanese Amada move sticker not on PriceCharting/TCGplayer; eBay sold search blocked (403); old $3.25 was an asking price."
+ },
+ {
+  "id": "VINT-040-06",
+  "read": "2026-12-12",
+  "comps": [],
+  "status": "unresolved",
+  "unitUSD": null,
+  "basis": "None (no allowed-source price)",
+  "sourceUrl": "https://www.ebay.com/itm/366569089417",
+  "note": "Japanese Amada move sticker not on PriceCharting/TCGplayer; eBay sold search blocked (403); old $3.80 was an asking price."
+ },
+ {
+  "id": "RAW-0279",
+  "status": "corrected",
+  "unitUSD": 1.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/metapod-11",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-27",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/147116416088",
+    "title": "Pokémon Burger King PokeTrivia Non-perforated Metapod #11 (DMG) #11"
+   },
+   {
+    "date": "2026-03-26",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/236130149526",
+    "title": "Pokemon 1999 Burger King Promo #11 Metapod #11"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.00 vs old $1.74."
+ },
+ {
+  "id": "RAW-0288",
+  "status": "confirmed",
+  "unitUSD": 1.38,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/chansey-113",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-13",
+    "price": 1.15,
+    "url": "https://www.ebay.com/itm/147117297200",
+    "title": "Pokémon Burger King PokeTrivia Non-perforated Chansey #113 (DMG) #113"
+   },
+   {
+    "date": "2026-08-31",
+    "price": 1.29,
+    "url": "https://www.ebay.com/itm/318756053394",
+    "title": "Chansey 1999 Original 151 Pokemon Burger King PokeTrivia Trading Card #113"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.38 vs old $1.29."
+ },
+ {
+  "id": "RAW-0289",
+  "status": "confirmed",
+  "unitUSD": 2.27,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/goldeen-118",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-08-24",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/287534600484",
+    "title": "LP- Goldeen Non Perforated #118 Pokemon Burger King PokeTrivia Original 1999 #118"
+   },
+   {
+    "date": "2026-08-01",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/318658410016",
+    "title": "LP Goldeen #118 Burger King UNPERFORATED Poke Trivia Card 1999 Pokemon Card #118"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.27 vs old $2.29."
+ },
+ {
+  "id": "RAW-0290",
+  "status": "confirmed",
+  "unitUSD": 0.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/seaking-119",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-19",
+    "price": 0.79,
+    "url": "https://www.ebay.com/itm/267811907743",
+    "title": "1999 Canada Burger King Pokemon, Perforated # 119 SEAKING (Movie Scene # 8) #112"
+   },
+   {
+    "date": "2026-08-15",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128002984913",
+    "title": "Pokemon Poke Trivia Seaking #119 Burger King Card LP #SEE TITLE"
+   }
+  ],
+  "note": "PriceCharting Ungraded $0.99 vs old $0.99."
+ },
+ {
+  "id": "RAW-0291",
+  "status": "confirmed",
+  "unitUSD": 2.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/staryu-120",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-08-07",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/318658410008",
+    "title": "LP- Staryu #120 Burger King UNPERFORATED Poke Trivia Card 1999 Pokemon Card #120"
+   },
+   {
+    "date": "2026-07-07",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/406802213335",
+    "title": "Staryu #120 Burger King PERFORATED Poke Trivia Card 1999 Pokemon Card #120"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.00 vs old $2.00."
+ },
+ {
+  "id": "RAW-0292",
+  "status": "corrected",
+  "unitUSD": 2.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/starmie-121",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-27",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/920049586622",
+    "title": "Starmie 121 Burger King PokeTrivia Pokemon Near Mint #121"
+   },
+   {
+    "date": "2026-08-01",
+    "price": 4.28,
+    "url": "https://www.ebay.com/itm/407005686216",
+    "title": "Starmie #121 1999 Pokemon Poketrivia Mewtwo Strikes Back Burger King Promo Card #121"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.49 vs old $3.51."
+ },
+ {
+  "id": "RAW-0293",
+  "status": "confirmed",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/magmar-126",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-23",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/366610140567",
+    "title": "Magmar #126 - 1999 PokeTrivia Pokemon Mewtwo Strikes Back Burger King Card HP #126"
+   },
+   {
+    "date": "2026-09-19",
+    "price": 3.53,
+    "url": "https://www.ebay.com/itm/168193399189",
+    "title": "Pokemon 1999 Burger King Promo Card Magmar #126 Pokémon PokeTrivia TCG LP"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.99 vs old $1.99."
+ },
+ {
+  "id": "RAW-0294",
+  "status": "confirmed",
+  "unitUSD": 3.41,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/flareon-136",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/237179440138",
+    "title": "FLAREON #136 Pokemon Burger King 1999 PokeTrivia Perforated Movie Original 151 #136"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/237216440828",
+    "title": "1999 Pokémon Burger King ~ PokeTrivia ~ Perforated ~ #136 FLAREON #129"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.41 vs old $3.41."
+ },
+ {
+  "id": "RAW-0295",
+  "status": "confirmed",
+  "unitUSD": 3.41,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/flareon-136",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/237179440138",
+    "title": "FLAREON #136 Pokemon Burger King 1999 PokeTrivia Perforated Movie Original 151 #136"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/237216440828",
+    "title": "1999 Pokémon Burger King ~ PokeTrivia ~ Perforated ~ #136 FLAREON #129"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.41 vs old $3.41."
+ },
+ {
+  "id": "RAW-0280",
+  "status": "corrected",
+  "unitUSD": 1.55,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/kakuna-14",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-10",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/840101127541",
+    "title": "Kakuna 14 Burger King PokeTrivia Pokemon Lightly Played Perforated-LP!! #14"
+   },
+   {
+    "date": "2026-08-28",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128038624849",
+    "title": "Kakuna NM #14 Burger King Promo Perforated Pokémon Card 1999 Vintage PokéTrivia #14"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.55 vs old $1.00."
+ },
+ {
+  "id": "RAW-0274",
+  "status": "confirmed",
+  "unitUSD": 2.01,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/kabuto-140",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/237216443050",
+    "title": "1999 Pokémon Burger King ~ PokeTrivia ~ Perforated ~ #140 KABUTO #139"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 9.35,
+    "url": "https://www.ebay.com/itm/128050814010",
+    "title": "1999 Pokemon Burger King Kabuto # 140 Poketrivia Mewtwo Strikes Back LP + Gift"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.01 vs old $2.23."
+ },
+ {
+  "id": "RAW-0275",
+  "status": "confirmed",
+  "unitUSD": 1.25,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/kabutops-141",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-19",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/298665228299",
+    "title": "1999 Burger King Pokemon #141 Kabutops #141"
+   },
+   {
+    "date": "2026-05-31",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/127882256166",
+    "title": "Pokemon Tcg Kabutops #141 Pokemon Burger King 2 #141"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.25 vs old $1.25."
+ },
+ {
+  "id": "RAW-0276",
+  "status": "confirmed",
+  "unitUSD": 2.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/moltres-146",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-10",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/358433417840",
+    "title": "Pokemon 1999 Burger King PokeTrivia Promo Card Moltres #146 LP/MP #146"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/407237912094",
+    "title": "Moltres 146 Burger King PokeTrivia Pokemon Lightly Played #146"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.75 vs old $2.87."
+ },
+ {
+  "id": "RAW-0277",
+  "status": "confirmed",
+  "unitUSD": 2.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/moltres-146",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-10",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/358433417840",
+    "title": "Pokemon 1999 Burger King PokeTrivia Promo Card Moltres #146 LP/MP #146"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/407237912094",
+    "title": "Moltres 146 Burger King PokeTrivia Pokemon Lightly Played #146"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.75 vs old $2.87."
+ },
+ {
+  "id": "RAW-0278",
+  "status": "confirmed",
+  "unitUSD": 2.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/moltres-146",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-10",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/358433417840",
+    "title": "Pokemon 1999 Burger King PokeTrivia Promo Card Moltres #146 LP/MP #146"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/407237912094",
+    "title": "Moltres 146 Burger King PokeTrivia Pokemon Lightly Played #146"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.75 vs old $2.87."
+ },
+ {
+  "id": "RAW-0281",
+  "status": "confirmed",
+  "unitUSD": 1.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/pidgeotto-17",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-27",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/147116449841",
+    "title": "Pokémon Burger King PokeTrivia Non-perforated Pidgeotto #17 DMG #17"
+   },
+   {
+    "date": "2026-10-14",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/278442752725",
+    "title": "PIDGEOTTO #17 - POKETRIVIA POKEMON THE FIRST MOVIE CARD BURGER KING ID209 #17"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.00 vs old $1.44."
+ },
+ {
+  "id": "RAW-0282",
+  "status": "confirmed",
+  "unitUSD": 1.63,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/rattata-19",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-08-15",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128002995101",
+    "title": "Pokemon 1999 Burger King PokeTrivia Promo Card RATTATA #19 MP/HP #19"
+   },
+   {
+    "date": "2026-03-11",
+    "price": 1.89,
+    "url": "https://www.ebay.com/itm/197472055583",
+    "title": "Pokemon 1999 Burger King Promo #19 Rattata #19"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.63 vs old $1.47."
+ },
+ {
+  "id": "RAW-0283",
+  "status": "confirmed",
+  "unitUSD": 1.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/raticate-20",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-24",
+    "price": 1.39,
+    "url": "https://www.ebay.com/itm/287633968173",
+    "title": "1999 Pokemon Burger King Poketrivia Mewtwo Strikes Back Card #20 Raticate Mp #20"
+   },
+   {
+    "date": "2026-05-27",
+    "price": 1.55,
+    "url": "https://www.ebay.com/itm/147330775470",
+    "title": "Burger King Pokémon PokeTrivia Non-Perforated Raticate #20 #20"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.49 vs old $1.47."
+ },
+ {
+  "id": "RAW-0284",
+  "status": "confirmed",
+  "unitUSD": 1.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/raticate-20",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-24",
+    "price": 1.39,
+    "url": "https://www.ebay.com/itm/287633968173",
+    "title": "1999 Pokemon Burger King Poketrivia Mewtwo Strikes Back Card #20 Raticate Mp #20"
+   },
+   {
+    "date": "2026-05-27",
+    "price": 1.55,
+    "url": "https://www.ebay.com/itm/147330775470",
+    "title": "Burger King Pokémon PokeTrivia Non-Perforated Raticate #20 #20"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.49 vs old $1.47."
+ },
+ {
+  "id": "RAW-0285",
+  "status": "confirmed",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/arbok-24",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-31",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/318825642721",
+    "title": "Arbok #24 Pokemon Burger King Non-Perforated 1999 PokeTrivia Mewtwo Strikes Back #24"
+   },
+   {
+    "date": "2026-10-08",
+    "price": 1.46,
+    "url": "https://www.ebay.com/itm/137611424528",
+    "title": "1999 Pokemon Burger King 24 Arbok Perforated #24"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.99 vs old $2.00."
+ },
+ {
+  "id": "RAW-0286",
+  "status": "confirmed",
+  "unitUSD": 1.17,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/zubat-41",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-05",
+    "price": 1.19,
+    "url": "https://www.ebay.com/itm/178105055412",
+    "title": "Pokemon 1999 Burger King Promo #41 Zubat #41"
+   },
+   {
+    "date": "2026-10-26",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/377584251417",
+    "title": "1999 Burger King Pokemon Trivia Card Zubat #41"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.17 vs old $0.99."
+ },
+ {
+  "id": "RAW-0287",
+  "status": "confirmed",
+  "unitUSD": 3.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/oddish-43",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-08-18",
+    "price": 3.56,
+    "url": "https://www.ebay.com/itm/168193298287",
+    "title": "Pokemon 1999 Burger King Promo Card Oddish #43 Pokémon Movie PokeTrivia TCG HP"
+   },
+   {
+    "date": "2026-06-29",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/358703834571",
+    "title": "Oddish #43 Burger King Near Mint or Better - Pokemon Card #43"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.00 vs old $3.00."
+ },
+ {
+  "id": "RAW-0265",
+  "status": "corrected",
+  "unitUSD": 1.5,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/vileplume-45",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/178107781055",
+    "title": "Pokémon PokeTrivia Vileplume 45 1999 Burger King Mewtwo Strikes Back Movie Card #45"
+   },
+   {
+    "date": "2026-11-18",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/178317540713",
+    "title": "Pokémon PokeTrivia Vileplume 45 1999 Burger King Mewtwo Strikes Back Movie LP #45"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.50 vs old $3.35."
+ },
+ {
+  "id": "RAW-0266",
+  "status": "confirmed",
+  "unitUSD": 1.61,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/venonat-48",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-30",
+    "price": 3.52,
+    "url": "https://www.ebay.com/itm/406831132281",
+    "title": "Venonat - #48 PokéTrivia Burger King Promo - Pokémon TCG - 1999 #48"
+   },
+   {
+    "date": "2026-06-29",
+    "price": 1.75,
+    "url": "https://www.ebay.com/itm/358703834572",
+    "title": "Venonat #48 Burger King Near Mint or Better - Pokemon Card #48"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.61 vs old $1.61."
+ },
+ {
+  "id": "RAW-0267",
+  "status": "confirmed",
+  "unitUSD": 1.61,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/venonat-48",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-30",
+    "price": 3.52,
+    "url": "https://www.ebay.com/itm/406831132281",
+    "title": "Venonat - #48 PokéTrivia Burger King Promo - Pokémon TCG - 1999 #48"
+   },
+   {
+    "date": "2026-06-29",
+    "price": 1.75,
+    "url": "https://www.ebay.com/itm/358703834572",
+    "title": "Venonat #48 Burger King Near Mint or Better - Pokemon Card #48"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.61 vs old $1.61."
+ },
+ {
+  "id": "RAW-0268",
+  "status": "confirmed",
+  "unitUSD": 2.25,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/venomoth-49",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-29",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/358703834569",
+    "title": "Venomoth #49 Burger King Near Mint or Better - Pokemon Card #49"
+   },
+   {
+    "date": "2025-07-31",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/316967529364",
+    "title": "Venomoth #49 Pokémon The First Movie - Burger King 1999 Perforated Promo Card #49"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.25 vs old $2.25."
+ },
+ {
+  "id": "RAW-0269",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/meowth-52",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/237216059692",
+    "title": "1999 Pokémon Burger King ~ PokeTrivia ~ Perforated ~ #52 MEOWTH #52"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 1.89,
+    "url": "https://www.ebay.com/itm/900060928666",
+    "title": "Burger King Pokémon PokeTrivia Non-Perforated Meowth #52 DMG #52"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.99 vs old $3.52."
+ },
+ {
+  "id": "RAW-0270",
+  "status": "confirmed",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/golduck-55",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-08-24",
+    "price": 1.75,
+    "url": "https://www.ebay.com/itm/158087110010",
+    "title": "Golduck #55 Burger King Poketrivia Pokémon Card #55"
+   },
+   {
+    "date": "2026-07-28",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/137325366185",
+    "title": "Golduck 55 Pokémon PokeTrivia Burger King #55"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.99 vs old $2.62."
+ },
+ {
+  "id": "RAW-0271",
+  "status": "corrected",
+  "unitUSD": 2.58,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/growlithe-58",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-12",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/128148750349",
+    "title": "1999 Burger King Pokemon #58 Growlithe Perforated edges #58"
+   },
+   {
+    "date": "2026-11-10",
+    "price": 1.29,
+    "url": "https://www.ebay.com/itm/318756053437",
+    "title": "Pokemon Burger King 1999 Poketrivia Promo Growlithe # 58"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.58 vs old $3.32."
+ },
+ {
+  "id": "RAW-0272",
+  "status": "confirmed",
+  "unitUSD": 1.78,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/graveler-75",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-28",
+    "price": 2.59,
+    "url": "https://www.ebay.com/itm/178514667070",
+    "title": "Pokemon Trading Card 1999 Burger King #75 Graveler - Unperforated"
+   },
+   {
+    "date": "2026-09-23",
+    "price": 1.79,
+    "url": "https://www.ebay.com/itm/407237912135",
+    "title": "Graveler 75 Burger King PokeTrivia Pokemon Lightly Played #75"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.78 vs old $1.76."
+ },
+ {
+  "id": "RAW-0273",
+  "status": "confirmed",
+  "unitUSD": 2.29,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-burger-king/rapidash-78",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-30",
+    "price": 2.29,
+    "url": "https://www.ebay.com/itm/880145600200",
+    "title": "Pokemon Trading Card 1999 Burger King #78 Rapidash - Perforated"
+   },
+   {
+    "date": "2026-10-29",
+    "price": 2.26,
+    "url": "https://www.ebay.com/itm/147278371801",
+    "title": "Rapidash #78 1999 Burger King Pokemon Poketrivia #78"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.29 vs old $2.38."
+ },
+ {
+  "id": "VINT-034-07",
+  "status": "corrected",
+  "unitUSD": 4.71,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/legends-1",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 3.49,
+    "url": "https://www.ebay.com/itm/920208234215",
+    "title": "1999 Topps Pokémon: The First Movie (\"Mewtwo Strikes Back\") – \"Legends\" (#1) #1"
+   },
+   {
+    "date": "2026-12-03",
+    "price": 5.98,
+    "url": "https://www.ebay.com/itm/307315085344",
+    "title": "1999 Topps Pokemon Movie Edition Legends #1 Mewtwo Strikes Back Black Logo NM #1"
+   }
+  ],
+  "note": "PriceCharting Ungraded $4.71 vs old $3.49. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-07",
+  "status": "corrected",
+  "unitUSD": 1.41,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/battle-before-lunch-10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-24",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128095253681",
+    "title": "1999 Topps Pokemon the First Movie #10 Battle Before Lunch #10"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/168343602999",
+    "title": "Battle Before Lunch #10 Topps The First Movie Trading Cards Pokemon LP #10"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.41 vs old $1.99. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-08",
+  "status": "corrected",
+  "unitUSD": 1.41,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/battle-before-lunch-10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-24",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128095253681",
+    "title": "1999 Topps Pokemon the First Movie #10 Battle Before Lunch #10"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/168343602999",
+    "title": "Battle Before Lunch #10 Topps The First Movie Trading Cards Pokemon LP #10"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.41 vs old $1.99. Priced as standard non-foil; foil unverified."
+ },
+ {
+  "id": "VINT-035-01",
+  "status": "confirmed",
+  "unitUSD": 3.29,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/invitation-13",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-18",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/168201203823",
+    "title": "1999 Topps Movie Pokemon Invitation #13 11/18"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/366797744251",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 13 The Invitation #13"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.29 vs old $2.84. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-09",
+  "status": "corrected",
+  "unitUSD": 3.17,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/tempest-a-bad-omen-15",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-23",
+    "price": 3.98,
+    "url": "https://www.ebay.com/itm/176840922681",
+    "title": "The Tempest A Bad Omen #15 TOPPS TV Movie Animation Edition Pokemon [NM] (1) See card #See card"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/406980353196",
+    "title": "The Tempest -- A Bad Omen - Blue Topps Logo Topps Pokemon the First Movie 15 LP #15"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.17 vs old $2.55. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-04",
+  "status": "confirmed",
+  "unitUSD": 0.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/a-call-to-arms-16",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/366797735418",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 16 A Call to Arms #16"
+   },
+   {
+    "date": "2026-09-22",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/398388038959",
+    "title": "1999 Topps Pokemon the First Movie A Call to Arms #16 Blue Logo #16"
+   }
+  ],
+  "note": "PriceCharting Ungraded $0.99 vs old $1.29. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-05",
+  "status": "confirmed",
+  "unitUSD": 1.86,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/temple-of-mewtwo-18",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-25",
+    "price": 1.84,
+    "url": "https://www.ebay.com/itm/800931250321",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 18 The Temple of Mewtwo #38"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/800931255028",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 18 The Temple of Mewtwo #LOB-EN123"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.86 vs old $1.98. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-08",
+  "status": "confirmed",
+  "unitUSD": 2.08,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/introductions-21",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/366797727929",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 21 Introductions #21"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/377633808182",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 21 Introductions #21"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.08 vs old $2.25. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-06",
+  "status": "confirmed",
+  "unitUSD": 1.21,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/meowth-times-two-23",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/377633828746",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 23 Meowth Times Two"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/800897885964",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 23 Meowth Times Two #23"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.21 vs old $1.21. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-09",
+  "status": "corrected",
+  "unitUSD": 6.38,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/stealing-pokemon-27",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-21",
+    "price": 7.25,
+    "url": "https://www.ebay.com/itm/267848599100",
+    "title": "Stealing Pokemon Holo #27 - Pokemon Topps Mewtwo Strikes Back #27"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 5.5,
+    "url": "https://www.ebay.com/itm/366797745565",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 27 Stealing Pokémon"
+   }
+  ],
+  "note": "PriceCharting Ungraded $6.38 vs old $3.15. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-02",
+  "status": "confirmed",
+  "unitUSD": 2.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/tears-of-pokemon-37",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 1.82,
+    "url": "https://www.ebay.com/itm/287641703203",
+    "title": "Pokemon Topps Movie The Tears of Pokemon #37 Non Holo 1999 VLP Golduck Blue Logo #37"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 1.84,
+    "url": "https://www.ebay.com/itm/377654574842",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 37 The Tears of Pokémon #37"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.00 vs old $2.00. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-05",
+  "status": "confirmed",
+  "unitUSD": 1.48,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/like-it-never-happened-40",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-24",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128095253704",
+    "title": "1999 Topps Pokemon the First Movie #40 Like It Never Happened Blue Topps Logo #40"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/800897887968",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 40 Like It Never Happened #40"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.48 vs old $1.20. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-04",
+  "status": "corrected",
+  "unitUSD": 2.62,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/proposition-5",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-27",
+    "price": 2.44,
+    "url": "https://www.ebay.com/itm/920168737283",
+    "title": "1999 Topps Pokemon Movie Animation Edition Blue #5 The Proposition #5"
+   },
+   {
+    "date": "2026-11-08",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/307037055293",
+    "title": "#5 PROPOSITION 1999 Topps Pokemon Movie BLACK LOGO MEWTWO STRIKES BACK PERSIAN"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.62 vs old $1.80. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-034-01",
+  "status": "confirmed",
+  "unitUSD": 1.84,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/ash-and-company-9",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-25",
+    "price": 1.84,
+    "url": "https://www.ebay.com/itm/366817790756",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 9 Ash and Company #9"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 1.84,
+    "url": "https://www.ebay.com/itm/377654575653",
+    "title": "1999 Topps Pokemon The Movie Mewtwo Strike Back # 9 Ash and Company"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.84 vs old $1.99. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-02",
+  "status": "corrected",
+  "unitUSD": 2.79,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/consciousness-and-congratulations-3",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-01",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/147636177000",
+    "title": "1999 Topps Pokemon Consciousness and congratulations #3 Movie Edition BLUE LOGO #3"
+   },
+   {
+    "date": "2026-11-14",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/336891639363",
+    "title": "1999 Topps Pokemon First Movie Consciousness Congratulations Mewtwo #3 14195 #3"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.79 vs old $2.25. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-035-03",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/rebellion-8",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-16",
+    "price": 3.0,
+    "url": "https://www.ebay.com/itm/336767387523",
+    "title": "Rebellion #8 1999 Pokemon Movie Topps (Black Label) - NM #8"
+   },
+   {
+    "date": "2026-11-10",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/377350398194",
+    "title": "Rebellion #8 Topps Pokemon The First Movie 1999 #8"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.99 vs old $1.99. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-09",
+  "status": "confirmed",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/looks-like-trouble-44",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-21",
+    "price": 1.04,
+    "url": "https://www.ebay.com/itm/398385196034",
+    "title": "1999 Topps Pokemon the First Movie Looks Like Trouble... #44 Black Logo #44"
+   },
+   {
+    "date": "2026-08-10",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/307114719198",
+    "title": "Looks Like Trouble... #44 Topps The First Movie Trading Cards Pokemon 1999 #44"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.99 vs old $1.81. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-01",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/togepi-in-trouble-45",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-29",
+    "price": 7.15,
+    "url": "https://www.ebay.com/itm/406831035382",
+    "title": "Pokemon Topps Mewtwo Strikes Back Togepi in trouble #45 Pikachus vacation #45"
+   },
+   {
+    "date": "2026-09-21",
+    "price": 1.04,
+    "url": "https://www.ebay.com/itm/398385195950",
+    "title": "1999 Topps Pokemon the First Movie Togepi In Trouble #45 Blue Logo #45"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.75 vs old $3.79. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-05",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/togepi-in-trouble-45",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-29",
+    "price": 7.15,
+    "url": "https://www.ebay.com/itm/406831035382",
+    "title": "Pokemon Topps Mewtwo Strikes Back Togepi in trouble #45 Pikachus vacation #45"
+   },
+   {
+    "date": "2026-09-21",
+    "price": 1.04,
+    "url": "https://www.ebay.com/itm/398385195950",
+    "title": "1999 Topps Pokemon the First Movie Togepi In Trouble #45 Blue Logo #45"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.75 vs old $3.79. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-06",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/togepi-in-trouble-45",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-29",
+    "price": 7.15,
+    "url": "https://www.ebay.com/itm/406831035382",
+    "title": "Pokemon Topps Mewtwo Strikes Back Togepi in trouble #45 Pikachus vacation #45"
+   },
+   {
+    "date": "2026-09-21",
+    "price": 1.04,
+    "url": "https://www.ebay.com/itm/398385195950",
+    "title": "1999 Topps Pokemon the First Movie Togepi In Trouble #45 Blue Logo #45"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.75 vs old $3.79. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-08",
+  "status": "confirmed",
+  "unitUSD": 2.72,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/peacemaker-pikachu-46",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 7.98,
+    "url": "https://www.ebay.com/itm/307323665011",
+    "title": "1999 Topps Pokemon Movie Pikachu's Vacation Peacemaker Pikachu #46 Blue Logo NM #46"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/366805630789",
+    "title": "1999 Topps Pokemon Movie Animation Edition #46 Peacemaker Pikachu #46"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.72 vs old $2.74. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-02",
+  "status": "confirmed",
+  "unitUSD": 2.58,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/racing-cheek-to-cheek-48",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-02",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/137952547469",
+    "title": "1999 Topps Pokemon The First Movie #48 Racing Cheek to Cheek Card"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/800909383107",
+    "title": "1999 Topps Pokemon Movie Animation Edition #48 Racing Cheek to Cheek #48"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.58 vs old $2.25. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-07",
+  "status": "confirmed",
+  "unitUSD": 2.58,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/racing-cheek-to-cheek-48",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-02",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/137952547469",
+    "title": "1999 Topps Pokemon The First Movie #48 Racing Cheek to Cheek Card"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/800909383107",
+    "title": "1999 Topps Pokemon Movie Animation Edition #48 Racing Cheek to Cheek #48"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.58 vs old $2.25. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-04",
+  "status": "confirmed",
+  "unitUSD": 3.95,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/everyone-pull-52",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 7.98,
+    "url": "https://www.ebay.com/itm/307323714528",
+    "title": "1999 Topps Pokemon Movie Pikachu's Vacation Everyone Pull #52 Blue Logo NM #52"
+   },
+   {
+    "date": "2026-11-16",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/128187340690",
+    "title": "1999 Topps Pokemon The First Movie Everyone... Pull!!! #52"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.95 vs old $3.94. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-033-03",
+  "status": "corrected",
+  "unitUSD": 4.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/success-55",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-24",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128095253692",
+    "title": "1999 Topps Pokemon the First Movie #55 Success Blue Topps Logo #55"
+   },
+   {
+    "date": "2026-11-18",
+    "price": 7.25,
+    "url": "https://www.ebay.com/itm/800108465548",
+    "title": "1999 Topps Pokemon Pikachu's Vacation Success #55 Movie Animation Edition #55"
+   }
+  ],
+  "note": "PriceCharting Ungraded $4.00 vs old $4.82. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-037-01",
+  "status": "corrected",
+  "unitUSD": 5.13,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/pikachu-%26-raichu-1",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-13",
+    "price": 4.25,
+    "url": "https://www.ebay.com/itm/920133825240",
+    "title": "1999 Artbox Pokemon Action Flipz Premier Edition Pikachu & Raichu #1 Lenticular #1"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 5.99,
+    "url": "https://www.ebay.com/itm/377634053225",
+    "title": "1999 Artbox Pokemon Action Flipz Premier Edition Pikachu & Raichu #1 Lenticular #1"
+   }
+  ],
+  "note": "PriceCharting Ungraded $5.13 vs old $4.53."
+ },
+ {
+  "id": "VINT-037-02",
+  "status": "confirmed",
+  "unitUSD": 2.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/clefairy-%26-clefable-3",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-09",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/198397408029",
+    "title": "Artbox Pokemon Action Flipz Premier Edition #03 Clefairy & Clefable #03"
+   },
+   {
+    "date": "2026-06-08",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/800107950953",
+    "title": "Clefable Clefairy 3D Action Flipz #3 Pokemon Artbox 1999 Nintendo CCG Game Card #3"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.00 vs old $2.00."
+ },
+ {
+  "id": "VINT-037-03",
+  "status": "confirmed",
+  "unitUSD": 1.35,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/bellsprout-%26-weepinbell-4",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-02",
+    "price": 1.35,
+    "url": "https://www.ebay.com/itm/178148151398",
+    "title": "1999 ArtBox Pokemon Action Flipz Premier Edition Bellsprout / Weepinbell #04 #04"
+   },
+   {
+    "date": "2026-10-10",
+    "price": 0.75,
+    "url": "https://www.ebay.com/itm/298729595275",
+    "title": "1999 ArtBox Pokemon Action Flipz Premier Edition Bellsprout / Weepinbell #04 #04"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.35 vs old $1.85."
+ },
+ {
+  "id": "VINT-037-04",
+  "status": "corrected",
+  "unitUSD": 1.65,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/caterpie-%26-metapod-6",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-23",
+    "price": 0.75,
+    "url": "https://www.ebay.com/itm/900094641216",
+    "title": "Pokemon Action Flipz Artbox Lenticular 1999 Premier - 06 Caterpie Metapod #06"
+   },
+   {
+    "date": "2026-10-19",
+    "price": 0.85,
+    "url": "https://www.ebay.com/itm/267807160507",
+    "title": "1999 Nintendo Pokemon Artbox Action Flipz card #06, #10 CATERPIE + #11 METAPOD #06"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.65 vs old $3.33."
+ },
+ {
+  "id": "VINT-037-05",
+  "status": "corrected",
+  "unitUSD": 2.6,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/diglett-%26-dugtrio-9",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-04",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/407114949577",
+    "title": "Diglett & Dugtrio - Pokemon Artbox Action Flipz - #9 - LP #07"
+   },
+   {
+    "date": "2026-10-03",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/146469518648",
+    "title": "POKEMON DIGLETT DUGTRIO 1999 Artbox Action Flipz Premier Edition #09 Card RARE!"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.60 vs old $1.87."
+ },
+ {
+  "id": "VINT-037-06",
+  "status": "confirmed",
+  "unitUSD": 3.44,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/drowzee-%26-hypno-10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-24",
+    "price": 2.95,
+    "url": "https://www.ebay.com/itm/385959026357",
+    "title": "Drowzee Hypno 3D Action Flipz #10 Pokemon Artbox 1999 Nintendo CCG Game Card #10"
+   },
+   {
+    "date": "2026-08-11",
+    "price": 4.89,
+    "url": "https://www.ebay.com/itm/236925095842",
+    "title": "Pokemon Artbox Action Flipz Drowzee & Hypno #10 #10"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.44 vs old $3.79."
+ },
+ {
+  "id": "VINT-037-07",
+  "status": "confirmed",
+  "unitUSD": 1.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/ekans-%26-arbok-11",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-29",
+    "price": 0.96,
+    "url": "https://www.ebay.com/itm/900110956333",
+    "title": "1999 Artbox Pokemon Action Flipz - Premier Edition #11 Ekans Arbok Series One NM #Unknown"
+   },
+   {
+    "date": "2026-11-13",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/178545416933",
+    "title": "#23 Ekans/#24 Arbok Lenticular Artbox Pokemon Action Flipz Premier Edition 1999 #11"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.49 vs old $1.99."
+ },
+ {
+  "id": "VINT-037-08",
+  "status": "confirmed",
+  "unitUSD": 3.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/eevee-%26-flareon-13",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-31",
+    "price": 2.95,
+    "url": "https://www.ebay.com/itm/407306775924",
+    "title": "Flareon Eevee 13 #136 1999 Pokemon Action Flipz Artbox Vintage NM #13"
+   },
+   {
+    "date": "2026-10-20",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/158070836207",
+    "title": "Flareon Eevee 13 #136 1999 Pokemon Action Flipz Artbox Vintage NM #13"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.00 vs old $3.10."
+ },
+ {
+  "id": "VINT-037-09",
+  "status": "confirmed",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/gastly-%26-haunter-14",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-29",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/900110955601",
+    "title": "1999 Haunter Gastly #14 Artbox Pokemon Action Flipz Premier Edition Lenticular #14"
+   },
+   {
+    "date": "2026-10-25",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/178300809311",
+    "title": "1999 Haunter Gastly #14 Artbox Pokemon Action Flipz Premier Edition Lenticular #14"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.99 vs old $2.68."
+ },
+ {
+  "id": "VINT-038-01",
+  "status": "confirmed",
+  "unitUSD": 1.39,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/geodude-%26-graveler-15",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-06",
+    "price": 1.39,
+    "url": "https://www.ebay.com/itm/156843549051",
+    "title": "Geodude & Graveler 3D Action Flipz #15 Pokemon Artbox 1999 Nintendo CCG Game #1"
+   },
+   {
+    "date": "2026-07-10",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/800249067481",
+    "title": "Artbox Pokemon Action Flipz Premier Edition #15 (Geodude & Graveler) NM #15"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.39 vs old $1.39."
+ },
+ {
+  "id": "VINT-038-02",
+  "status": "corrected",
+  "unitUSD": 1.67,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/goldeen-%26-seaking-16",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-12",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/800108027189",
+    "title": "Pokemon Artbox Action Flipz 1999 Nintendo #16 #118 GOLDEEN #119 SEAKING"
+   },
+   {
+    "date": "2026-05-24",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/406931557510",
+    "title": "1999 Pokémon Artbox Action Flipz #16 Seaking Goldeen #16"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.67 vs old $0.99."
+ },
+ {
+  "id": "VINT-038-03",
+  "status": "confirmed",
+  "unitUSD": 3.1,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/grimer-%26-muk-17",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-30",
+    "price": 8.0,
+    "url": "https://www.ebay.com/itm/366210503250",
+    "title": "Pokemon Artbox Action Flipz Premier Edition 17 - Grimer/Muk LP #17"
+   },
+   {
+    "date": "2026-09-01",
+    "price": 4.0,
+    "url": "https://www.ebay.com/itm/158222580167",
+    "title": "Grimer & Muk #17 Pokemon Artbox Action Flipz #17"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.10 vs old $3.43."
+ },
+ {
+  "id": "VINT-038-04",
+  "status": "confirmed",
+  "unitUSD": 1.86,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/jigglypuff-%26-wigglytuff-21",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-07",
+    "price": 1.3,
+    "url": "https://www.ebay.com/itm/236999644176",
+    "title": "1999 ArtBox Pokemon Action Flipz Premier Edition Jigglypuff / Wigglytuff #21 #21"
+   },
+   {
+    "date": "2026-08-16",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/178087348729",
+    "title": "Vintage 1999 Artbox Pokemon Action Flipz - Premier Ed #21 Jigglypuff/Wigglytuff #21"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.86 vs old $1.65."
+ },
+ {
+  "id": "VINT-038-05",
+  "status": "corrected",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/kabuto-%26-kabutops-22",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-07",
+    "price": 1.79,
+    "url": "https://www.ebay.com/itm/158113901447",
+    "title": "Vintage 1999 Pokemon Artbox Action Flipz Premier Edition - #22 Kabutops Kabuto #22"
+   },
+   {
+    "date": "2026-09-19",
+    "price": 2.14,
+    "url": "https://www.ebay.com/itm/178355048712",
+    "title": "1999 Artbox Pokemon Action Flipz Series One #22 Kabuto & Kabutops #16"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.99 vs old $2.53."
+ },
+ {
+  "id": "VINT-038-06",
+  "status": "confirmed",
+  "unitUSD": 1.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/koffing-%26-weezing-23",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-17",
+    "price": 0.9,
+    "url": "https://www.ebay.com/itm/198416435490",
+    "title": "Artbox Pokemon Action Flipz Premier Edition #23 Koffing & Weezing #03"
+   },
+   {
+    "date": "2026-03-18",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/318009745704",
+    "title": "1999 ArtBox Pokemon Action Flipz Premier Edition Koffing / Weezing #23 #23"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.00 vs old $1.00."
+ },
+ {
+  "id": "VINT-038-07",
+  "status": "confirmed",
+  "unitUSD": 1.35,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/machop-%26-machoke-25",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-02",
+    "price": 1.35,
+    "url": "https://www.ebay.com/itm/178148152993",
+    "title": "Pokemon 1999 Machop Machoke Artbox Action Flipz Premier Edition #25 Lenticular ✨ #25"
+   },
+   {
+    "date": "2026-09-28",
+    "price": 0.8,
+    "url": "https://www.ebay.com/itm/267790740700",
+    "title": "1999 Nintendo Pokemon Artbox Action Flipz card # 25, #66 MACHOP & #67 MACHOKE #25"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.35 vs old $1.34."
+ },
+ {
+  "id": "VINT-038-08",
+  "status": "confirmed",
+  "unitUSD": 1.03,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/magnemite-%26-magneton-26",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-28",
+    "price": 0.8,
+    "url": "https://www.ebay.com/itm/267790732793",
+    "title": "1999 Nintendo Pokemon Artbox Action Flipz card #26, #81 MAGNEMITE & #82 MAGNETON #26"
+   },
+   {
+    "date": "2026-06-09",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/198397446325",
+    "title": "Artbox Pokemon Action Flipz Premier Edition #26 Magnemite And Magneton #03"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.03 vs old $1.25."
+ },
+ {
+  "id": "VINT-038-09",
+  "status": "confirmed",
+  "unitUSD": 2.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/mankey-%26-primeape-27",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-28",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/267790726993",
+    "title": "1999 Nintendo Pokemon Artbox Action Flipz card # 27, #56 MANKEY & #57 PRIMEAPE #27"
+   },
+   {
+    "date": "2026-09-19",
+    "price": 2.12,
+    "url": "https://www.ebay.com/itm/178355051189",
+    "title": "1999 Artbox Pokemon Action Flipz Series One #27 Mankey & Primeape #16"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.00 vs old $2.24."
+ },
+ {
+  "id": "VINT-039-01",
+  "status": "confirmed",
+  "unitUSD": 2.21,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/meowth-%26-persian-28",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-23",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/900097259366",
+    "title": "POKEMON # 28 MEOWTH & PERSIAN - 1999 ARTBOX 3D ACTION FLIPZ - LOOK !!!"
+   },
+   {
+    "date": "2026-10-13",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/389902213758",
+    "title": "Pokemon Artbox Action Flipz 1999 Nintendo #28 #52 Meowth #53 Persian"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.21 vs old $2.66."
+ },
+ {
+  "id": "VINT-039-02",
+  "status": "confirmed",
+  "unitUSD": 2.65,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/oddish-%26-gloom-32",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-07-25",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/389989379436",
+    "title": "Pokemon Artbox Action Flipz 1999 Nintendo #32 #43 ODDISH #44 GLOOM"
+   },
+   {
+    "date": "2026-07-16",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/389989327535",
+    "title": "Pokemon Artbox Action Flipz 1999 Nintendo #32 #43 ODDISH #44 GLOOM"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.65 vs old $2.78."
+ },
+ {
+  "id": "VINT-039-05",
+  "status": "confirmed",
+  "unitUSD": 2.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/pidgey-%26-pidgeotto-34",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-02",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/204161673058",
+    "title": "1999 Artbox Pokemon Action Flipz - Premier Edition #34 Pidgey Pidgeotto Card"
+   },
+   {
+    "date": "2026-03-25",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/255619149190",
+    "title": "Pokemon Artbox Action Flipz Premier Edition 34 - Pidgey/Pidgeotto/Pidgeot #34"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.75 vs old $2.75."
+ },
+ {
+  "id": "VINT-039-06",
+  "status": "confirmed",
+  "unitUSD": 1.5,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-artbox-action-flipz/spearow-%26-fearow-37",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-22",
+    "price": 1.5,
+    "url": "https://www.ebay.com/itm/137693060221",
+    "title": "1999 Pokemon Lenticular 3D Action Flipz #37 spearow Fearow evolution Artbox rare #37"
+   },
+   {
+    "date": "2026-01-08",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/127277775070",
+    "title": "Artbox Pokemon Action Flipz Premier Edition (Spearow & Fearow) #37 MP*** #37"
+   }
+  ],
+  "note": "PriceCharting Ungraded $1.50 vs old $1.50."
+ },
+ {
+  "id": "VINT-031-05",
+  "status": "corrected",
+  "unitUSD": 2.6,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/pidgeotto-17",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-03",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/287759440486",
+    "title": "Topps Pidgeotto 17 Pokémon Topps Series 1 TV Animation Edition 1999 Regular #17"
+   },
+   {
+    "date": "2026-11-24",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/287655112351",
+    "title": "Pokémon TCG 1999 Topps TV Animation #17 Pidgeotto Black Label NM #17"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.60 vs old $2.00. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-031-07",
+  "status": "corrected",
+  "unitUSD": 2.76,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/ekans-23",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/336928195374",
+    "title": "Pokemon 1999 TV12 #23 Ekans #24 Arbok Tv Animation Edition Topps Nintendo #23"
+   },
+   {
+    "date": "2026-11-21",
+    "price": 4.95,
+    "url": "https://www.ebay.com/itm/188665519833",
+    "title": "1999 Topps Pokémon TV Animation Edition Series 1 Ekans #23 card"
+   }
+  ],
+  "note": "Variant unverified, so priced as standard Ekans #23 (old source was the [Foil] page)."
+ },
+ {
+  "id": "VINT-031-08",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/arbok-24",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-23",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/920072506369",
+    "title": "1999 Topps Pokemon Arbok #24 TV Animation Edition Non Holo Vintage #24"
+   },
+   {
+    "date": "2026-11-21",
+    "price": 2.19,
+    "url": "https://www.ebay.com/itm/880116623568",
+    "title": "Topps TV12 #23 RETTAN / #24 ARBOK 1999 Vintage Pokemon TV Animation Edition"
+   }
+  ],
+  "note": "Variant unverified, so priced as standard Arbok #24 (old source was the [Foil] page)."
+ },
+ {
+  "id": "VINT-031-01",
+  "status": "confirmed",
+  "unitUSD": 2.71,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/sandslash-28",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/117471581262",
+    "title": "Pokemon Topps 1999 TV Sandslash Black Label #28 #28"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 2.27,
+    "url": "https://www.ebay.com/itm/287622745490",
+    "title": "LP! 1999 Topps Pokemon #28 Sandslash TV Animation Edition BLACK Logo Non Holo #28"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.71 vs old $2.27. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-031-02",
+  "status": "confirmed",
+  "unitUSD": 2.5,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/nidorino-33",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-01",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/860166636651",
+    "title": "Topps 1999 - Pokemon TV Animation Series - Blue Label - #33 - Nidorino (NM) #33"
+   },
+   {
+    "date": "2026-11-07",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/117471588715",
+    "title": "Pokemon Topps 1999 TV Nidorino Blue Label #33 #33"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.50 vs old $2.25. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-031-03",
+  "status": "confirmed",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/ninetails-38",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-05",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/407393436440",
+    "title": "Ninetails 1999 Topps Pokemon TV Series 1 Black Label Card #38"
+   },
+   {
+    "date": "2026-11-26",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/407383253427",
+    "title": "1999 Topps Pokemon TV #38 Ninetails Black Logo #38"
+   }
+  ],
+  "note": "PriceCharting has two #38 pages (Ninetails $2.99, black-logo sales; Ninetales $4.43, mixed); used the main Ninetails page, logo variant unverified."
+ },
+ {
+  "id": "VINT-031-06",
+  "status": "confirmed",
+  "unitUSD": 2.88,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/jigglypuff-39",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/307315171714",
+    "title": "Jigglypuff (Blue Logo) 39 Pokemon Topps 1999 Topps TV NM #39"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/267868540762",
+    "title": "1999 Topps Pokemon TV Animation Edition #39 Jigglypuff #39"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.88 vs old $3.00. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-031-04",
+  "status": "confirmed",
+  "unitUSD": 2.8,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/primeape-57",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/137943318643",
+    "title": "TOPPS - POKEMON - #57 PRIMEAPE - 1999 TV ANIMATION EDITION - #57"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/267852845288",
+    "title": "1999 Topps Pokemon #57 Primeape TV Animation Card Black Logo #57"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.80 vs old $2.80. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-032-08",
+  "status": "corrected",
+  "unitUSD": 3.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/james-tv10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-13",
+    "price": 6.13,
+    "url": "https://www.ebay.com/itm/236263698513",
+    "title": "James - TV10 - Pokemon Topps Series 1 Puzzle Middle Right - TV Animation - UK #TV10"
+   },
+   {
+    "date": "2026-11-04",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/147655541791",
+    "title": "1999 Topps Pokemon TV Animation Edition Series 1 Black Topps Logo #TV10 James #TV10"
+   }
+  ],
+  "note": "PriceCharting Ungraded $3.49 vs old $0.99. Standard printing; foil not verified."
+ },
+ {
+  "id": "VINT-032-09",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/koffing-weezing-tv13",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-24",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/920133820719",
+    "title": "1999 Topps Pokemon TV Animation Edition Series 1 #TV13 Koffing / Weezing #TV13"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 6.62,
+    "url": "https://www.ebay.com/itm/257749633686",
+    "title": "Koffing - Weezing TV13 - Pokemon Topps Series 1 Card *NM* Non Holo Card #89"
+   }
+  ],
+  "note": "PriceCharting Ungraded $2.99 vs old $2.00. Standard printing; foil not verified."
+ }
+]

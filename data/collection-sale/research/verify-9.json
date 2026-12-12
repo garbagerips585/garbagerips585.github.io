@@ -1,0 +1,2264 @@
+[
+ {
+  "id": "RAW-0067",
+  "status": "confirmed",
+  "unitUSD": 5.5,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 5.5,
+    "url": "https://www.ebay.com/itm/940145690301",
+    "title": "KANGASKHAN 1999 POKEMON JUNGLE 5/64 RARE HOLO B Q9092 5/64"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.0,
+    "url": "https://www.ebay.com/itm/287717560448",
+    "title": "Pokemon JUNGLE Unlimited Holo KANGASKHAN 5/64 HP 5/64"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.0,
+    "url": "https://www.ebay.com/itm/287550915115",
+    "title": "Pokemon TCG Jungle Unlimited Kangaskhan 05/64 Holo Rare 90 HP English 1999 05/64"
+   }
+  ],
+  "note": "PriceCharting 'Kangaskhan #5 Pokemon Jungle' Ungraded $5.5; old $4.99. Unlimited holo page; within ~10% of the old price."
+ },
+ {
+  "id": "RAW-0468",
+  "status": "confirmed",
+  "unitUSD": 5.4,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/dawn-118",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.75,
+    "url": "https://www.ebay.com/itm/860210223765",
+    "title": "Pokémon Dawn 118/094 Illustration Rare – Phantasmal Flames – NM 118/094"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/960270781674",
+    "title": "Dawn 2025 Pokemon Phantasmal Flames #118/094 Ultra Rare 118/094"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 5.5,
+    "url": "https://www.ebay.com/itm/377704035421",
+    "title": "2025 Pokemon Phantasmal Flames Dawn Ultra Rare #118/094"
+   }
+  ],
+  "note": "PriceCharting 'Dawn #118 Pokemon Phantasmal Flames' Ungraded $5.4; old $4.93."
+ },
+ {
+  "id": "RAW-0460",
+  "status": "corrected",
+  "unitUSD": 5.45,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/wigglytuff-105",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/960274793772",
+    "title": "Pokémon TCG: Wigglytuff #105/094 Illustration Rare Full Art Phantasmal Flames 105/094"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.99,
+    "url": "https://www.ebay.com/itm/900161661814",
+    "title": "Wigglytuff 105/094 Illustration Rare Phantasmal Flames Pokemon Holo Near Mint 105/094"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.39,
+    "url": "https://www.ebay.com/itm/940149949268",
+    "title": "Pokemon TCG Wigglytuff 105/094 Phantasmal Flames Illustration Rare NM 105/094"
+   }
+  ],
+  "note": "PriceCharting 'Wigglytuff #105 Pokemon Phantasmal Flames' Ungraded $5.45; old $4.78."
+ },
+ {
+  "id": "RAW-0343",
+  "status": "corrected",
+  "unitUSD": 3.95,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/mega-rayquaza-ex-84",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/377708386346",
+    "title": "Mega Rayquaza EX 084/103 Delta Reign Double Rare Near Mint - Pokémon TCG 084/103"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/307313314392",
+    "title": "2026 Pokemon MEGA RAYQUAZA EX #084/103 ME06 Delta Reign Double Rare Holo English 084/103"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/940143845443",
+    "title": "POKEMON CARD DELTA REIGN #084 MEGA RAYQUAZA EX 105/108"
+   }
+  ],
+  "note": "PriceCharting 'Mega Rayquaza ex #84 Pokemon Delta Reign' Ungraded $3.95; old $4.64. Recent eBay sales cluster lower ($1.25-$2.00), so PriceCharting may be lagging; a vendor may price nearer $2."
+ },
+ {
+  "id": "VINT-060-20",
+  "status": "confirmed",
+  "unitUSD": 4.62,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/muk-28",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 4.52,
+    "url": "https://www.ebay.com/itm/940105278565",
+    "title": "Muk 28/62 Non-Holo Rare Pokemon Fossil Vintage WOTC 1999 Lightly Played 28/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.0,
+    "url": "https://www.ebay.com/itm/398297771713",
+    "title": "Muk 28/62 Fossil WOTC Vintage Pokemon TCG Card Non-Holo Wizards Of The Coast LP 28/62"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 7.19,
+    "url": "https://www.ebay.com/itm/198860116042",
+    "title": "Pokémon Card Muk 28/62 Fossil Set 1999 WOTC Non Holo Rare Unlimited English LP"
+   }
+  ],
+  "note": "PriceCharting 'Muk #28 Pokemon Fossil' Ungraded $4.62; old $4.45. Old ccgindex source replaced with PriceCharting unlimited page; 1st Edition not assumed."
+ },
+ {
+  "id": "RAW-0459",
+  "status": "confirmed",
+  "unitUSD": 4.47,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-raticate-202",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 4.23,
+    "url": "https://www.ebay.com/itm/307317551573",
+    "title": "Pokemon TCG SV10: Destined Rivals #202/182 Team Rocket's Raticate L9P"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 5.16,
+    "url": "https://www.ebay.com/itm/800978001665",
+    "title": "Pokemon - Team Rocket's Raticate - 202/182 - Holo - SV10: Destined Rivals 202/182"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/307313584898",
+    "title": "TEAM ROCKET'S RATICATE 202/182 DESTINED RIVALS POKEMON HOLO NM/M 202/182"
+   }
+  ],
+  "note": "PriceCharting 'Team Rocket's Raticate #202 Pokemon Destined Rivals' Ungraded $4.47; old $4.25."
+ },
+ {
+  "id": "RAW-0432",
+  "status": "confirmed",
+  "unitUSD": 4.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/beautifly-219",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 1.36,
+    "url": "https://www.ebay.com/itm/128236800979",
+    "title": "2026 Pokemon Ascended Heroes Beautifly Illustration Rare #219/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.09,
+    "url": "https://www.ebay.com/itm/920225860580",
+    "title": "Beautifly 219/217 Illustration Rare Ascended Heroes Pokemon TCG NM 219/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/227656753333",
+    "title": "Beautifly 219/217 Illustration Rare Ascended Heroes Pokemon Holo Near Mint 219/217"
+   }
+  ],
+  "note": "PriceCharting 'Beautifly #219 Pokemon Ascended Heroes' Ungraded $4.0; old $4.16."
+ },
+ {
+  "id": "RAW-0401",
+  "status": "confirmed",
+  "unitUSD": 4.63,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/mega-dragonite-ex-152",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 5.49,
+    "url": "https://www.ebay.com/itm/307328628089",
+    "title": "Mega Dragonite ex 152/217 Double Rare Ascended Heroes Pokemon TCG Card NM 152/217"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 6.79,
+    "url": "https://www.ebay.com/itm/307134174554",
+    "title": "Mega Dragonite ex 152/217 Double Rare Ascended Heroes Pokemon Holo Near Mint 152/217"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 6.51,
+    "url": "https://www.ebay.com/itm/227643516535",
+    "title": "Mega Dragonite ex 152/217 Double Rare Ascended Heroes Pokemon Holo Near Mint 152/217"
+   }
+  ],
+  "note": "PriceCharting 'Mega Dragonite ex #152 Pokemon Ascended Heroes' Ungraded $4.63; old $4.15."
+ },
+ {
+  "id": "VINT-046-13",
+  "status": "corrected",
+  "unitUSD": 2.32,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-golduck-55",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 1.5,
+    "url": "https://www.ebay.com/itm/800646719105",
+    "title": "Pokémon TCG Dark Golduck Uncommon Rocket Gang 055 60 HP Regular Japanese Japanese #055"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 1.98,
+    "url": "https://www.ebay.com/itm/840086240178",
+    "title": "Dark Golduck NO. 055 Uncommon Team Rocket Pokemon Japanese NM Japanese #No. 055"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/128221076127",
+    "title": "1997 Near Mint Pokemon Dark Golduck No. 055 Team Rocket Japanese Japanese #055"
+   }
+  ],
+  "note": "PriceCharting 'Dark Golduck #55 Pokemon Japanese Rocket Gang' Ungraded $2.32; old $4. Old price came from a single eBay listing; PriceCharting Japanese Rocket Gang No.055 Ungraded and eBay sales ($1.50-$2.25) are lower."
+ },
+ {
+  "id": "RAW-0393",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-skarmory-ex-106",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/840184168471",
+    "title": "Pokemon TCG Mega Skarmory EX Perfect Order Secret Holo EN 106/088 106/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/267858549695",
+    "title": "Pokemon ME03: Perfect Order #106/088 Mega Skarmory ex 106/088"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 6.5,
+    "url": "https://www.ebay.com/itm/307313922041",
+    "title": "Pokemon TCG Mega Skarmory ex Holo Ultra Rare Perfect Order 106/088 106/088"
+   }
+  ],
+  "note": "PriceCharting 'Mega Skarmory ex #106 Pokemon Perfect Order' Ungraded $3.75; old $3.9."
+ },
+ {
+  "id": "RAW-0493",
+  "status": "confirmed",
+  "unitUSD": 4.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/crushing-hammer-105",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 5.91,
+    "url": "https://www.ebay.com/itm/900158780550",
+    "title": "Crushing Hammer 105/084 Ultra Rare Item | Pitch Black | Pokemon TCG Cards | NM 105/084"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.43,
+    "url": "https://www.ebay.com/itm/820455072323",
+    "title": "Pokemon Crushing Hammer 105/084 Full Art Ultra Rare ME05 Pitch Black Holo NM 105/084"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/128222291088",
+    "title": "Crushing Hammer 105/084 Double Rare Pitch Black Pokemon Holo Near Mint 105/084"
+   }
+  ],
+  "note": "PriceCharting 'Crushing Hammer #105 Pokemon Pitch Black' Ungraded $4.0; old $3.82."
+ },
+ {
+  "id": "RAW-0438",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/dewgong-97",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.95,
+    "url": "https://www.ebay.com/itm/801028364856",
+    "title": "Pokémon TCG Phantasmal Flames Dewgong 097/094 097/094"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/397865945241",
+    "title": "2025 Pokemon DEWGONG #097/094 ME02: Phantasmal Flames Near Mint Unplayed #097/094"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.99,
+    "url": "https://www.ebay.com/itm/398414097926",
+    "title": "Dewgong 097/094 Illustration Rare Phantasmal Flames Pokemon Holo Near Mint 097/094"
+   }
+  ],
+  "note": "PriceCharting 'Dewgong #97 Pokemon Phantasmal Flames' Ungraded $3.75; old $3.68."
+ },
+ {
+  "id": "RAW-0545",
+  "status": "confirmed",
+  "unitUSD": 3.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/ampharos-90",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 4.79,
+    "url": "https://www.ebay.com/itm/198855398090",
+    "title": "Ampharos 090/086 Holo Illustration Rare Chaos Rising Pokemon Near Mint 090/086"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 3.0,
+    "url": "https://www.ebay.com/itm/820459881026",
+    "title": "The Pokémon Company Pokemon TCG Ampharos 090/086 Chaos Rising Rare Holo EN 2026 090/086"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 3.17,
+    "url": "https://www.ebay.com/itm/128246446213",
+    "title": "Ampharos 090/086 Holo Illustration Rare Chaos Rising Pokemon Lightly Played 090/086"
+   }
+  ],
+  "note": "PriceCharting 'Ampharos #90 Pokemon Chaos Rising' Ungraded $3.99; old $3.63."
+ },
+ {
+  "id": "RAW-0540",
+  "status": "confirmed",
+  "unitUSD": 3.71,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/togekiss-235",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/128242658614",
+    "title": "Togekiss 235/217 Ascended Heroes Pokemon Holo NM 235/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.48,
+    "url": "https://www.ebay.com/itm/198858101220",
+    "title": "Togekiss 235/217 ME: Ascended Heroes - Pokemon Card - NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/298665419381",
+    "title": "Pokémon Togekiss 235/217 Illustration Rare Ascended Heroes English 235/217"
+   }
+  ],
+  "note": "PriceCharting 'Togekiss #235 Pokemon Ascended Heroes' Ungraded $3.71; old $3.49."
+ },
+ {
+  "id": "RAW-0421",
+  "status": "confirmed",
+  "unitUSD": 3.58,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-clefable-ex-103",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 6.13,
+    "url": "https://www.ebay.com/itm/377656305127",
+    "title": "Mega Clefable ex 103/088 Ultra Rare Full Art Perfect Order Pokemon Near Mint 103/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.75,
+    "url": "https://www.ebay.com/itm/257883323432",
+    "title": "2026 Pokemon Perfect Order Mega Clefable ex Ultra Rare #103/088 NM #103"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 3.1,
+    "url": "https://www.ebay.com/itm/801003649816",
+    "title": "Pokemon TCG Mega Clefable ex 103/088 Perfect Order Holo Double Rare NM 103/088"
+   }
+  ],
+  "note": "PriceCharting 'Mega Clefable ex #103 Pokemon Perfect Order' Ungraded $3.58; old $3.39."
+ },
+ {
+  "id": "RAW-0522",
+  "status": "confirmed",
+  "unitUSD": 3.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-surging-sparks/shiinotic-194",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/860203835779",
+    "title": "The Pokémon Company Shiinotic 194/191 Surging Sparks IR Holo (2) 194/191"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.87,
+    "url": "https://www.ebay.com/itm/336908997900",
+    "title": "Shiinotic - 194/191 - SV08: Surging Sparks - Pokémon TCG - NM - Holofoil English 194/191"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.81,
+    "url": "https://www.ebay.com/itm/940148032762",
+    "title": "Shiinotic 194/191 Pokemon Surging Sparks Illustration Rare Full Art Holo Card NM 194/191"
+   }
+  ],
+  "note": "PriceCharting 'Shiinotic #194 Pokemon Surging Sparks' Ungraded $3.75; old $3.36."
+ },
+ {
+  "id": "RAW-0259",
+  "status": "confirmed",
+  "unitUSD": 3.54,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/cyndaquil-155",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 3.49,
+    "url": "https://www.ebay.com/itm/198829514645",
+    "title": "CYNDAQUIL P NO. 155 NEO PREMIUM FILE 1 JAPANESE POKEMON NM/M Japanese #No. 155"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/840154346560",
+    "title": "Cyndaquil 1999 Pokemon Japanese Neo Premium File No.155 Vintage Non Holo Japanese #155"
+   },
+   {
+    "date": "2026-11-07",
+    "price": 7.99,
+    "url": "https://www.ebay.com/itm/188442061223",
+    "title": "Pokemon Japanese Premium File Cyndaquil Hinoarashi #155 Nintendo NM Vintage WOTC Japanese #155"
+   }
+  ],
+  "note": "PriceCharting 'Cyndaquil #155 Pokemon Japanese Neo Premium File' Ungraded $3.54; old $3.28."
+ },
+ {
+  "id": "RAW-0534",
+  "status": "confirmed",
+  "unitUSD": 3.48,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/iono%27s-kilowattrel-163",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.07,
+    "url": "https://www.ebay.com/itm/128229993429",
+    "title": "Iono's Kilowattrel 163/159 Journey Together Pokemon Holo NM 163/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.13,
+    "url": "https://www.ebay.com/itm/257862240376",
+    "title": "Iono's Kilowattrel Illustration Rare 163/159 SV Journey Together English Pokemon 163/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.88,
+    "url": "https://www.ebay.com/itm/366865488504",
+    "title": "Pokemon Iono's Kilowattrel 163/159 Holo Illustration Rare Journey Together (NM) 163/159"
+   }
+  ],
+  "note": "PriceCharting 'Iono's Kilowattrel #163 Pokemon Journey Together' Ungraded $3.48; old $3.27."
+ },
+ {
+  "id": "RAW-0436",
+  "status": "confirmed",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/swinub-165",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.49,
+    "url": "https://www.ebay.com/itm/117556192718",
+    "title": "Swinub Illustration Rare Holo Pokemon TCG Pokemon Journey Together 165/159 165/159"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/336923652910",
+    "title": "Swinub 165/159 Illustration Rare, Journey Together, Full Art Holo, Pokemon TCG 165/159"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 3.47,
+    "url": "https://www.ebay.com/itm/267866803830",
+    "title": "Pokemon Swinub 165/159 Illustration Rare Journey Together NM 165/159"
+   }
+  ],
+  "note": "PriceCharting 'Swinub #165 Pokemon Journey Together' Ungraded $2.99; old $3.18."
+ },
+ {
+  "id": "RAW-0396",
+  "status": "confirmed",
+  "unitUSD": 3.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-snow-hazard/orthworm-81",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.61,
+    "url": "https://www.ebay.com/itm/198794976380",
+    "title": "Orthworm 081/071 Pokemon JP Snow Hazard AR LP Japanese 081/071"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 2.4,
+    "url": "https://www.ebay.com/itm/227576642676",
+    "title": "Orthworm 081/071 Art Rare Snow Hazard Pokemon Japanese Near Mint Japanese 081/071"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 6.57,
+    "url": "https://www.ebay.com/itm/178557243511",
+    "title": "Orthworm 081/071 SV2P Snow Hazard OKACHEKE Japanese Pokemon NM Japanese 081/071"
+   }
+  ],
+  "note": "PriceCharting 'Orthworm #81 Pokemon Japanese Snow Hazard' Ungraded $3.0; old $3.1."
+ },
+ {
+  "id": "VINT-043-09",
+  "status": "confirmed",
+  "unitUSD": 2.8,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/miltank-241",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 2.24,
+    "url": "https://www.ebay.com/itm/287697365587",
+    "title": "MILTANK NO. 241 UNCOMMON NEO GENESIS POKEMON JAPANESE Japanese #No. 241"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 2.83,
+    "url": "https://www.ebay.com/itm/236998477933",
+    "title": "2000 Moderately Played Pokemon Miltank No. 241 Neo Genesis Japanese Japanese #No. 241"
+   },
+   {
+    "date": "2026-11-26",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/900018504021",
+    "title": "Pokemon Miltank Uncommon Gold, Silver, to a New World... NM Japanese"
+   }
+  ],
+  "note": "PriceCharting 'Miltank #241 Pokemon Japanese Gold, Silver, New World' Ungraded $2.8; old $3."
+ },
+ {
+  "id": "RAW-0535",
+  "status": "confirmed",
+  "unitUSD": 2.98,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/rotom-197",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.59,
+    "url": "https://www.ebay.com/itm/407290745272",
+    "title": "Pokemon Rotom 197/182 Holo Illustration Rare Destined Rivals NM 197/182"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.62,
+    "url": "https://www.ebay.com/itm/900145946306",
+    "title": "Rotom 197/182 Illustration Rare Destined Rivals Pokemon Holo Near Mint 197/182"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/407406484704",
+    "title": "2025 Pokemon Destined Rivals Illustration Rare Full Art Holo Rotom 197/182 197/182"
+   }
+  ],
+  "note": "PriceCharting 'Rotom #197 Pokemon Destined Rivals' Ungraded $2.98; old $2.91."
+ },
+ {
+  "id": "VINT-041-06",
+  "status": "corrected",
+  "unitUSD": 2.32,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/electabuzz-125",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 2.6,
+    "url": "https://www.ebay.com/itm/860190861023",
+    "title": "ELECTABUZZ NO. 125 UNCOMMON NEO GENESIS POKEMON JAPANESE Japanese #No. 125"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/316932410829",
+    "title": "Electabuzz Vintage Pokemon TCG Japanese Neo Genesis US SELLER [LP] Japanese"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 2.24,
+    "url": "https://www.ebay.com/itm/168892771751",
+    "title": "Electabuzz NO. 125 Uncommon Neo Genesis Pokemon Japanese Near Mint Japanese #No. 125"
+   }
+  ],
+  "note": "PriceCharting 'Electabuzz #125 Pokemon Japanese Gold, Silver, New World' Ungraded $2.32; old $2.86. Japanese Neo Genesis (Gold, Silver, to a New World) No.125; print variant unverified."
+ },
+ {
+  "id": "RAW-0374",
+  "status": "confirmed",
+  "unitUSD": 3.01,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-go/egg-incubator-87",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.42,
+    "url": "https://www.ebay.com/itm/801011257353",
+    "title": "Egg Incubator (Secret) Holo Secret Rare Pokemon GO 087/078 NM 087/078"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/377701652818",
+    "title": "Pokemon TCG Egg Incubator 087/078 Pokemon GO Secret Rare Holo Trainer-Item EN 087/078"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/237240821084",
+    "title": "Pokemon TCG Egg Incubator 087/078 Pokemon GO Secret Rare Full Art Holo English 087/078"
+   }
+  ],
+  "note": "PriceCharting 'Egg Incubator #87 Pokemon Go' Ungraded $3.01; old $2.79."
+ },
+ {
+  "id": "RAW-0256",
+  "status": "confirmed",
+  "unitUSD": 2.95,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/chikorita-152",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/198829514697",
+    "title": "CHIKORITA P NO. 152 NEO PREMIUM FILE 1 JAPANESE POKEMON NM/M Japanese #No. 152"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 4.63,
+    "url": "https://www.ebay.com/itm/398205653726",
+    "title": "Chikorita NO. 152 Neo Premium File 1 Near Mint Ken Sugimori Pokemon TCG Japanese #No. 152"
+   },
+   {
+    "date": "2026-11-26",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/860071177782",
+    "title": "Chikorita No. 152 Neo Premium File 1 Vintage Pokemon Card Japanese LP Japanese #No. 152"
+   }
+  ],
+  "note": "PriceCharting 'Chikorita #152 Pokemon Japanese Neo Premium File' Ungraded $2.95; old $2.69."
+ },
+ {
+  "id": "VINT-041-08",
+  "status": "corrected",
+  "unitUSD": 1.98,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/sunkern-191",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 1.89,
+    "url": "https://www.ebay.com/itm/860090721453",
+    "title": "Sunkern NO. 191 Common Neo Genesis Pokemon Japanese Near Mint Japanese #No. 191"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 1.94,
+    "url": "https://www.ebay.com/itm/327453981132",
+    "title": "Pokemon Cards Sunkern No. 191 Neo Genesis Common Japanese LP Japanese #No. 191"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/392984419198",
+    "title": "Sunkern Japanese Pokemon Non-Holo Card Neo Genesis NM Japanese"
+   }
+  ],
+  "note": "PriceCharting 'Sunkern #191 Pokemon Japanese Gold, Silver, New World' Ungraded $1.98; old $2.6. Japanese Neo Genesis No.191; print variant unverified."
+ },
+ {
+  "id": "RAW-0503",
+  "status": "corrected",
+  "unitUSD": 3.29,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-mega-evolution/air-balloon-166",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.6,
+    "url": "https://www.ebay.com/itm/960185735918",
+    "title": "AIR BALLOON 166/132 Mega Evolution Pokemon Holo Near Mint DOUBLE RARE 166/132"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/880195502124",
+    "title": "Air Balloon 166/132 Holofoil Ultra Rare Mega Evolution NM Pokemon 166/132"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.17,
+    "url": "https://www.ebay.com/itm/198858142819",
+    "title": "Air Balloon 166/132 ME01: Mega Evolution - Pokemon Card - NM"
+   }
+  ],
+  "note": "PriceCharting 'Air Balloon #166 Pokemon Mega Evolution' Ungraded $3.29; old $2.5."
+ },
+ {
+  "id": "RAW-0368",
+  "status": "corrected",
+  "unitUSD": 1.54,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-mega-evolution/mega-lucario-ex-77",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 0.57,
+    "url": "https://www.ebay.com/itm/147716348456",
+    "title": "Pokémon TCG Mega Lucario EX Holo Double Rare ME01 Mega Evolution 077/132 077/132"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.0,
+    "url": "https://www.ebay.com/itm/366038537285",
+    "title": "Mega Lucario ex - Double Rare ME01: Mega Evolution 077/132 NM Pokemon TCG 077/132"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.17,
+    "url": "https://www.ebay.com/itm/197960908409",
+    "title": "Mega Lucario ex 077/132 ME01: Mega Evolution - Pokemon Card - NM"
+   }
+  ],
+  "note": "PriceCharting 'Mega Lucario ex #77 Pokemon Mega Evolution' Ungraded $1.54; old $2.49. Old price came from one eBay listing; PriceCharting regular (non-Prize Pack) page is lower."
+ },
+ {
+  "id": "VINT-044-09",
+  "status": "corrected",
+  "unitUSD": 1.84,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/super-rod",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-25",
+    "price": 1.68,
+    "url": "https://www.ebay.com/itm/128077605220",
+    "title": "Pocket Monsters Super Rod Pokemon Gold Silver New World Japanese VINTAGE Trainer Japanese"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 1.32,
+    "url": "https://www.ebay.com/itm/389664283726",
+    "title": "Pokemon Super Rod Gold, Silver, to a New World... Common Japanese"
+   },
+   {
+    "date": "2026-10-31",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/178448873763",
+    "title": "Super Rod Common Neo Genesis Pokemon Japanese Moderately Played Keiji Kinebuchi Japanese"
+   }
+  ],
+  "note": "PriceCharting 'Super Rod Pokemon Japanese Gold, Silver, New World' Ungraded $1.84; old $2.46. Japanese Neo Genesis trainer (no card number); print variant unverified."
+ },
+ {
+  "id": "VINT-041-05",
+  "status": "corrected",
+  "unitUSD": 1.88,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/skiploom-188",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 1.26,
+    "url": "https://www.ebay.com/itm/860129053644",
+    "title": "Skiploom NO. 188 Uncommon Neo Genesis Pokemon Japanese Near Mint Japanese #No. 188"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 1.68,
+    "url": "https://www.ebay.com/itm/327453981120",
+    "title": "Pokemon Cards Skiploom No. 188 Neo Genesis Uncommon Japanese LP Japanese #No. 188"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 1.88,
+    "url": "https://www.ebay.com/itm/236994085009",
+    "title": "2000 Heavily Played Pokemon Skiploom No. 188 Neo Genesis Japanese Japanese #No. 188"
+   }
+  ],
+  "note": "PriceCharting 'Skiploom #188 Pokemon Japanese Gold, Silver, New World' Ungraded $1.88; old $2.4. Japanese Neo Genesis No.188; print variant unverified."
+ },
+ {
+  "id": "RAW-0475",
+  "status": "confirmed",
+  "unitUSD": 2.57,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/pincurchin-109",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/287777645437",
+    "title": "Pincurchin 109/103 IR Delta Reign Pokemon Holo NM/M 109/103"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.98,
+    "url": "https://www.ebay.com/itm/267859107508",
+    "title": "Pincurchin Holo Illustration Rare Pokemon TCG ME06: Delta Reign 109/103 NM 109/103"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/168903244690",
+    "title": "Pokemon - Pincurchin - 109/103 - Holo - Illustration Rare - ME06: Delta Reign 109/103"
+   }
+  ],
+  "note": "PriceCharting 'Pincurchin #109 Pokemon Delta Reign' Ungraded $2.57; old $2.34."
+ },
+ {
+  "id": "VINT-043-08",
+  "status": "corrected",
+  "unitUSD": 1.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/sentret-161",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 1.89,
+    "url": "https://www.ebay.com/itm/860093125835",
+    "title": "Sentret NO. 161 Common Neo Genesis Pokemon Japanese Near Mint Japanese #No. 161"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 2.28,
+    "url": "https://www.ebay.com/itm/257839951336",
+    "title": "Sentret NO. 161 Common Neo Genesis Pokemon Japanese Near Mint Japanese #No. 161"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/307298861010",
+    "title": "1999 Pokemon SENTRET #161 Neo Genesis Unlimited Common Colorless Japanese (A) #161"
+   }
+  ],
+  "note": "PriceCharting 'Sentret #161 Pokemon Japanese Gold, Silver, New World' Ungraded $1.49; old $2.32. Japanese Neo Genesis No.161; print variant unverified."
+ },
+ {
+  "id": "RAW-0397",
+  "status": "corrected",
+  "unitUSD": 3.65,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-ninja-spinner/frogadier-87",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 5.5,
+    "url": "https://www.ebay.com/itm/820400129353",
+    "title": "Froakie Frogadier AR 086 087/083 Ninja Spinner m4 Set Pokemon Card Japan #121515 Japanese 086 087/083"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 3.44,
+    "url": "https://www.ebay.com/itm/880135790458",
+    "title": "Frogadier 087/083 Art Rare Ninja Spinner Pokemon Japanese Holo Near Mint Japanese 087/083"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 4.25,
+    "url": "https://www.ebay.com/itm/800940854194",
+    "title": "Frogadier 087/083 AR Art Rare M4 Ninja Spinner Japanese Pokemon Holo NM 2026 Japanese 087/083"
+   }
+  ],
+  "note": "PriceCharting 'Frogadier #87 Pokemon Japanese Ninja Spinner' Ungraded $3.65; old $2.23."
+ },
+ {
+  "id": "VINT-044-08",
+  "status": "confirmed",
+  "unitUSD": 2.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/time-capsule",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/860197114794",
+    "title": "TIME CAPSULE RARE NEO GENESIS POKEMON JAPANESE Japanese"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 3.19,
+    "url": "https://www.ebay.com/itm/267831067792",
+    "title": "NM Time Capsule Neo Genesis Japanese Vintage Pokemon Trainer Card TCG WOTC Japanese"
+   },
+   {
+    "date": "2026-11-08",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/147639650020",
+    "title": "Time Capsule Rare Neo Genesis Pokemon Japanese Lightly Played Japanese"
+   }
+  ],
+  "note": "PriceCharting 'Time Capsule Pokemon Japanese Gold, Silver, New World' Ungraded $2.49; old $2.13. Japanese Neo Genesis trainer (no card number); print variant unverified."
+ },
+ {
+  "id": "RAW-0228",
+  "status": "confirmed",
+  "unitUSD": 2.05,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/lickitung-38",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/178531015325",
+    "title": "LICKITUNG 1999 38/64 JUNGLE POKEMON UNLIMITED 38/64"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 7.99,
+    "url": "https://www.ebay.com/itm/820388093514",
+    "title": "Pokemon TCG Lickitung 38/64 WOTC Jungle Unlimited Common 1999 English 38/64"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168769704135",
+    "title": "Lickitung Jungle 38/64 Unlimited LP Pokemon 1999 38/64"
+   }
+  ],
+  "note": "PriceCharting 'Lickitung #38 Pokemon Jungle' Ungraded $2.05; old $2.05."
+ },
+ {
+  "id": "RAW-0509",
+  "status": "corrected",
+  "unitUSD": 2.98,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/rampardos-ex-100",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.6,
+    "url": "https://www.ebay.com/itm/198860820799",
+    "title": "Rampardos ex 100/084 Double Rare Pitch Black Pokemon Holo Near Mint 100/084"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.11,
+    "url": "https://www.ebay.com/itm/198836635677",
+    "title": "Rampardos ex 100/084 ME05: Pitch Black - Pokemon Card - NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 5.62,
+    "url": "https://www.ebay.com/itm/237231414447",
+    "title": "Pokemon TCG Rampardos ex 100/084 ME05 Pitch Black Holo NM 100/084"
+   }
+  ],
+  "note": "PriceCharting 'Rampardos ex #100 Pokemon Pitch Black' Ungraded $2.98; old $2.05."
+ },
+ {
+  "id": "VINT-041-09",
+  "status": "confirmed",
+  "unitUSD": 1.84,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/sudowoodo-185",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.98,
+    "url": "https://www.ebay.com/itm/237183414852",
+    "title": "2000 Lightly Played Pokemon Sudowoodo No. 185 Neo Genesis Japanese Japanese #No. 185"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/227529906361",
+    "title": "Sudowoodo NO. 185 Common Neo Genesis Pokemon Japanese NM/M Japanese #No. 185"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.95,
+    "url": "https://www.ebay.com/itm/117352642909",
+    "title": "POKEMON - SUDOWOODO NO. 185 - NEO GENESIS - JAPANESE LP Japanese #No. 185"
+   }
+  ],
+  "note": "PriceCharting 'Sudowoodo #185 Pokemon Japanese Gold, Silver, New World' Ungraded $1.84; old $2.03."
+ },
+ {
+  "id": "RAW-0476",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/enamorus-110",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.76,
+    "url": "https://www.ebay.com/itm/227646997896",
+    "title": "Pokemon Enamorus 110/103 Delta Reign Illustration Rare Full Art Holo Card NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/307318073935",
+    "title": "Enamorus 110/103 ME06 Delta Reign Pokemon Card NM 110/103"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/820464643563",
+    "title": "Enamorus Delta Reign 110/103 Illustration Rare Holo Pokémon — English Near Mint #110"
+   }
+  ],
+  "note": "PriceCharting 'Enamorus #110 Pokemon Delta Reign' Ungraded $2.99; old $2.01."
+ },
+ {
+  "id": "RAW-0112",
+  "status": "confirmed",
+  "unitUSD": 2.04,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/psyduck-53",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.04,
+    "url": "https://www.ebay.com/itm/287488761622",
+    "title": "Psyduck® Fossil 53/62® Common® Pokemon® English® EX"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/940142715953",
+    "title": "PSYDUCK 1999 POKEMON FOSSIL 53/62 COMMON Q7803 53/62"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.9,
+    "url": "https://www.ebay.com/itm/168810783277",
+    "title": "Pokemon TCG Psyduck 53/62 UNLIMITED FOSSIL LP 1999"
+   }
+  ],
+  "note": "PriceCharting 'Psyduck #53 Pokemon Fossil' Ungraded $2.04; old $2."
+ },
+ {
+  "id": "VINT-054-17",
+  "status": "confirmed",
+  "unitUSD": 2.4,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-detective-pikachu/machamp-13",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/237158478575",
+    "title": "Machamp 13/18 Rare Detective Pikachu Pokemon Holo Near Mint 13/18"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.79,
+    "url": "https://www.ebay.com/itm/366673265966",
+    "title": "Machamp 13/18 Rare Detective Pikachu Pokemon Holo 2019 13/18"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/278189816378",
+    "title": "Machamp 2019 Pokemon Sun & Moon Detective Pikachu HOLO 13/18 13/18"
+   }
+  ],
+  "note": "PriceCharting 'Machamp #13 Pokemon Detective Pikachu' Ungraded $2.4; old $2."
+ },
+ {
+  "id": "VINT-041-03",
+  "status": "confirmed",
+  "unitUSD": 1.98,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/piloswine-221",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-18",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/840116493614",
+    "title": "Piloswine No. 221 2000 Neo Genesis Japanese Vintage Pokemon Card LP Japanese #No. 221"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 1.59,
+    "url": "https://www.ebay.com/itm/117486327290",
+    "title": "POKEMON - PILOSWINE NO. 221 - NEO GENESIS - JAPANESE HP Japanese #No. 221"
+   },
+   {
+    "date": "2026-11-15",
+    "price": 1.79,
+    "url": "https://www.ebay.com/itm/137898996135",
+    "title": "Piloswine NO. 221 Uncommon Neo Genesis Pokemon Japanese Near Mint Japanese #No. 221"
+   }
+  ],
+  "note": "PriceCharting 'Piloswine #221 Pokemon Japanese Gold, Silver, New World' Ungraded $1.98; old $1.99."
+ },
+ {
+  "id": "VINT-044-01",
+  "status": "confirmed",
+  "unitUSD": 2.38,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/phanpy-231",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 3.58,
+    "url": "https://www.ebay.com/itm/257494823966",
+    "title": "Phanpy NO. 231 | Neo Genesis UC Pokemon Japanese MP Japanese #No. 231"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 3.91,
+    "url": "https://www.ebay.com/itm/267748415172",
+    "title": "Pokemon Phanpy Japanese Neo Genesis Vintage Card 43/111"
+   },
+   {
+    "date": "2026-11-18",
+    "price": 2.88,
+    "url": "https://www.ebay.com/itm/398080331056",
+    "title": "Pokemon Card Japanese Phanpy No.231 Neo Genesis Old Back WOTC NM~EX Japanese #231"
+   }
+  ],
+  "note": "PriceCharting 'Phanpy #231 Pokemon Japanese Gold, Silver, New World' Ungraded $2.38; old $1.99."
+ },
+ {
+  "id": "RAW-0439",
+  "status": "corrected",
+  "unitUSD": 2.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/primarina-88",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.26,
+    "url": "https://www.ebay.com/itm/920224097068",
+    "title": "Primarina 088 Pitch Black Illustration Rare Full Art Pokemon TCG #88"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.98,
+    "url": "https://www.ebay.com/itm/168917434032",
+    "title": "Primarina - Pokemon Pitch Black #88 NM english #88"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/920061276854",
+    "title": "Primarina 088/084 Illustration Rare Pitch Black Pokemon Holo Near Mint 088/084"
+   }
+  ],
+  "note": "PriceCharting 'Primarina #88 Pokemon Pitch Black' Ungraded $2.99; old $1.84."
+ },
+ {
+  "id": "RAW-0455",
+  "status": "confirmed",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/raticate-99",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/298680704122",
+    "title": "Raticate 099/088 Holo Illustration Rare Perfect Order Pokemon Near Mint 099/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.59,
+    "url": "https://www.ebay.com/itm/820459440954",
+    "title": "Raticate 099/088 Holo Perfect Order Pokemon NM 099/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 5.15,
+    "url": "https://www.ebay.com/itm/327466578965",
+    "title": "Pokemon Cards Raticate 099/088 Perfect Order Holo Illustration Rare NM 099/088"
+   }
+  ],
+  "note": "PriceCharting 'Raticate #99 Pokemon Perfect Order' Ungraded $1.99; old $1.8."
+ },
+ {
+  "id": "RAW-0237",
+  "status": "confirmed",
+  "unitUSD": 1.78,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/full-heal-82",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/137767745661",
+    "title": "Full Heal Base Set Unlimited 82/102 Pokemon Card LP 82/102"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.43,
+    "url": "https://www.ebay.com/itm/860162251743",
+    "title": "Full Heal 82/102 Uncommon Base Set Unlimited WOTC 1999 Pokemon TCG English HP 82/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/405824712860",
+    "title": "Full Heal 82/102 - Base Set Unlimited Edition - WOTC Pokemon LP 82/102"
+   }
+  ],
+  "note": "PriceCharting 'Full Heal #82 Pokemon Base Set' Ungraded $1.78; old $1.73. Unlimited page; old ccgindex price agrees."
+ },
+ {
+  "id": "RAW-0226",
+  "status": "confirmed",
+  "unitUSD": 1.7,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/jigglypuff-54",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.5,
+    "url": "https://www.ebay.com/itm/188479021851",
+    "title": "JIGGLYPUFF - Jungle Set - 54/64 - Common - Pokemon Card - Unlimited Ed - MP-HP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/267859469642",
+    "title": "1999 Jigglypuff Pokémon TCG 54/64 Jungle Common Unlimited Regular Basic 54/64"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/237095857954",
+    "title": "Jigglypuff 54/64 Common Jungle Pokemon Unlimited Near Mint 54/64"
+   }
+  ],
+  "note": "PriceCharting 'Jigglypuff #54 Pokemon Jungle' Ungraded $1.7; old $1.7."
+ },
+ {
+  "id": "RAW-0418",
+  "status": "confirmed",
+  "unitUSD": 2.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/sprigatito-ex-251",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/257779229129",
+    "title": "Pokémon Sprigatito ex-251/217-Me: Ascended Heroes-Holo!!! 251/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/366865017135",
+    "title": "Sprigatito ex 251/217 Ultra Rare Ascended Heroes Pokemon Holo Near Mint 251/217"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.61,
+    "url": "https://www.ebay.com/itm/820463566430",
+    "title": "Sprigatito ex 251/217 Ultra Rare Ascended Heroes Pokemon Holo Near Mint 251/217"
+   }
+  ],
+  "note": "PriceCharting 'Sprigatito ex #251 Pokemon Ascended Heroes' Ungraded $2.0; old $1.69."
+ },
+ {
+  "id": "RAW-0479",
+  "status": "confirmed",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/brock%27s-scouting-179",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/327496320790",
+    "title": "Brock's Scouting 179/159 SV09: Journey Together POKEMON TCG Ultra Rare NM 179/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.26,
+    "url": "https://www.ebay.com/itm/920225060425",
+    "title": "Brock's Scouting 179/159 Ultra Rare Journey Together Pokemon Holo 179/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.49,
+    "url": "https://www.ebay.com/itm/227463386414",
+    "title": "Brock's Scouting 179/159 SV09: Journey Together Ultra Rare Pokemon Card 179/159"
+   }
+  ],
+  "note": "PriceCharting 'Brock's Scouting #179 Pokemon Journey Together' Ungraded $1.99; old $1.67."
+ },
+ {
+  "id": "VINT-063-13",
+  "status": "confirmed",
+  "unitUSD": 1.89,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/golduck-35",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/840206311820",
+    "title": "Golduck 35/62 Fossil Uncommon LP Pokemon TCG 35/62"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/920081232268",
+    "title": "Golduck 35/62 Uncommon Fossil Pokemon Unlimited Lightly Played 35/62"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168869251819",
+    "title": "Golduck Fossil 35/62 Unlimited HP Pokemon 1999 35/62"
+   }
+  ],
+  "note": "PriceCharting 'Golduck #35 Pokemon Fossil' Ungraded $1.89; old $1.66."
+ },
+ {
+  "id": "RAW-0109",
+  "status": "confirmed",
+  "unitUSD": 1.65,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/omanyte-52",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/800888113748",
+    "title": "Omanyte Fossil 52/62 Common Unlimited Pokémon — English Lightly Played #52"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168870119713",
+    "title": "Omanyte Fossil 52/62 Unlimited LP Pokemon 1999 52/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/920237694427",
+    "title": "Omanyte - Common - Fossil - 52/62 - NM - Pokemon Card - Buy 3 Get 2 Free 52/62"
+   }
+  ],
+  "note": "PriceCharting 'Omanyte #52 Pokemon Fossil' Ungraded $1.65; old $1.56."
+ },
+ {
+  "id": "RAW-0110",
+  "status": "confirmed",
+  "unitUSD": 1.6,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/shellder-54",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.95,
+    "url": "https://www.ebay.com/itm/267856748798",
+    "title": "Shellder 54/62 Common Fossil Pokemon Unlimited Near Mint 54/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.48,
+    "url": "https://www.ebay.com/itm/358800700220",
+    "title": "Pokemon TCG Shellder 54/62 Fossil Unlimited Regular Common LP 54/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.22,
+    "url": "https://www.ebay.com/itm/188908875163",
+    "title": "English LP Shellder 54/62 FO Unlimited Pokemon Fossil"
+   }
+  ],
+  "note": "PriceCharting 'Shellder #54 Pokemon Fossil' Ungraded $1.6; old $1.51."
+ },
+ {
+  "id": "RAW-0492",
+  "status": "corrected",
+  "unitUSD": 2.72,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/gladion%27s-final-battle-108",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.21,
+    "url": "https://www.ebay.com/itm/820460599628",
+    "title": "Gladion's Final Battle 108/084 Double Rare Pitch Black Pokemon Holo Near Mint 108/084"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.52,
+    "url": "https://www.ebay.com/itm/960288145575",
+    "title": "Pokémon, Pitch Black, Gladion's Final Battle 108/084, English 108/084"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.68,
+    "url": "https://www.ebay.com/itm/287789006710",
+    "title": "Gladion's Final Battle 108/084 Pitch Black Pokémon Card 108/084"
+   }
+  ],
+  "note": "PriceCharting 'Gladion's Final Battle #108 Pokemon Pitch Black' Ungraded $2.72; old $1.49."
+ },
+ {
+  "id": "RAW-0537",
+  "status": "corrected",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/talonflame-91",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 3.29,
+    "url": "https://www.ebay.com/itm/860169387034",
+    "title": "Talonflame 091/088 Illustration Rare Perfect Order Pokemon Card NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/128222911220",
+    "title": "Pokemon Talonflame 091/088 Illustration Rare Perfect Order NM 091/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/377703200264",
+    "title": "2026 Pokemon Perfect Order Talonflame Illustration Rare #091/088"
+   }
+  ],
+  "note": "PriceCharting 'Talonflame #91 Pokemon Perfect Order' Ungraded $1.99; old $1.47."
+ },
+ {
+  "id": "RAW-0510",
+  "status": "corrected",
+  "unitUSD": 2.48,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/crobat-93",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.59,
+    "url": "https://www.ebay.com/itm/137988936864",
+    "title": "Crobat 093/086 Holo Illustration Rare Chaos Rising Pokemon Near Mint 093/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.49,
+    "url": "https://www.ebay.com/itm/206705218664",
+    "title": "Crobat 093/086 Holo Illustration Rare Chaos Rising Pokemon Near Mint 093/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/920172964012",
+    "title": "Crobat 093/086 Holo Illustration Rare Chaos Rising Pokemon TCG NM 093/086"
+   }
+  ],
+  "note": "PriceCharting 'Crobat #93 Pokemon Chaos Rising' Ungraded $2.48; old $1.43."
+ },
+ {
+  "id": "RAW-0253",
+  "status": "confirmed",
+  "unitUSD": 1.45,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/gambler-60",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/860183335461",
+    "title": "Gambler 60/62 Common Fossil Pokemon Unlimited Near Mint 60/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168759990905",
+    "title": "Gambler Fossil 60/62 Unlimited LP Pokemon 1999 60/62"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.97,
+    "url": "https://www.ebay.com/itm/318548016376",
+    "title": "Gambler 60/62 Common Fossil Pokemon Unlimited Lightly Played 60/62"
+   }
+  ],
+  "note": "PriceCharting 'Gambler #60 Pokemon Fossil' Ungraded $1.45; old $1.4."
+ },
+ {
+  "id": "RAW-0383",
+  "status": "corrected",
+  "unitUSD": 2.48,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/hop%27s-zacian-ex-176",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 5.1,
+    "url": "https://www.ebay.com/itm/880132658062",
+    "title": "Pokemon - 176/159 - Hop's Zacian ex - Journey Together"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.3,
+    "url": "https://www.ebay.com/itm/960185214912",
+    "title": "HOP'S ZACIAN EX 176/159 Journey Together Pokemon Holo Near Mint DOUBLE RARE 176/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.48,
+    "url": "https://www.ebay.com/itm/940156221708",
+    "title": "Hop's Zacian ex SV09: Journey Together 176/159 Pokemon TCG Holo Ultra Rare LP 176/159"
+   }
+  ],
+  "note": "PriceCharting 'Hop's Zacian ex #176 Pokemon Journey Together' Ungraded $2.48; old $1.36."
+ },
+ {
+  "id": "RAW-0113",
+  "status": "confirmed",
+  "unitUSD": 1.25,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/krabby-51",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.79,
+    "url": "https://www.ebay.com/itm/920142362749",
+    "title": "Krabby 51/62 Common Fossil Unlimited 1999 Pokemon TCG Vintage WOTC Near Mint #51"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.96,
+    "url": "https://www.ebay.com/itm/227537992071",
+    "title": "Wizards of the Coast Pokemon TCG Krabby 51/62 Fossil Unlimited Eng Regular 50HP 51/62"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/266981521524",
+    "title": "Krabby 51/62 Fossil Unlimited Common Pokemon Card NM 51/62"
+   }
+  ],
+  "note": "PriceCharting 'Krabby #51 Pokemon Fossil' Ungraded $1.25; old $1.35."
+ },
+ {
+  "id": "RAW-0233",
+  "status": "confirmed",
+  "unitUSD": 1.35,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/mysterious-fossil-62",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.32,
+    "url": "https://www.ebay.com/itm/366468085587",
+    "title": "Mysterious Fossil 62/62 Fossil Common Unlimited Pokemon TCG HP 62/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/880130732716",
+    "title": "Mysterious Fossil 62/62 Common Fossil Pokemon Unlimited MP Kinebuchi Common 62/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168759951963",
+    "title": "Mysterious Fossil Fossil 62/62 Unlimited LP Pokemon 1999 62/62"
+   }
+  ],
+  "note": "PriceCharting 'Mysterious Fossil #62 Pokemon Fossil' Ungraded $1.35; old $1.27."
+ },
+ {
+  "id": "RAW-0533",
+  "status": "corrected",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/bastiodon-93",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/920218471510",
+    "title": "Pokémon TCG Bastiodon 93/84 Pitch Black Illustration Rare pitch black IR 093/084"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/377709785471",
+    "title": "2026 Pokemon Pitch Black Bastiodon Illustration Rare #093/084"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/840208580030",
+    "title": "Bastiodon 093/084 Illustration Rare Pitch Black Pokemon Holo Near Mint 093/084"
+   }
+  ],
+  "note": "PriceCharting 'Bastiodon #93 Pokemon Pitch Black' Ungraded $1.99; old $1.24."
+ },
+ {
+  "id": "RAW-0539",
+  "status": "corrected",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/nymble-96",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/257883369089",
+    "title": "Pokémon TCG Nymble 096/094 Phantasmal Flames Holo Illustration Rare NM 096/094"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.0,
+    "url": "https://www.ebay.com/itm/128233653573",
+    "title": "2025 Pokemon Phantasmal Flames Nymble Illustration Rare #096/094"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/801021445744",
+    "title": "Nymble 096/094 Illustration Rare Phantasmal Flames Pokemon Holo Near Mint 096/094"
+   }
+  ],
+  "note": "PriceCharting 'Nymble #96 Pokemon Phantasmal Flames' Ungraded $1.99; old $1.22."
+ },
+ {
+  "id": "RAW-0504",
+  "status": "corrected",
+  "unitUSD": 1.73,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/watchog-97",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.69,
+    "url": "https://www.ebay.com/itm/168417416384",
+    "title": "Watchog 097/086 Chaos Rising Illustration Rare Pokemon TCG NM 097/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/840200846965",
+    "title": "Free Shipping - Watchog 097/086 Illustration Rare ME04: Chaos Rising Pokemon NM 097/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.9,
+    "url": "https://www.ebay.com/itm/920211284257",
+    "title": "Watchog 097/086 Holo Illustration Rare Chaos Rising Pokemon Near Mint 097/086"
+   }
+  ],
+  "note": "PriceCharting 'Watchog #97 Pokemon Chaos Rising' Ungraded $1.73; old $1.21."
+ },
+ {
+  "id": "RAW-0239",
+  "status": "confirmed",
+  "unitUSD": 1.65,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/energy-removal-92",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 3.0,
+    "url": "https://www.ebay.com/itm/407274645160",
+    "title": "Energy Removal 92/102 Common Base Set Unlimited Pokemon Moderately Played 92/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.4,
+    "url": "https://www.ebay.com/itm/198806446970",
+    "title": "Energy Removal 92/102 Base Set Unlimited Pokemon LP 92/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.05,
+    "url": "https://www.ebay.com/itm/318547965102",
+    "title": "Energy Removal 92/102 Common Base Set Unlimited Pokemon Lightly Played 92/102"
+   }
+  ],
+  "note": "PriceCharting 'Energy Removal #92 Pokemon Base Set' Ungraded $1.65; old $1.17."
+ },
+ {
+  "id": "RAW-0523",
+  "status": "corrected",
+  "unitUSD": 2.26,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/thievul-92",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/206733712128",
+    "title": "Thievul 092/084 Illustration Rare Pitch Black Pokemon Holo Near Mint 092/084"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.25,
+    "url": "https://www.ebay.com/itm/820374948832",
+    "title": "Thievul 092/084 Holo Illustration Rare Pitch Black Pokemon Near Mint 092/084"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.89,
+    "url": "https://www.ebay.com/itm/267865738452",
+    "title": "Thievul 092/084 Illustration Rare Pitch Black Pokemon NM 092/084"
+   }
+  ],
+  "note": "PriceCharting 'Thievul #92 Pokemon Pitch Black' Ungraded $2.26; old $1.16."
+ },
+ {
+  "id": "RAW-0106",
+  "status": "confirmed",
+  "unitUSD": 1.22,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/water-energy-102",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/147671246533",
+    "title": "Water Energy 102/102 Common Base Set Unlimited Pokemon Lightly Played 102/102"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 1.61,
+    "url": "https://www.ebay.com/itm/920168403599",
+    "title": "WATER ENERGY 102/102 COMMON BASE SET UNLIMITED POKEMON LP 102/102"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/920137923349",
+    "title": "Water Energy 102/102 Common Base Set 4th Print Unlimited Pokemon LP 102/102"
+   }
+  ],
+  "note": "PriceCharting 'Water Energy #102 Pokemon Base Set' Ungraded $1.22; old $1.13."
+ },
+ {
+  "id": "RAW-0241",
+  "status": "corrected",
+  "unitUSD": 1.69,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/pokedex-87",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 1.46,
+    "url": "https://www.ebay.com/itm/117499478885",
+    "title": "Pokemon TCG | Pokedex 87/102 | Base Set Unlimited Uncommon | Lightly Played 87/102"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.73,
+    "url": "https://www.ebay.com/itm/287461608908",
+    "title": "Pokedex 87/102 1999 Uncommon Base Set Unlimited Pokemon 87/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.73,
+    "url": "https://www.ebay.com/itm/287461608910",
+    "title": "Pokedex 87/102 1999 Uncommon Base Set Unlimited Pokemon 87/102"
+   }
+  ],
+  "note": "PriceCharting 'Pokedex #87 Pokemon Base Set' Ungraded $1.69; old $1.09."
+ },
+ {
+  "id": "RAW-0242",
+  "status": "confirmed",
+  "unitUSD": 1.31,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/energy-search-59",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/257847872681",
+    "title": "Energy Search NM Pokemon Card 59/62 Fossil Vintage 1999 Trainer Regular 59/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/168828032586",
+    "title": "Energy Search Fossil 59/62 Unlimited LP Pokemon 1999 59/62"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/820351772443",
+    "title": "Energy Search 59/62 Fossil MP Pokemon 59/62"
+   }
+  ],
+  "note": "PriceCharting 'Energy Search #59 Pokemon Fossil' Ungraded $1.31; old $1.07."
+ },
+ {
+  "id": "RAW-0362",
+  "status": "confirmed",
+  "unitUSD": 1.04,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-twilight-masquerade/bloodmoon-ursaluna-ex-141",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.75,
+    "url": "https://www.ebay.com/itm/336924694483",
+    "title": "Pokemon - 141/167 - Bloodmoon Ursaluna ex - Twilight Masquerade"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.09,
+    "url": "https://www.ebay.com/itm/860191956704",
+    "title": "BLOODMOON URSALUNA EX 141/167 DOUBLE RARE TWILIGHT MASQUERADE POKEMON HOLO NM 141/167"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/128089645150",
+    "title": "BLOODMOON URSALUNA EX 141/167 DOUBLE RARE TWILIGHT MASQUERADE POKEMON HOLO NM 141/167"
+   }
+  ],
+  "note": "PriceCharting 'Bloodmoon Ursaluna ex #141 Pokemon Twilight Masquerade' Ungraded $1.04; old $1.04."
+ },
+ {
+  "id": "RAW-0252",
+  "status": "corrected",
+  "unitUSD": 2.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/maintenance-83",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/366825918024",
+    "title": "Maintenance 83/102 Base Set Unlimited Pokemon - Uncommon MP 83/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.9,
+    "url": "https://www.ebay.com/itm/820445183625",
+    "title": "Pokemon TCG Base Set 1999 Maintenance 83/102 Uncommon Regular Trainer MP 083/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 2.89,
+    "url": "https://www.ebay.com/itm/198831741959",
+    "title": "Maintenance 83/102 Uncommon Base Set Unlimited Pokemon 83/102"
+   }
+  ],
+  "note": "PriceCharting 'Maintenance #83 Pokemon Base Set' Ungraded $2.49; old $1. Old price came from one eBay listing; unlimited PriceCharting page and recent sales ($1.90-$2.89) are higher."
+ },
+ {
+  "id": "RAW-0501",
+  "status": "corrected",
+  "unitUSD": 1.67,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/team-rocket%27s-transceiver-263",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/880179958855",
+    "title": "Team Rocket's Transceiver 263/217 Ultra Rare Ascended Heroes Pokemon Holo NM 263/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/117548178654",
+    "title": "Team Rocket's Transceiver 263/217 Ultra Rare Ascended Heroes Pokemon Holo NM 263/217"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.84,
+    "url": "https://www.ebay.com/itm/377713836540",
+    "title": "Team Rocket's Transceiver 263/217 Ultra Rare Ascended Heroes POKEMON Holo NM 263/217"
+   }
+  ],
+  "note": "PriceCharting 'Team Rocket's Transceiver #263 Pokemon Ascended Heroes' Ungraded $1.67; old $0.95."
+ },
+ {
+  "id": "RAW-0548",
+  "status": "corrected",
+  "unitUSD": 1.84,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/probopass-96",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.5,
+    "url": "https://www.ebay.com/itm/287780153635",
+    "title": "Probopass 096/088 Perfect Order Pokemon Illustration Rare Holo NM English 096/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.82,
+    "url": "https://www.ebay.com/itm/880187548888",
+    "title": "Probopass 096/088 Illustration Rare Perfect Order NM Pokemon Card 096/088"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/377703199943",
+    "title": "2026 Pokemon Perfect Order Probopass Illustration Rare #096/088"
+   }
+  ],
+  "note": "PriceCharting 'Probopass #96 Pokemon Perfect Order' Ungraded $1.84; old $0.88."
+ },
+ {
+  "id": "RAW-0487",
+  "status": "confirmed",
+  "unitUSD": 1.03,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/ruffian-181",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/278345762773",
+    "title": "Pokémon TCG Ruffian 181/159 Journey Together Holo Ultra Rare"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/377713573467",
+    "title": "Ruffian 181/159 Ultra Rare Journey Together Pokemon Holo Near Mint 181/159"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.78,
+    "url": "https://www.ebay.com/itm/820460599607",
+    "title": "Ruffian 181/159 Ultra Rare Journey Together Pokemon Holo Near Mint 181/159"
+   }
+  ],
+  "note": "PriceCharting 'Ruffian #181 Pokemon Journey Together' Ungraded $1.03; old $0.74."
+ },
+ {
+  "id": "RAW-0491",
+  "status": "corrected",
+  "unitUSD": 1.97,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/anthea-&-concordia-254",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.83,
+    "url": "https://www.ebay.com/itm/920236677564",
+    "title": "Anthea & Concordia 254/217 Ascended Heroes EN Pokemon Holo 254/217"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.0,
+    "url": "https://www.ebay.com/itm/960244224969",
+    "title": "Anthea & Concordia 254/217 Ultra Rare ME: Ascended Heroes Pokemon Near Mint 254/217"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 3.89,
+    "url": "https://www.ebay.com/itm/327450988280",
+    "title": "Pokemon Cards Anthea & Concordia 254/217 Holo Ascended Heroes Double Rare NM *3 254/217"
+   }
+  ],
+  "note": "PriceCharting 'Anthea & Concordia #254 Pokemon Ascended Heroes' Ungraded $1.97; old $0.74."
+ },
+ {
+  "id": "RAW-0366",
+  "status": "corrected",
+  "unitUSD": 1.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-greninja-ex-22",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.24,
+    "url": "https://www.ebay.com/itm/377445297713",
+    "title": "Mega Greninja ex 022/086 Double Rare Chaos Rising Pokemon Holo Near Mint 022/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 2.9,
+    "url": "https://www.ebay.com/itm/206635615554",
+    "title": "Mega Greninja ex 022/086 Double Rare Chaos Rising Pokemon Holo NM 022/086"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.94,
+    "url": "https://www.ebay.com/itm/327497077789",
+    "title": "Mega Greninja ex 022/086 Double Rare Chaos Rising Pokemon Holo Near Mint 022/086"
+   }
+  ],
+  "note": "PriceCharting 'Mega Greninja ex #22 Pokemon Chaos Rising' Ungraded $1.99; old $0.68."
+ },
+ {
+  "id": "RAW-0525",
+  "status": "confirmed",
+  "unitUSD": 1.13,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/stunfisk-ex-252",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/318820662084",
+    "title": "Stunfisk ex 252/217 Ultra Rare Ascended Heroes Pokemon Holo NM 252/217"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/137561350757",
+    "title": "Stunfisk EX - 252/217 - Pokemon TCG: Ascended Heroes- Full Art NM+ #LA4 252/217"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 0.99,
+    "url": "https://www.ebay.com/itm/267859131272",
+    "title": "Stunfisk ex 252 Ultra Rare Full Art Ascended Heroes Pokemon Near Mint 252/217"
+   }
+  ],
+  "note": "PriceCharting 'Stunfisk ex #252 Pokemon Ascended Heroes' Ungraded $1.13; old $0.63."
+ },
+ {
+  "id": "RAW-0527",
+  "status": "corrected",
+  "unitUSD": 1.3,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/mega-emboar-ex-35",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/128211012139",
+    "title": "Mega Emboar ex 035 Holo Promo Cards Pokemon Near Mint #035"
+   },
+   {
+    "date": "2026-12-03",
+    "price": 2.13,
+    "url": "https://www.ebay.com/itm/800313908266",
+    "title": "Mega Emboar ex 035 Mega Evolution Black Star Promo Holo Pokémon Card #035"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/287503105101",
+    "title": "Mega Emboar ex MEP 035 (NM) - Mega Evolution Black Star Promo - Pokemon TCG"
+   }
+  ],
+  "note": "PriceCharting 'Mega Emboar Ex #35 Pokemon Promo' Ungraded $1.3; old $0.51. ME Black Star Promo 035 (non-jumbo); old mastersetlist price was low."
+ },
+ {
+  "id": "RAW-0238",
+  "status": "corrected",
+  "unitUSD": 1.44,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/switch-95",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.67,
+    "url": "https://www.ebay.com/itm/317672899215",
+    "title": "Pokémon TCG - Switch - Uncommon - Base Set - 95/102 - Regular 095/102"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/168646477109",
+    "title": "Switch 95/102 Common Base Set Unlimited Pokemon Lightly Played 95/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.49,
+    "url": "https://www.ebay.com/itm/168895981518",
+    "title": "Switch 95/102 Common Base Set Unlimited Pokemon Lightly Played 95/102"
+   }
+  ],
+  "note": "PriceCharting 'Switch #95 Pokemon Base Set' Ungraded $1.44; old $0.4. Unlimited (non-1st Edition, non-Shadowless) page; old price came from mastersetlist/ccgindex."
+ },
+ {
+  "id": "RAW-0243",
+  "status": "corrected",
+  "unitUSD": 1.33,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/gust-of-wind-93",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 1.73,
+    "url": "https://www.ebay.com/itm/137749417104",
+    "title": "Gust of Wind 93/102 Common Base Set Pokemon LP 93/102"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.62,
+    "url": "https://www.ebay.com/itm/388868669748",
+    "title": "Gust Of Wind - 93/102 - Common - Base Set - Pokemon Card - LP 93/102"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.28,
+    "url": "https://www.ebay.com/itm/407116306495",
+    "title": "Pokemon Gust of Wind 93/102 Base Set Unlimited 93/102"
+   }
+  ],
+  "note": "PriceCharting 'Gust of Wind #93 Pokemon Base Set' Ungraded $1.33; old $0.38. Unlimited (non-1st Edition, non-Shadowless) page; old price came from mastersetlist/ccgindex."
+ },
+ {
+  "id": "RAW-0247",
+  "status": "corrected",
+  "unitUSD": 1.37,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/potion-94",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 2.0,
+    "url": "https://www.ebay.com/itm/377654144401",
+    "title": "POTION 94/102 COMMON BASE SET UNLIMITED POKEMON NM/M 94/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.74,
+    "url": "https://www.ebay.com/itm/257757055819",
+    "title": "Pokemon Potion 94/102 Base Set 4th Print LP [7AWQGV] 94/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.4,
+    "url": "https://www.ebay.com/itm/336660152322",
+    "title": "Potion 94/102 Common Base Set Unlimited Pokemon Heavily Played 94/102"
+   }
+  ],
+  "note": "PriceCharting 'Potion #94 Pokemon Base Set' Ungraded $1.37; old $0.3. Unlimited (non-1st Edition, non-Shadowless) page; old price came from mastersetlist/ccgindex."
+ }
+]

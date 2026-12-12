@@ -1,0 +1,322 @@
+[
+ {
+  "id": "RAW-0017",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $419.79",
+  "evidence": "Same card (Gym 2 #094 Japanese holo). Guide $419.79 matches; recent raw sales Dec 7-11 $300 (listing says READ), $349.99, $355, $365, $378, $385, $454.58 put the median near $365, so the guide runs about 15% high but within tolerance.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-challenge-from-the-darkness/sabrina%27s-gengar-94"
+ },
+ {
+  "id": "SLAB-002-03",
+  "verdict": "fix",
+  "suggestedUnit": 281,
+  "basis": "median of last 3 CGC 10 sales ($267.44, $281, $329)",
+  "evidence": "PriceCharting CGC 10 still reads $375, but that figure lags: the CGC 10 sales are $267.44 on Dec 12, $281 on Dec 3 and $329 on Nov 4, down from $405-$505 earlier in 2026. Raw NM copies sold for $265-$335 Dec 4-11, so $375 is about 33% above what the slab actually sells for. Identity note: #201/198 is the Alternate Art secret, not a Rainbow Rare, so the variant text should say Alternate Art.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chilling-reign/blaziken-vmax-201"
+ },
+ {
+  "id": "RAW-0040",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $357.50",
+  "evidence": "Base Set Unlimited Charizard 4/102 page; guide $357.50. Raw sales Dec 8-12 include $247.41, $312.99, $350, $356, $435.73, $438.88, $445.03 and $475, a median of about $356. The $148.50 last sale is a low outlier.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4"
+ },
+ {
+  "id": "RAW-0052",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $247.48",
+  "evidence": "1st Edition page for #7. Guide $247.48; raw sales Oct 11-Dec 4 were $199.44-$359.99 ($235.50, $253, $300, $300, $325, $355), a median of about $275, so it is consistent.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/hitmonchan-1st-edition-7"
+ },
+ {
+  "id": "SEALED-0034",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $240.44",
+  "evidence": "Pokemon Center ETB page; guide $240.44. Single-box sales Dec 8-10 were $143.19, $145.79, $165.07, $202.28, $223.50, $235, $240.96, $250 and $274.98 (median $223.50), within about 8%. Contents check out: 11 packs and 2 Nidorina promos (one PC-stamped) per TCGplayer and GosuGamers, and the standard ETB lists 16 foil Basic Energy plus 65 sleeves.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box-pokemon-center"
+ },
+ {
+  "id": "SEALED-0035",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $240.44",
+  "evidence": "Duplicate of SEALED-0034 (same product and page); same findings.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box-pokemon-center"
+ },
+ {
+  "id": "SEALED-0033",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $230.67",
+  "evidence": "Guide $230.67; 12 sales Dec 9-11 ran $210-$257.60 with a median of about $230. Contents (15 packs, full-art Eevee ex promo, fuzzy Eevee deck box, playmat, 65 sleeves, Live code) match retailer listings and VGC.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/super-premium-collection-box"
+ },
+ {
+  "id": "SEALED-0053",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $214.74",
+  "evidence": "Guide $214.74; sales Nov 25-Dec 7 were $178.50-$235.73 (median about $210). Contents (18 packs, Mega Charizard X ex and Oricorio ex promos, playmat, 65 sleeves, deck box, metal coin, dice, Live code) match retailer listings. The packs are an assortment of sets, not all Phantasmal Flames.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-ultra-premium-collection"
+ },
+ {
+  "id": "SLAB-001-07",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting PSA 10 $200.00",
+  "evidence": "Rainbow #174/172 PSA 10; guide $200. 14 PSA 10 sales Dec 2-11 ran $168.63-$227.11 (median about $201).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-brilliant-stars/charizard-vstar-174"
+ },
+ {
+  "id": "SEALED-0005",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $187.86",
+  "evidence": "Guide $187.86; single-box sales Dec 9-11 were $175-$228.31 (median about $190). 36 packs, no promo.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/booster-box"
+ },
+ {
+  "id": "RAW-0024",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $186.24",
+  "evidence": "Southern Islands Mew No.151 page; guide $186.24. Sales Nov 15-Dec 9 were $124.99-$299.99 ($180, $180, $193.44, $220, $245, $167.61 reverse holo), a median of about $185.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-southern-islands/mew-151"
+ },
+ {
+  "id": "SEALED-0003",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $176.19",
+  "evidence": "Guide $176.19; sales Dec 10-12 were $151-$189.23 with most at $155-$165 (median about $160), so the guide runs about 10% high. Borderline but within tolerance; $160-$165 is the realistic number if pressed.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/booster-box"
+ },
+ {
+  "id": "SEALED-0004",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $176.19",
+  "evidence": "Duplicate of SEALED-0003; same findings (sold median about $160, about 10% under the guide).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/booster-box"
+ },
+ {
+  "id": "RAW-0027",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $170.00",
+  "evidence": "Neo Genesis Japanese Lugia No.249; guide $170. The last 25 raw sales (Nov 29-Dec 12) ran $95-$383.85 with a median of about $152. Played copies on Dec 6-12 sold for $120-$152, so if this copy is not NM, about $150 is more realistic.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/lugia-249"
+ },
+ {
+  "id": "RAW-0091",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $169.95",
+  "evidence": "1st Edition page; guide $169.95. Sales Nov 12-Dec 9 ran $99.99-$300 (median about $190).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/bulbasaur-1st-edition-44"
+ },
+ {
+  "id": "RAW-0082",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $167.34",
+  "evidence": "1st Edition (yellow cheeks) page; guide $167.34. Sales Nov 16-Dec 7 were $133.50-$238 (median about $170). The red-cheeks error variant would be worth more, so confirm which one this is.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/pikachu-1st-edition-58"
+ },
+ {
+  "id": "SEALED-0001",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $165.00",
+  "evidence": "Guide $165; single-box sales Dec 6-12 were $141.50-$207.81 (median about $160).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/booster-box"
+ },
+ {
+  "id": "SEALED-0002",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $163.84",
+  "evidence": "Guide $163.84; single-box sales Dec 9-12 were $128.50-$165 (median about $152), about 7% under the guide.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/booster-box"
+ },
+ {
+  "id": "RAW-0005",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $157.89",
+  "evidence": "Gym 2 #006 Japanese; guide $157.89. Sales Nov 26-Dec 10 were $113.50-$305 (median about $158).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-challenge-from-the-darkness/blaine%27s-charizard-6"
+ },
+ {
+  "id": "SLAB-001-08",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Grade 9 $146.25",
+  "evidence": "Rainbow 074/073 PSA 9; guide $146.25. PSA 9 sales Nov 6-Dec 9 were $108.50, $132, $142.50, $150, $165, $175, $190, $196.44 and $200 (median about $160).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-champion%27s-path/charizard-vmax-74"
+ },
+ {
+  "id": "SEALED-0026",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $137.60",
+  "evidence": "Guide $137.60; sales Dec 7-11 were $120-$144 for most (median about $139). Contents (9 packs, full-art Charcadet promo, 65 sleeves, 40 Energy, dice, coin) match GameStop and Bulbapedia.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/elite-trainer-box"
+ },
+ {
+  "id": "SEALED-0032",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "sold median $133.23 (PriceCharting guide now $124.98)",
+  "evidence": "Sam's Club ETB + Poke Ball 2-pack page; guide $124.98. Sales Dec 5-11 were $109.99-$147.96 (eBay about $115-$129, TCGplayer about $141-$148), so $133 is within about 7%. Contents description is consistent with the listings.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/ascended-heroes-2-pack"
+ },
+ {
+  "id": "RAW-0056",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $130.00",
+  "evidence": "1st Edition (Shadowless) Magikarp 35/102; guide $130. Sales Nov 4-Dec 6 ran $61-$200 (median about $125); the Nov 26 $147 sale was a French copy.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/magikarp-1st-edition-35"
+ },
+ {
+  "id": "SLAB-007-02",
+  "verdict": "fix",
+  "suggestedUnit": 73,
+  "basis": "median of last 4 PSA 10 sales ($48, $71, $74.34, $152.50)",
+  "evidence": "PriceCharting PSA 10 shows $126.88, but only 5 sales exist: $74.34 on Dec 11, $152.50 on Nov 5, $71 and $48 on Sep 5, and $29.99 in Jan 2025. The guide is pulled up by the single $152.50 sale; three of the last four were $48-$74.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-vstar-universe/magmar-16"
+ },
+ {
+  "id": "SEALED-0043",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $124.34",
+  "evidence": "Guide $124.34; TCGplayer sales Oct 30-Dec 7 ran $112-$133 (median about $124). Contents (10 packs, Mimikyu ex and Alcremie ex foil promos, oversize Mimikyu ex) match Target and ToyWiz.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/mimikyu-ex-&-alcremie-ex-premium-collection"
+ },
+ {
+  "id": "SEALED-0051",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $124.34",
+  "evidence": "Duplicate of SEALED-0043; same page and findings.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/mimikyu-ex-%26-alcremie-ex-premium-collection"
+ },
+ {
+  "id": "RAW-0471",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $121.40",
+  "evidence": "Twilight Masquerade 220/167 SIR; guide $121.40. Sales Dec 2-10 ran $89.59-$126.46 (median about $123).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-twilight-masquerade/perrin-220"
+ },
+ {
+  "id": "SEALED-0055",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $117.03",
+  "evidence": "Guide $117.03; sales Dec 10-12 ran $105-$136.37 (median about $118). Contents (9 packs, N's Zekrom promo, 65 sleeves, 40 Energy) match GameStop and Target.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/elite-trainer-box"
+ },
+ {
+  "id": "SEALED-0022",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $116.73",
+  "evidence": "Guide $116.73; sales Dec 11-12 ran $90.63-$136.08 (median about $123). Contents (9 packs, Eevee promo, 45 Energy, condition markers) are correct.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+ },
+ {
+  "id": "SLAB-008-06",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting PSA 10 $116.18",
+  "evidence": "Master Ball reverse holo #142 PSA 10; guide $116.18. Sales Oct 26-Dec 5 were $86, $89, $103, $112.51, $120 and $128.39 (median about $108).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-%26-violet-151/aerodactyl-master-ball-142"
+ },
+ {
+  "id": "SEALED-0024",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $114.96",
+  "evidence": "Guide $114.96; sales Dec 7-11 ran $97-$137.50 (median about $112). Contents (9 packs, Riolu promo, 40 Energy) match Target and Bulbapedia.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-mega-evolution/elite-trainer-box-mega-lucario"
+ },
+ {
+  "id": "RAW-0041",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $113.88",
+  "evidence": "1st Edition page; guide $113.88. Sales Nov 22-Dec 10 ran $61-$176.47 (median about $120).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/charmander-1st-edition-46"
+ },
+ {
+  "id": "SEALED-0025",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $112.21",
+  "evidence": "Guide $112.21; sales Dec 6-11 ran $90-$127.44 (median about $112.50). The Alakazam promo in the Gardevoir box matches Bulbapedia and GameNerdz.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-mega-evolution/elite-trainer-box-mega-gardevoir"
+ },
+ {
+  "id": "RAW-0453",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $110.00",
+  "evidence": "Chaos Rising 122/086 Mega Hyper Rare; guide $110. Raw sales Dec 7-11 ran $97-$143 (median about $110).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-greninja-ex-122"
+ },
+ {
+  "id": "VINT-065-25",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $109.99",
+  "evidence": "1st Edition Lass 75/102; guide $109.99. Sales Sep 7-Nov 30 were $93.99-$150 for NM/LP copies (median about $110). The $251.50 TCGplayer sale is an outlier.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/lass-1st-edition-75"
+ },
+ {
+  "id": "SLAB-008-02",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting PSA 10 $106.97",
+  "evidence": "Raging Surf #036 PSA 10; guide $106.97. Only 3 sales: $116.94 on Nov 21, $97 on Nov 11 and $40 in Jan 2025. Thin, but the two recent sales support the guide.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-raging-surf/absol-36"
+ },
+ {
+  "id": "SEALED-0038",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed (now $108.05)",
+  "evidence": "Guide now $108.05 vs published $104.81; sales Dec 7-12 ran $88.61-$120 (median about $107). Contents follow the PC ETB pattern (11 packs, 2 Fennekin promos), and the standard ETB's Fennekin promo is confirmed by GameStop.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/elite-trainer-box-pokemon-center"
+ },
+ {
+  "id": "SEALED-0023",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting sealed $104.54",
+  "evidence": "Guide $104.54; sales Dec 10-12 ran $95-$116 (median about $100). Contents (9 packs, Team Rocket's Wobbuffet promo, 45 Energy) match VGC and Bleeding Cool.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/elite-trainer-box"
+ },
+ {
+  "id": "VINT-045-08",
+  "verdict": "ok",
+  "suggestedUnit": null,
+  "basis": "PriceCharting Ungraded $100.00",
+  "evidence": "Southern Islands Slowking No.199; guide $100. Sales Nov 18-Dec 11 ran $70-$125 (median about $100).",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-southern-islands/slowking"
+ },
+ {
+  "id": "SEALED-0030",
+  "verdict": "fix",
+  "suggestedUnit": 75,
+  "basis": "PriceCharting 'Perfect Order 2 Pack' Ungraded $75.00",
+  "evidence": "PriceCharting has a dedicated Costco 2-pack page priced at $75. Single-unit sales Dec 1-11 were $60, $65, $69, $70, $73.94, $75, $75, $82.32, $82.39, $84.99 and $89.99 (median $75). The published $97.37 is the separate ETB ($62.37) plus Booster Bundle ($35) guides added together, which the actual 2-pack does not fetch. Contents (ETB with Tyrunt promo plus 6-pack bundle) are confirmed by the listings.",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/perfect-order-2-pack"
+ }
+]

@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "RAW-0017",
+  "status": "confirmed",
+  "unitUSD": 419.79,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-challenge-from-the-darkness/sabrina%27s-gengar-94",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 300.0,
+    "url": "https://www.ebay.com/itm/860198223401",
+    "title": "Sabrina's Gengar Holo Japanese Pokemon Challenge from the Darkness 1999 READ"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 378.0,
+    "url": "https://www.ebay.com/itm/168883301020",
+    "title": "Sabrina's Gengar Gym Challenge No. 094 Holo Pokemon Card Japanese Banned"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 349.99,
+    "url": "https://www.ebay.com/itm/147722066778",
+    "title": "Pokemon TCG Sabrina's Gengar 094 1996 Japanese Holo Rare LV.39 HP 80"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 355.0,
+    "url": "https://www.ebay.com/itm/800995706860",
+    "title": "1999 Pokemon Japanese Sabrina's Gengar No. 094 Holo Challenge the Darkness MP"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 365.0,
+    "url": "https://www.ebay.com/itm/800908012892",
+    "title": "Sabrina's Gengar Gym Challenge No. 094 Holo Japanese Pokemon Card Old Back"
+   }
+  ],
+  "note": "Flag is a false positive: the PriceCharting URL is the correct Japanese Challenge from the Darkness Sabrina's Gengar No. 094 (the banned graveyard-art holo). Ungraded guide $419.79 matches; recent raw sales of mixed condition run $300-$455, so NM should sit at or above guide."
+ },
+ {
+  "id": "SEALED-0034",
+  "status": "confirmed",
+  "unitUSD": 240.44,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box-pokemon-center",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 202.28,
+    "url": "https://www.ebay.com/itm/407407285267",
+    "title": "Pokemon TCG 30th Celebration Pokemon Center Elite Trainer Box ETB Factory Sealed"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 143.19,
+    "url": "https://www.ebay.com/itm/257888149217",
+    "title": "Pokemon Celebration 30th Anniversary Pokemon Center Elite Trainer Box Sealed"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 235.0,
+    "url": "https://www.ebay.com/itm/800994569500",
+    "title": "30th Anniversary Pokemon Center Elite Trainer Box - Factory Sealed 30th PC ETB"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 145.79,
+    "url": "https://www.ebay.com/itm/880177694882",
+    "title": "Pokemon TCG 30th Celebration Pokemon Center Elite Trainer Box (New & Sealed)"
+   }
+  ],
+  "note": "Old source thelabtcg.com (not allowed). PriceCharting Pokemon Center ETB guide $240.44 vs stored $266.51 (-9.8%, edge of tolerance); recent eBay sales $143-235 suggest the guide is still sliding, so $200-240 is realistic."
+ },
+ {
+  "id": "RAW-0091",
+  "status": "corrected",
+  "unitUSD": 169.95,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/bulbasaur-1st-edition-44",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 165.0,
+    "url": "https://www.ebay.com/itm/840172081273",
+    "title": "Bulbasaur 44/102 Base Set 1st Edition English 1999 Basic Pokemon 40 HP"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/960262426769",
+    "title": "1999 POKEMON BASE SET SHADOWLESS FIRST EDITION BULBASAUR - 44/102 - MP"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 189.99,
+    "url": "https://www.ebay.com/itm/137963535432",
+    "title": "Bulbasaur 44/102 Common Pokemon Base Set Shadowless 1st Edition Gray Stamp LP-MP"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 112.0,
+    "url": "https://www.ebay.com/itm/820414062765",
+    "title": "Pokemon Bulbasaur 44/102 1st Edition Shadowless Base Set 1999 WOTC Ex-NearMt"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 235.0,
+    "url": "https://www.ebay.com/itm/168903397365",
+    "title": "Pokemon TCG Bulbasaur 44/102 1st Edition Base Set Regular 40 HP Eng 1999"
+   }
+  ],
+  "note": "Correct page; PriceCharting Ungraded guide has fallen to $169.95 from the stored $211.25 (about -20%)."
+ },
+ {
+  "id": "RAW-0027",
+  "status": "confirmed",
+  "unitUSD": 170.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/lugia-249",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 122.5,
+    "url": "https://www.ebay.com/itm/880179283748",
+    "title": "Pokemon Vintage Japanese LUGIA HOLO No. 249 Neo Genesis HP"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 120.0,
+    "url": "https://www.ebay.com/itm/880179275773",
+    "title": "Pokemon Vintage Japanese LUGIA HOLO No. 249 Neo Genesis PL-MP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 199.99,
+    "url": "https://www.ebay.com/itm/920233223096",
+    "title": "Lugia Holo No.249 Neo Genesis - Japanese Pokemon Card - 2000"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 145.0,
+    "url": "https://www.ebay.com/itm/336924256482",
+    "title": "Pokemon TCG Lugia 249 MP/HP Holo Rare Japanese Gold, Silver, To A New World"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 219.99,
+    "url": "https://www.ebay.com/itm/920092327303",
+    "title": "Lugia No.249 Holo Rare Japanese Neo Genesis Pokemon Card Vintage LP"
+   }
+  ],
+  "note": "Correct page; guide is $170.00 vs stored $183.25 (-7%, within tolerance). Played copies sell $120-145, LP/NM $200-220."
+ },
+ {
+  "id": "SEALED-0001",
+  "status": "confirmed",
+  "unitUSD": 165.0,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-perfect-order/booster-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 154.99,
+    "url": "https://www.ebay.com/itm/900147065612",
+    "title": "Pokemon TCG Perfect Order Booster Box Mega Evolution ME03 Set New Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 165.0,
+    "url": "https://www.ebay.com/itm/198822176519",
+    "title": "Pokemon Mega Evolution Perfect Order Booster Box"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 145.0,
+    "url": "https://www.ebay.com/itm/860222269409",
+    "title": "Pokemon Mega Evolution Perfect Order Booster Box (36 packs)"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 191.69,
+    "url": "https://www.ebay.com/itm/820422160834",
+    "title": "Pokemon TCG Mega Evolution - Perfect Order Booster Box English"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 141.5,
+    "url": "https://www.ebay.com/itm/206734249549",
+    "title": "Pokemon TCG Mega Evolution ME03 Perfect Order Booster Box Factory Sealed"
+   }
+  ],
+  "note": "Old source was a generic spreadtcg.com listing page. PriceCharting English booster box guide $165.00 vs stored $173.57 (-5%)."
+ },
+ {
+  "id": "SEALED-0026",
+  "status": "confirmed",
+  "unitUSD": 137.6,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/elite-trainer-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 137.5,
+    "url": "https://www.ebay.com/itm/900146418140",
+    "title": "Pokemon TCG Mega Evolution Phantasmal Flames Elite Trainer Box English Charizard"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 128.47,
+    "url": "https://www.ebay.com/itm/327492559447",
+    "title": "Pokemon Phantasmal Flames ETB Elite Trainer Box"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 144.0,
+    "url": "https://www.ebay.com/itm/128239119727",
+    "title": "Pokemon TCG Phantasmal Flames Elite Trainer Box ETB Factory New Sealed (English)"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 139.99,
+    "url": "https://www.ebay.com/itm/407422559627",
+    "title": "Pokemon Mega Evolution Phantasmal Flames Elite Trainer Box ETB SEALED"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 120.0,
+    "url": "https://www.ebay.com/itm/860213322322",
+    "title": "Pokemon TCG Mega Evolution Phantasmal Flames Elite Trainer Box"
+   }
+  ],
+  "note": "Old source was a generic cardtrack.com listing page. PriceCharting retail ETB guide $137.60 vs stored $149.60 (-8%)."
+ },
+ {
+  "id": "SEALED-0022",
+  "status": "confirmed",
+  "unitUSD": 116.73,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 136.08,
+    "url": "https://www.ebay.com/itm/307311477573",
+    "title": "2025 Pokemon Prismatic Evolutions Elite Trainer Box Sealed"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 131.5,
+    "url": "https://www.ebay.com/itm/960282366516",
+    "title": "Pokemon Prismatic Evolutions ETB Elite Trainer Box Sealed"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 123.0,
+    "url": "https://www.ebay.com/itm/377710735428",
+    "title": "Pokemon TCG Prismatic Evolutions ETB Elite Trainer Box Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 127.5,
+    "url": "https://www.ebay.com/itm/801002708130",
+    "title": "Pokemon Prismatic Evolutions Elite Trainer Box ETB English Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 90.63,
+    "url": "https://www.ebay.com/itm/880184041761",
+    "title": "Pokemon TCG Prismatic Evolutions ETB Elite Trainer Box - Sealed"
+   }
+  ],
+  "note": "Old source was a pallet.club leaderboard. PriceCharting retail ETB guide $116.73 vs stored $126.79 (-8%); latest eBay sales $123-136 sit above the guide."
+ },
+ {
+  "id": "RAW-0041",
+  "status": "confirmed",
+  "unitUSD": 113.88,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/charmander-1st-edition-46",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 70.71,
+    "url": "https://www.ebay.com/itm/840189106109",
+    "title": "Charmander 46/102 Base Set 1st Edition Common English 1999 Basic Pokemon 50 HP"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 122.5,
+    "url": "https://www.ebay.com/itm/880150352519",
+    "title": "Charmander 46/102 1st Edition Shadowless Pokemon 1999 Base Set Vintage NM/LP"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 100.0,
+    "url": "https://www.ebay.com/itm/307312399476",
+    "title": "1999 Pokemon Base Set Charmander #46 Shadowless 1st Edition"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 150.0,
+    "url": "https://www.ebay.com/itm/117437980641",
+    "title": "Pokemon Charmander 46/102 1st Edition Shadowless Base Set Vintage TCG Card"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 176.47,
+    "url": "https://www.ebay.com/itm/147656772289",
+    "title": "Charmander [1st Edition] #46 Pokemon Base Set Shadowless NM/LP"
+   }
+  ],
+  "note": "Correct page; guide $113.88 vs stored $124.56 (-8.6%, within tolerance)."
+ },
+ {
+  "id": "SEALED-0038",
+  "status": "confirmed",
+  "unitUSD": 104.81,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/elite-trainer-box-pokemon-center",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 115.0,
+    "url": "https://www.ebay.com/itm/880179326376",
+    "title": "Pokemon Chaos Rising Pokemon Center ETB Elite Trainer Box - Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 88.61,
+    "url": "https://www.ebay.com/itm/267863757967",
+    "title": "Chaos Rising Pokemon Center Elite Trainer Box ETB Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 120.0,
+    "url": "https://www.ebay.com/itm/287787602472",
+    "title": "Pokemon Center Exclusive Chaos Rising Elite Trainer Box (ETB) SEALED"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 105.0,
+    "url": "https://www.ebay.com/itm/257891847200",
+    "title": "Pokemon Center Exclusive Chaos Rising Elite Trainer Box (ETB) SEALED"
+   }
+  ],
+  "note": "Old source thelabtcg.com card list (not allowed). PriceCharting Pokemon Center ETB guide $104.81 vs stored $116.27 (-9.9%, edge of tolerance)."
+ },
+ {
+  "id": "SEALED-0023",
+  "status": "confirmed",
+  "unitUSD": 104.54,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/elite-trainer-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 95.0,
+    "url": "https://www.ebay.com/itm/960282372394",
+    "title": "Pokemon Destined Rivals ETB Elite Trainer Box Sealed"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 97.0,
+    "url": "https://www.ebay.com/itm/287780403592",
+    "title": "Pokemon Destined Rivals ETB Elite Trainer Box NEW FACTORY SEALED"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 96.0,
+    "url": "https://www.ebay.com/itm/257885760082",
+    "title": "Pokemon TCG Scarlet & Violet Destined Rivals Elite Trainer Box 9 Packs 2025 EN"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 107.95,
+    "url": "https://www.ebay.com/itm/287792112268",
+    "title": "Pokemon Destined Rivals ETB Elite Trainer Box NEW FACTORY SEALED"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 100.0,
+    "url": "https://www.ebay.com/itm/920241687473",
+    "title": "Pokemon TCG Scarlet & Violet Destined Rivals Elite Trainer Box 9 Packs Mewtwo"
+   }
+  ],
+  "note": "Old source was a charpullstcg.com list page. PriceCharting retail ETB guide $104.54 vs stored $108.21 (-3%); latest eBay sales $95-108."
+ },
+ {
+  "id": "SLAB-008-01",
+  "status": "corrected",
+  "unitUSD": 66.93,
+  "basis": "PriceCharting PSA 10",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-violet-ex/slowbro-20",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-26",
+    "price": 60.0,
+    "url": "https://www.ebay.com/itm/117527055093",
+    "title": "2023 POKEMON JAPANESE SV1V-VIOLET EX #020 SLOWBRO PSA 10"
+   },
+   {
+    "date": "2026-10-26",
+    "price": 66.93,
+    "url": "https://www.ebay.com/itm/900013518879",
+    "title": "2023 POKEMON JAPANESE SV1V-VIOLET EX #020 SLOWBRO PSA 10"
+   },
+   {
+    "date": "2026-10-15",
+    "price": 74.0,
+    "url": "https://www.ebay.com/itm/298738214195",
+    "title": "2023 POKEMON JAPANESE SV1V-VIOLET EX #020 SLOWBRO PSA 10"
+   },
+   {
+    "date": "2026-10-03",
+    "price": 115.0,
+    "url": "https://www.ebay.com/itm/318918342218",
+    "title": "2023 POKEMON JAPANESE SV1V-VIOLET EX #020 SLOWBRO PSA 10"
+   },
+   {
+    "date": "2026-09-19",
+    "price": 119.95,
+    "url": "https://www.ebay.com/itm/298508184327",
+    "title": "2023 POKEMON JAPANESE SV1V-VIOLET EX #020 SLOWBRO PSA 10"
+   }
+  ],
+  "note": "Same page as before, but the PSA 10 price has fallen: $66.93 now vs stored $93.57 (-28%); PSA 10 sales slid from ~$115-120 in Sept/Oct to $60-74 since mid-October."
+ },
+ {
+  "id": "RAW-0057",
+  "status": "confirmed",
+  "unitUSD": 80.75,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/blastoise-2",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 71.0,
+    "url": "https://www.ebay.com/itm/128234185421",
+    "title": "Blastoise 2/102 Base Set Holo Rare 1999 Wizards of the Coast Pokemon TCG"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 90.0,
+    "url": "https://www.ebay.com/itm/206751771507",
+    "title": "Pokemon TCG English Base Set Blastoise #2/102 Holo Rare HP 100 WOTC"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 137.5,
+    "url": "https://www.ebay.com/itm/940145766217",
+    "title": "Pokemon Base Set Blastoise Holo 2/102 LP WOTC"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 64.56,
+    "url": "https://www.ebay.com/itm/267863724322",
+    "title": "Pokemon TCG Blastoise 2/102 Base Set Holo WOTC Rare LP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 105.0,
+    "url": "https://www.ebay.com/itm/257893441016",
+    "title": "Pokemon Base Set Blastoise Holo Rare Card 002/102 Unlimited LP"
+   }
+  ],
+  "note": "Correct page (Base Set unlimited holo); guide $80.75 vs stored $84.90 (-5%)."
+ },
+ {
+  "id": "SEALED-0030",
+  "status": "unresolved",
+  "unitUSD": null,
+  "basis": "none",
+  "sourceUrl": "https://www.pricecharting.com/search-products?type=prices&q=perfect+order+booster+bundle",
+  "read": "2026-12-12",
+  "comps": [],
+  "note": "PriceCharting has no ETB + Booster Bundle 2-pack product for Perfect Order, and eBay sold search blocked automated fetches (403). Best lead: PriceCharting retail ETB $62.37 (pokemon-perfect-order/elite-trainer-box) + Booster Bundle $35.00 (pokemon-perfect-order/booster-bundle) = about $97 in parts vs stored $79.30; retailer/SKU still pending barcode."
+ },
+ {
+  "id": "SEALED-0029",
+  "status": "confirmed",
+  "unitUSD": 80.0,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/elite-trainer-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 73.66,
+    "url": "https://www.ebay.com/itm/206748287435",
+    "title": "Pokemon Delta Reign Elite Trainer Box New Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 64.98,
+    "url": "https://www.ebay.com/itm/128240989504",
+    "title": "Pokemon TCG Delta Reign Elite Trainer Box English 6+ Rayquaza"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 75.04,
+    "url": "https://www.ebay.com/itm/117562217449",
+    "title": "Pokemon TCG: Delta Reign Elite Trainer Box (ETB) - Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 65.97,
+    "url": "https://www.ebay.com/itm/880184041234",
+    "title": "Pokemon TCG Delta Reign Elite Trainer Box New & Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 67.0,
+    "url": "https://www.ebay.com/itm/198841821081",
+    "title": "Pokemon TCG ME06 Delta Reign Elite Trainer Box Factory Sealed New ETB"
+   }
+  ],
+  "note": "Old source was a pallet.club leaderboard. PriceCharting retail ETB guide $80.00 vs stored $73.66 (+8.6%); note the latest eBay sales cluster at $65-75, below the guide, so the stored $73.66 is a fair sale price."
+ },
+ {
+  "id": "SEALED-0013",
+  "status": "confirmed",
+  "unitUSD": 71.12,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/booster-bundle",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 59.95,
+    "url": "https://www.ebay.com/itm/198850073883",
+    "title": "Pokemon TCG Mega Evolution Ascended Heroes Booster Bundle Box English 2026"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 80.05,
+    "url": "https://www.ebay.com/itm/267858969421",
+    "title": "Pokemon TCG Ascended Heroes Booster Bundle 6 Booster Packs Mega Evolution Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 77.47,
+    "url": "https://www.ebay.com/itm/800998728019",
+    "title": "Pokemon TCG Mega Evolution Ascended Heroes Booster Bundle Box 6 Packs English"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 70.0,
+    "url": "https://www.ebay.com/itm/960283161123",
+    "title": "Pokemon TCG Mega Evolution Ascended Heroes Booster Bundle Sealed"
+   }
+  ],
+  "note": "Old source was a generic cardtrack.com listing page. PriceCharting guide $71.12 vs stored $72.64 (-2%)."
+ },
+ {
+  "id": "SEALED-0027",
+  "status": "confirmed",
+  "unitUSD": 69.52,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/elite-trainer-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 70.0,
+    "url": "https://www.ebay.com/itm/366863973846",
+    "title": "Pokemon TCG Mega Evolution Chaos Rising Elite Trainer Box ETB Factory Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 64.99,
+    "url": "https://www.ebay.com/itm/227651986572",
+    "title": "Pokemon Mega Evolution Chaos Rising Elite Trainer Box ETB - New/Sealed"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 74.99,
+    "url": "https://www.ebay.com/itm/267863546199",
+    "title": "Pokemon Chaos Rising Elite Trainer Box ETB"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 70.0,
+    "url": "https://www.ebay.com/itm/206632246430",
+    "title": "Pokemon Chaos Rising ETB Elite Trainer Box NEW SEALED"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 65.0,
+    "url": "https://www.ebay.com/itm/840204586282",
+    "title": "Pokemon Chaos Rising Elite Trainer Box ETB Factory Sealed"
+   }
+  ],
+  "note": "Old source was a pallet.club leaderboard. PriceCharting retail ETB guide $69.52 vs stored $67.76 (+3%)."
+ },
+ {
+  "id": "SLAB-009-05",
+  "status": "confirmed",
+  "unitUSD": 65.0,
+  "basis": "PriceCharting Grade 9",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/mewtwo-52",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 69.0,
+    "url": "https://www.ebay.com/itm/900143841271",
+    "title": "2023 POKEMON SVP PROMO MEWTWO HOLO ENGLISH #052 PSA 9"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 79.99,
+    "url": "https://www.ebay.com/itm/940149893292",
+    "title": "2023 Pokemon TCG SVP EN Mewtwo Promo #052 151 Ultra Premium Collection PSA 9"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 60.0,
+    "url": "https://www.ebay.com/itm/117544099701",
+    "title": "2023 POKEMON SVP PROMOS 151 ULTRA-PREMIUM COLLECTION #052 MEWTWO PSA 9"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 65.0,
+    "url": "https://www.ebay.com/itm/137977102441",
+    "title": "Pokemon Mewtwo 052 Holo Promo Scarlet & Violet 151 UPC PSA 9 English"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 76.0,
+    "url": "https://www.ebay.com/itm/840184663652",
+    "title": "2023 POKEMON SVP EN-SV BLACK STAR PROMO #052 MEWTWO PSA 9"
+   }
+  ],
+  "note": "Old source marketrare.com (not allowed). PriceCharting SVP Mewtwo #052 Grade 9 is $65.00, same as stored; the five latest PSA 9 eBay sales run $60-80."
+ },
+ {
+  "id": "RAW-0032",
+  "status": "confirmed",
+  "unitUSD": 61.74,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/kadabra-1st-edition-32",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 51.0,
+    "url": "https://www.ebay.com/itm/147714162439",
+    "title": "Pokemon Shadowless Kadabra 1st Edition Base Set 32/102 HP60 1999"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 50.0,
+    "url": "https://www.ebay.com/itm/366353220351",
+    "title": "Pokemon Kadabra 1st Edition Base Set Shadowless 32/102 Uncommon 1999 WOTC"
+   },
+   {
+    "date": "2026-11-28",
+    "price": 57.56,
+    "url": "https://www.ebay.com/itm/227494432835",
+    "title": "Kadabra 32/102 Uncommon Base Set Shadowless Pokemon 1st Edition MP"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 38.79,
+    "url": "https://www.ebay.com/itm/377649266147",
+    "title": "Pokemon Base Set Kadabra 1st Edition 32/102 1999 - Heavily Played Small Crease"
+   }
+  ],
+  "note": "Correct page; guide $61.74 vs stored $60.87. Skipped a $194.82 outlier sale (2026-12-06) that is likely NM/high-grade raw."
+ },
+ {
+  "id": "VINT-064-13",
+  "status": "confirmed",
+  "unitUSD": 57.24,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/item-finder-1st-edition-74",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 44.99,
+    "url": "https://www.ebay.com/itm/267846613378",
+    "title": "1999 Pokemon Base Set Item Finder #74/102 1st Edition Shadowless Rare"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 70.0,
+    "url": "https://www.ebay.com/itm/198829896360",
+    "title": "Pokemon Item Finder 74/102 Base Set 1st Edition Shadowless Rare"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 65.66,
+    "url": null,
+    "title": "Item Finder #74 Near Mint English 1st Edition (TCGplayer sale)"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 52.0,
+    "url": "https://www.ebay.com/itm/920176216377",
+    "title": "NM Item Finder 74/102 1st Edition Base Set English 1999 WOTC Rare"
+   }
+  ],
+  "note": "Correct page; guide $57.24 vs stored $52.52 (+9%, within tolerance). Value assumes the 1st Edition stamp is confirmed; unlimited is far cheaper."
+ },
+ {
+  "id": "SEALED-0040",
+  "status": "confirmed",
+  "unitUSD": 51.89,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-mewtwo-ex-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 58.0,
+    "url": "https://www.ebay.com/itm/257864782943",
+    "title": "Pokemon TCG Team Rocket's Mewtwo Ex Box Destined Rivals New Sealed"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 52.2,
+    "url": "https://www.ebay.com/itm/117556479403",
+    "title": "Pokemon TCG Team Rockets Mewtwo ex Box destined rivals new unopened"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 52.2,
+    "url": "https://www.ebay.com/itm/117556481646",
+    "title": "Pokemon TCG Team Rocket's Mewtwo ex box new unopened destined rivals"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 39.94,
+    "url": null,
+    "title": "Team Rocket's Mewtwo ex Box Unopened English (TCGplayer sale)"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 50.85,
+    "url": null,
+    "title": "Team Rocket's Mewtwo ex Box Unopened English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source zardix.com (not allowed). PriceCharting lists this box under Destined Rivals: guide $51.89 vs stored $48.95 (+6%)."
+ },
+ {
+  "id": "RAW-0450",
+  "status": "confirmed",
+  "unitUSD": 41.55,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-mewtwo-ex-240",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 40.0,
+    "url": "https://www.ebay.com/itm/257892530238",
+    "title": "Pokemon Team Rocket's Mewtwo ex 240/182 Destined Rivals Gold Hyper Rare (NM)"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 31.0,
+    "url": "https://www.ebay.com/itm/840192900361",
+    "title": "Pokemon Destined Rivals Team Rocket's Mewtwo ex Hyper Rare Gold 240/182"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 47.99,
+    "url": "https://www.ebay.com/itm/147655940529",
+    "title": "Team Rocket's Mewtwo ex 240/182 Destined Rivals Gold Hyper Rare Pokemon Card NM"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 48.0,
+    "url": "https://www.ebay.com/itm/820184515647",
+    "title": "Pokemon Team Rocket's Mewtwo ex 240/182 Gold Secret Rare Destined Rivals NM/M"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 48.0,
+    "url": "https://www.ebay.com/itm/920052222202",
+    "title": "2025 Pokemon Destined Rivals Team Rocket's Mewtwo ex 240/182 Hyper Rare Holo"
+   }
+  ],
+  "note": "Old source tcgprices.app (not allowed); PriceCharting Ungraded for #240 is $41.55 vs stored $43.60 (-5%)."
+ },
+ {
+  "id": "SEALED-0009",
+  "status": "corrected",
+  "unitUSD": 36.99,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-journey-together/booster-bundle",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 31.0,
+    "url": "https://www.ebay.com/itm/257887641093",
+    "title": "Pokemon TCG Journey Together Booster Bundle SEALED NEW"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 32.0,
+    "url": "https://www.ebay.com/itm/940143220637",
+    "title": "Factory Sealed Pokemon Card TCG Scarlet & Violet Journey Together Booster Bundle"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 43.99,
+    "url": "https://www.ebay.com/itm/860221742425",
+    "title": "Pokemon TCG Scarlet & Violet Journey Together Booster Bundle Box 6 Packs English"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 32.0,
+    "url": "https://www.ebay.com/itm/960270362808",
+    "title": "Pokemon TCG Scarlet & Violet Journey Together Booster Bundle Box (6 Packs)"
+   }
+  ],
+  "note": "Old source was a generic cardtrack.com listing page. PriceCharting guide $36.99 vs stored $42.49 (-13%); recent eBay sales $31-44."
+ },
+ {
+  "id": "RAW-0359",
+  "status": "unresolved",
+  "unitUSD": null,
+  "basis": "none",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-heartgold-&-soulsilver/donphan-107",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 19.0,
+    "url": "https://www.ebay.com/itm/801020008214",
+    "title": "Pokemon TCG Donphan Prime 107/123 Holo Ultra Rare HeartGold SoulSilver 2010 Mp"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 14.5,
+    "url": "https://www.ebay.com/itm/940131875426",
+    "title": "DONPHAN 2010 POKEMON HEARTGOLD & SOULSILVER 107/123 RARE HOLO"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/820402308783",
+    "title": "Donphan Prime Holo #107 HeartGold SoulSilver Pokemon TCG"
+   }
+  ],
+  "note": "Identity doubtful: Donphan Prime 107/123 is a HeartGold & SoulSilver card; Celebrations Classic Collection has no Donphan Prime, so the stated set/variant does not exist. If it is the HGSS card, PriceCharting Ungraded is $18.07 (vs stored $40 from a single eBay listing); confirm the set from the card itself."
+ },
+ {
+  "id": "VINT-065-23",
+  "status": "corrected",
+  "unitUSD": 28.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/devolution-spray-1st-edition-72",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 11.99,
+    "url": "https://www.ebay.com/itm/227622854827",
+    "title": "Devolution Spray 72/102 Base Set (Shadowless) Rare 1st Edition Pokemon DM"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 44.99,
+    "url": "https://www.ebay.com/itm/960150446878",
+    "title": "Pokemon Devolution Spray 1st Edition Base Set (072/102) Shadowless WOTC 1999"
+   },
+   {
+    "date": "2026-11-28",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/840112638258",
+    "title": "SMALL CREASE 1st Ed Devolution Spray 72/102 Pokemon TCG Rare Base Set Shadowless"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 45.61,
+    "url": "https://www.ebay.com/itm/307197451689",
+    "title": "Devolution Spray 72/102 1st Edition Rare Base Set Shadowless Pokemon MP"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 26.0,
+    "url": "https://www.ebay.com/itm/820374787984",
+    "title": "Pokemon TCG Base Set 1st Edition Devolution Spray Trainer 72/102 1999 ENG"
+   }
+  ],
+  "note": "Old source was pokeinvest.io (not allowed); PriceCharting Ungraded for 1st Edition #72 is $28.49 vs stored $39.95. Assumes the 1st Edition stamp is confirmed."
+ },
+ {
+  "id": "SLAB-004-06",
+  "status": "corrected",
+  "unitUSD": 19.23,
+  "basis": "PriceCharting CGC 10 Pristine",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-glory-of-team-rocket/team-rocket%27s-weezing-105",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-05",
+    "price": 18.0,
+    "url": null,
+    "title": "2025 Japanese SV Glory Of The Rocket Gang AR #105 Team Rocket's Weezing CGC 10 Pristine (Fanatics sale)"
+   },
+   {
+    "date": "2026-11-10",
+    "price": 21.0,
+    "url": null,
+    "title": "Team Rocket's Weezing AR #105 CGC 10 Pristine (Fanatics sale)"
+   },
+   {
+    "date": "2026-11-04",
+    "price": 16.0,
+    "url": null,
+    "title": "Team Rocket's Weezing AR #105 CGC 10 Pristine (Fanatics sale)"
+   },
+   {
+    "date": "2026-11-02",
+    "price": 12.0,
+    "url": null,
+    "title": "Team Rocket's Weezing AR #105 CGC 10 Pristine (Fanatics sale)"
+   },
+   {
+    "date": "2026-09-22",
+    "price": 22.5,
+    "url": "https://www.ebay.com/itm/117399046447",
+    "title": "Team Rocket's Weezing AR #105 Glory of the Rocket Gang CGC 10 Pristine"
+   }
+  ],
+  "note": "Right card page, but the stored $39.50 tracks the PSA 10 column ($38.00). PriceCharting CGC 10 Pristine is $19.23 and recent Pristine sales run $12-22."
+ },
+ {
+  "id": "SEALED-0042",
+  "status": "corrected",
+  "unitUSD": 31.03,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/pokemon-day-2026-collection-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 31.68,
+    "url": "https://www.ebay.com/itm/117552173114",
+    "title": "Pokemon TCG Pokemon Day 2026 Collection Box Pikachu Promo 3 Boosters English"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 28.0,
+    "url": "https://www.ebay.com/itm/377713757427",
+    "title": "Pokemon Day 2026 Collection Box Pikachu Promo Coin Boosters - Sealed - See Notes"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 32.0,
+    "url": "https://www.ebay.com/itm/820415096062",
+    "title": "Pokemon Day 2026 30th Collection Box Pikachu Stamped Promo 3 Booster Packs New"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 29.99,
+    "url": "https://www.ebay.com/itm/801004115223",
+    "title": "Pokemon TCG Pokemon Day 2026 Collection Box Pikachu 1 Promo Card Coin 3 Packs"
+   }
+  ],
+  "note": "Old source mastersetlist.com (not allowed). PriceCharting guide $31.03 vs stored $38.18 (-19%); sealed eBay sales $28-32."
+ },
+ {
+  "id": "SEALED-0041",
+  "status": "confirmed",
+  "unitUSD": 37.79,
+  "basis": "PriceCharting sealed (Ungraded)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/mega-kangaskhan-ex-box",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 24.5,
+    "url": "https://www.ebay.com/itm/377697690649",
+    "title": "Pokemon MEGA KANGASKHAN EX BOX 4 Booster Packs Foil Promo & oversize Lenticular"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 37.0,
+    "url": null,
+    "title": "Mega Kangaskhan ex Box (TCGplayer sale)"
+   },
+   {
+    "date": "2026-09-01",
+    "price": 28.0,
+    "url": "https://www.ebay.com/itm/178437802486",
+    "title": "Pokemon TCG Mega Kangaskhan-EX Box Promo Oversized Card Booster English"
+   }
+  ],
+  "note": "Old source zardix.com (not allowed). PriceCharting guide $37.79 vs stored $36.53. Caution: older eBay sales on that page cite 104/132 and may be a different (older) Kangaskhan box, so the guide may blend two products; the one recent lenticular eBay sale was $24.50."
+ },
+ {
+  "id": "RAW-0087",
+  "status": "corrected",
+  "unitUSD": 40.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/caterpie-1st-edition-45",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 40.0,
+    "url": "https://www.ebay.com/itm/377673415879",
+    "title": "Caterpie Base Set 1st Edition Shadowless 45/102 Pokemon Card Vintage TCG"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 75.0,
+    "url": "https://www.ebay.com/itm/900133867449",
+    "title": "Caterpie 1st Edition shadowless Pokemon Base Set 45/102 40 HP English 1999 WotC"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 42.5,
+    "url": "https://www.ebay.com/itm/940143408397",
+    "title": "1999 Pokemon Caterpie 45/102 1st Edition Shadowless Base Set WOTC"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 28.09,
+    "url": "https://www.ebay.com/itm/880128143847",
+    "title": "Caterpie 45/102 - Base Set Shadowless 1st Edition Common Pokemon TCG HP"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 45.95,
+    "url": "https://www.ebay.com/itm/327449719836",
+    "title": "1999 Pokemon Caterpie 45/102 1st Edition Shadowless Base Set WOTC NM"
+   }
+  ],
+  "note": "Correct page; guide has risen to $40.00 from the stored $34.78 (+15%)."
+ },
+ {
+  "id": "SLAB-001-09",
+  "status": "corrected",
+  "unitUSD": 64.56,
+  "basis": "PriceCharting Grade 9",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-go/mewtwo-vstar-84",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-05",
+    "price": 46.0,
+    "url": "https://www.ebay.com/itm/407388885420",
+    "title": "CGC 9 Mint Mewtwo VSTAR Rainbow Secret Rare Japanese 084/071"
+   },
+   {
+    "date": "2026-10-05",
+    "price": 110.1,
+    "url": "https://www.ebay.com/itm/117426028675",
+    "title": "2022 Pokemon GO Japanese Hyper Rare #084 Full Art Mewtwo VSTAR PSA 9"
+   },
+   {
+    "date": "2026-09-12",
+    "price": 37.85,
+    "url": "https://www.ebay.com/itm/178486309688",
+    "title": "Mewtwo VSTAR 084/071 Hyper Rare Pokemon Go Japanese ACE 9"
+   }
+  ],
+  "note": "Old source collectsherpa.com (not allowed). PriceCharting Grade 9 is $64.56 (ungraded $27.89) vs stored $32.40, but that column is lifted by PSA 9 sales (~$110); the only recent CGC 9 sale was $46.00, so a realistic CGC 9 price is about $46. No listing prices the misaligned-texture error separately."
+ },
+ {
+  "id": "RAW-0050",
+  "status": "confirmed",
+  "unitUSD": 32.24,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/sandshrew-1st-edition-62",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/128225362374",
+    "title": "Sandshrew 62/102 - Pokemon TCG - 1st Edition 1999 Base Set Shadowless"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/267851310286",
+    "title": "Pokemon Base Set 1st Edition Shadowless Sandshrew Card #62/102"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 32.23,
+    "url": null,
+    "title": "Sandshrew 1st Edition #62 (TCGplayer sale)"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 31.17,
+    "url": "https://www.ebay.com/itm/860173965920",
+    "title": "Pokemon Cards: Base Set 1st Edition Common: Sandshrew 62/102"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 17.99,
+    "url": "https://www.ebay.com/itm/940115446238",
+    "title": "Sandshrew 62/102 1st Edition Shadowless Common 1999 Base Set Pokemon Card MP"
+   }
+  ],
+  "note": "Correct page; guide $32.24 vs stored $30.09 (+7%). Played copies sell near $18-20."
+ },
+ {
+  "id": "RAW-0030",
+  "status": "confirmed",
+  "unitUSD": 30.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/vulpix-1st-edition-68",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 29.99,
+    "url": "https://www.ebay.com/itm/327483772612",
+    "title": "Pokemon Card - Vulpix Base Set 68/102 1st Edition Shadowless Common Gray Stamp"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 28.99,
+    "url": "https://www.ebay.com/itm/327482915586",
+    "title": "Pokemon Card - Vulpix Base Set 68/102 1st Edition Shadowless Common"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 21.99,
+    "url": "https://www.ebay.com/itm/920114215385",
+    "title": "Pokemon Vulpix 68/102 1st Edition Shadowless Base Set Common LP"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 34.96,
+    "url": "https://www.ebay.com/itm/407343338840",
+    "title": "Pokemon Vulpix 68/102 1st Edition Shadowless Base Set Common LP"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 20.0,
+    "url": "https://www.ebay.com/itm/920162549009",
+    "title": "Vulpix 68/102 1st Edition Base Set English 1999 WOTC Common Pokemon TCG"
+   }
+  ],
+  "note": "Correct page; guide $30.00 vs stored $29.99."
+ },
+ {
+  "id": "SLAB-002-02",
+  "status": "corrected",
+  "unitUSD": 55.0,
+  "basis": "PriceCharting Grade 9.5",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-evolving-skies/glaceon-vmax-208",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-03-21",
+    "price": 39.72,
+    "url": "https://www.ebay.com/itm/236679791186",
+    "title": "CGC 9.5 Glaceon Vmax 208/203 Rainbow Rare Holo Evolving Skies"
+   },
+   {
+    "date": "2024-05-19",
+    "price": 21.5,
+    "url": "https://www.ebay.com/itm/235562883429",
+    "title": "Pokemon GLACEON VMAX 208/203 (Secret Rainbow Rare) Evolving Skies - CGC 9.5 Mint"
+   },
+   {
+    "date": "2024-05-02",
+    "price": 32.99,
+    "url": "https://www.ebay.com/itm/176303197000",
+    "title": "CGC GEM MINT 9.5 Pokemon Card GLACEON VMAX 208/203 Rainbow Rare Evolving Skies"
+   }
+  ],
+  "note": "Old source marketrare.com (not allowed). PriceCharting Grade 9.5 is $55.00 (ungraded $34.17) vs stored $28.80, but 9.5 sales are thin and the latest CGC 9.5 sold at $39.72 (March 2026); a realistic CGC 9.5 price is $40-55."
+ },
+ {
+  "id": "SLAB-001-01",
+  "status": "confirmed",
+  "unitUSD": 25.55,
+  "basis": "PriceCharting CGC 10",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-lost-origin/magnezone-vstar-198",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-07-31",
+    "price": 45.61,
+    "url": "https://www.ebay.com/itm/377377378281",
+    "title": "Magnezone VSTAR Pokemon (2022) Lost Origin Rainbow Rare Holo CGC 10 GEM 198/196"
+   },
+   {
+    "date": "2026-01-29",
+    "price": 30.0,
+    "url": "https://www.ebay.com/itm/157353287317",
+    "title": "2022 Pokemon Lost Origin Magnezone VSTAR #198 Rainbow CGC 10"
+   },
+   {
+    "date": "2025-12-07",
+    "price": 10.0,
+    "url": "https://www.ebay.com/itm/167967997857",
+    "title": "Pokemon TCG Magnezone VSTAR Secret Rare Lost Origin 198/196 CGC 10"
+   },
+   {
+    "date": "2025-10-26",
+    "price": 24.99,
+    "url": "https://www.ebay.com/itm/336243631665",
+    "title": "MAGNEZONE VSTAR Lost Origin Holo Rare #198 CGC 10 Pokemon"
+   },
+   {
+    "date": "2025-10-16",
+    "price": 16.5,
+    "url": "https://www.ebay.com/itm/389068521214",
+    "title": "Magnezone VSTAR 2022 Pokemon Lost Origin #198/196 Rainbow Rare CGC 10"
+   }
+  ],
+  "note": "Correct page; PriceCharting CGC 10 is $25.55 vs stored $27.07 (-6%). CGC 10 sales are sparse and scattered ($10-46)."
+ },
+ {
+  "id": "SLAB-002-07",
+  "status": "corrected",
+  "unitUSD": 45.0,
+  "basis": "eBay sold (only Pristine-titled sale)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-matchless-fighter/galarian-slowking-vmax-88",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-10-29",
+    "price": 45.0,
+    "url": "https://www.ebay.com/itm/366767404110",
+    "title": "Galarian Slowking Vmax 088/070 CGC 10 S5a Peerless Fighters HR Pokemon PRISTINE"
+   },
+   {
+    "date": "2026-04-10",
+    "price": 32.95,
+    "url": "https://www.ebay.com/itm/277304050387",
+    "title": "CGC 10 Galarian Slowking Vmax 088/070 Pokemon Matchless Fighters 2021 Japanese"
+   },
+   {
+    "date": "2024-07-16",
+    "price": 20.0,
+    "url": "https://www.ebay.com/itm/326194011041",
+    "title": "CGC Gem mint 10 Galarian Slowking VMAX 088/070 s5a Pokemon Japanese Fighters"
+   }
+  ],
+  "note": "Old source courtyard.io (not allowed). PriceCharting shows CGC 10 Pristine $80.00 but with zero recorded Pristine sales, CGC 10 $44.27, ungraded $9.68. The one sale titled CGC 10 Pristine went for $45.00 (2026-10-29), used here instead of the unsupported $80 guide; stored $26.40 was too low."
+ },
+ {
+  "id": "VINT-050-12",
+  "status": "confirmed",
+  "unitUSD": 25.47,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-leaders%27-stadium/brock%27s-ninetales-38",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 26.0,
+    "url": "https://www.ebay.com/itm/800999988622",
+    "title": "1998 Pokemon Japanese Gym Heroes #038 Brock's Ninetales Holo"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 20.82,
+    "url": "https://www.ebay.com/itm/840062780523",
+    "title": "Vintage 1998 Japanese Pokemon Brock's Ninetales Holo #38 Leaders Stadium"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 29.99,
+    "url": "https://www.ebay.com/itm/366368210145",
+    "title": "MINT Brock's Ninetales Pokemon Trading Card Gym Set Japanese, Holo - 038"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 13.13,
+    "url": "https://www.ebay.com/itm/366801610473",
+    "title": "Brock's Ninetales No. 038 Gym Heroes Japanese Pokemon DMG"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 34.99,
+    "url": "https://www.ebay.com/itm/178127218799",
+    "title": "Pokemon Brock's Ninetales 038 Japanese Holo 1996 70 HP Stage 1"
+   }
+  ],
+  "note": "Set was provisional, but PriceCharting has only one Japanese Brock's Ninetales: No. 038 holo in Leaders' Stadium (none in Challenge from the Darkness), so the identity resolves there. Ungraded $25.47 vs stored $25.14."
+ }
+]

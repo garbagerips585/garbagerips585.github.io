@@ -1,0 +1,1554 @@
+[
+ {
+  "id": "RAW-0093",
+  "status": "confirmed",
+  "unitUSD": 22.49,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/nidorino-1st-edition-37",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 16.0,
+    "url": "https://www.ebay.com/itm/147720164095",
+    "title": "1999 Pokemon TCG Base Set 1st Edition Shadowless Nidorino 37/102 MP"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/960289469052",
+    "title": "Pokemon TCG Nidorino Base Set 37/102 1st Edition Shadowless Rare"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 12.59,
+    "url": "https://www.ebay.com/itm/227653048417",
+    "title": "Pokemon Card - Nidorino Base Set 37/102 1st Edition Shadowless Uncommon"
+   }
+  ],
+  "note": "Same PriceCharting page as the workbook; ungraded now $22.49 vs $24.55 (within ~10%)."
+ },
+ {
+  "id": "RAW-0053",
+  "status": "confirmed",
+  "unitUSD": 25.85,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/onix-1st-edition-56",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 33.77,
+    "url": "https://www.ebay.com/itm/860173952846",
+    "title": "Pokemon Cards: Base Set 1st Edition Common: Onix 56/102"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/137948641846",
+    "title": "ONIX 56/102 1ST EDITION BASE SET SHADOWLESS 90HP 1999 POKEMON TCG C45"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 21.08,
+    "url": "https://www.ebay.com/itm/407394804571",
+    "title": "Pokemon Onix Base Set 1st Edition Shadowless 56/102 Vintage NM"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded now $25.85 vs $24.04 (within ~10%)."
+ },
+ {
+  "id": "RAW-0088",
+  "status": "corrected",
+  "unitUSD": 26.26,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/raichu-14",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 8.5,
+    "url": "https://www.ebay.com/itm/940145690062",
+    "title": "RAICHU 1999 POKEMON FOSSIL 14/62 RARE HOLO Q9092"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 30.0,
+    "url": "https://www.ebay.com/itm/860216545812",
+    "title": "Raichu Fossil Holo Rare 14/62 1999 Wizards English 90 HP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 26.0,
+    "url": "https://www.ebay.com/itm/940140826434",
+    "title": "RAICHU 1999 POKEMON FOSSIL 14/62 RARE HOLO Q7689"
+   }
+  ],
+  "note": "Right page; ungraded rose to $26.26 from $22.99 (+14%); recent solds are wide ($8.50 to $40) on condition."
+ },
+ {
+  "id": "VINT-064-11",
+  "status": "corrected",
+  "unitUSD": 39.95,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/professor-oak-1st-edition-88",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 21.6,
+    "url": "https://www.ebay.com/itm/407409536339",
+    "title": "Wizards of the Coast Pokemon TCG Professor Oak Base Set 1ST ED PRISTINE 88/102"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 49.0,
+    "url": "https://www.ebay.com/itm/840198427347",
+    "title": "1999 Pokemon Base Set 1st Edition Professor Oak 88/102 Shadowless Trainer NM"
+   }
+  ],
+  "note": "1st Edition page now reads $39.95 vs $22.49; the 1st Edition stamp is only 'apparent' in the workbook, so confirm it (Unlimited Oak is worth a few dollars)."
+ },
+ {
+  "id": "RAW-0441",
+  "status": "confirmed",
+  "unitUSD": 22.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/mega-dragonite-ex-271",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 12.5,
+    "url": "https://www.ebay.com/itm/940145468099",
+    "title": "Mega Dragonite EX 2025 Pokemon Ascended Heroes 271/217 Mega Attack Rare Q8404"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 25.0,
+    "url": "https://www.ebay.com/itm/801029215080",
+    "title": "Mega Dragonite ex 271/217 Mega Attack Rare Ascended Heroes Pokemon Holo NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 35.0,
+    "url": "https://www.ebay.com/itm/801021496354",
+    "title": "Mega Dragonite ex 271/217 Mega Attack Rare Ascended Heroes Pokemon Holo NM"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $22.00 matches the $22.23."
+ },
+ {
+  "id": "RAW-0103",
+  "status": "confirmed",
+  "unitUSD": 23.69,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/diglett-1st-edition-47",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 32.47,
+    "url": "https://www.ebay.com/itm/860173925050",
+    "title": "Pokemon Cards: Base Set 1st Edition Common: Diglett 47/102"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 14.0,
+    "url": "https://www.ebay.com/itm/147710121182",
+    "title": "Diglett 47/102 Common Base Set Shadowless Pokemon 1st Edition Lightly Played"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 29.99,
+    "url": "https://www.ebay.com/itm/326978339708",
+    "title": "Pokemon Card - Diglett Base Set (Shadowless) 47/102 Common 1st Edition"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded now $23.69 vs $21.70 (about 9%)."
+ },
+ {
+  "id": "RAW-0348",
+  "status": "confirmed",
+  "unitUSD": 21.27,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-delta-reign/eevee-114",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 20.0,
+    "url": "https://www.ebay.com/itm/138002156606",
+    "title": "Eevee 114/103 Illustration Rare Delta Reign Pokemon Holo Near Mint"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 14.44,
+    "url": "https://www.ebay.com/itm/257873053352",
+    "title": "Eevee 114/103 Pokemon TCG: Delta Reign - Illustration Rare - PACK FRESH"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/377725413775",
+    "title": "Eevee Illustration Rare 114/103 Pokemon Delta Reign"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $21.27 matches the $21.37."
+ },
+ {
+  "id": "RAW-0089",
+  "status": "confirmed",
+  "unitUSD": 20.72,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/koffing-1st-edition-51",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 45.18,
+    "url": "https://www.ebay.com/itm/900104865818",
+    "title": "Pokemon Card Koffing Shadowless 1st Edition Base Set Common 51/102 Near Mint"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 18.99,
+    "url": "https://www.ebay.com/itm/327265528698",
+    "title": "Pokemon Card - Koffing Base Set Shadowless 51/102 1st Edition Common"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 27.0,
+    "url": "https://www.ebay.com/itm/156197675520",
+    "title": "Pokemon Cards: Base Set 1st Edition Common: Koffing 51/102"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded unchanged at $20.72."
+ },
+ {
+  "id": "SLAB-003-09",
+  "status": "corrected",
+  "unitUSD": 17.75,
+  "basis": "PriceCharting Grade 9 (PSA 9)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chilling-reign/tornadus-vmax-209",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-02-28",
+    "price": 14.5,
+    "url": "https://www.ebay.com/itm/298029007138",
+    "title": "2021 POKEMON SWORD & SHIELD CHILLING REIGN SECRET FULL ART/TORNADUS VMAX PSA 9 #209"
+   },
+   {
+    "date": "2025-11-22",
+    "price": 16.51,
+    "url": "https://www.ebay.com/itm/306600635449",
+    "title": "2021 POKEMON SWORD & SHIELD CHILLING REIGN SECRET FULL ART/TORNADUS VMAX PSA 9 #209"
+   },
+   {
+    "date": "2025-05-15",
+    "price": 15.0,
+    "url": "https://www.ebay.com/itm/197199388921",
+    "title": "2022 Pokemon Chilling Reign Tornadus Vmax Secret Rare #209 PSA 9"
+   }
+  ],
+  "note": "Old source was an aggregator; PriceCharting Grade 9 is $17.75 and PSA 9 solds run $14.50 to $16.51, so $20 was about 11% high."
+ },
+ {
+  "id": "VINT-055-12",
+  "status": "corrected",
+  "unitUSD": 10.81,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/flareon-19",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 15.62,
+    "url": "https://www.ebay.com/itm/237136168005",
+    "title": "Flareon 19/64 Rare Jungle Pokemon Unlimited Moderately Played"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 8.0,
+    "url": "https://www.ebay.com/itm/147720460441",
+    "title": "1999 Pokemon: Jungle - Flareon 19 (#19/64, Unlimited, Rare, Moderately Played)"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 9.99,
+    "url": "https://www.ebay.com/itm/960261994608",
+    "title": "FLAREON 19/64 JUNGLE SET NON HOLO RARE 70HP 1999 POKEMON TCG E60"
+   }
+  ],
+  "note": "Old price was a single eBay listing; PriceCharting Unlimited non-holo 19/64 is $10.81, about half the $20."
+ },
+ {
+  "id": "RAW-0100",
+  "status": "corrected",
+  "unitUSD": 23.31,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/tangela-1st-edition-66",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 23.0,
+    "url": "https://www.ebay.com/itm/147708179604",
+    "title": "Pokemon Cards: Base Set 1st Edition Shadowless Common: Tangela 66/102"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 21.0,
+    "url": "https://www.ebay.com/itm/147512950069",
+    "title": "Tangela 66/102 Common Base Set Shadowless Pokemon 1st Edition Lightly Played"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 6.41,
+    "url": "https://www.ebay.com/itm/227643514500",
+    "title": "Pokemon Tangela 66/102 Base Set 1st Edition Shadowless 1999 WOTC Card HP"
+   }
+  ],
+  "note": "Right page; ungraded now $23.31 vs $19.99 (+17%)."
+ },
+ {
+  "id": "SLAB-003-06",
+  "status": "corrected",
+  "unitUSD": 34.64,
+  "basis": "PriceCharting CGC 10 Pristine",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-dark-phantasma/miss-fortune-sisters-96",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2025-01-15",
+    "price": 25.0,
+    "url": "https://www.ebay.com/itm/375921063775",
+    "title": "Pokemon TCG Dark Phantasma Hyper Rare Miss Fortune Sisters CGC PRISTINE 10 96/71 Japanese"
+   },
+   {
+    "date": "2024-04-30",
+    "price": 50.0,
+    "url": "https://www.ebay.com/itm/305060109034",
+    "title": "CGC Pristine 10 Miss Fortune Sisters 96/71 Dark Phantasma Japanese Pokemon Card"
+   }
+  ],
+  "note": "PriceCharting CGC 10 Pristine reads $34.64 vs $19.66, but only two old Pristine sales back it ($25, $50); CGC 10 (non-Pristine) is $16.95, so treat as thin."
+ },
+ {
+  "id": "SLAB-007-04",
+  "status": "confirmed",
+  "unitUSD": 17.49,
+  "basis": "PriceCharting Grade 9 (PSA 9)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-surging-sparks/hydreigon-ex-223",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-18",
+    "price": 16.08,
+    "url": "https://www.ebay.com/itm/377640705160",
+    "title": "2024 Pokemon Surging Sparks Hydreigon Ex #223/191 PSA 9"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 20.5,
+    "url": "https://www.ebay.com/itm/800886200045",
+    "title": "2024 POKEMON SSP EN HYDREIGON CARD #223 GRADED PSA 9 223/191"
+   },
+   {
+    "date": "2026-10-17",
+    "price": 17.99,
+    "url": "https://www.ebay.com/itm/237097652486",
+    "title": "The Pokemon Company Hydreigon ex 223/191 Sv08 Surging Sparks Holo ENG 2024 PSA 9"
+   }
+  ],
+  "note": "PriceCharting Grade 9 $17.49 vs $19.03 (about 8%), backed by PSA 9 solds of $16 to $20.50."
+ },
+ {
+  "id": "SLAB-002-06",
+  "status": "corrected",
+  "unitUSD": 23.33,
+  "basis": "PriceCharting Ungraded (CGC 9 floor)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chilling-reign/celebi-vmax-199",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-05-24",
+    "price": 18.5,
+    "url": "https://www.ebay.com/itm/287331565851",
+    "title": "Pokemon Celebi VMAX Chilling Reign Secret Rare #199 CGC 9 Mint"
+   },
+   {
+    "date": "2026-09-27",
+    "price": 28.0,
+    "url": "https://www.ebay.com/itm/366681021750",
+    "title": "Pokemon Celebi VMAX 199/198 Chilling Reign Secret Rare Holo Full Art PSA 9 (PSA, not CGC)"
+   },
+   {
+    "date": "2026-09-10",
+    "price": 18.48,
+    "url": "https://www.ebay.com/itm/267776887423",
+    "title": "2021 Pokemon SWSH FA/Celebi VMax Chilling Reign-Secret #199 PSA 9 (PSA, not CGC)"
+   }
+  ],
+  "note": "The $18.50 was one May 2026 CGC 9 sale; raw is now $23.33 and Grade 9 (mostly PSA) $29.28, so a CGC 9 is valued at the raw price as a floor."
+ },
+ {
+  "id": "SLAB-007-01",
+  "status": "confirmed",
+  "unitUSD": 17.0,
+  "basis": "PriceCharting CGC 10",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-surging-sparks/palossand-ex-221",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-04",
+    "price": 15.99,
+    "url": "https://www.ebay.com/itm/880082997665",
+    "title": "Palossand ex 221/191 Pokemon TCG 2024 Surging Sparks Holo Ultra Rare CGC 10"
+   },
+   {
+    "date": "2026-10-30",
+    "price": 18.5,
+    "url": "https://www.ebay.com/itm/900031259617",
+    "title": "2024 POKEMON SURGING SPARKS ULTRA RARE HOLO #221 PALOSSAND EX CGC 10 GEM MINT"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 17.0,
+    "url": null,
+    "title": "2024 Pokemon Scarlet & Violet Surging Sparks Full Art Palossand Ex #221 CGC 10 GEM MINT (Fanatics)"
+   }
+  ],
+  "note": "PriceCharting CGC 10 $17.00 vs $17.99 (within 6%)."
+ },
+ {
+  "id": "RAW-0035",
+  "status": "confirmed",
+  "unitUSD": 16.28,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-fossil/hypno-8",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 25.01,
+    "url": "https://www.ebay.com/itm/377710174314",
+    "title": "1999 Pokemon Fossil Hypno #8/62"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 13.5,
+    "url": "https://www.ebay.com/itm/407423030719",
+    "title": "1999 Pokemon Hypno 8/62 Fossil Unlimited Holo Rare WOTC Vintage MP+"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 8.01,
+    "url": "https://www.ebay.com/itm/900145982525",
+    "title": "1999 Pokemon Fossil Rare HYPNO Holo #8/62- LP"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded $16.28 vs $17.54 (about 7%)."
+ },
+ {
+  "id": "RAW-0472",
+  "status": "confirmed",
+  "unitUSD": 16.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/gladion%27s-final-battle-118",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/880178182430",
+    "title": "Pokemon - Gladions Final Battle Holofoil Pitch Black 118 - TCG NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 18.0,
+    "url": "https://www.ebay.com/itm/820453894524",
+    "title": "Gladion's Final Battle 118/084 Pitch Black Illustration Rare Pokemon TCG NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 15.0,
+    "url": "https://www.ebay.com/itm/407414268218",
+    "title": "ME05: Pitch Black #118/084 Gladion's Final Battle Pokemon TCG"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $16.99 matches the $16.68."
+ },
+ {
+  "id": "VINT-045-09",
+  "status": "corrected",
+  "unitUSD": 19.83,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-southern-islands/lickitung-108",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-09",
+    "price": 32.28,
+    "url": "https://www.ebay.com/itm/407410945730",
+    "title": "Pokemon Lickitung Southern Islands Japanese Near Mint #108"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/377685659454",
+    "title": "Pokemon TCG Japanese Vending Sticker Southern Islands Lickitung #108 (sticker, not card)"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 23.53,
+    "url": "https://www.ebay.com/itm/880158926922",
+    "title": "Pokemon Card Lickitung No.108 Japanese Old-Back Era Southern Island-T.I. 1999"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting Japanese Southern Islands #108 reads $19.83 vs $16.38 (+21%); set is provisional in the workbook."
+ },
+ {
+  "id": "RAW-0051",
+  "status": "corrected",
+  "unitUSD": 18.99,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/machop-1st-edition-52",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 16.5,
+    "url": "https://www.ebay.com/itm/407409582168",
+    "title": "Wizards of the Coast Pokemon TCG Machop Base Set 1st Edition 1999 52/102 50 HP"
+   },
+   {
+    "date": "2026-12-06",
+    "price": 29.87,
+    "url": "https://www.ebay.com/itm/860173942191",
+    "title": "Pokemon Cards: Base Set 1st Edition Common: Machop 52/102"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 0.62,
+    "url": "https://www.ebay.com/itm/237207194634",
+    "title": "Pokemon TCG Machop Base Set First Edition 1999 WOTC 52/102"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded now $18.99 vs $16.20 (+17%)."
+ },
+ {
+  "id": "VINT-054-19",
+  "status": "corrected",
+  "unitUSD": 9.01,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-detective-pikachu/detective-pikachu-10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 9.99,
+    "url": "https://www.ebay.com/itm/307221451736",
+    "title": "Detective Pikachu - Detective Pikachu 10/18 - Rare - LP - Holo"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.25,
+    "url": "https://www.ebay.com/itm/840210601999",
+    "title": "Pokemon TCG Detective Pikachu Detective Pikachu 10/18 Holo"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.79,
+    "url": "https://www.ebay.com/itm/198843217892",
+    "title": "Pokemon TCG Detective Pikachu 10/18 Holo Rare Pokemon Card Pikachu 2019 English"
+   }
+  ],
+  "note": "Old source was checkcardvalue; PriceCharting ungraded is $9.01, well below the $15.73."
+ },
+ {
+  "id": "RAW-0034",
+  "status": "confirmed",
+  "unitUSD": 14.7,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/machamp-1st-edition-8",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 17.5,
+    "url": "https://www.ebay.com/itm/206751799915",
+    "title": "Machamp Pokemon Card 100 HP Holo First Edition Base Set 1999 8/102"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 6.5,
+    "url": "https://www.ebay.com/itm/940145691348",
+    "title": "MACHAMP 1999 POKEMON BASE SET 1ST EDITION 8/102 RARE HOLO B Q9092"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 28.0,
+    "url": "https://www.ebay.com/itm/940145691337",
+    "title": "MACHAMP 1999 POKEMON BASE SET 1ST EDITION 8/102 RARE HOLO Q9092"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded $14.70 vs $15.59 (about 6%)."
+ },
+ {
+  "id": "RAW-0016",
+  "status": "corrected",
+  "unitUSD": 17.42,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-hypno-97",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 17.42,
+    "url": "https://www.ebay.com/itm/920212524041",
+    "title": "Dark Hypno Team Rocket No.097 Holo Excellent Japanese Pokemon Card"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 29.99,
+    "url": "https://www.ebay.com/itm/128239018849",
+    "title": "Pokemon TCG Dark Hypno Rocket Gang Holo Rare 097 Japanese- NM"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 16.0,
+    "url": "https://www.ebay.com/itm/267865698587",
+    "title": "Pokemon Japanese Dark Hypno No.097 Holo Rare - Rocket Gang LP"
+   }
+  ],
+  "note": "Inherited link was Ivysaur 1st Edition; correct PriceCharting Japanese Rocket Gang #97 page reads $17.42 vs $15.28 (+14%)."
+ },
+ {
+  "id": "VINT-032-02",
+  "status": "unresolved",
+  "unitUSD": 8.59,
+  "basis": "PriceCharting Ungraded (regular print)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/ash-ketchum-tv1",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 12.99,
+    "url": "https://www.ebay.com/itm/407411974020",
+    "title": "Ash Ketchum TV1 1999 Topps Pokemon TV Animation Edition Card Pikachu"
+   },
+   {
+    "date": "2026-11-28",
+    "price": 12.99,
+    "url": "https://www.ebay.com/itm/407391603587",
+    "title": "Topps 1999 Pokemon TV Animation Edition TV1 Ash Ketchum"
+   },
+   {
+    "date": "2026-11-26",
+    "price": 9.99,
+    "url": "https://www.ebay.com/itm/960192945709",
+    "title": "Pokemon Ash Ketchum TV1 Pikachu Topps Series 1 First Print UK Edition Pack Fresh"
+   }
+  ],
+  "note": "Foil status unverified: regular TV1 is $8.59, Foil $19.99, Rainbow $85 on PriceCharting; the $14.99 matches none, so confirm the finish."
+ },
+ {
+  "id": "SLAB-009-03",
+  "status": "corrected",
+  "unitUSD": 21.0,
+  "basis": "Fanatics/eBay sold median CGC 9 (PriceCharting Grade 9 tab)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/mimikyu-75",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 21.0,
+    "url": null,
+    "title": "2023 Pokemon Scarlet & Violet Promo Paldean Fates ETB Full Art Mimikyu #75 CGC 9 MINT FIXED (Fanatics)"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 21.0,
+    "url": null,
+    "title": "2023 Pokemon Scarlet & Violet Promo Paldean Fates ETB Full Art Mimikyu #75 CGC 9 MINT FIXED (Fanatics)"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 30.0,
+    "url": null,
+    "title": "2023 Pokemon Scarlet & Violet Promo Paldean Fates ETB Full Art Mimikyu #75 CGC 9 MINT FIXED (Fanatics)"
+   }
+  ],
+  "note": "Old source was Courtyard; CGC 9 sales on the PriceCharting page run $21 to $30 (raw $15.02, Grade 9 mostly PSA $39.88), so $14.40 was low."
+ },
+ {
+  "id": "VINT-050-16",
+  "status": "unresolved",
+  "unitUSD": null,
+  "basis": null,
+  "sourceUrl": "https://www.pricecharting.com/search-products?q=blaine%27s+charmander+japanese&type=prices",
+  "read": "2026-12-12",
+  "comps": [],
+  "note": "Set is provisional and #4 exists in three Japanese printings priced very differently (Challenge from the Darkness $4.88, its Lv.18 version $4.00, Guren Town Gym deck $26.55); identify the set before pricing."
+ },
+ {
+  "id": "RAW-0022",
+  "status": "corrected",
+  "unitUSD": 18.15,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-southern-islands/ledyba",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-01",
+    "price": 20.0,
+    "url": "https://www.ebay.com/itm/920181154159",
+    "title": "Pokemon Japanese Vintage Reverse Holo Ledyba Southern Island 2000 Fukuyama"
+   },
+   {
+    "date": "2026-11-29",
+    "price": 13.5,
+    "url": "https://www.ebay.com/itm/227625719749",
+    "title": "Pokemon TCG Japanese Southern Islands Ledyba Holo HP 40 LV. 12 Fukuyama MP"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 25.0,
+    "url": "https://www.ebay.com/itm/127913353501",
+    "title": "Pokemon TCG Ledyba (1999) Japanese Southern Island Reverse Holo Rare"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded now $18.15 vs $13.85 (+31%); Southern Islands cards are reverse-holo, so the workbook's 'Non-holo' is likely just a label issue."
+ },
+ {
+  "id": "SLAB-002-05",
+  "status": "corrected",
+  "unitUSD": 9.5,
+  "basis": "eBay sold median (CGC 8.5, nearest grade)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-brilliant-stars/arceus-vstar-176",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-09-25",
+    "price": 9.5,
+    "url": "https://www.ebay.com/itm/377503539759",
+    "title": "2022 Pokemon Brilliant Stars Rainbow Rare Holo #176 Arceus VStar NM-MT+ CGC 8.5"
+   },
+   {
+    "date": "2026-07-27",
+    "price": 20.99,
+    "url": "https://www.ebay.com/itm/257389590670",
+    "title": "CGC 8.5 Arceus VSTAR Pokemon 2022 Brilliant Stars 176/172 NM/M+ w/ Sub Grades"
+   },
+   {
+    "date": "2026-04-30",
+    "price": 8.76,
+    "url": "https://www.ebay.com/itm/406885294641",
+    "title": "2022 Pokemon - Arceus VSTAR - Rainbow Rare - 176/172 Brilliant Stars - CGC 8.5"
+   }
+  ],
+  "note": "No CGC 8 sales found; CGC 8.5 solds median $9.50 (raw $14.14, Grade 8 mostly PSA $20.51), so $13.50 is generous for a CGC 8."
+ },
+ {
+  "id": "RAW-0021",
+  "status": "confirmed",
+  "unitUSD": 12.89,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-expansion-pack/magneton-82",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/407401106456",
+    "title": "Magneton 082 Base Set Holo Rare JP 1996 Stage 1 60 HP Pokemon Japanese"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 11.69,
+    "url": "https://www.ebay.com/itm/820404014675",
+    "title": "Magneton No. 082 Holo R Base Set Pokemon 1996 JP MP US Seller"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 18.5,
+    "url": "https://www.ebay.com/itm/407388838516",
+    "title": "1996 Pokemon Japanese Base Set Magneton No.082 Holo Rare"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded $12.89 vs $13.25 (within 3%)."
+ },
+ {
+  "id": "RAW-0484",
+  "status": "confirmed",
+  "unitUSD": 11.93,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-black-bolt/golurk-123",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 14.49,
+    "url": "https://www.ebay.com/itm/900058155382",
+    "title": "Golurk 123/086 Holo Illustration Rare Black Bolt Pokemon Near Mint"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 10.0,
+    "url": "https://www.ebay.com/itm/336927124970",
+    "title": "Pokemon TCG Golurk 123/086 Black Bolt Illustration Rare NM"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 11.0,
+    "url": null,
+    "title": "Golurk - 123/086 #123 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source was fullcardlist; PriceCharting ungraded $11.93 vs $12.52 (within 5%)."
+ },
+ {
+  "id": "SLAB-003-01",
+  "status": "confirmed",
+  "unitUSD": 10.5,
+  "basis": "PriceCharting Grade 9",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-battle-region/kamado-90",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-06-14",
+    "price": 15.99,
+    "url": "https://www.ebay.com/itm/327205422377",
+    "title": "Pokemon 2022 Kamado Hyper Rare Holo 090/067 S9a Battle Region CGC 9 Japanese"
+   },
+   {
+    "date": "2026-05-03",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/227318076078",
+    "title": "Pokemon 2022 Kamado Hyper Rare Holo 090/067 S9a Battle Region CGC 9 Japanese"
+   }
+  ],
+  "note": "Old source was holofile; PriceCharting Grade 9 $10.50 vs $11.76 (about 11%), with only two CGC 9 sales ($5, $15.99)."
+ },
+ {
+  "id": "SLAB-003-04",
+  "status": "corrected",
+  "unitUSD": 17.0,
+  "basis": "PriceCharting Grade 9 (PSA 9)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-sword-&-shield/professor%27s-research-209",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-11-11",
+    "price": 9.13,
+    "url": "https://www.ebay.com/itm/960150919648",
+    "title": "Professor's Research: Magnolia 2020 Pokemon Sword Shield #209 Secret FA PSA 9"
+   },
+   {
+    "date": "2026-09-27",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/187729888781",
+    "title": "PSA 9 MINT Professor's Research 209/202 Sword & Shield Secret HOLO Pokemon Card"
+   },
+   {
+    "date": "2026-07-02",
+    "price": 19.97,
+    "url": "https://www.ebay.com/itm/397974741505",
+    "title": "PSA 9 MINT Professor's Research 209/202 Sword & Shield Secret HOLO Pokemon Card"
+   }
+  ],
+  "note": "Old source was Courtyard; PriceCharting Grade 9 is $17.00 vs $11.30, though PSA 9 solds are uneven ($9.13 to $19.99)."
+ },
+ {
+  "id": "VINT-053-02",
+  "status": "corrected",
+  "unitUSD": 5.79,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-leaders%27-stadium/misty",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-07",
+    "price": 6.99,
+    "url": "https://www.ebay.com/itm/327479084275",
+    "title": "Pokemon Card - Misty Gym 1 Leaders' Stadium Japanese Rare"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/326958133955",
+    "title": "Pokemon Card - Misty Japanese Gym Heroes Rare 102/132"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/327359903614",
+    "title": "Pokemon Card - Misty Gym Heroes Rare Japanese"
+   }
+  ],
+  "note": "Same Leaders' Stadium page as the workbook, now $5.79 vs $11; set is provisional, but the plain 'Misty' trainer is the Leaders' Stadium card."
+ },
+ {
+  "id": "VINT-064-15",
+  "status": "confirmed",
+  "unitUSD": 10.31,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/pokemon-center-1st-edition-85",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 0.88,
+    "url": "https://www.ebay.com/itm/336926854250",
+    "title": "Pokemon Center 85/102 Base Set 1st Edition Shadowless - MP"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 10.06,
+    "url": null,
+    "title": "Pokemon Center #85 Near Mint English 1st Edition (TCGplayer sale)"
+   },
+   {
+    "date": "2026-12-05",
+    "price": 15.99,
+    "url": "https://www.ebay.com/itm/407381355425",
+    "title": "1st Edition Pokemon Center 85/102 Base Set WoTC 1999 NM"
+   }
+  ],
+  "note": "Old source was cardvaluepro; PriceCharting 1st Edition ungraded $10.31 vs $10.86 (within 6%); 1st Edition stamp still to be verified."
+ },
+ {
+  "id": "VINT-054-21",
+  "status": "corrected",
+  "unitUSD": 6.69,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-detective-pikachu/greninja-9",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/267863619497",
+    "title": "2019 Pokemon Detective Pikachu Greninja #9/18 Holo Rare Stage 2 English"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 7.99,
+    "url": "https://www.ebay.com/itm/307278021260",
+    "title": "Greninja 9/18 Holo Rare Detective Pikachu Pokemon EN Holofoil LP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.0,
+    "url": "https://www.ebay.com/itm/307217989663",
+    "title": "Greninja 9/18 Ultra Rare Detective Pikachu Pokemon Holo Lightly Played"
+   }
+  ],
+  "note": "Old source was ccgindex; PriceCharting ungraded is $6.69 vs $10.69."
+ },
+ {
+  "id": "RAW-0316",
+  "status": "confirmed",
+  "unitUSD": 9.46,
+  "basis": "PriceCharting Ungraded (regular print)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-tv/pikachu-25",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 14.99,
+    "url": "https://www.ebay.com/itm/137855361946",
+    "title": "1999 Topps Pokemon TV Animation Edition - Pikachu #25 - Red Logo"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 9.99,
+    "url": "https://www.ebay.com/itm/267803899693",
+    "title": "Pikachu #25 Topps Black Label TV Animation Edition Non Holo 1999 NMT"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 19.99,
+    "url": "https://www.ebay.com/itm/377722827084",
+    "title": "1999 Topps Pokemon TV Animation Edition #25 Pikachu Holofoil (foil, not regular)"
+   }
+  ],
+  "note": "Regular Topps TV #25 is $9.46 vs $9.98; finish is unverified and a Foil #25 is $39.66, Rainbow Foil $178, so check the card's finish."
+ },
+ {
+  "id": "RAW-0403",
+  "status": "confirmed",
+  "unitUSD": 9.41,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/victini-208",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 10.49,
+    "url": "https://www.ebay.com/itm/287783678010",
+    "title": "Victini 208 Holo Promo Scarlet & Violet Promo Pokemon Near Mint"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 7.0,
+    "url": null,
+    "title": "Victini - 208 Near Mint English (TCGplayer sale)"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.99,
+    "url": null,
+    "title": "Victini - 208 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source was holofile; PriceCharting SVP 208 ungraded $9.41 vs $9.61 (stamp unconfirmed; a Jumbo version is separate at $5.08)."
+ },
+ {
+  "id": "SLAB-004-02",
+  "status": "confirmed",
+  "unitUSD": 9.19,
+  "basis": "eBay sold (most recent CGC 9.5)",
+  "sourceUrl": "https://www.ebay.com/itm/376847307147",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-01-14",
+    "price": 9.19,
+    "url": "https://www.ebay.com/itm/376847307147",
+    "title": "2021 Pokemon SWSH Evolving Skies Trevenant VMAX #014/203 CGC 9.5"
+   },
+   {
+    "date": "2024-12-06",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/395956844559",
+    "title": "Pokemon SWSH Evolving Skies Trevenant VMAX #014 Full Art CGC 9.5"
+   },
+   {
+    "date": "2024-07-13",
+    "price": 4.99,
+    "url": "https://www.ebay.com/itm/235644425682",
+    "title": "Pokemon TCG Trevenant VMAX Evolving Skies 014/203 CGC 9.5 Graded Slab"
+   }
+  ],
+  "note": "Only CGC 9.5 comps on PriceCharting (page https://www.pricecharting.com/game/pokemon-evolving-skies/trevenant-vmax-14); latest sold $9.19 matches, older ones $3 to $5 and raw is $1.79, so this is a soft ceiling."
+ },
+ {
+  "id": "VINT-063-17",
+  "status": "confirmed",
+  "unitUSD": 9.01,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-28",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 7.0,
+    "url": "https://www.ebay.com/itm/307328493137",
+    "title": "Wizards of the Coast Pokemon TCG Vaporeon Jungle Rare Reg English 28/64"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 5.9,
+    "url": "https://www.ebay.com/itm/178316016291",
+    "title": "Pokemon Original 1999 Trading Card Vaporeon Jungle Set 28/64"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 20.64,
+    "url": null,
+    "title": "Vaporeon (28) Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded $9.01 vs $9.02."
+ },
+ {
+  "id": "RAW-0370",
+  "status": "confirmed",
+  "unitUSD": 8.63,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-crown-zenith/paras-gg32",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 9.9,
+    "url": "https://www.ebay.com/itm/198858578812",
+    "title": "Paras - GG32/GG70 - Pokemon Crown Zenith Galarian Gallery Holo Card NM"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 13.1,
+    "url": "https://www.ebay.com/itm/840210308449",
+    "title": "The Pokemon Company Pokemon TCG Paras GG32/GG70 Crown Zenith GG UR Holo Eng"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 7.35,
+    "url": null,
+    "title": "Paras #GG32 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old link was the whole Crown Zenith set page; the exact card page reads $8.63 vs $8.68."
+ },
+ {
+  "id": "SLAB-008-04",
+  "status": "corrected",
+  "unitUSD": 12.44,
+  "basis": "eBay sold (most recent CGC 8.5)",
+  "sourceUrl": "https://www.ebay.com/itm/257739584139",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-06",
+    "price": 12.44,
+    "url": "https://www.ebay.com/itm/257739584139",
+    "title": "Oricorio CGC 8.5 Mega Charizard X ex Black Star Promo 024 Pokemon Card Mint"
+   },
+   {
+    "date": "2026-10-07",
+    "price": 16.99,
+    "url": "https://www.ebay.com/itm/327255693515",
+    "title": "Pokemon TCG CGC 8.5 2025 Oricorio Ex Black Star Promo 024 UPC Promo Card"
+   }
+  ],
+  "note": "Old source was a PSA 8 page on collectsherpa; PriceCharting Oricorio ex #24 promo shows raw $7.99, Grade 8 $11.86, and CGC 8.5 solds of $12.44 and $16.99."
+ },
+ {
+  "id": "RAW-0010",
+  "status": "confirmed",
+  "unitUSD": 8.27,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-promo/electabuzz-2",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 10.49,
+    "url": "https://www.ebay.com/itm/147692890762",
+    "title": "Electabuzz 2 Promo Wizards Black Star Promos Pokemon Lightly Played"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 12.0,
+    "url": "https://www.ebay.com/itm/327333855365",
+    "title": "Electabuzz Pokemon Black Star Promo #2 Pokemon Movie WOTC 1999"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 12.0,
+    "url": "https://www.ebay.com/itm/840121667853",
+    "title": "Electabuzz [Near Mint, Promo] - Pokemon Promo #2"
+   }
+  ],
+  "note": "Workbook had no source; PriceCharting Wizards promo #2 (movie-stamped) reads $8.27 vs $8."
+ },
+ {
+  "id": "VINT-062-24",
+  "status": "confirmed",
+  "unitUSD": 7.8,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/pidgeotto-22",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/327499138662",
+    "title": "Pokemon TCG Pidgeotto 22/102 Base Set Rare Regular English 1999 HP 60 Unlimited"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 6.15,
+    "url": "https://www.ebay.com/itm/128231383967",
+    "title": "Pidgeotto MP 22/102 Base Set Unlimited Pokemon Rare Regular"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 9.71,
+    "url": null,
+    "title": "Pidgeotto #22 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded unchanged at $7.80."
+ },
+ {
+  "id": "VINT-065-24",
+  "status": "corrected",
+  "unitUSD": 5.97,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-base-set/pokemon-breeder-76",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 5.99,
+    "url": "https://www.ebay.com/itm/227627947689",
+    "title": "Pokemon Breeder 76/102 Base Set Unlimited Rare Pokemon Card"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.19,
+    "url": "https://www.ebay.com/itm/227641972351",
+    "title": "Pokemon Breeder 76/102 Rare Base Set Unlimited Pokemon Heavily Played"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 6.95,
+    "url": "https://www.ebay.com/itm/366793056904",
+    "title": "POKEMON BREEDER - 76/102 - Base Set - Pokemon Card - MP"
+   }
+  ],
+  "note": "Old source was cardvaluepro; PriceCharting Unlimited ungraded is $5.97 vs $7.39 (-19%)."
+ },
+ {
+  "id": "RAW-0036",
+  "status": "confirmed",
+  "unitUSD": 6.42,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/mr-mime-22",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 5.49,
+    "url": "https://www.ebay.com/itm/147705643595",
+    "title": "MR. MIME 22/64 RARE JUNGLE POKEMON UNLIMITED LP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 10.0,
+    "url": "https://www.ebay.com/itm/237239044969",
+    "title": "Mr. Mime 22/64 Jungle Unlimited Non-Holo Rare Pokemon Card WOTC 1999 NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/407318291898",
+    "title": "Mr. Mime 22/64 Rare Jungle Pokemon Unlimited Heavily Played"
+   }
+  ],
+  "note": "Same PriceCharting page; ungraded $6.42 vs $7.08 (about 9%)."
+ },
+ {
+  "id": "VINT-053-21",
+  "status": "confirmed",
+  "unitUSD": 6.97,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-challenge-from-the-darkness/sabrina%27s-psychic-control",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-08",
+    "price": 5.49,
+    "url": "https://www.ebay.com/itm/307319499276",
+    "title": "Sabrina's Psychic Control Japanese Challenge from the Darkness"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 7.99,
+    "url": "https://www.ebay.com/itm/327475489302",
+    "title": "Sabrina's Psychic Control Japanese Challenge from the Darkness"
+   },
+   {
+    "date": "2026-11-22",
+    "price": 7.47,
+    "url": "https://www.ebay.com/itm/307284557959",
+    "title": "Sabrina's Psychic Control Japanese Challenge from the Darkness"
+   }
+  ],
+  "note": "Old source was mytcgvalue; PriceCharting (only Japanese printing, Challenge from the Darkness) reads $6.97 vs $6.76."
+ },
+ {
+  "id": "VINT-060-16",
+  "status": "corrected",
+  "unitUSD": 3.81,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-jungle/venomoth-29",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-10",
+    "price": 1.99,
+    "url": "https://www.ebay.com/itm/137877217304",
+    "title": "Venomoth 29/64 Rare Jungle Pokemon Unlimited Moderately Played"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.99,
+    "url": "https://www.ebay.com/itm/227627947633",
+    "title": "Venomoth 29/64 Jungle Rare Unlimited Pokemon Card"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.75,
+    "url": "https://www.ebay.com/itm/147710899412",
+    "title": "Venomoth 29/64 Rare Jungle Pokemon Unlimited Heavily Played (CREASE BACK)"
+   }
+  ],
+  "note": "Old source was ccgindex at $6.43; PriceCharting Unlimited ungraded is $3.81."
+ },
+ {
+  "id": "RAW-0376",
+  "status": "confirmed",
+  "unitUSD": 6.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-go/mewtwo-v-30",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 3.25,
+    "url": "https://www.ebay.com/itm/820437243065",
+    "title": "The Pokemon Company Mewtwo V 030/078 Pokemon GO Holo Ultra Rare EN 220HP"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 7.99,
+    "url": "https://www.ebay.com/itm/198676805385",
+    "title": "Mewtwo V 030/078 Holo Ultra Rare Pokemon GO Pokemon NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.63,
+    "url": null,
+    "title": "Mewtwo V #30 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old price was one August eBay sale; PriceCharting ungraded $6.00 vs $6.25."
+ },
+ {
+  "id": "RAW-0413",
+  "status": "confirmed",
+  "unitUSD": 6.48,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-pitch-black/mega-darkrai-ex-101",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 10.11,
+    "url": "https://www.ebay.com/itm/377701790302",
+    "title": "Pokemon TCG ME05: Pitch Black #101/084 Mega Darkrai ex"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 5.0,
+    "url": "https://www.ebay.com/itm/128236803924",
+    "title": "2026 Pokemon Pitch Black Mega Darkrai ex Ultra Rare #101/084"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 4.38,
+    "url": null,
+    "title": "Mega Darkrai ex - 101/084 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $6.48 vs $6.13 (within 6%)."
+ },
+ {
+  "id": "RAW-0390",
+  "status": "confirmed",
+  "unitUSD": 5.66,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/mega-froslass-ex-265",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 6.49,
+    "url": "https://www.ebay.com/itm/920238258932",
+    "title": "Mega Froslass ex 265/217 Mega Attack Rare Ascended Heroes Pokemon Holo Near Mint"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 5.56,
+    "url": "https://www.ebay.com/itm/366866801946",
+    "title": "Mega Froslass Ex 265/217 Mega Attack Rare Ascended Heroes NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.0,
+    "url": null,
+    "title": "Mega Froslass ex - 265/217 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $5.66 vs $5.93 (within 5%)."
+ },
+ {
+  "id": "VINT-046-05",
+  "status": "corrected",
+  "unitUSD": 6.37,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-vaporeon-134",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 4.0,
+    "url": "https://www.ebay.com/itm/920211431439",
+    "title": "Pokemon TCG Dark Vaporeon No.134 Rocket Japanese Rare 1996 Unlimited"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 2.49,
+    "url": "https://www.ebay.com/itm/227614836936",
+    "title": "Dark Vaporeon Pokemon Rocket Gang Regular (Japanese)"
+   },
+   {
+    "date": "2026-12-09",
+    "price": 6.37,
+    "url": "https://www.ebay.com/itm/377667896011",
+    "title": "Dark Vaporeon NO. 134 Team Rocket Pokemon Japanese Lightly Played"
+   }
+  ],
+  "note": "Old source was pokeinvest; PriceCharting Japanese Rocket Gang #134 reads $6.37 vs $5.74 (+11%)."
+ },
+ {
+  "id": "VINT-034-03",
+  "status": "confirmed",
+  "unitUSD": 5.78,
+  "basis": "PriceCharting Ungraded (regular print)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-1999-topps-movie/checklist",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-04",
+    "price": 9.99,
+    "url": "https://www.ebay.com/itm/168872532466",
+    "title": "1999 Topps Pokemon the First Movie Checklist Blue Logo Non Holo Vintage TCG #NNO"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/147499945477",
+    "title": "1999 Topps BLUE LOGO Pokemon Movie ANIMATION Edition 1st Print CHECKLIST"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 2.25,
+    "url": "https://www.ebay.com/itm/800909405058",
+    "title": "1999 Topps Pokemon Movie Edition Animation Checklist"
+   }
+  ],
+  "note": "Regular 1999 Topps Movie checklist is $5.78 vs $5.51; finish is unverified and Foil ($14.26) or Rainbow Foil ($47.54) would be worth more."
+ },
+ {
+  "id": "RAW-0467",
+  "status": "corrected",
+  "unitUSD": 6.0,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-ascended-heroes/iono%27s-wattrel-231",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-11",
+    "price": 5.52,
+    "url": "https://www.ebay.com/itm/257884533361",
+    "title": "2026 Pokemon TCG Ascended Heroes Iono's Wattrel Illustration Rare #231/217 NM"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.5,
+    "url": null,
+    "title": "Iono's Wattrel - 231/217 Near Mint English (TCGplayer sale)"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 5.0,
+    "url": null,
+    "title": "Iono's Wattrel - 231/217 Near Mint English (TCGplayer sale)"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $6.00 vs $5.38 (+12%)."
+ },
+ {
+  "id": "SLAB-004-01",
+  "status": "corrected",
+  "unitUSD": 20.0,
+  "basis": "eBay sold median (CGC 9)",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-lost-origin/banette-tg07",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-07-09",
+    "price": 19.98,
+    "url": "https://www.ebay.com/itm/307004271041",
+    "title": "Pokemon TCG Banette TG07/TG30 Lost Origin CGC 9"
+   },
+   {
+    "date": "2026-04-21",
+    "price": 20.63,
+    "url": "https://www.ebay.com/itm/178047784035",
+    "title": "Pokemon Cards Banette Lost Origin TG07/TG30 English PSA CGC 9"
+   },
+   {
+    "date": "2026-04-13",
+    "price": 20.0,
+    "url": "https://www.ebay.com/itm/257406839853",
+    "title": "CGC Mint 9: Banette (TG07/TG30) Pokemon Lost Origin (EN)"
+   }
+  ],
+  "note": "Old source was sportscardinvestor at $5.25; CGC 9 solds cluster at $20 and PriceCharting Grade 9 is $19.41."
+ },
+ {
+  "id": "RAW-0372",
+  "status": "corrected",
+  "unitUSD": 4.36,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-go/charizard-10",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 4.5,
+    "url": "https://www.ebay.com/itm/960274847003",
+    "title": "Pokemon TCG Charizard 010/078 Pokemon GO Holo Rare 170 HP EN 2022"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.5,
+    "url": "https://www.ebay.com/itm/327163702728",
+    "title": "2022 Pokemon SWSH Pokemon GO Charizard #010/078"
+   },
+   {
+    "date": "2026-12-11",
+    "price": 4.49,
+    "url": "https://www.ebay.com/itm/377716184905",
+    "title": "Charizard 010/078 Holo Rare 2022 English 170 HP Stage 2 TCG"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting holo ungraded is $4.36 vs $5.14 (-15%); 'Holo?' in the workbook, and reverse holo sales may be mixed in."
+ },
+ {
+  "id": "RAW-0507",
+  "status": "corrected",
+  "unitUSD": 4.21,
+  "basis": "PriceCharting Ungraded",
+  "sourceUrl": "https://www.pricecharting.com/game/pokemon-chaos-rising/xerneas-91",
+  "read": "2026-12-12",
+  "comps": [
+   {
+    "date": "2026-12-12",
+    "price": 6.0,
+    "url": "https://www.ebay.com/itm/287769633427",
+    "title": "Xerneas Chaos Rising 091/086 Illustration Rare Holo Pokemon, English Near Mint"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 5.96,
+    "url": "https://www.ebay.com/itm/117538248942",
+    "title": "Xerneas Holofoil Chaos Rising 091/086 NM Pokemon"
+   },
+   {
+    "date": "2026-12-12",
+    "price": 3.99,
+    "url": "https://www.ebay.com/itm/128100266180",
+    "title": "Pokemon TCG Xerneas 091/086 Illustration Rare Chaos Rising IR Near Mint"
+   }
+  ],
+  "note": "Old source was mastersetlist; PriceCharting ungraded $4.21 vs $5.02 (-16%), though today's eBay solds run $4 to $6."
+ }
+]
