@@ -387,7 +387,6 @@ from openpyxl.drawing.image import Image as XLImage
 from openpyxl.drawing.spreadsheet_drawing import OneCellAnchor, AnchorMarker
 from openpyxl.drawing.xdr import XDRPositiveSize2D
 from openpyxl.utils.units import pixels_to_EMU
-from openpyxl.formatting.rule import DataBarRule
 
 PAGE, PAPER, CARD, CHROME = "1F382B", "264231", "2F4F39", "192D22"   # --page --paper --card --chrome-bg
 INK, INK2, KEY = "E4DCCC", "D4CCBC", "86998C"                         # --ink --ink-2 --keyline
@@ -480,12 +479,15 @@ paint(s, 90, 8)
 for L, w in zip("ABCDEFGH", [3, 24, 22, 22, 22, 3, 3, 3]):
     s.column_dimensions[L].width = w
 logo = os.path.join(ROOT, "public/assets/logo-square.jpg")
-for r in range(2, 8):
-    s.row_dimensions[r].height = 22
+# Title rows sized for the 22 pt and 16 pt type: at 22 pt rows Numbers cut the
+# tops off the letters. The logo spans rows 2 to 7 (about 180 px).
+for r, h in zip(range(2, 8), (36, 28, 10, 22, 22, 18)):
+    s.row_dimensions[r].height = h
 if os.path.exists(logo):
-    put_photo(s, (open(logo, "rb").read(), 760, 760), 2, 2, 160, 160, col_px(24), 176)
+    put_photo(s, (open(logo, "rb").read(), 760, 760), 2, 2, 160, 160, col_px(24), 160)
 s["C2"] = "GARBAGE RIPS 585"
 s["C2"].font = Font(name="Arial Black", size=22, color=INK)
+s["C2"].alignment = Alignment(vertical="bottom")
 s["C3"] = "PERSONAL COLLECTION"
 s["C3"].font = Font(name="Arial Black", size=16, color=PINK_S)
 s["C5"] = f"Vendor catalog. Prices as of {asof}."
@@ -710,8 +712,6 @@ for n_, st in enumerate(sets, 2):
     e_.cell(row=n_, column=4).number_format = "0.0%"
 e_.auto_filter.ref = f"A1:D{len(sets) + 1}"
 e_.freeze_panes = "A2"
-e_.conditional_formatting.add(f"D2:D{len(sets) + 1}",
-                              DataBarRule(start_type="num", start_value=0, end_type="max", color=PINK))
 
 x.save(os.path.join(OUT, "Garbage-Rips-585-Collection.xlsx"))
 print(f"items {len(items)}  total ${total:,.2f} (workbook ${summary['workbookTotal']:,.2f})  "
