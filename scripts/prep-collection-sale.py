@@ -35,6 +35,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data/collection-sale")
 MASTER, VDIR = sys.argv[1], sys.argv[2]
 PHOTOS = sys.argv[3] if len(sys.argv) > 3 else None
+# Without a photos dir, the photos already copied in decide which items have a
+# back. Leaving that unset once dropped every back photo from the page.
+HAVE = PHOTOS or os.path.join(os.path.dirname(os.path.abspath(__file__)), "../data/collection-sale/photos")
 CHECKED = "2026-12-12"
 
 wb = openpyxl.load_workbook(MASTER, read_only=True, data_only=True)
@@ -217,7 +220,7 @@ for m in master:
         "ebaySearch": m["eBay sold search (not evidence)"] or None,
         "tcgSearch": m["TCGplayer search (not evidence)"] or None,
         "photo": {"front": f"{i.lower()}-front.webp",
-                  "back": f"{i.lower()}-back.webp" if PHOTOS and os.path.exists(os.path.join(PHOTOS, f"{i.lower()}-back.webp")) else None},
+                  "back": f"{i.lower()}-back.webp" if os.path.exists(os.path.join(HAVE, f"{i.lower()}-back.webp")) else None},
         "contents": contents.get(i),
         "was": old if abs((unit or 0) - old) > 0.005 else None,
     })
@@ -413,7 +416,7 @@ o_["B3"] = "The collection sells as one lot only. Fill in the yellow cells and e
 o_["B3"].font = SUB
 fields = ["Business name", "Contact name", "Email", "Phone", "Offer for the whole lot (USD)",
           "Payment method and timing",
-          "Pickup or shipping", "Offer valid until", "Anything else"]
+          "When you could pick it up (local pickup in Rochester, NY only)", "Offer valid until", "Anything else"]
 for n_, f in enumerate(fields, 5):
     o_.cell(row=n_, column=2, value=f).font = Font(name="Arial", bold=True)
     c = o_.cell(row=n_, column=3)
