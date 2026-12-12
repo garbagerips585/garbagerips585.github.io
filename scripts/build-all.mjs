@@ -299,6 +299,11 @@ const STEPS = [
   // this late does not break a page.
   "node scripts/sync-brands.mjs",
   "node scripts/build-drops.mjs",
+  // TEMPORARY: the owner's private vendor page for selling his collection
+  // (12 December 2026). Hidden: noindex, linked from nowhere, not in the
+  // sitemap. Remove this line with the page when the collection sells; the
+  // header of scripts/build-collection-sale.mjs lists everything to delete.
+  "node scripts/build-collection-sale.mjs",
 "node scripts/build-selling.mjs",
 // The other direction of the same question. It reads data/buying.json,
 // data/buying-safety.json and data/shops.json, all of which a human writes,

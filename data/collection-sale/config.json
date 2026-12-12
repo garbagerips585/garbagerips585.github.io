@@ -1,0 +1,5 @@
+{
+  "_readme": "Settings for the temporary /collection-sale.html page (scripts/build-collection-sale.mjs). formspree is the form ID from formspree.io (the part after /f/ in the form's endpoint). While it is null, the offer form opens the vendor's email app addressed to `email` instead. Delete this folder with the page when the collection sells.",
+  "formspree": null,
+  "email": "garbagerips585@gmail.com"
+}
