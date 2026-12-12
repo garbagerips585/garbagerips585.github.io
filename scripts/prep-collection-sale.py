@@ -59,6 +59,38 @@ def clean(s):
     return s.strip(" ;,")
 
 
+# The workbook's description cells carry the cataloguer's working hedges
+# ("owner-reported", "unverified from photo", "(provisional)", "apparent",
+# "seal integrity unverified"). Those were notes to self, and on a vendor page
+# they read as red flags about the cards rather than about the catalog. Vendors
+# inspect the lot in person at pickup, so the page states what each item is and
+# drops the hedge words. The pricing notes keep any real caveat that changes value.
+_HEDGE_PART = re.compile(r"verif|unconfirmed|pending|provisional|assumed|presumed|unverified|"
+                         r"not independently|from (?:front )?photo|integrity|matched by|glare", re.I)
+
+
+def tidy(s, field):
+    s = clean(s)
+    if not s:
+        return ""
+    if field == "cond":
+        if re.match(r"NM \(owner-reported\)", s):
+            return "NM"
+        if re.search(r"sealed|unopened|shrink|box closed", s, re.I):
+            return "Sealed"
+        parts = [p for p in re.split(r";\s*", s) if p and not _HEDGE_PART.search(p)]
+        return "; ".join(parts)
+    s = re.sub(r"\s*\((?:provisional|apparent)\)", "", s, flags=re.I)
+    s = re.sub(r"\s*\(([^)]*?)\s+(?:presumed|assumed|provisional)\)", r" (\1)", s, flags=re.I)
+    s = re.sub(r"\s+(?:apparent|expected)\b", "", s, flags=re.I)
+    s = s.replace("?", "")
+    parts = [p.strip() for p in re.split(r";\s*", s) if p.strip() and not _HEDGE_PART.search(p)]
+    out = "; ".join(parts)
+    out = re.sub(r";\s*\)", ")", out)
+    out = re.sub(r"\s{2,}", " ", out).strip(" ;,")
+    return out
+
+
 def num(v):
     try:
         return round(float(v), 2)
@@ -104,6 +136,10 @@ for f in sorted(glob.glob(os.path.join(VDIR, "verify-*.json"))):
             # verify-00-estimates.json sorts first and carries a hand-reviewed
             # estimate for an unresolved identity; it wins over a later bare one.
             verify.setdefault(v["id"], v)
+
+vnotes = {}
+for f in sorted(glob.glob(os.path.join(VDIR, "vendor-notes-*.json"))):
+    vnotes.update(json.load(open(f)))
 
 contents = {}
 _cf = os.path.join(VDIR, "sealed-contents.json")
@@ -179,6 +215,10 @@ for m in master:
         src = (v.get("sourceUrl") if v and v.get("estimateUSD") and v.get("sourceUrl") else None) or wb_src or ""
         basis = (f"{src_name(src)} estimate" if src else "Owner estimate")
         note = clean(v.get("note")) if v else ""
+    # The researchers' notes are internal (old sources, tolerances, checks for
+    # the owner). Only the rewritten vendor notes are published; none at all
+    # until they exist.
+    note = clean(vnotes.get(i, ""))
     cs = comps.get(i, [])
     prices = [c["p"] for c in cs]
     pc = m["PriceCharting URL"] if (m["PriceCharting URL"] and i not in wrong_link) else None
@@ -192,12 +232,12 @@ for m in master:
         "id": i,
         "cat": CAT.get(m["Category"], clean(m["Category"])),
         "name": clean(m["Card / product"]),
-        "set": clean(m["Set"]),
+        "set": tidy(m["Set"], "set"),
         "no": clean(m["Card # / Pokédex #"]),
         "year": int(num(m["Year"])) if num(m["Year"]) else None,
         "lang": clean(m["Language"]),
-        "variant": clean(m["Variant"]),
-        "cond": clean(m["Condition"]),
+        "variant": tidy(m["Variant"], "variant"),
+        "cond": tidy(m["Condition"], "cond"),
         "grade": grade,
         "cert": clean(m["Certification"]) if re.match(r"^\d{5,}$", clean(m["Certification"])) else "",
         "qty": qty,
