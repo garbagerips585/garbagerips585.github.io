@@ -74,7 +74,10 @@ for (const f of await readdir(join(SRC, "photos"))) {
   if (!existsSync(b) || (await stat(a)).size !== (await stat(b)).size) await copyFile(a, b);
   nPhotos++;
 }
-const xlsxKB = Math.round((await stat(join(SRC, XLSX))).size / 1024);
+// With every original photo embedded the file is tens of MB; say so before a
+// vendor taps it on a phone plan.
+const xlsxBytes = (await stat(join(SRC, XLSX))).size;
+const xlsxSize = xlsxBytes > 1024 * 1024 ? `${Math.round(xlsxBytes / 1024 / 1024)} MB, with photos` : `${Math.round(xlsxBytes / 1024)} KB`;
 
 const fm = (n) => n.toLocaleString("en-US", { style: "currency", currency: "USD" });
 const fd = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
@@ -224,7 +227,7 @@ ${MENU}
         <p class="cs-stat"><span>Sets</span><b>${S.sets}</b></p>
       </div>
       <div class="cs-actions">
-        <a class="btn btn-sky" href="/collection-sale/${XLSX}" download>Download the spreadsheet (.xlsx, ${xlsxKB} KB)</a>
+        <a class="btn btn-sky" href="/collection-sale/${XLSX}" download>Download the spreadsheet (.xlsx, ${xlsxSize})</a>
         <a class="btn btn-ghost" href="#offer">Make an offer on the lot</a>
       </div>
       <h2 class="cs-h2">The top 12</h2>

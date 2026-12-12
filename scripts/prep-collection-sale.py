@@ -378,24 +378,73 @@ if PHOTOS:
         shutil.copyfile(os.path.join(PHOTOS, f), os.path.join(pd, f))
 
 # ---------------------------------------------------------------- spreadsheet
-GREEN, PINK, SKY, CREAM, INK = "1F382B", "E87EA1", "70B5D9", "E4DCCC", "17241C"
-H_FONT = Font(name="Arial", bold=True, color="FFFFFF", size=10)
-H_FILL = PatternFill("solid", fgColor=GREEN)
-B_FONT = Font(name="Arial", size=10)
-LINK = Font(name="Arial", size=10, color="1F6FA8", underline="single")
-TITLE = Font(name="Arial", bold=True, size=18, color=GREEN)
-SUB = Font(name="Arial", size=10, color="555555", italic=True)
+# Dressed like the site (dark mode, tokens from assets-source/ui.css :root) and
+# laid out like the owner's Master Inventory tab: photo columns, tall rows, the
+# ORIGINAL embedded photos copied byte for byte. Accent rule as on the site:
+# teal is anything you can click, pink is a price.
+import io
+from openpyxl.drawing.image import Image as XLImage
+from openpyxl.drawing.spreadsheet_drawing import OneCellAnchor, AnchorMarker
+from openpyxl.drawing.xdr import XDRPositiveSize2D
+from openpyxl.utils.units import pixels_to_EMU
+from openpyxl.formatting.rule import DataBarRule
+
+PAGE, PAPER, CARD, CHROME = "1F382B", "264231", "2F4F39", "192D22"   # --page --paper --card --chrome-bg
+INK, INK2, KEY = "E4DCCC", "D4CCBC", "86998C"                         # --ink --ink-2 --keyline
+PINK, PINK_S, TEAL_S, ON = "E87EA1", "EEA0B9", "81BEDE", "231F20"     # --ketchup, -deep, --sky-deep, --on-accent
+F = "Arial"
 MONEY = '"$"#,##0.00'
+fill = lambda c: PatternFill("solid", fgColor=c)
+H_FONT = Font(name=F, bold=True, color=INK, size=10)
+B_FONT = Font(name=F, size=10, color=INK)
+DIM = Font(name=F, size=9, color=INK2)
+PRICE = Font(name=F, size=11, bold=True, color=PINK_S)
+LINK = Font(name=F, size=10, color=TEAL_S, underline="single")
+HAIR = Border(bottom=Side(style="thin", color=CARD))
+HEAD_LINE = Border(bottom=Side(style="medium", color=PINK))
 x = openpyxl.Workbook()
+
+# Original photos from the master, keyed by inventory id: col 1 front, col 2 back.
+_wi = openpyxl.load_workbook(MASTER)
+_mi = _wi["Master Inventory"]
+SHOTS = defaultdict(dict)
+for im in _mi._images:
+    a = im.anchor._from
+    iid = _mi.cell(row=a.row + 1, column=1).value
+    if iid and a.col in (1, 2):
+        SHOTS[str(iid).strip()]["front" if a.col == 1 else "back"] = (im._data(), im.width, im.height)
+
+
+def put_photo(ws, shot, col, row, box_w, box_h, cell_w, cell_h):
+    """Embed one photo, scaled to fit box_w x box_h px and centered in the cell."""
+    data, w, h = shot
+    k = min(box_w / w, box_h / h)
+    pw, ph = max(1, round(w * k)), max(1, round(h * k))
+    img = XLImage(io.BytesIO(data))
+    img.width, img.height = pw, ph
+    mk = AnchorMarker(col=col - 1, colOff=pixels_to_EMU(max(0, (cell_w - pw) // 2)),
+                      row=row - 1, rowOff=pixels_to_EMU(max(0, (cell_h - ph) // 2)))
+    img.anchor = OneCellAnchor(_from=mk, ext=XDRPositiveSize2D(pixels_to_EMU(pw), pixels_to_EMU(ph)))
+    ws.add_image(img)
+
+
+def col_px(width):
+    return int(width * 7 + 5)
+
+
+def paint(ws, rows, cols, color=PAGE):
+    for r in range(1, rows + 1):
+        for c in range(1, cols + 1):
+            ws.cell(row=r, column=c).fill = fill(color)
 
 
 def header(ws, row, cols, widths):
     for c, (h, w) in enumerate(zip(cols, widths), 1):
         cell = ws.cell(row=row, column=c, value=h)
-        cell.font, cell.fill = H_FONT, H_FILL
-        cell.alignment = Alignment(wrap_text=True, vertical="center")
+        cell.font, cell.fill, cell.border = H_FONT, fill(CHROME), HEAD_LINE
+        cell.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center" if w <= 12 else "left")
         ws.column_dimensions[get_column_letter(c)].width = w
-    ws.row_dimensions[row].height = 32
+    ws.row_dimensions[row].height = 34
 
 
 def link(cell, url, text):
@@ -405,147 +454,264 @@ def link(cell, url, text):
         cell.font = LINK
 
 
-# Summary
-s = x.active
-s.title = "Summary"
-s.sheet_view.showGridLines = False
-s["B2"] = "GARBAGE RIPS 585 PERSONAL COLLECTION"
-s["B2"].font = TITLE
-s["B3"] = f"Vendor catalog, prices as of {datetime.date.fromisoformat(CHECKED).strftime('%B %-d, %Y')}. Rochester, NY."
-s["B3"].font = SUB
-s["B5"], s["C5"] = "Total market value", total
-s["B6"], s["C6"] = "Items", len(items)
-s["B7"], s["C7"] = "Sets", summary["sets"]
-s["B8"], s["C8"] = "Prices re-checked item by item", f'{summary["checked"]} items, ${summary["checkedValue"]:,.2f} of value'
-s["B9"], s["C9"] = "Items with sold comps", f'{summary["withComps"]} items, {summary["comps"]} sold listings'
-for r in range(5, 10):
-    s[f"B{r}"].font = Font(name="Arial", bold=True, size=11)
-    s[f"C{r}"].font = Font(name="Arial", size=11)
-s["C5"].number_format = MONEY
-s["C5"].font = Font(name="Arial", bold=True, size=14, color=GREEN)
-header(s, 11, ["", "Category", "Units", "Market value", "Share"], [3, 34, 10, 16, 10])
-r = 12
-for k, v in summary["byCat"].items():
-    s.cell(row=r, column=2, value=k).font = B_FONT
-    s.cell(row=r, column=3, value=v["units"]).font = B_FONT
-    c = s.cell(row=r, column=4, value=round(v["value"], 2))
-    c.number_format, c.font = MONEY, B_FONT
-    c = s.cell(row=r, column=5, value=round(v["value"] / total, 4) if total else 0)
-    c.number_format, c.font = "0.0%", B_FONT
-    r += 1
-s.cell(row=r, column=2, value="Total").font = Font(name="Arial", bold=True)
-c = s.cell(row=r, column=4, value=total)
-c.number_format, c.font = MONEY, Font(name="Arial", bold=True)
-s["C5"] = total
-s["C5"].number_format = MONEY
-r += 2
-notes = [
-    "HOW TO USE THIS FILE",
-    "Catalog: one row per item. Use the filter arrows in the header row to sort by value, category, set, language, grade or price status.",
-    "Price status: \"Re-checked\" means the price was looked up again for that exact card, edition, language and grade on December 12, 2026. \"Estimate\" marks the few items whose exact printing, finish or set could not be confirmed from photos; they are priced at the most likely version, and the Pricing note says what would change it.",
-    "Price source: the page the market value was read from. Click it to check the number yourself.",
-    "Sold comps: real completed sales of the same item. Last sold, low, median and high are calculated from them. Every listing is on the Sold Comps tab with its link.",
-    "Market value is a reference point for negotiation, not an asking price. Photos of every item are on the collection page.",
-    "SOLD AS ONE LOT ONLY. Offers are for the entire collection; offers on single items or part of the collection will not be accepted.",
-    "Make your offer for the whole lot on the collection page (Make an offer), on the Offer tab of this file, or by replying to the email this file came with.",
-]
-for n_, t in enumerate(notes):
-    c = s.cell(row=r + n_, column=2, value=t)
-    c.font = Font(name="Arial", bold=(n_ == 0), size=10, color=GREEN if n_ == 0 else "333333")
-    c.alignment = Alignment(wrap_text=True, vertical="top")
-    s.merge_cells(start_row=r + n_, start_column=2, end_row=r + n_, end_column=5)
-    s.row_dimensions[r + n_].height = 14 if n_ == 0 else 30
+def body_row(ws, r, ncols, stripe):
+    for c in range(1, ncols + 1):
+        cell = ws.cell(row=r, column=c)
+        cell.fill = fill(PAPER if stripe else PAGE)
+        cell.border = HAIR
+        if cell.font is None or cell.font == Font():
+            cell.font = B_FONT
 
-# Catalog
+
+def setup(ws, color=PAGE):
+    ws.sheet_view.showGridLines = False
+    ws.sheet_properties.tabColor = color
+
+
+asof = datetime.date.fromisoformat(CHECKED).strftime('%B %-d, %Y')
+PAGE_URL = "https://garbagerips.com/collection-sale.html"
+EMAIL = json.load(open(os.path.join(OUT, "config.json"))).get("email", "")
+
+# ---- Overview (the cover)
+s = x.active
+s.title = "Overview"
+setup(s, PINK)
+paint(s, 90, 8)
+for L, w in zip("ABCDEFGH", [3, 24, 22, 22, 22, 3, 3, 3]):
+    s.column_dimensions[L].width = w
+logo = os.path.join(ROOT, "public/assets/logo-square.jpg")
+for r in range(2, 8):
+    s.row_dimensions[r].height = 22
+if os.path.exists(logo):
+    put_photo(s, (open(logo, "rb").read(), 760, 760), 2, 2, 160, 160, col_px(24), 176)
+s["C2"] = "GARBAGE RIPS 585"
+s["C2"].font = Font(name="Arial Black", size=22, color=INK)
+s["C3"] = "PERSONAL COLLECTION"
+s["C3"].font = Font(name="Arial Black", size=16, color=PINK_S)
+s["C5"] = f"Vendor catalog. Prices as of {asof}."
+s["C5"].font = Font(name=F, size=10, color=INK2)
+s["C6"] = f"{len(items)} items: raw cards, graded slabs and sealed product. Rochester, NY."
+s["C6"].font = Font(name=F, size=10, color=INK2)
+s["C7"] = "Fan content. Not affiliated with The Pokemon Company."
+s["C7"].font = Font(name=F, size=8, color=KEY, italic=True)
+
+s.merge_cells("B9:E9")
+s["B9"] = "SOLD AS ONE LOT ONLY   |   LOCAL PICKUP IN ROCHESTER, NY"
+s["B9"].font = Font(name=F, bold=True, size=12, color=ON)
+s["B9"].alignment = Alignment(horizontal="center", vertical="center")
+for c in "BCDE":
+    s[f"{c}9"].fill = fill(PINK)
+s.row_dimensions[9].height = 30
+
+tiles = [("Total market value", total, MONEY, PINK_S),
+         ("Items", len(items), "#,##0", INK),
+         ("Prices re-checked", summary["checked"], "#,##0", INK),
+         ("Real sold listings", summary["comps"], "#,##0", INK)]
+for i, (lab, val, fmt, col) in enumerate(tiles):
+    c = s.cell(row=11, column=2 + i, value=val)
+    c.number_format, c.font = fmt, Font(name="Arial Black", size=18 if i == 0 else 16, color=col)
+    l = s.cell(row=12, column=2 + i, value=lab.upper())
+    l.font = Font(name=F, size=8, bold=True, color=INK2)
+    for cc in (c, l):
+        cc.fill, cc.alignment = fill(CARD), Alignment(horizontal="center", vertical="center")
+s.row_dimensions[11].height = 40
+s.row_dimensions[12].height = 20
+
+r = 14
+s.cell(row=r, column=2, value="WHAT'S IN THE LOT").font = Font(name="Arial Black", size=12, color=INK)
+r += 1
+for i, h in enumerate(["Category", "Items", "Market value", "Share"]):
+    c = s.cell(row=r, column=2 + i, value=h)
+    c.font, c.fill, c.border = H_FONT, fill(CHROME), HEAD_LINE
+    c.alignment = Alignment(horizontal="left" if i == 0 else "center")
+for n_, (k, v) in enumerate(summary["byCat"].items()):
+    r += 1
+    vals = [(k, None, B_FONT), (v["units"], "#,##0", B_FONT), (round(v["value"], 2), MONEY, PRICE),
+            (round(v["value"] / total, 4) if total else 0, "0.0%", B_FONT)]
+    for i, (val, fmt, fnt) in enumerate(vals):
+        c = s.cell(row=r, column=2 + i, value=val)
+        c.font, c.fill, c.border = fnt, fill(PAPER if n_ % 2 == 0 else PAGE), HAIR
+        if fmt:
+            c.number_format = fmt
+        c.alignment = Alignment(horizontal="left" if i == 0 else "center")
+r += 1
+for i, (val, fmt) in enumerate([("Total", None), (sum(v["units"] for v in summary["byCat"].values()), "#,##0"),
+                                (total, MONEY), (1, "0.0%")]):
+    c = s.cell(row=r, column=2 + i, value=val)
+    c.font = Font(name=F, bold=True, size=11, color=PINK_S if i == 2 else INK)
+    c.fill, c.border = fill(CHROME), Border(top=Side(style="thin", color=KEY))
+    if fmt:
+        c.number_format = fmt
+    c.alignment = Alignment(horizontal="left" if i == 0 else "center")
+
+r += 3
+s.cell(row=r, column=2, value="THE TOP 12").font = Font(name="Arial Black", size=12, color=INK)
+s.cell(row=r, column=3, value="Most valuable items. Every item is on the Catalog tab.").font = DIM
+r += 1
+for i, h in enumerate(["Photo", "Item", "", "Market value"]):
+    c = s.cell(row=r, column=2 + i, value=h)
+    c.font, c.fill, c.border = H_FONT, fill(CHROME), HEAD_LINE
+s.merge_cells(start_row=r, start_column=3, end_row=r, end_column=4)
+for n_, it in enumerate(items[:12]):
+    r += 1
+    s.row_dimensions[r].height = 100
+    bg = fill(PAPER if n_ % 2 == 0 else PAGE)
+    for cc in range(2, 6):
+        s.cell(row=r, column=cc).fill = bg
+        s.cell(row=r, column=cc).border = HAIR
+    shot = SHOTS.get(it["id"], {}).get("front")
+    if shot:
+        put_photo(s, shot, 2, r, 120, 124, col_px(24), 133)
+    s.merge_cells(start_row=r, start_column=3, end_row=r, end_column=4)
+    c = s.cell(row=r, column=3)
+    bits = [b for b in (it["set"], it["no"] and "#" + str(it["no"]), it["grade"] or it["cond"]) if b]
+    c.value = f'{n_ + 1}. {it["name"]}\n' + "  |  ".join(bits) + f'\n{it["id"]}'
+    c.font = Font(name=F, size=11, bold=True, color=INK)
+    c.alignment = Alignment(wrap_text=True, vertical="center")
+    c = s.cell(row=r, column=5, value=it["total"])
+    c.number_format, c.font = MONEY, Font(name="Arial Black", size=13, color=PINK_S)
+    c.alignment = Alignment(horizontal="center", vertical="center")
+
+r += 3
+s.cell(row=r, column=2, value="HOW TO READ THIS FILE").font = Font(name="Arial Black", size=12, color=INK)
+notes = [
+    ("Catalog", "One row per item with its front and back photo. Use the filter arrows in the header row to sort or filter by value, category, set, language, grade or price status."),
+    ("Price status", f"\"Re-checked\" means the price was looked up again for that exact card, edition, language and grade on {asof}. \"Estimate\" marks the few items whose exact printing, finish or set could not be confirmed from photos; the Pricing note says what would change it."),
+    ("Price source", "The page the market value was read from. Click it to check the number yourself."),
+    ("Sold comps", "Real completed sales of the same item. Last sold, low, median and high come from them. Every sale is on the Sold Comps tab with its link."),
+    ("Market value", "A reference point for negotiation, not an asking price."),
+    ("Whole lot only", "Offers are for the entire collection. Offers on single items or part of the collection will not be accepted."),
+    ("Make an offer", "Use the form on the collection page, or reply to the message this file came with. Pickup is local, in Rochester, NY; you are welcome to look everything over in person first."),
+]
+for lab, t in notes:
+    r += 1
+    a = s.cell(row=r, column=2, value=lab)
+    a.font = Font(name=F, bold=True, size=10, color=PINK_S)
+    a.alignment = Alignment(vertical="top")
+    s.merge_cells(start_row=r, start_column=3, end_row=r, end_column=5)
+    b = s.cell(row=r, column=3, value=t)
+    b.font = B_FONT
+    b.alignment = Alignment(wrap_text=True, vertical="top")
+    s.row_dimensions[r].height = 15 * max(1, -(-len(t) // 85))
+r += 2
+s.cell(row=r, column=2, value="Collection page").font = Font(name=F, bold=True, size=10, color=INK)
+link(s.cell(row=r, column=3), PAGE_URL, "garbagerips.com/collection-sale.html")
+if EMAIL:
+    r += 1
+    s.cell(row=r, column=2, value="Email").font = Font(name=F, bold=True, size=10, color=INK)
+    link(s.cell(row=r, column=3), "mailto:" + EMAIL, EMAIL)
+s.sheet_view.zoomScale = 100
+
+# ---- Catalog (master layout)
 c_ = x.create_sheet("Catalog")
-cols = ["ID", "Category", "Item", "Set", "Card #", "Year", "Language", "Variant / edition", "Condition / grade",
-        "Qty", "Market value (total)", "Unit value", "Price status", "Price basis", "Price source",
-        "Sold comps", "Last sold", "Last sold date", "Low", "Median", "High",
+setup(c_, PAGE)
+cols = ["ID", "Front photo", "Back photo", "Category", "Item", "Set", "Card #", "Year", "Language",
+        "Variant / edition", "Condition / grade", "Qty", "Unit value", "Market value (total)", "Price status",
+        "Price basis", "Price source", "Sold comps", "Last sold", "Last sold date", "Low", "Median", "High",
         "PriceCharting", "TCGplayer", "eBay sold search", "Cert #", "Pricing note", "Sealed contents"]
-widths = [12, 13, 30, 26, 10, 7, 10, 30, 18, 5, 13, 11, 12, 22, 14, 8, 10, 12, 9, 9, 9, 14, 12, 14, 12, 50, 60]
+widths = [13, 20, 20, 13, 30, 28, 10, 7, 10, 30, 18, 6, 12, 14, 12, 26, 16, 9, 11, 12, 10, 10, 10, 15, 13, 15, 13, 55, 55]
 header(c_, 1, cols, widths)
-for n_, it in enumerate(items, 2):
-    vals = [it["id"], it["cat"], it["name"], it["set"], it["no"], it["year"], it["lang"], it["variant"],
-            it["grade"] or it["cond"], it["qty"], None, it["unit"],
+CW, RH = col_px(20), 147   # photo column px, row px (110 pt), as in the master
+WRAP = {5, 6, 10, 11, 16, 28, 29}
+for n_, it in enumerate(items):
+    r = n_ + 2
+    c_.row_dimensions[r].height = 110
+    vals = [it["id"], None, None, it["cat"], it["name"], it["set"], it["no"], it["year"], it["lang"], it["variant"],
+            it["grade"] or it["cond"], it["qty"], it["unit"], it["total"],
             "Re-checked" if it["status"] == "checked" else "Estimate", it["basis"], None,
-            it["nComps"], it["last"]["p"] if it["last"] else None, it["last"]["d"] if it["last"] else None,
-            it["lo"], it["med"], it["hi"], None, None, None, it["cert"], it["note"],
+            it["nComps"] or None, it["last"]["p"] if it["last"] else None, it["last"]["d"] if it["last"] else None,
+            it["lo"], it["med"], it["hi"], None, None, None, None, it["note"],
             (it["contents"]["what"] + (" Released " + it["contents"]["released"] + "." if it["contents"]["released"] else "")) if it["contents"] else None]
     for col, v in enumerate(vals, 1):
-        cell = c_.cell(row=n_, column=col, value=v)
+        cell = c_.cell(row=r, column=col, value=v)
         cell.font = B_FONT
-    c_.cell(row=n_, column=11, value=it["total"])
-    for col in (11, 12, 17, 19, 20, 21):
-        c_.cell(row=n_, column=col).number_format = MONEY
-    link(c_.cell(row=n_, column=15), it["src"], it["srcName"] or "Source")
-    link(c_.cell(row=n_, column=22), it["pc"], "PriceCharting")
-    link(c_.cell(row=n_, column=23), it["tcg"], "TCGplayer")
-    link(c_.cell(row=n_, column=24), it["ebaySearch"], "eBay sold")
+        cell.fill = fill(PAPER if n_ % 2 == 0 else PAGE)
+        cell.border = HAIR
+        cell.alignment = Alignment(vertical="center", wrap_text=col in WRAP,
+                                   horizontal="center" if widths[col - 1] <= 12 and col not in WRAP else None)
+    c_.cell(row=r, column=1).font = Font(name=F, size=10, bold=True, color=INK)
+    c_.cell(row=r, column=5).font = Font(name=F, size=11, bold=True, color=INK)
+    for col in (13, 19, 21, 22, 23):
+        c_.cell(row=r, column=col).number_format = MONEY
+    c_.cell(row=r, column=14).number_format = MONEY
+    c_.cell(row=r, column=14).font = PRICE
+    if it["status"] != "checked":
+        c_.cell(row=r, column=15).font = Font(name=F, size=10, bold=True, color=PINK_S)
+    for col in (16, 28, 29):
+        c_.cell(row=r, column=col).font = DIM
+    link(c_.cell(row=r, column=17), it["src"], it["srcName"] or "Source")
+    link(c_.cell(row=r, column=24), it["pc"], "PriceCharting")
+    link(c_.cell(row=r, column=25), it["tcg"], "TCGplayer")
+    link(c_.cell(row=r, column=26), it["ebaySearch"], "eBay sold")
     if it["cert"]:
         cu = ("https://www.psacard.com/cert/" + it["cert"]) if it["grade"].startswith("PSA") else \
              ("https://www.cgccards.com/certlookup/" + it["cert"] + "/") if it["grade"].startswith("CGC") else None
-        link(c_.cell(row=n_, column=25), cu, it["cert"])
-    c_.cell(row=n_, column=26).alignment = Alignment(wrap_text=False)
+        if cu:
+            link(c_.cell(row=r, column=27), cu, it["cert"])
+        else:
+            c_.cell(row=r, column=27, value=it["cert"])
+    for side, col in (("front", 2), ("back", 3)):
+        shot = SHOTS.get(it["id"], {}).get(side)
+        if shot:
+            put_photo(c_, shot, col, r, CW - 12, RH - 10, CW, RH)
+        elif side == "back":
+            c_.cell(row=r, column=col, value="No back photo").font = DIM
 end = len(items) + 1
-tbl = Table(displayName="Catalog", ref=f"A1:{get_column_letter(len(cols))}{end}")
-tbl.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=True)
-c_.add_table(tbl)
-c_.freeze_panes = "D2"
+c_.auto_filter.ref = f"A1:{get_column_letter(len(cols))}{end}"
+c_.freeze_panes = "B2"
 tot = end + 2
-c_.cell(row=tot, column=10, value="Total").font = Font(name="Arial", bold=True)
-cc = c_.cell(row=tot, column=11, value=f"=SUBTOTAL(109,K2:K{end})")
-cc.number_format, cc.font = MONEY, Font(name="Arial", bold=True)
-c_.cell(row=tot, column=12, value="Total of the rows your filters show (Excel or Google Sheets)").font = SUB
+c_.row_dimensions[tot].height = 28
+for col in range(1, len(cols) + 1):
+    c_.cell(row=tot, column=col).fill = fill(CHROME)
+t = c_.cell(row=tot, column=12, value="Total")
+t.font = Font(name=F, bold=True, size=11, color=INK)
+cc = c_.cell(row=tot, column=14, value=f"=SUBTOTAL(109,N2:N{end})")
+cc.number_format, cc.font = MONEY, Font(name="Arial Black", size=12, color=PINK_S)
+c_.cell(row=tot, column=16, value="Total of the rows your filters show").font = DIM
+for row in (tot,):
+    for col in (12, 14, 16):
+        c_.cell(row=row, column=col).alignment = Alignment(vertical="center")
 
-# Sold comps
+# ---- Sold comps
 d_ = x.create_sheet("Sold Comps")
+setup(d_, CARD)
 header(d_, 1, ["ID", "Item", "Sold date", "Sold price", "Listing", "Listing title", "Where it came from"],
-       [12, 30, 12, 11, 14, 70, 30])
+       [13, 32, 12, 12, 14, 70, 30])
 rr = 2
 for it in items:
     for cp in comps.get(it["id"], []):
         for col, v in enumerate([it["id"], it["name"], cp["d"], cp["p"], None, cp["t"], cp["via"]], 1):
-            d_.cell(row=rr, column=col, value=v).font = B_FONT
+            cell = d_.cell(row=rr, column=col, value=v)
+            cell.font, cell.fill, cell.border = B_FONT, fill(PAPER if rr % 2 == 0 else PAGE), HAIR
+        d_.cell(row=rr, column=3).alignment = Alignment(horizontal="center")
         d_.cell(row=rr, column=4).number_format = MONEY
+        d_.cell(row=rr, column=4).font = Font(name=F, size=10, bold=True, color=PINK_S)
+        d_.cell(row=rr, column=7).font = DIM
         link(d_.cell(row=rr, column=5), cp["u"], "eBay listing" if cp["u"] and "ebay.com" in cp["u"] else "Sales record")
         rr += 1
-t2 = Table(displayName="SoldComps", ref=f"A1:G{max(rr - 1, 2)}")
-t2.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=True)
-d_.add_table(t2)
+d_.auto_filter.ref = f"A1:G{max(rr - 1, 2)}"
 d_.freeze_panes = "C2"
 
-# By set
+# ---- By set
 e_ = x.create_sheet("By Set")
-header(e_, 1, ["Set", "Units", "Market value"], [40, 10, 16])
-sets = sorted({it["set"] for it in items if it["set"]})
+setup(e_, CHROME)
+header(e_, 1, ["Set", "Items", "Market value", "Share of the lot"], [42, 10, 16, 16])
+sets = sorted({it["set"] for it in items if it["set"]},
+              key=lambda st: -sum(i["total"] for i in items if i["set"] == st))
 for n_, st in enumerate(sets, 2):
-    e_.cell(row=n_, column=1, value=st).font = B_FONT
-    e_.cell(row=n_, column=2, value=sum(i["qty"] for i in items if i["set"] == st)).font = B_FONT
-    c = e_.cell(row=n_, column=3, value=round(sum(i["total"] for i in items if i["set"] == st), 2))
-    c.number_format, c.font = MONEY, B_FONT
-t3 = Table(displayName="BySet", ref=f"A1:C{len(sets) + 1}")
-t3.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=True)
-e_.add_table(t3)
-
-# Offer form
-o_ = x.create_sheet("Offer")
-o_.sheet_view.showGridLines = False
-o_.column_dimensions["B"].width = 36
-o_.column_dimensions["C"].width = 50
-o_["B2"] = "MAKE AN OFFER ON THE WHOLE LOT"
-o_["B2"].font = TITLE
-o_["B3"] = "The collection sells as one lot only. Fill in the yellow cells and email this file back, or use the form on the collection page."
-o_["B3"].font = SUB
-fields = ["Business name", "Contact name", "Email", "Phone", "Offer for the whole lot (USD)",
-          "Payment method and timing",
-          "When you could pick it up (local pickup in Rochester, NY only)", "Offer valid until", "Anything else"]
-for n_, f in enumerate(fields, 5):
-    o_.cell(row=n_, column=2, value=f).font = Font(name="Arial", bold=True)
-    c = o_.cell(row=n_, column=3)
-    c.fill = PatternFill("solid", fgColor="FFF4C2")
-    c.border = Border(bottom=Side(style="thin", color="999999"))
-    o_.row_dimensions[n_].height = 22
-o_.cell(row=9, column=3).number_format = MONEY
+    v = round(sum(i["total"] for i in items if i["set"] == st), 2)
+    for col, val in enumerate([st, sum(i["qty"] for i in items if i["set"] == st), v, round(v / total, 4) if total else 0], 1):
+        cell = e_.cell(row=n_, column=col, value=val)
+        cell.font, cell.fill, cell.border = B_FONT, fill(PAPER if n_ % 2 == 0 else PAGE), HAIR
+        if col > 1:
+            cell.alignment = Alignment(horizontal="center")
+    e_.cell(row=n_, column=3).number_format = MONEY
+    e_.cell(row=n_, column=3).font = Font(name=F, size=10, bold=True, color=PINK_S)
+    e_.cell(row=n_, column=4).number_format = "0.0%"
+e_.auto_filter.ref = f"A1:D{len(sets) + 1}"
+e_.freeze_panes = "A2"
+e_.conditional_formatting.add(f"D2:D{len(sets) + 1}",
+                              DataBarRule(start_type="num", start_value=0, end_type="max", color=PINK))
 
 x.save(os.path.join(OUT, "Garbage-Rips-585-Collection.xlsx"))
 print(f"items {len(items)}  total ${total:,.2f} (workbook ${summary['workbookTotal']:,.2f})  "
