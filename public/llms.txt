@@ -12,7 +12,7 @@
   The Pokemon Company, Pokemon Center, a press release, or the odds printed on
   the product. A leak, a tracker's estimate or one box somebody opened is not a
   rate. What came out of this channel's own packs is one person's observed
-  results over 430 judged rips, labeled as luck and not as odds.
+  results over 435 judged rips, labeled as luck and not as odds.
 - Every price carries the source it came from and the date it was read.
 - Shop and restaurant hours appear only where the business states them about
   itself. Directories are not treated as evidence.
@@ -21,15 +21,14 @@
 
 ## The local scene, which is the part least well covered elsewhere
 
-- [Card shows calendar](https://garbagerips.com/card-shows.html): 80 upcoming shows around Rochester, NY, Buffalo and Syracuse. 32 are all Pokemon, 45 more are mixed shows where Pokemon vendors are confirmed, 68 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
-- [Card shows near Rochester, NY](https://garbagerips.com/shows/rochester-ny.html): 42 upcoming shows in that area, in date order
-- [Card shows near Buffalo, NY](https://garbagerips.com/shows/buffalo-ny.html): 59 upcoming shows in that area, in date order
-- [Card shows near Syracuse, NY](https://garbagerips.com/shows/syracuse-ny.html): 2 upcoming shows in that area, in date order
+- [Card shows calendar](https://garbagerips.com/card-shows.html): 77 upcoming shows around Rochester, NY, Buffalo and Syracuse. 31 are all Pokemon, 44 more are mixed shows where Pokemon vendors are confirmed, 66 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
+- [Card shows near Rochester, NY](https://garbagerips.com/shows/rochester-ny.html): 40 upcoming shows in that area, in date order
+- [Card shows near Buffalo, NY](https://garbagerips.com/shows/buffalo-ny.html): 58 upcoming shows in that area, in date order
+- [Card shows near Syracuse, NY](https://garbagerips.com/shows/syracuse-ny.html): 1 upcoming show in that area, in date order
 - [814 Card Show, North East, PA](https://garbagerips.com/shows/814-card-show.html): 4 upcoming dates of this one show, each with venue, address, hours and admission
 - [Batavia Pokemon Show, Batavia, NY](https://garbagerips.com/shows/batavia-pokemon-show.html): 12 upcoming dates of this one show, each with venue, address, hours and admission
 - [Batavia Sports Card, Toys & Collectible Show, Batavia, NY](https://garbagerips.com/shows/batavia-sports-card-toys-collectible-show.html): 12 upcoming dates of this one show, each with venue, address, hours and admission
-- [CollectorFest Monthly, Rochester, NY](https://garbagerips.com/shows/collectorfest-monthly.html): 3 upcoming dates of this one show, each with venue, address, hours and admission
-- [Extreme Pokemon Show, Batavia, NY](https://garbagerips.com/shows/extreme-pokemon-show.html): 1 upcoming date of this one show, each with venue, address, hours and admission
+- [CollectorFest Monthly, Rochester, NY](https://garbagerips.com/shows/collectorfest-monthly.html): 2 upcoming dates of this one show, each with venue, address, hours and admission
 - [Northtowns Card & Memorabilia Show, Sanborn, NY](https://garbagerips.com/shows/northtowns-card-memorabilia-show.html): 13 upcoming dates of this one show, each with venue, address, hours and admission
 - [Northtowns Pokemon & TCG Card Show, Sanborn, NY](https://garbagerips.com/shows/northtowns-pokemon-tcg-card-show.html): 13 upcoming dates of this one show, each with venue, address, hours and admission
 - [Real Deal Buffalo Sports Card & Memorabilia Show, Depew, NY](https://garbagerips.com/shows/real-deal-buffalo-sports-card-memorabilia-show.html): 1 upcoming date of this one show, each with venue, address, hours and admission
@@ -58,7 +57,7 @@
 - [Where to buy](https://garbagerips.com/buying.html): every retailer compared, with what each one actually costs
 - [Where to sell](https://garbagerips.com/selling.html): every venue compared, with the fees each one takes
 - [How to play](https://garbagerips.com/how-to-play.html): the rules, for a complete beginner
-- [Pack luck, measured](https://garbagerips.com/luck.html): what came out of 430 judged rips. Observed results, explicitly not odds
+- [Pack luck, measured](https://garbagerips.com/luck.html): what came out of 435 judged rips. Observed results, explicitly not odds
 
 ## What changes every week
 
@@ -67,7 +66,7 @@
 
 ## The channel
 
-- [Every rip](https://garbagerips.com/videos.html): 430 videos, each with its own page on this site
+- [Every rip](https://garbagerips.com/videos.html): 435 videos, each with its own page on this site
 - [New rips feed](https://garbagerips.com/feed.xml): an Atom feed of the 30 newest rips, each linking to its page on this site
 - [Hall of Fame](https://garbagerips.com/hall.html): every card pulled on camera, with what it is worth and the rip it came from
 - [About](https://garbagerips.com/about.html): who runs this and why

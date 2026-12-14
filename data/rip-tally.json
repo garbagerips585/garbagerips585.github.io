@@ -1,10 +1,10 @@
 {
   "_readme": "The channel's headline counts, computed by scripts/build-proto.mjs and read by scripts/build-hall.mjs so the two pages cannot disagree. Regenerated every build; do not hand-edit.",
-  "checked": "2026-12-13",
-  "packs": 575,
-  "rips": 430,
-  "ripsWithHit": 219,
-  "ripsJudged": 430,
-  "cards": 277,
-  "hitRate": "50.9%"
+  "checked": "2026-12-14",
+  "packs": 580,
+  "rips": 435,
+  "ripsWithHit": 222,
+  "ripsJudged": 435,
+  "cards": 280,
+  "hitRate": "51%"
 }
