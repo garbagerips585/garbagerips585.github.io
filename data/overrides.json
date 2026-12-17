@@ -4010,5 +4010,37 @@
     "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
     "boxNumber": 3,
     "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 3: a new Poster Collection, the third 30th Celebration Poster Collection opened, after box 1 (14 to 18 October) and box 2 (22 to 26 November, three packs each), which the owner numbered on 27 November 2026."
+  },
+  "bN-FdjRNvpk": {
+    "packNumber": 5,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 15 December 2026: \"No ultra rare hits on pack five, but the card art still came through! 🎨⛰️ Continuing through the Pokémon Delta Reign Booster Bundle on Pack #5 straight to Rochester, NY! Trubbish gets fed today since we didn't pull a hit, but we still pulled the really epic connecting art Legendary Summit trainer card! Connecting artwork like this makes even a bulk pack worth the rip—let's go! 🎸🤘\" Pack 5 of a Delta Reign Booster Bundle. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions; the Legendary Summit connecting-art trainer is not counted as a hit. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 1, the Booster Bundle whose packs 1 to 4 are 6C_5wukuywg, g2k3CxnjG94, Y8ZHGTq9EZA and ly-IvhSxicU."
+  },
+  "LPavrHLbNPM": {
+    "packNumber": 6,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 17 December 2026: \"Last pack magic to close out the bundle! 🐟✨ Wrapping up the first Pokémon Delta Reign Booster Bundle on Pack #6 straight to Rochester, NY! Trubbish stays hungry today because we pulled the Wishiwashi ex (Double Black Star - Double Rare)! What a way to finish off the first Delta Reign bundle. Zero garbage rips on pack six—LET'S GO! 🎸🤘\" Pack 6, the last pack of the first Delta Reign Booster Bundle. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 1,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 1, the Booster Bundle whose packs 1 to 5 are 6C_5wukuywg, g2k3CxnjG94, Y8ZHGTq9EZA, ly-IvhSxicU and bN-FdjRNvpk; the description calls this the final pack of the first bundle."
+  },
+  "MvvWTUOeXO0": {
+    "packNumber": 2,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 16 December 2026: \"Keeping the hit streak alive on pack two! 🌟✨ Continuing through the Pokémon 30th Celebration Poster Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled a sick Jirachi ex, PLUS a bonus Pikachu illustrated by the same artist as the legendary Bubble Mew card! Zero garbage rips on pack two—LET'S GO! 🎸🤘\" Pack 2 of a 30th Celebration Poster Collection. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has hits, answered by its data/hits.json rows.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 3, the Poster Collection whose pack 1 is n6lX1XMFO3c (14 December 2026)."
   }
 }

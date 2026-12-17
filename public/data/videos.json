@@ -1,13 +1,80 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 362810,
-    "subscribers": 469,
-    "videos": 435,
-    "readAt": "2026-12-14"
+    "views": 365961,
+    "subscribers": 470,
+    "videos": 438,
+    "readAt": "2026-12-17"
   },
-  "syncedAt": "2026-12-14",
+  "syncedAt": "2026-12-17",
   "videos": [
+    {
+      "id": "LPavrHLbNPM",
+      "title": "Last Pack Magic?! Wishiwashi ex Saves Pack #6!",
+      "path": "rip/last-pack-magic-wishiwashi-ex-saves-pack-6-LPavrHLbNPM.html",
+      "published": "2026-12-17",
+      "publishedAt": "2026-12-17T14:13:20Z",
+      "duration": 23,
+      "views": 829,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "bundle"
+      ],
+      "pulls": [],
+      "boxNumber": 1,
+      "packNumber": 6,
+      "packs": 1,
+      "label": "Delta Reign Booster Bundle 1 - Pack 6"
+    },
+    {
+      "id": "MvvWTUOeXO0",
+      "title": "We Hit Jirachi ex AND a Bubble Mew Artist Pikachu!",
+      "path": "rip/we-hit-jirachi-ex-and-a-bubble-mew-artist-pikachu-MvvWTUOeXO0.html",
+      "published": "2026-12-16",
+      "publishedAt": "2026-12-16T13:09:20Z",
+      "duration": 23,
+      "views": 1075,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "collection-box"
+      ],
+      "pulls": [],
+      "boxNumber": 3,
+      "packNumber": 2,
+      "packs": 1,
+      "label": "30th Celebration Collection Box 3 - Pack 2"
+    },
+    {
+      "id": "bN-FdjRNvpk",
+      "title": "This Connecting Art Saved Delta Reign Pack #5",
+      "path": "rip/this-connecting-art-saved-delta-reign-pack-5-bN-FdjRNvpk.html",
+      "published": "2026-12-15",
+      "publishedAt": "2026-12-15T12:39:22Z",
+      "duration": 19,
+      "views": 1053,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "bundle"
+      ],
+      "pulls": [],
+      "hasHit": false,
+      "boxNumber": 1,
+      "packNumber": 5,
+      "packs": 1,
+      "label": "Delta Reign Booster Bundle 1 - Pack 5"
+    },
     {
       "id": "n6lX1XMFO3c",
       "title": "I Hit the Gold Glitter Gengar on Pack #1!",
@@ -15,7 +82,7 @@
       "published": "2026-12-14",
       "publishedAt": "2026-12-14T14:58:22Z",
       "duration": 28,
-      "views": 665,
+      "views": 1009,
       "vertical": true,
       "short": true,
       "sets": [
@@ -37,7 +104,7 @@
       "published": "2026-12-13",
       "publishedAt": "2026-12-13T14:34:28Z",
       "duration": 18,
-      "views": 1021,
+      "views": 1042,
       "vertical": true,
       "short": true,
       "sets": [
@@ -60,7 +127,7 @@
       "published": "2026-12-12",
       "publishedAt": "2026-12-12T13:37:01Z",
       "duration": 27,
-      "views": 1172,
+      "views": 1186,
       "vertical": true,
       "short": true,
       "sets": [
@@ -82,7 +149,7 @@
       "published": "2026-12-11",
       "publishedAt": "2026-12-11T15:04:06Z",
       "duration": 18,
-      "views": 1024,
+      "views": 1037,
       "vertical": true,
       "short": true,
       "sets": [
@@ -105,7 +172,7 @@
       "published": "2026-12-10",
       "publishedAt": "2026-12-10T17:09:18Z",
       "duration": 26,
-      "views": 16,
+      "views": 17,
       "vertical": true,
       "short": true,
       "sets": [
@@ -127,7 +194,7 @@
       "published": "2026-12-09",
       "publishedAt": "2026-12-09T14:42:19Z",
       "duration": 23,
-      "views": 1004,
+      "views": 1009,
       "vertical": true,
       "short": true,
       "sets": [
@@ -172,7 +239,7 @@
       "published": "2026-12-07",
       "publishedAt": "2026-12-07T11:04:18Z",
       "duration": 19,
-      "views": 1044,
+      "views": 1045,
       "vertical": true,
       "short": true,
       "sets": [
@@ -195,7 +262,7 @@
       "published": "2026-12-06",
       "publishedAt": "2026-12-06T13:32:16Z",
       "duration": 24,
-      "views": 1038,
+      "views": 1039,
       "vertical": true,
       "short": true,
       "sets": [
@@ -217,7 +284,7 @@
       "published": "2026-12-05",
       "publishedAt": "2026-12-05T12:28:23Z",
       "duration": 22,
-      "views": 1041,
+      "views": 1043,
       "vertical": true,
       "short": true,
       "sets": [
@@ -284,7 +351,7 @@
       "published": "2026-12-02",
       "publishedAt": "2026-12-02T12:19:20Z",
       "duration": 28,
-      "views": 1102,
+      "views": 1105,
       "vertical": true,
       "short": true,
       "sets": [
@@ -306,7 +373,7 @@
       "published": "2026-12-01",
       "publishedAt": "2026-12-01T12:35:00Z",
       "duration": 21,
-      "views": 573,
+      "views": 576,
       "vertical": true,
       "short": true,
       "sets": [
@@ -329,7 +396,7 @@
       "published": "2026-11-30",
       "publishedAt": "2026-11-30T11:54:31Z",
       "duration": 26,
-      "views": 13,
+      "views": 17,
       "vertical": true,
       "short": true,
       "sets": [
@@ -352,7 +419,7 @@
       "published": "2026-11-29",
       "publishedAt": "2026-11-29T11:52:06Z",
       "duration": 24,
-      "views": 11,
+      "views": 13,
       "vertical": true,
       "short": true,
       "sets": [
@@ -375,7 +442,7 @@
       "published": "2026-11-28",
       "publishedAt": "2026-11-28T12:38:12Z",
       "duration": 26,
-      "views": 9,
+      "views": 10,
       "vertical": true,
       "short": true,
       "sets": [
@@ -397,7 +464,7 @@
       "published": "2026-11-27",
       "publishedAt": "2026-11-27T11:06:37Z",
       "duration": 20,
-      "views": 106,
+      "views": 107,
       "vertical": true,
       "short": true,
       "sets": [
@@ -420,7 +487,7 @@
       "published": "2026-11-26",
       "publishedAt": "2026-11-26T14:02:40Z",
       "duration": 25,
-      "views": 13,
+      "views": 15,
       "vertical": true,
       "short": true,
       "sets": [
@@ -442,7 +509,7 @@
       "published": "2026-11-25",
       "publishedAt": "2026-11-25T11:39:05Z",
       "duration": 23,
-      "views": 14,
+      "views": 15,
       "vertical": true,
       "short": true,
       "sets": [
@@ -464,7 +531,7 @@
       "published": "2026-11-24",
       "publishedAt": "2026-11-24T11:52:26Z",
       "duration": 24,
-      "views": 11,
+      "views": 12,
       "vertical": true,
       "short": true,
       "sets": [
@@ -509,7 +576,7 @@
       "published": "2026-11-22",
       "publishedAt": "2026-11-22T12:55:18Z",
       "duration": 25,
-      "views": 23,
+      "views": 24,
       "vertical": true,
       "short": true,
       "sets": [
@@ -689,7 +756,7 @@
       "published": "2026-11-14",
       "publishedAt": "2026-11-14T13:06:08Z",
       "duration": 24,
-      "views": 310,
+      "views": 311,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1137,7 +1204,7 @@
       "published": "2026-10-25",
       "publishedAt": "2026-10-25T12:18:00Z",
       "duration": 25,
-      "views": 65,
+      "views": 66,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1355,7 +1422,7 @@
       "published": "2026-10-15",
       "publishedAt": "2026-10-15T10:32:36Z",
       "duration": 25,
-      "views": 921,
+      "views": 929,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1463,7 +1530,7 @@
       "published": "2026-10-10",
       "publishedAt": "2026-10-10T11:06:39Z",
       "duration": 27,
-      "views": 1170,
+      "views": 1171,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2539,7 +2606,7 @@
       "published": "2026-08-26",
       "publishedAt": "2026-08-26T12:28:00Z",
       "duration": 20,
-      "views": 1230,
+      "views": 1231,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3406,7 +3473,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1065,
+      "views": 1069,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3657,7 +3724,7 @@
       "published": "2026-07-25",
       "publishedAt": "2026-07-25T12:31:31Z",
       "duration": 19,
-      "views": 902,
+      "views": 903,
       "vertical": true,
       "short": true,
       "sets": [
@@ -4111,7 +4178,7 @@
       "published": "2026-07-17",
       "publishedAt": "2026-07-17T23:45:08Z",
       "duration": 23,
-      "views": 695,
+      "views": 698,
       "vertical": true,
       "short": true,
       "sets": [
@@ -5245,7 +5312,7 @@
       "published": "2026-07-02",
       "publishedAt": "2026-07-02T11:00:02Z",
       "duration": 21,
-      "views": 876,
+      "views": 877,
       "vertical": true,
       "short": true,
       "sets": [
@@ -6042,7 +6109,7 @@
       "published": "2026-06-20",
       "publishedAt": "2026-06-20T23:49:01Z",
       "duration": 21,
-      "views": 71,
+      "views": 72,
       "vertical": true,
       "short": true,
       "sets": [
@@ -7550,7 +7617,7 @@
       "published": "2026-05-30",
       "publishedAt": "2026-05-30T11:52:02Z",
       "duration": 18,
-      "views": 1137,
+      "views": 1138,
       "vertical": true,
       "short": true,
       "sets": [
@@ -12737,7 +12804,7 @@
       "published": "2026-03-08",
       "publishedAt": "2026-03-08T11:09:00Z",
       "duration": 36,
-      "views": 1394,
+      "views": 1396,
       "vertical": true,
       "short": true,
       "sets": [

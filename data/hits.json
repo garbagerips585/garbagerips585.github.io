@@ -2949,6 +2949,37 @@
         "hallOfFame": false,
         "handNote": "The owner, 14 December 2026: \"do a new youtube sync and add all new hits to site\", so the video's own description is the source, on his say-so. The video description, 14 December 2026: \"First pack magic strikes again! 🔥👻 Kicking off the Pokémon 30th Celebration Poster Collection on Pack #1 straight to Rochester, NY! Trubbish stays hungry right out of the gate because we pulled one of my top chase cards from the entire set—the epic gold glitter Gengar Classic Collection card! What an unreal way to start off this opening. Zero garbage rips to kick off the Poster Collection—LET'S GO! 🎸🤘\" data/30th-checklist.json holds one Classic Collection Gengar, the Gengar Prime reprint at 94/102, named there \"Gengar (Prime)\"; the description says \"the epic gold glitter Gengar Classic Collection card\", so this is 94/102. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
       }
+    ],
+    "LPavrHLbNPM": [
+      {
+        "card": "Wishiwashi ex",
+        "set": "delta-reign",
+        "setName": "Delta Reign",
+        "rarity": "Double Rare",
+        "number": "029",
+        "hallOfFame": false,
+        "handNote": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 17 December 2026: \"Last pack magic to close out the bundle! 🐟✨ Wrapping up the first Pokémon Delta Reign Booster Bundle on Pack #6 straight to Rochester, NY! Trubbish stays hungry today because we pulled the Wishiwashi ex (Double Black Star - Double Rare)! What a way to finish off the first Delta Reign bundle. Zero garbage rips on pack six—LET'S GO! 🎸🤘\" public/data/cards/delta-reign.json holds two Wishiwashi ex, 029 Double Rare and 120 Ultra Rare; the description says Double Rare, so this is 029. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
+    ],
+    "MvvWTUOeXO0": [
+      {
+        "card": "Jirachi ex",
+        "set": "30th-celebration",
+        "setName": "30th Celebration",
+        "rarity": "Double Rare",
+        "number": "102",
+        "hallOfFame": false,
+        "handNote": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 16 December 2026: \"Keeping the hit streak alive on pack two! 🌟✨ Continuing through the Pokémon 30th Celebration Poster Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled a sick Jirachi ex, PLUS a bonus Pikachu illustrated by the same artist as the legendary Bubble Mew card! Zero garbage rips on pack two—LET'S GO! 🎸🤘\" data/30th-checklist.json holds two Jirachi ex, 102/128 Double Rare and 155/128 Special Illustration Rare; the description says only \"a sick Jirachi ex\", so this is taken as the Double Rare, 102. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      },
+      {
+        "card": "Pikachu",
+        "set": "30th-celebration",
+        "setName": "30th Celebration",
+        "rarity": "Pikachu Rare",
+        "number": "034",
+        "hallOfFame": false,
+        "handNote": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 16 December 2026: \"Keeping the hit streak alive on pack two! 🌟✨ Continuing through the Pokémon 30th Celebration Poster Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled a sick Jirachi ex, PLUS a bonus Pikachu illustrated by the same artist as the legendary Bubble Mew card! Zero garbage rips on pack two—LET'S GO! 🎸🤘\" The Bubble Mew is Paldean Fates Mew ex 232/091, illustrated by USGMEN (api.tcgdex.net/v2/en/cards/sv04.5-232). data/30th-illustrators.json credits USGMEN with one of the Pikachu Rare cards, 034, so this is 034. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
     ]
   }
 }
