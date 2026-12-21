@@ -2980,6 +2980,17 @@
         "hallOfFame": false,
         "handNote": "The owner, 17 December 2026: \"Do a YouTube sync and add in all hits\", so the video's own description is the source, on his say-so. The video description, 16 December 2026: \"Keeping the hit streak alive on pack two! 🌟✨ Continuing through the Pokémon 30th Celebration Poster Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled a sick Jirachi ex, PLUS a bonus Pikachu illustrated by the same artist as the legendary Bubble Mew card! Zero garbage rips on pack two—LET'S GO! 🎸🤘\" The Bubble Mew is Paldean Fates Mew ex 232/091, illustrated by USGMEN (api.tcgdex.net/v2/en/cards/sv04.5-232). data/30th-illustrators.json credits USGMEN with one of the Pikachu Rare cards, 034, so this is 034. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
       }
+    ],
+    "7QZlUMMHLfs": [
+      {
+        "card": "Eevee",
+        "set": "delta-reign",
+        "setName": "Delta Reign",
+        "rarity": "Illustration Rare",
+        "number": "114",
+        "hallOfFame": false,
+        "handNote": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 21 December 2026: \"Top chase magic on pack two! 🌟✨ Continuing through the Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled my top chase for cute cards from the entire set—the adorable Eevee (Single Gold Star - Illustration Rare)! Easily the cutest card in Delta Reign, and what an awesome pull to keep the blister rolling. Zero garbage rips on pack two—LET'S GO! 🎸🤘\" public/data/cards/delta-reign.json holds two Eevee, 078 Common and 114 Illustration Rare; the description says Illustration Rare, so this is 114. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
     ]
   }
 }

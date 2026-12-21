@@ -4042,5 +4042,51 @@
     "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
     "boxNumber": 3,
     "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 3, the Poster Collection whose pack 1 is n6lX1XMFO3c (14 December 2026)."
+  },
+  "Oq32QgrdMoY": {
+    "packNumber": 3,
+    "hasHit": false,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 18 December 2026: \"Back in the bulk bin on pack three! 🗑️💀 Continuing through the Pokémon 30th Celebration Poster Collection on Pack #3 straight to Rochester, NY! No hits this time, so Trubbish gets fed today—but it was still a fun rip. Onto the next pack in the Poster Collection—let's go! 🎸🤘\" Pack 3 of a 30th Celebration Poster Collection. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 3,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 3, the Poster Collection whose packs 1 and 2 are n6lX1XMFO3c and MvvWTUOeXO0."
+  },
+  "3vhTQj-bPGQ": {
+    "packNumber": 1,
+    "hasHit": false,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 19 December 2026: \"Back in the bulk bin right out of the gate! 🗑️💀 Kicking off the Pokémon Delta Reign 3-Pack Blister on Pack #1 straight to Rochester, NY! No hits in this pack—just fresh Delta Reign bulk keeping Trubbish well-fed today. Onto the next pack in the blister—let's go! 🎸🤘\" Pack 1 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 2: a new 3-Pack Blister, after box 1 (1 to 5 December, three packs)."
+  },
+  "98fEgsHscIQ": {
+    "packNumber": 1,
+    "hasHit": false,
+    "sets": [
+      "30th-celebration"
+    ],
+    "packNumberWhy": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 20 December 2026: \"Back in the bulk bin right out of the gate! 🗑️💀 Kicking off the Pokémon 30th Celebration Tech Sticker Collection on Pack #1 straight to Rochester, NY! No hits in this pack—just fresh 30th Celebration bulk keeping Trubbish well-fed today. Onto the next pack in the Tech Sticker Collection—let's go! 🎸🤘\" Pack 1 of a 30th Celebration Tech Sticker Collection. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 4,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 4: the first 30th Celebration Tech Sticker Collection, counted in the same collection-box run as the three Poster Collections before it, the way the Prismatic Evolutions Tech Sticker (box 1, f5fYeGx1neA) and Poster (box 2, 8SX0B-7WM8A) Collections share one."
+  },
+  "7QZlUMMHLfs": {
+    "packNumber": 2,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 21 December 2026: \"Top chase magic on pack two! 🌟✨ Continuing through the Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled my top chase for cute cards from the entire set—the adorable Eevee (Single Gold Star - Illustration Rare)! Easily the cutest card in Delta Reign, and what an awesome pull to keep the blister rolling. Zero garbage rips on pack two—LET'S GO! 🎸🤘\" Pack 2 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 2, the 3-Pack Blister whose pack 1 is 3vhTQj-bPGQ."
   }
 }
