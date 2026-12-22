@@ -270,18 +270,18 @@ const KIND = {
 //
 // [set id, products.json kind, the name we expect to find there]
 const PHOTOS = {
-  etb: ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box"],
-  "single-pack": ["pitch-black", "Single Pack", "Pitch Black Booster Pack"],
-  bundle: ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle"],
-  blister: ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister"],
-  tin: ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin"],
+  etb: ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box", 692947],
+  "single-pack": ["pitch-black", "Single Pack", "Pitch Black Booster Pack", 692944],
+  bundle: ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle", 692942],
+  blister: ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister [Slowpoke]", 692955],
+  tin: ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin [Jolteon]", 593456],
   // Not the cheapest Collection Box in the data, and chosen rather than left to
   // the sync. sync-products.mjs picks the cheapest per set, which on most sets
   // is a Poster Collection: a poster and some packs, which is not what the lede
   // above describes. The Kingambit Illustration Collection is a themed box built
   // around one character, which is.
-  "collection-box": ["shrouded-fable", "Collection Box", "Kingambit Illustration Collection"],
-  upc: ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection"],
+  "collection-box": ["shrouded-fable", "Collection Box", "Kingambit Illustration Collection", 553000],
+  upc: ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection", 502005],
 };
 
 /**
@@ -296,14 +296,16 @@ const PHOTOS = {
 function photoFor(id) {
   const spec = PHOTOS[id];
   if (spec) {
-    const [sid, kind, expect] = spec;
-    const hit = (prod.sets?.[sid]?.products || []).find((p) => p.kind === kind);
-    if (!hit || !hit.thumb || DEAD.has(hit.thumb)) return null;
-    if (!String(hit.name || "").toLowerCase().startsWith(expect.toLowerCase())) return null;
+    // BY PRODUCT ID SINCE 22 DECEMBER 2026, not by whatever is cheapest today.
+    // See the header of shared/product-photos.mjs: the feed reshuffles nightly,
+    // and the photo used to vanish from the page whenever it did.
+    const [, , productName, id] = spec;
+    const src = `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`;
+    if (DEAD.has(src)) return null;
     // perSet: the box is one set's, so the caption can say every set sells its
     // own. That sentence is FALSE of the pinned products below, which belong to
     // no expansion at all, so the flag decides the caption rather than a guess.
-    return { src: hit.thumb, large: hit.image, name: hit.name, perSet: true };
+    return { src, large: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_in_1000x1000.jpg`, name: productName, perSet: true };
   }
   const extra = Object.values(EXTRA).find((p) => p.kind === id);
   if (!extra || !extra.thumb || DEAD.has(extra.thumb)) return null;

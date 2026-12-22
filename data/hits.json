@@ -2991,6 +2991,17 @@
         "hallOfFame": false,
         "handNote": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 21 December 2026: \"Top chase magic on pack two! 🌟✨ Continuing through the Pokémon Delta Reign 3-Pack Blister on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled my top chase for cute cards from the entire set—the adorable Eevee (Single Gold Star - Illustration Rare)! Easily the cutest card in Delta Reign, and what an awesome pull to keep the blister rolling. Zero garbage rips on pack two—LET'S GO! 🎸🤘\" public/data/cards/delta-reign.json holds two Eevee, 078 Common and 114 Illustration Rare; the description says Illustration Rare, so this is 114. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
       }
+    ],
+    "HHcYXGiIvwM": [
+      {
+        "card": "Drifloon",
+        "set": "30th-celebration",
+        "setName": "30th Celebration",
+        "rarity": "Illustration Rare",
+        "number": "136",
+        "hallOfFame": false,
+        "handNote": "The owner, 22 December 2026, pasted this video's title and description into the chat himself, and his 21 December instruction was \"run a new youtube sync and add any new hits that need it\". The video description, 22 December 2026: \"Dark lore magic on pack two! 🎈👻 Continuing through the Pokémon 30th Celebration Tech Sticker Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled the epic Drifloon (Single Gold Star - Illustration Rare)! The card's artwork is inspired by Disneyland, and it ties right into the super dark Pokémon lore behind why Drifloon hovers over amusement parks looking for kids—easily one of the darkest lores in all of Pokémon. Zero garbage rips on pack two—LET'S GO! 🎸🤘\" data/30th-checklist.json holds one Drifloon at Illustration Rare, 136/128, so this is 136. Hall of Fame left false: he did not say to add it. Hand kept until the My Hits tab carries it."
+      }
     ]
   }
 }

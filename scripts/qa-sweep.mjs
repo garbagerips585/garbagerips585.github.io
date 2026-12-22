@@ -162,6 +162,7 @@ async function startChrome() {
 function cdp(url) {
   const ws = new WebSocket(url);
   const waiting = new Map();
+  const api = { onEvent: null };
   let id = 0;
   const ready = new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
   ws.onmessage = (ev) => {
@@ -169,9 +170,9 @@ function cdp(url) {
     if (m.id && waiting.has(m.id)) {
       const { res, rej } = waiting.get(m.id); waiting.delete(m.id);
       m.error ? rej(new Error(m.error.message)) : res(m.result);
-    }
+    } else if (m.method) api.onEvent?.(m);
   };
-  return {
+  return Object.assign(api, {
     ready,
     send(method, params = {}, sessionId) {
       const mid = ++id;
@@ -182,7 +183,20 @@ function cdp(url) {
       });
     },
     close: () => ws.close(),
-  };
+  });
+}
+
+// An uncaught exception or a console.error, as one line, else null. Until
+// 22 December 2026 the handler these reach was an empty function, so the sweep
+// said nothing about scripts while its header claimed it did.
+function pageError(m) {
+  if (m.method === "Runtime.exceptionThrown") {
+    const d = m.params.exceptionDetails;
+    return String(d.exception?.description || d.text).split("\n").slice(0, 2).join(" ").slice(0, 220);
+  }
+  if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error")
+    return "console.error: " + m.params.args.map((a) => a.value ?? a.description).join(" ").slice(0, 200);
+  return null;
 }
 
 // ------------------------------------------------------- the in-page audit
@@ -236,7 +250,7 @@ const AUDIT = `(() => {
     const declared = (s) => {
       for (const part of s.split(/,(?![^(]*\\))/)) {
         const p = part.trim();
-        const m = p.match(/^(\\(.*\\))\\s+(.+)$/);
+        const m = p.match(/^(\\([^()]*\\)(?:\\s+and\\s+\\([^()]*\\))*)\\s+(.+)$/);
         if (m && !matchMedia(m[1]).matches) continue;
         probe.style.width = m ? m[2] : p;
         return probe.getBoundingClientRect().width;
@@ -453,7 +467,10 @@ async function main() {
       });
       const errors = [];
       // Console and network failures are collected per page load.
-      const onEvent = (m) => {};
+      browser.onEvent = (m) => {
+        const e = pageError(m);
+        if (e) errors.push(e);
+      };
       await send("Page.navigate", { url: `${ORIGIN}${path}` });
       // Settle: load event, then lazy images near the top, then a paint.
       // A remote origin needs longer: these are real round trips to a CDN, and
@@ -496,7 +513,7 @@ async function main() {
           expression: AUDIT, returnByValue: true, awaitPromise: false,
         }));
       }
-      if (result?.value) results.push({ path, width, ...result.value });
+      if (result?.value) results.push({ path, width, ...result.value, errors: [...new Set(errors)].map((text) => ({ text })) });
       n++;
       if (n % 25 === 0) process.stderr.write(`  ${n}/${list.length * WIDTHS.length}\n`);
     }
@@ -540,6 +557,7 @@ function report(results, pageCount) {
     ["overflow", "HORIZONTAL OVERFLOW (nothing clips it before the root)"],
     ["images", "IMAGES"],
     ["contrast", "TEXT CONTRAST BELOW WCAG AA"],
+    ["errors", "JAVASCRIPT ERRORS"],
     ["headings", "HEADING STRUCTURE"],
     ["tap", "TAP TARGETS UNDER 24px (390px only)"],
   ]) {
@@ -552,7 +570,7 @@ function report(results, pageCount) {
     if (rows.length > 40) say(`   ... and ${rows.length - 40} more, see .cache/qa-sweep.json`);
     say("");
   }
-  const clean = ["overflow", "images", "contrast", "headings", "tap"].every((k) => bucket(k).length === 0);
+  const clean = ["overflow", "images", "contrast", "errors", "headings", "tap"].every((k) => bucket(k).length === 0);
   say(clean ? "no browser-visible defects found" : "defects above; full detail in .cache/qa-sweep.json");
   console.log(S.join("\n"));
 }

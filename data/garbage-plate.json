@@ -168,9 +168,9 @@
       "id": "dogtown-menu",
       "kind": "primary",
       "name": "dogTown Hots, its own menu",
-      "url": "https://dogtownhots.com/meaty-menu/",
-      "read": "2026-08-20",
-      "note": "The Monroe Avenue shop listing its own plates, under two headings that both say Junkyard: Junkyard Plates and Junkyard Dog Plates. It is the only business on this page that files the dish under that word.",
+      "url": "https://dogtownhots.com/menu/",
+      "read": "2026-12-22",
+      "note": "The Monroe Avenue shop listing its own plates. In August 2026 the old menu page filed them under Junkyard Plates and Junkyard Dog Plates; the 2026 menu that replaced it heads them Plates and Veggie Plates, and the word Junkyard is gone.",
       "short": "dogTown menu"
     },
     {
@@ -334,7 +334,7 @@
     {
       "id": "dogtown-veggie",
       "name": "dogTown Hots, its own veggie menu",
-      "url": "https://dogtownhots.com/veggie-menu/",
+      "url": "https://dogtownhots.com/menu/",
       "note": "The veggie plates, and what 'everything' means on them.",
       "short": "dogTown veggie menu"
     },
@@ -460,7 +460,7 @@
     {
       "year": "Ever since",
       "head": "Which is why everybody else sells a trash plate",
-      "body": "One restaurant owns the name, so every other kitchen in Rochester, NY serving the same idea calls it something else. Trash plate, Rochester plate, sloppy plate, junkyard plate at dogTown, and at the vegan place, a compost plate. The dish is nobody's property and the two words are, which is the whole reason the menus around here read like a thesaurus. Alex Tahou put the position plainly in 2024.",
+      "body": "One restaurant owns the name, so every other kitchen in Rochester, NY serving the same idea calls it something else. Trash plate, Rochester plate, sloppy plate, and at the vegan place, a compost plate. The dish is nobody's property and the two words are, which is the whole reason the menus around here read like a thesaurus. Alex Tahou put the position plainly in 2024.",
       "src": [
         "tasting-table",
         "uspto",
@@ -648,8 +648,8 @@
       "phone": "585-271-6620",
       "hoursUnknown": "Their own site reads \"Open 11AM to 10:45pm Daily Closed Sundays\", which cannot be both, so this page will not pick one for you.",
       "url": "https://dogtownhots.com/",
-      "menuUrl": "https://dogtownhots.com/meaty-menu/",
-      "note": "Their own menu files the dish under two headings that both say Junkyard: Junkyard Plates and Junkyard Dog Plates. The individual plates on those lists are named for the meat, and they publish no prices.",
+      "menuUrl": "https://dogtownhots.com/menu/",
+      "note": "Their menu used to call these Junkyard Plates. The 2026 one just says Plates and Veggie Plates, each named for the meat, and it prints no plate prices.",
       "group": "city",
       "tags": [
         "veg"
@@ -1750,7 +1750,7 @@
       "where": "place:dogTown Hots",
       "alt": "A plate on a mosaic table top: two split red hot dogs lying on chunky home fries and macaroni salad, covered with crumbled brown meat sauce, a scatter of diced raw onion and a zigzag of yellow mustard.",
       "caption": "A plate from dogTown, April 9, 2024.",
-      "placeNote": "The photographer's own description names the restaurant, which is why this is on this card: \"Junkyard Plate with hot dogs, macaroni salad, home fries, meat sauce, diced onions, and mustard, from Dogtown in Rochester, New York\", and the file's camera position, 43.1439 by -77.5898, is Monroe Avenue at that address. The photographer's title matches the menu: dogTown files the dish under Junkyard Plates, and a second section under Junkyard Dog Plates, read on their own site on August 20, 2026. The individual items under those headings are a Dog Plate, a Cheeseburger Plate, a Split Plate and a Sausage Plate, so the word is the section and not the dish name printed on any one line."
+      "placeNote": "The photographer's own description names the restaurant, which is why this is on this card: \"Junkyard Plate with hot dogs, macaroni salad, home fries, meat sauce, diced onions, and mustard, from Dogtown in Rochester, New York\", and the file's camera position, 43.1439 by -77.5898, is Monroe Avenue at that address. The photographer's title matched the menu of the time: dogTown filed the dish under Junkyard Plates, and a second section under Junkyard Dog Plates, read on their own site on August 20, 2026 (the menu has since dropped the word). The individual items under those headings are a Dog Plate, a Cheeseburger Plate, a Split Plate and a Sausage Plate, so the word is the section and not the dish name printed on any one line."
     },
     {
       "slug": "red-fern-compost-plate-2024",
@@ -1804,7 +1804,7 @@
     },
     {
       "k": "Why it has other names",
-      "v": "Because of that trademark. Everywhere else sells a trash plate, a junkyard plate, a sloppy plate, a Genny plate or just a plate."
+      "v": "Because of that trademark. Everywhere else sells a trash plate, a sloppy plate, a Genny plate or just a plate."
     },
     {
       "k": "How to order",
@@ -2098,7 +2098,7 @@
       },
       {
         "q": "Why does nobody else call it a Garbage Plate?",
-        "a": "Nick Tahou Hots, Inc. owns GARBAGE PLATE as a federal trademark, registration 1,708,448, renewed most recently on May 9, 2022. So other kitchens sell trash plates, junkyard plates, sloppy plates and so on.",
+        "a": "Nick Tahou Hots, Inc. owns GARBAGE PLATE as a federal trademark, registration 1,708,448, renewed most recently on May 9, 2022. So other kitchens sell trash plates, sloppy plates and so on.",
         "src": [
           "uspto"
         ]

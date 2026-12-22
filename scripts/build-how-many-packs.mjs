@@ -210,26 +210,18 @@ const DEAD = new Set(
 const EXTRA = JSON.parse(await readFile(join(ROOT, "data/extra-products.json"), "utf8")).products;
 
 const PHOTOS = {
-  "Booster Display Box": ["pitch-black", "Booster Box", "Pitch Black Booster Box"],
-  "Elite Trainer Box": ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box"],
-  "Pokemon Center Elite Trainer Box": [
-    "pitch-black",
-    "Pokemon Center Elite Trainer Box",
-    "Pitch Black Pokemon Center Elite Trainer Box",
-  ],
-  "Ultra-Premium Collection": ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection"],
-  "Super-Premium Collection": [
-    "prismatic-evolutions",
-    "Super-Premium Collection",
-    "Prismatic Evolutions Super-Premium Collection",
-  ],
-  "Booster Bundle": ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle"],
-  "Build & Battle Box": ["pitch-black", "Build & Battle Box", "Pitch Black Build & Battle Box"],
-  "Booster pack (loose or sleeved)": ["pitch-black", "Single Pack", "Pitch Black Booster Pack"],
-  "Three-Booster Blister (3-pack blister)": ["shrouded-fable", "Blister Pack", "Shrouded Fable 3 Pack Blister"],
-  "Checklane Blister (single-pack blister)": ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister"],
-  "Mini Tin": ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin"],
-  "Two-pack blister": ["prismatic-evolutions", "Blister Pack", "Prismatic Evolutions 2-Pack Blister"],
+  "Booster Display Box": ["pitch-black", "Booster Box", "Pitch Black Booster Box", 692939],
+  "Elite Trainer Box": ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box", 692947],
+  "Pokemon Center Elite Trainer Box": ["pitch-black", "Pokemon Center Elite Trainer Box", "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)", 692949],
+  "Ultra-Premium Collection": ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection", 502005],
+  "Super-Premium Collection": ["prismatic-evolutions", "Super-Premium Collection", "Prismatic Evolutions Super-Premium Collection", 622770],
+  "Booster Bundle": ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle", 692942],
+  "Build & Battle Box": ["pitch-black", "Build & Battle Box", "Pitch Black Build & Battle Box", 692946],
+  "Booster pack (loose or sleeved)": ["pitch-black", "Single Pack", "Pitch Black Booster Pack", 692944],
+  "Three-Booster Blister (3-pack blister)": ["shrouded-fable", "Blister Pack", "Shrouded Fable 3 Pack Blister [Pecharunt]", 553007],
+  "Checklane Blister (single-pack blister)": ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister [Slowpoke]", 692955],
+  "Mini Tin": ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin [Jolteon]", 593456],
+  "Two-pack blister": ["prismatic-evolutions", "Blister Pack", "Prismatic Evolutions 2-Pack Blister [Eevee]", 609716],
 };
 
 /**
@@ -260,11 +252,13 @@ const PHOTOS = {
 function photoFor(name) {
   const spec = PHOTOS[name];
   if (spec) {
-    const [sid, kind, expect] = spec;
-    const hit = (productsBySet[sid]?.products || []).find((p) => p.kind === kind);
-    if (!hit || !hit.thumb || DEAD.has(hit.thumb)) return null;
-    if (!String(hit.name || "").toLowerCase().startsWith(expect.toLowerCase())) return null;
-    return { src: hit.thumb, large: hit.image, name: hit.name };
+    // BY PRODUCT ID SINCE 22 DECEMBER 2026, not by whatever is cheapest today.
+    // See the header of shared/product-photos.mjs: the feed reshuffles nightly,
+    // and the photo used to vanish from the page whenever it did.
+    const [, , productName, id] = spec;
+    const src = `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`;
+    if (DEAD.has(src)) return null;
+    return { src, large: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_in_1000x1000.jpg`, name: productName };
   }
   const extra = Object.values(EXTRA).find((p) => p.row === name);
   if (!extra || !extra.thumb || DEAD.has(extra.thumb)) return null;

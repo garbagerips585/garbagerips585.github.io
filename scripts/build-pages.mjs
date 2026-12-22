@@ -322,6 +322,13 @@ let cardsChecked = null;
 // are the site's.
 let pricesDoc = null;
 const GUIDE_MODIFIED = new Map();
+/* THE NOTE NAMES THE SET'S OWN READ, since 22 December 2026. Every rip page used
+   to date its prices off Pitch Black's file and say "via TCGdex", so a 30th or a
+   Delta Reign rip credited a source its money never passed through, on a day it
+   was not read. The sets no longer share one crawl date. A rip holding more than
+   one set keeps the general note. */
+const PRICE_DOCS = new Map();
+const priceDocOf = (v) => (v.sets?.length === 1 && PRICE_DOCS.get(v.sets[0])) || pricesDoc;
 const CHECKLIST_PRICE = new Map();
 const unpadNum = (n) => String(n ?? "").replace(/^0+(?=\d)/, "").toLowerCase();
 try {
@@ -343,6 +350,13 @@ try {
     {
       const stamp = [d.checked, d.pricesChecked].filter((x) => /^\d{4}-\d\d-\d\d$/.test(String(x || ""))).sort().pop();
       if (d.set && stamp) GUIDE_MODIFIED.set(d.set, stamp);
+    }
+    if (d.set) {
+      PRICE_DOCS.set(d.set, {
+        ...d,
+        cards: undefined,
+        tcgplayerSet: d.tcgplayerSet || /TCGplayer market price for money/.test(d.source || ""),
+      });
     }
     pricesDoc.pricedBy.pricecharting += d.pricedBy?.pricecharting || 0;
     pricesDoc.pricedBy.tcgdex += d.pricedBy?.tcgdex || 0;
@@ -1779,7 +1793,7 @@ const desc = (v.blurb || descriptions[v.id] || "")
           IT IS THE SAME SENTENCE, NOT A SHORTER ONE. A band that cites its
           source in fewer words than the band above it invites the reader to
           wonder which one is the real disclosure. */ ""}
-    ${hitsBandHasNote ? "" : `<p class="price-note">${esc(priceNote(pricesDoc, { lead: "Raw prices" }))}
+    ${hitsBandHasNote ? "" : `<p class="price-note">${esc(priceNote(priceDocOf(v), { lead: "Raw prices" }))}
       ${GRADED_NOTE} We do not sell cards.</p>`}
   </div>
 </section>`
@@ -2610,7 +2624,7 @@ ${
       price IS shown the note stays exactly as it was, because that is the
       sentence that makes the number worth trusting.
     */ ""}${pricedHits.length || hits.some((h) => h.psa10)
-      ? `<p class="price-note">${esc(priceNote(pricesDoc, { lead: "Raw prices", readPhrase: rawSpanFor(pricesDoc, pricedHits.some((h) => h.logPriced)) }))}
+      ? `<p class="price-note">${esc(priceNote(priceDocOf(v), { lead: "Raw prices", readPhrase: rawSpanFor(priceDocOf(v), pricedHits.some((h) => h.logPriced)) }))}
       ${/* Each sentence only where the page shows what it describes (27 November
            2026): 55 rip pages explained PSA 10 figures and promo pricing with
            neither on the page. */ ""}${hits.some((h) => h.psa10) ? `${GRADED_NOTE} ` : hits.some((h) => h.pcUrl) ? `${GRADED_LINK_NOTE} ` : ""}${hits.some((h) => h.promo) ? `Promos have no set checklist: a promo's price is a TCGplayer

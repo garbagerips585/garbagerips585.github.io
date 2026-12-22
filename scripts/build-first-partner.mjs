@@ -497,7 +497,7 @@ const priceCell = (v) =>
   v != null ? `<span class="fp-money">${usd(v)}</span>` : `<span class="fp-nil">none yet</span>`;
 
 const cardRow = (c) => `<tr>
-  <td class="fp-c-img">${scan(c, { sizes: STRIP_SIZES })}</td>
+  <td class="fp-c-img">${scan(c, { sizes: "56px" })}</td>
   <th scope="row" class="fp-c-id"><b>${esc(c.name)}</b><span>MEP ${esc(c.number)} &bull; ${esc(c.region)} &bull; Series ${c.series}</span></th>
   <td class="fp-c-p">${priceCell(rawOf(c))}</td>
   <td class="fp-c-p">${c.pc?.url ? gradedLinkHtml(c.pc.url, `${c.name} MEP ${c.number}`, { text: "On PriceCharting" }) : ""}</td>
@@ -903,7 +903,7 @@ ${pulls
               ? ` <span class="fp-times" title="Pulled ${p.rips.length} times">${p.rips.length}&times;</span>`
               : ""
           }</p>
-        <div class="fp-pull-cards">${p.cards.map((c) => scan(c, { sizes: STRIP_SIZES })).join("")}</div>
+        <div class="fp-pull-cards">${p.cards.map((c) => scan(c, { sizes: "72px" })).join("")}</div>
         ${
           p.rips.some((r) => r.path)
             ? `<p class="fp-note">${p.rips.length > 1 ? "Watch the rips: " : ""}${p.rips

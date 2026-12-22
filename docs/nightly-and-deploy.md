@@ -145,3 +145,12 @@ the domain actually gets set; believing the old version costs an hour of looking
 in the wrong place if the domain does not answer on launch day.
 
 (Note added in the restructure: LAUNCH-DAY.md now lives at docs/history/LAUNCH-DAY.md. The fact above is current; the launch day it refers to has passed.)
+
+## 10 to 21 December 2026: twelve nights of prices thrown away
+
+Every nightly run from about 10 December fetched fresh prices, then failed its build and rebuilt from the last
+good data, so dates rolled and no price moved. The run itself showed green. Cause: shared/product-photos.mjs
+threw when the cheapest variant of a kind was not the one named in the pin (a sleeved Pitch Black pack got
+cheaper than the loose one, and TCGplayer respelled "3 Pack" as "3-Pack"). Pins now carry the TCGplayer product
+id and never read the feed, so this cannot recur there. The signals that were already right and went unread:
+the open issue "Nightly refresh is not healthy" and the red "Verify the committed tree" runs. Read those first.

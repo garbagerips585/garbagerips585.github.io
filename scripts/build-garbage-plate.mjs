@@ -1546,7 +1546,7 @@ const bodyDir = `
     <p class="gp-def">${nPlaces} places around Rochester, NY that serve a plate, sorted by area, every one
       checked against its own menu on ${readOn}.</p>
     <p class="gp-lede">Only one of them owns the name Garbage Plate: Nick Tahou Hots. The rest sell trash
-      plates, junkyard plates, sloppy plates, Genny plates and plain plates under names of their own, and it is
+      plates, sloppy plates, Genny plates and plain plates under names of their own, and it is
       nearly the same idea every time: two sides, meat on top, meat hot sauce, mustard and onions. Each one is
       here because its own menu says so, and nobody paid to be on it. New to it? Start with
       <a href="${GUIDE_PATH}">what a Garbage Plate is and how to order one</a>.</p>

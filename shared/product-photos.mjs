@@ -38,6 +38,17 @@
 // is the case that must keep working and is the reason the throw is scoped to
 // pins only.
 //
+// SINCE 22 DECEMBER 2026 A PIN CARRIES THE PRODUCT ID AND NOTHING DRIFTS. The
+// two paragraphs above are the history. The name check failed the build whenever
+// the day's prices put a different variant in front, and a failed build makes the
+// nightly throw away everything it synced: from 10 to 21 December every price on
+// the site stood still because "Pitch Black Booster Pack" stopped being the
+// cheapest single pack and TCGplayer started writing "3-Pack" with a hyphen. A
+// photograph is a fact about one product id, not about today's cheapest listing,
+// so the id and the name are written here together and the feed is not consulted.
+// The caption still cannot name a box that is not in the picture. The set and
+// kind stay because sync-playlist-covers.mjs reads the kind.
+//
 // A KNOWN-DEAD IMAGE IS NOT A DRIFT and does not throw. data/no-scan.json
 // records the urls that answer 403; a pin whose photograph has gone gets the
 // hatch, because that is a missing picture rather than a wrong one.
@@ -50,7 +61,7 @@
 // rather than summarised.
 
 /**
- * [set id, products.json kind, the name expected there]  or  ["extra", key]
+ * [set id, products.json kind, product name, TCGplayer product id]  or  ["extra", key]
  *
  * "extra" reads data/extra-products.json, which is written by
  * sync-extra-products.mjs and holds the products sync-products.mjs cannot reach:
@@ -60,9 +71,9 @@
  * written beside it.
  */
 export const PRODUCT_PHOTOS = {
-  etb: ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box"],
-  "etb-pc": ["pitch-black", "Pokemon Center Elite Trainer Box", "Pitch Black Pokemon Center Elite Trainer Box"],
-  bundle: ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle"],
+  etb: ["pitch-black", "Elite Trainer Box", "Pitch Black Elite Trainer Box", 692947],
+  "etb-pc": ["pitch-black", "Pokemon Center Elite Trainer Box", "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)", 692949],
+  bundle: ["pitch-black", "Booster Bundle", "Pitch Black Booster Bundle", 692942],
     // THE SLEEVED ROW HAS NO PIN AND TAKES THE HATCH. It was pinned to
     // stellar-crown, which flipped on 1 September 2026 and failed the nightly for
     // two days; re-pinned to obsidian-flames, which flipped by 3 September and
@@ -80,19 +91,19 @@ export const PRODUCT_PHOTOS = {
     // that row its price, which is the state this leaves. Pin it again only if a
     // set's cheapest Single Pack becomes a sleeved one AND looks likely to stay
     // that way; otherwise this row is a hatch by design.
-  "pack-loose": ["pitch-black", "Single Pack", "Pitch Black Booster Pack"],
-  "booster-box": ["pitch-black", "Booster Box", "Pitch Black Booster Box"],
-  "blister-1": ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister"],
+  "pack-loose": ["pitch-black", "Single Pack", "Pitch Black Booster Pack", 692944],
+  "booster-box": ["pitch-black", "Booster Box", "Pitch Black Booster Box", 692939],
+  "blister-1": ["pitch-black", "Blister Pack", "Pitch Black Single Pack Blister [Slowpoke]", 692955],
   // The only 3-pack blister in products.json. Every other set's Blister Pack row
   // is a 1-pack or a 2-pack, so this row cannot follow the others onto
   // Pitch Black without the caption naming a product that is not in the picture.
-  "blister-3": ["shrouded-fable", "Blister Pack", "Shrouded Fable 3 Pack Blister"],
-  "mini-tin": ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin"],
-  upc: ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection"],
-  spc: ["prismatic-evolutions", "Super-Premium Collection", "Prismatic Evolutions Super-Premium Collection"],
-  "poster-collection": ["151", "Collection Box", "151 Poster Collection"],
-  "tech-sticker": ["white-flare", "Collection Box", "White Flare Tech Sticker Collection"],
-  "build-battle": ["pitch-black", "Build & Battle Box", "Pitch Black Build & Battle Box"],
+  "blister-3": ["shrouded-fable", "Blister Pack", "Shrouded Fable 3 Pack Blister [Pecharunt]", 553007],
+  "mini-tin": ["prismatic-evolutions", "Tin", "Prismatic Evolutions Mini Tin [Jolteon]", 593456],
+  upc: ["151", "Ultra-Premium Collection", "151 Ultra-Premium Collection", 502005],
+  spc: ["prismatic-evolutions", "Super-Premium Collection", "Prismatic Evolutions Super-Premium Collection", 622770],
+  "poster-collection": ["151", "Collection Box", "151 Poster Collection", 502001],
+  "tech-sticker": ["white-flare", "Collection Box", "White Flare Tech Sticker Collection", 630700],
+  "build-battle": ["pitch-black", "Build & Battle Box", "Pitch Black Build & Battle Box", 692946],
   // The ones the per-set pull cannot reach, pinned by hand in
   // data/extra-products.json. Most of them belong to no expansion at all, which
   // is why sync-products.mjs has never seen them.
@@ -158,17 +169,15 @@ export const PRODUCT_PHOTOS = {
 /**
  * Build the photo lookup for one page.
  *
- * `products`  public/data/products.json, parsed.
  * `extra`     data/extra-products.json's `products` object, parsed.
  * `dead`      a Set of the image urls that answer 403, from data/no-scan.json.
  *
  * Returns `photoFor(rowId)` -> `{ src, large, name }` or null.
  *
- * Matched on set AND kind, then CHECKED AGAINST THE NAME expected there. See the
- * header: an unpinned row returns null, a dead image returns null, and a pin
- * that no longer resolves to the product it names fails the build.
+ * An unpinned row returns null, a dead image returns null, and a pinned row is
+ * the product id written beside it. Only a missing "extra" key throws.
  */
-export function makePhotoFor({ products, extra, dead }) {
+export function makePhotoFor({ extra, dead }) {
   return function photoFor(rowId) {
     const spec = PRODUCT_PHOTOS[rowId];
     if (!spec) return null;
@@ -191,28 +200,9 @@ export function makePhotoFor({ products, extra, dead }) {
       return { src: e.thumb, large: e.image, name: e.name };
     }
 
-    const [sid, kind, expect] = spec;
-    const hit = (products?.sets?.[sid]?.products || []).find((p) => p.kind === kind);
-    if (!hit) {
-      throw new Error(
-        `shared/product-photos.mjs pins the row "${rowId}" to ${sid} / ${JSON.stringify(kind)}\n` +
-          `  and public/data/products.json holds no product of that kind in that set. The set\n` +
-          `  rotated out of the pull, or the kind was renamed. Re-pin the row onto a set that\n` +
-          `  still has one, or remove the line so the row takes the hatch.`
-      );
-    }
-    if (!String(hit.name || "").toLowerCase().startsWith(expect.toLowerCase())) {
-      throw new Error(
-        `shared/product-photos.mjs pins the row "${rowId}" to ${sid} / ${JSON.stringify(kind)}\n` +
-          `  expecting ${JSON.stringify(expect)}, and the product sitting there today is\n` +
-          `  ${JSON.stringify(hit.name)}.\n` +
-          `  sync-products.mjs takes the CHEAPEST variant of each kind, so the box behind a\n` +
-          `  set-and-kind pin can change under us. The caption prints the name of whatever is\n` +
-          `  in the picture, so shipping this would put one product's photograph beside\n` +
-          `  another product's price. Re-pin the row, or drop it and take the hatch.`
-      );
-    }
-    if (!hit.thumb || dead?.has(hit.thumb)) return null;
-    return { src: hit.thumb, large: hit.image, name: hit.name };
+    const [, , name, id] = spec;
+    const src = `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`;
+    if (dead?.has(src)) return null;
+    return { src, large: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_in_1000x1000.jpg`, name };
   };
 }

@@ -758,7 +758,11 @@
       render();
       if (location.hash.indexOf("#item-") === 0) {
         var id = location.hash.slice(6);
-        if (BY[id]) { st.q = id; $("#csQ").value = id; render(); }
+        if (BY[id]) {
+          st.q = id; $("#csQ").value = id; render();
+          var hit = document.getElementById("item-" + id);
+          if (hit) hit.scrollIntoView({ block: "center" });
+        }
       }
     })
     .catch(function () {

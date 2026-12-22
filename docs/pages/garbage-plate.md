@@ -206,6 +206,10 @@ Plate, Split Plate, Sausage Plate and halves -- no single line reads "Junkyard
 Plate". So dogTown's collective name for the dish is Junkyard Plates, and no dish
 on their menu is called one. `placeNote` in the data records both halves.
 
+**AND THE MENU HAS CHANGED SINCE, read 22 December 2026.** /meaty-menu/ and /veggie-menu/ answer 404; the
+one menu is dogtownhots.com/menu/ and its headings are Plates and Veggie Plates. "Junkyard" is not on it or on
+their 2026 printed menu, so the pages no longer list it among the names in use.
+
 **EVERY ONE IS `loading="lazy"`, INCLUDING THE HERO, AND THAT WAS MEASURED
 RATHER THAN COPIED FROM THE NOTE UNDER "Card images".** Slow 4G, 4x CPU, over
 HTTP/2 against a local TLS server (an HTTP/1.1 preview's six-connection ceiling

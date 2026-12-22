@@ -4073,11 +4073,15 @@
     "sets": [
       "30th-celebration"
     ],
+    "products": [
+      "blister"
+    ],
     "packNumberWhy": "The owner, 21 December 2026: \"run a new youtube sync and add any new hits that need it\", so the video's own description is the source, on his say-so. The video description, 20 December 2026: \"Back in the bulk bin right out of the gate! 🗑️💀 Kicking off the Pokémon 30th Celebration Tech Sticker Collection on Pack #1 straight to Rochester, NY! No hits in this pack—just fresh 30th Celebration bulk keeping Trubbish well-fed today. Onto the next pack in the Tech Sticker Collection—let's go! 🎸🤘\" Pack 1 of a 30th Celebration Tech Sticker Collection. Never read out of the title: riplabel.mjs refuses to.",
     "hasHitWhy": "No hit, from the description quoted under packNumberWhy, on his instruction to use the descriptions. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
     "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
-    "boxNumber": 4,
-    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 4: the first 30th Celebration Tech Sticker Collection, counted in the same collection-box run as the three Poster Collections before it, the way the Prismatic Evolutions Tech Sticker (box 1, f5fYeGx1neA) and Poster (box 2, 8SX0B-7WM8A) Collections share one."
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 5: the fifth 30th Celebration Tech Sticker Collection, after boxes 1 to 4 (16 September to 20 November 2026), which the owner numbered on 16 November. Corrected 22 December 2026: it went in on 21 December as collection box 4, before those four were noticed under blister.",
+    "productsWhy": "Tech Sticker Collection, tagged blister to match the four 30th Celebration Tech Sticker Collections before it (the owner, 17 September 2026: \"yes it is the tech sticker collection, and yes its has 3 packs in it, and yes its a 3 pack blister\")."
   },
   "7QZlUMMHLfs": {
     "packNumber": 2,
@@ -4088,5 +4092,19 @@
     "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
     "boxNumber": 2,
     "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 2, the 3-Pack Blister whose pack 1 is 3vhTQj-bPGQ."
+  },
+  "HHcYXGiIvwM": {
+    "packNumber": 2,
+    "sets": [
+      "30th-celebration"
+    ],
+    "products": [
+      "blister"
+    ],
+    "packNumberWhy": "The owner, 22 December 2026, pasted this video's title and description into the chat himself, and his 21 December instruction was \"run a new youtube sync and add any new hits that need it\". The video description, 22 December 2026: \"Dark lore magic on pack two! 🎈👻 Continuing through the Pokémon 30th Celebration Tech Sticker Collection on Pack #2 straight to Rochester, NY! Trubbish stays hungry today because we pulled the epic Drifloon (Single Gold Star - Illustration Rare)! The card's artwork is inspired by Disneyland, and it ties right into the super dark Pokémon lore behind why Drifloon hovers over amusement parks looking for kids—easily one of the darkest lores in all of Pokémon. Zero garbage rips on pack two—LET'S GO! 🎸🤘\" Pack 2 of a 30th Celebration Tech Sticker Collection. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "productsWhy": "Tech Sticker Collection, tagged blister to match the four 30th Celebration Tech Sticker Collections before it (the owner, 17 September 2026: \"yes it is the tech sticker collection, and yes its has 3 packs in it, and yes its a 3 pack blister\").",
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 5, the Tech Sticker Collection whose pack 1 is 98fEgsHscIQ (20 December 2026)."
   }
 }

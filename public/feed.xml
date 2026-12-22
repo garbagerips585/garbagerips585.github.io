@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-12-21T14:10:18Z</updated>
+  <updated>2026-12-22T12:23:32Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>Why Is Drifloon Hovering Over Disneyland?!</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/why-is-drifloon-hovering-over-disneyland-HHcYXGiIvwM.html"/>
+    <id>https://garbagerips.com/rip/why-is-drifloon-hovering-over-disneyland-HHcYXGiIvwM.html</id>
+    <published>2026-12-22T12:23:32Z</published>
+    <updated>2026-12-22T12:23:32Z</updated>
+    <summary>Dark lore magic on pack two! 🎈👻 Continuing through the Pokémon 30th Celebration Tech Sticker Collection on Pack #2 straight to Rochester, NY!</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
+  </entry>
   <entry>
     <title>Is This the Cutest Illustration Rare in Delta Reign?</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/is-this-the-cutest-illustration-rare-in-delta-reign-7QZlUMMHLfs.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-11-23T12:56:39Z</updated>
     <summary>Back to the bulk bin with a classic garbage rip! 🗑️💀 Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #6 straight to...</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>A DOUBLE PIKACHU PACK?! Shinji Kanda Psychedelic Grail Pulled! 🎨⚡</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/a-double-pikachu-pack-shinji-kanda-psychedelic-grail-pulled-r7bjDlZdeiI.html"/>
-    <id>https://garbagerips.com/rip/a-double-pikachu-pack-shinji-kanda-psychedelic-grail-pulled-r7bjDlZdeiI.html</id>
-    <published>2026-11-22T12:55:18Z</published>
-    <updated>2026-11-22T12:55:18Z</updated>
-    <summary>AN INSANE DOUBLE PIKACHU PACK TO KICK OFF THE POSTER COLLECTION! ⚡🎨 Tearing into Pack #1 of the brand-new Pokémon 30th Celebration Poster Collection...</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
   </entry>
 </feed>
