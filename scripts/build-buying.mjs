@@ -1400,9 +1400,7 @@ ${/* THE ONE ORNAMENT ON THIS PAGE, AND IT IS HERE BECAUSE OF WHAT IS UNDER IT
           Which chains sell Pokemon cards, what each one actually keeps on the shelf and which department
           they file them under is <a href="/retailers.html">the shop list</a>, which covers GameStop, Target,
           Walmart, CVS and the rest, and names the ones whose sites would not let us read them.</p>
-        <p class="by-lede" style="margin-top:var(--s3)">Two companion pages rather than repeats of them here. For
-          sealed product the question this page does not answer is <em>when</em> the chains have stock, and that is
-          <a href="/drops.html">what is dropping this week</a>. And before you pay for anything raw and expensive
+        <p class="by-lede" style="margin-top:var(--s3)">One companion page rather than a repeat of it here. Before you pay for anything raw and expensive
           from a stranger, or open a box whose seal looks tired, the checks on
           <a href="/fake-cards.html">real or fake</a> are the ones you can do with the thing in your hands. Resealed
           packs live there, because a return policy cannot answer a physical question.</p>

@@ -191,28 +191,6 @@ def counts():
     # a set guide, and a count that is one out is the exact shape of error nobody
     # re-checks. If a future line wants it back, that is the trap.
     c = {}
-    # THE DROPS PAGE IS THE ONE CLAIM ON THIS CARD WITH AN EXPIRY DATE. Every
-    # other line is true whenever it is read; "weekly retailer drops" is only true
-    # while somebody is still compiling them. data/drops.json carries the week it
-    # covers, so the card refuses to make the claim once that week is well past
-    # rather than promising a stranger a page that has quietly stopped.
-    import json, datetime
-    dj = json.loads((ROOT / "data/drops.json").read_text(encoding="utf-8"))
-    try:
-        week = datetime.date.fromisoformat(dj["weekEnds"])
-    except (KeyError, ValueError, TypeError) as e:
-        # Every other failure in this file is a written SystemExit. This was the
-        # one that would have dumped a raw traceback on a renamed or malformed key.
-        raise SystemExit(
-            f"data/drops.json: cannot read weekEnds ({e!r}). The card claims WEEKLY "
-            f"retailer drops and cannot check that claim without it.")
-    stale = (datetime.date.today() - week).days
-    if stale > 14:
-        raise SystemExit(
-            f"data/drops.json covers the week ending {week}, {stale} days ago, and "
-            f"the card claims WEEKLY retailer drops. Refresh the drops data, or "
-            f"take that bullet out before regenerating.")
-
     # OVER c ITSELF, NOT A TYPED TUPLE. This read `for k in ("sets",)` and the
     # tuple outlived the count it named by about a minute: deleting the set-guide
     # line took `sets` out of the dict and left this asking for it, so the build
@@ -478,15 +456,10 @@ def build():
     # to seven and he brought it back to five. That is the right call for a frame
     # that is on screen for about three seconds at the end of a video whose median
     # length is 22 seconds.
-    #
-    # THE DROPS LINE IS THE ONLY ONE WITH AN EXPIRY DATE and counts() gates it.
-    # /drops.html is "Pokemon Card Drops and Restocks This Week", and the word
-    # weekly stops being true the moment the data stops being compiled.
     bullets = [
         "Rochester, NY card shops and card shows",
         "Local vendors and local content creators",
         "Garbage Plate 101 & Directory",
-        "Weekly retailer drops and restocks info",
     ]
     # OUTFIT AND NOT SPACE MONO, AND THE NEW LIST IS WHY. CLAUDE.md assigns Space
     # Mono to labels and tickers and Outfit to body, and five sentences in mixed

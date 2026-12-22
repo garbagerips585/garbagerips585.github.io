@@ -349,7 +349,6 @@ const GUIDES = [
       ["/pack-prices.html", "Pack prices by set", "What one booster pack of each set costs, priced nightly."],
       ["/how-many-packs.html", "How many packs are in that", "Box, ETB, bundle, tin or blister. The number you divide by before any of the above means anything."],
       ["/upcoming.html", "What is coming", "Release dates and products for the sets that have not landed yet."],
-      ["/drops.html", "Restocks this week", "What the trackers expect and when, said plainly as a guess, because no retailer publishes a restock schedule."],
     ],
   ],
   [

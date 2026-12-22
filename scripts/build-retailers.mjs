@@ -1320,8 +1320,7 @@ ${(R.couldNotRead || [])
         <h2>Where this page <span class="hl">stops</span></h2>
         <p class="rt-note">This one is about shops with a door. For buying online, what each venue costs once
           shipping and buyer fees are counted is on <a href="/buying.html">where to buy</a>, and what a sealed
-          product is supposed to cost in the first place is on <a href="/msrp.html">the MSRP page</a>. When the
-          chains are expected to have stock is <a href="/drops.html">what is dropping this week</a>, and the
+          product is supposed to cost in the first place is on <a href="/msrp.html">the MSRP page</a>. The
           shops around Rochester, NY with a counter you can stand at are on <a href="/shops.html">the shops page</a>.</p>
       </section>
 
@@ -1650,8 +1649,7 @@ ${r.availability ? `      <section class="rt-grp">
           <a href="/msrp.html">What a sealed product is supposed to cost</a> has the suggested figure for
           every format and a calculator that does the division. If you are buying online instead,
           <a href="/buying.html">where to buy</a> records what each venue costs once shipping and buyer fees
-          are counted, and what recourse you have when something arrives wrong. When the chains are expected
-          to restock is <a href="/drops.html">this week's drops</a>.</p>
+          are counted, and what recourse you have when something arrives wrong.</p>
         <div class="rt-sib">
 ${siblings(r)
   .map((s) => `          <a href="${pathOf(s)}">Does ${esc(s.name)} sell Pokemon cards?</a>`)

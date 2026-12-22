@@ -195,6 +195,7 @@ const STEPS = [
   // no verification stamped for its own crawl date, so a stale or unverified
   // snapshot stops the build rather than quietly reprinting itself.
   "node scripts/build-top-graded.mjs",
+  "node scripts/build-drops.mjs", // retired page, writes a redirect
   // The two Topps pages, next to build-top-graded.mjs because they are the same
   // shape of job: a page of PriceCharting figures out of a crawl that is run BY
   // HAND. NEITHER SYNC RUNS HERE. scripts/sync-topps-top.mjs makes no network
@@ -287,10 +288,7 @@ const STEPS = [
   // Before build-search, which indexes these pages, and before build-pages,
   // which puts them in the sitemap. It also stamps `path` onto
   // public/data/playlists.json, which the browser reads.
-  // Weekly retail restock forecasts. Reads data/drops.json, which a human
-  // updates, plus videos.json for the clock that decides whether the week has
-  // passed.
-  // BEFORE the three pages that paint a company mark: build-drops.mjs,
+  // BEFORE the pages that paint a company mark:
   // build-selling.mjs and build-buying.mjs. Same shape as sync-symbols.mjs
   // above, including the network exception: it does nothing at all once it
   // holds the files, and the files are committed, so the only run that fetches
@@ -298,7 +296,6 @@ const STEPS = [
   // mark is missing gets the hatched name tile rather than a hole, so running
   // this late does not break a page.
   "node scripts/sync-brands.mjs",
-  "node scripts/build-drops.mjs",
   // TEMPORARY: the owner's private vendor page for selling his collection
   // (12 December 2026). Hidden: noindex, linked from nowhere, not in the
   // sitemap. Remove this line with the page when the collection sells; the
@@ -311,8 +308,8 @@ const STEPS = [
 // fails the build on an indexable page missing from its PAGES list, and
 // before build-pages.mjs, which puts it in the sitemap.
 "node scripts/build-buying.mjs",
-// The other direction of the same question, and it reads data/shops.json and
-// data/drops.json for its cross-references, both of which are written by hand
+// The other direction of the same question, and it reads data/shops.json
+// for its cross-references, which is written by hand
 // rather than by an earlier step, so it has no ordering constraint beyond
 // running before build-search.mjs and build-pages.mjs.
 "node scripts/build-grade-check.mjs",

@@ -80,7 +80,6 @@ const newestGuides = (setsDoc.sets || [])
 const guideLines = newestGuides.map((s) =>
   L(`sets/${s.id}.html`, `${s.name} set guide`, `${s.total} cards, released ${longDay(s.released)}: the full card list with dated prices, the rarity breakdown and the chase cards`));
 
-const drops = await read("data/drops.json").catch(() => null);
 const upcomingDoc = await read("data/upcoming.json").catch(() => null);
 const pokedex = await read("public/data/pokemon-index.json").catch(() => null);
 const retailerPages = await read("public/data/retailers-index.json").catch(() => null);
@@ -132,9 +131,9 @@ ${L("selling.html", "Where to sell", "every venue compared, with the fees each o
 ${L("how-to-play.html", "How to play", "the rules, for a complete beginner")}
 ${L("luck.html", "Pack luck, measured", `what came out of ${tally.ripsJudged} judged rips. Observed results, explicitly not odds`)}
 
-## What changes every week
+## What is coming
 
-${optional(drops && drops.weekOf && drops.weekEnds, L("drops.html", "Drops and restocks", `what community restock trackers expect at retailers for the week of ${drops ? longDay(drops.weekOf) : ""} to ${drops ? longDay(drops.weekEnds) : ""}, each row labeled with how sure it is. Nobody announces restocks, so none of it is a promise`))}${optional(upcomingDoc && upcomingDoc.checked, L("upcoming.html", "Upcoming releases", `every announced English Pokemon TCG set and product with its release date, confirmed dates marked apart from shop guesses, last checked ${upcomingDoc ? longDay(upcomingDoc.checked) : ""}`))}
+${optional(upcomingDoc && upcomingDoc.checked, L("upcoming.html", "Upcoming releases", `every announced English Pokemon TCG set and product with its release date, confirmed dates marked apart from shop guesses, last checked ${upcomingDoc ? longDay(upcomingDoc.checked) : ""}`))}
 ## The channel
 
 ${L("videos.html", "Every rip", `${vids} videos, each with its own page on this site`)}

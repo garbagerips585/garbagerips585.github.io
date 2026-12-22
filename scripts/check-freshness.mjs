@@ -122,7 +122,6 @@ const SOFT = [
   // ["data/topps-top.json",                     verifyRan,    10, "weekly", "Topps card values, last re-verified (sync-topps-top.mjs + verify-topps-top.mjs)"],
   // ["data/first-partner.json",                 ["checked"],  10, "weekly", "First Partner promo prices (sync-first-partner.mjs)"],
   // refreshed by hand
-  ["data/drops.json",                         ["weekEnds"],  0, "hand", "this week's restock forecast; overdue once weekEnds has passed"],
   ["data/shows.json",                         ["checked"],  14, "hand", "card show calendar"],
   ["data/retailer-prices.json",               ["checked"],  45, "hand", "shelf prices read at retailers"],
   ["data/top100.json",                        ["checked"],  45, "hand", "most expensive sealed products (sync-top100.mjs)"],

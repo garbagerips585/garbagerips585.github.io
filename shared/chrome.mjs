@@ -533,21 +533,6 @@ export const NAV = [
     // and GameStop. It is also the parent of nine per-retailer pages, which are
     // reached from the directory and deliberately not listed here.
     ["/retailers.html", "Chain stores"],
-    // "Restocks" and NOT "Drops this week". "Drop" is community jargon that
-    // also means a price drop and a thing falling; "restock" is the word the
-    // trackers themselves use and it is in this page's own title. It sits here
-    // rather than under Prices because it is a where-and-when-to-buy page, and
-    // it is the only page on the site made of forecasts rather than facts.
-    //
-    // THE TIME WORDS ARE GONE ON PURPOSE, TWICE OVER. "Restocks this week" was
-    // written first and measured at 18 characters: it wrapped to two lines in
-    // the desktop menu, whose four columns give a label about 157px, which is
-    // roughly 16 characters. It is also a claim with a clock in it, printed
-    // into the chrome of 1,478 pages. /drops.html has an expiry model for
-    // exactly that reason (see shared/drops.mjs), and a nav label promising
-    // "this week" keeps promising it until somebody rebuilds. "Restocks" is
-    // true on any day the site is up.
-    ["/drops.html", "Restocks"],
     ["/selling.html", "Where to sell"],
     // A VENUE, not a market: the only entry here where you buy AND sell AND
     // trade to the same person in the same conversation. It sits after "Where to
@@ -698,14 +683,7 @@ export const NAV = [
  * row arithmetic in .nav-links is untouched and the phone is unaffected either
  * way: the bar drops to the hamburger below 900 and none of these five render.
  */
-/* RESTOCKS JOINS AS A SIXTH, 12 October 2026, on the owner's ask: "lets also make
- * sure the weekly retail store drops is page linked in the main nav and footer
- * nav too". It was already in the menu and the footer under its NAV label, so
- * the bar is the one surface it was missing from. It goes LAST because it comes
- * after Start here in NAV, which keeps the bar a subset in the menu's order.
- * Being sixth means it is one of the links the max-width:1099 rule hides, so
- * between 900 and 1099 the bar is unchanged, and a phone is unaffected. */
-export const BAR_LINKS = ["/videos.html", "/hall.html", "/rochester.html", "/cards.html", "/start.html", "/drops.html"];
+export const BAR_LINKS = ["/videos.html", "/hall.html", "/rochester.html", "/cards.html", "/start.html"];
 
 /** Every [href, label] in NAV, flattened, in order. */
 export const NAV_LINKS = NAV.flatMap(([, links]) => links);

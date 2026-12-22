@@ -28,36 +28,7 @@ import { priceNote, priceRead, chaseByPrice } from "../shared/card-prices.mjs";
 import { loadGradedPrices, psaCreditText } from "../shared/graded-price.mjs";
 // "Pokemon Price Tracker, Aug 16, 2026" for a stamp the tracker supplied, else "".
 const trackerCredit = (st) => (/pokemonpricetracker/i.test(st?.source || "") ? psaCreditText({ from: "tracker", asOf: st.asOf }) : "");
-// The drops band's expiry model. NOT reimplemented here: /drops.html and this
-// page print the same rows, so "is this row still true" is answered in one
-// place for both. See shared/drops.mjs.
-import {
-  dropsClock, expiresOn as dropExpiresOn, isPerishable, splitByExpiry, isStale,
-  homeBandRows, homeBandByRetailer, CONF_LABEL, CLIENT_DAY_JS,
-} from "../shared/drops.mjs";
-// The retailer marks, from the same module and the same mirrored files
-// /drops.html, /buying.html, /selling.html and /retailers.html use. Extending
-// that is the whole point: a second way of drawing a shop's logo is how the
-// home band and the page it links to end up looking like two different
-// features. BRAND_STYLE_MIN rather than BRAND_STYLE because this band can only
-// ever draw one company mark per row; see the note on it in shared/brands.mjs.
-import { brandMark, BRAND_STYLE_MIN } from "../shared/brands.mjs";
 import { daysSince } from "../shared/today.mjs";
-
-/* A ROW WITH NO LOGO PRINTED ITS NAME TWICE. brandMark() falls back to a
-   hatched .bmk-n chip that CONTAINS the retailer's name, and both call sites
-   below follow the mark with <b>${r.name}</b> -- so Dick's Sporting Goods, the
-   one retailer in this list with no SVG, rendered as "Dick's Sporting
-   Goods Dick's Sporting Goods". The chip is aria-hidden, so a screen reader
-   heard it once and only people looking at the page saw the fault.
-   build-buying.mjs and build-selling.mjs already do exactly this, for the same
-   reason and in the same words: a row with no mark simply starts with its
-   name. */
-const wdrMark = (id, label) => {
-  const m = brandMark(id, label);
-  return m.includes("bmk-n") ? "" : m;
-};
-
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 // The live home page and the prototype share one design and one generator, so
@@ -499,7 +470,7 @@ function faceSet(v) {
 // Same idea as the date sweep in build-shows.mjs, which is the only reason
 // /card-shows.html survives a frozen deploy.
 //
-// LOCAL MIDNIGHT, NOT UTC, AND shared/drops.mjs ALREADY SAYS WHY IN CAPITALS.
+// LOCAL MIDNIGHT, NOT UTC, AND shared/today.mjs ALREADY SAYS WHY IN CAPITALS.
 // The note beside CLIENT_DAY_JS ends "Do not simplify this to
 // toISOString().slice(0,10)", and this line was exactly that, four hours a
 // night, five in winter, in the owner's own timezone. Found on the evening of
@@ -2111,376 +2082,6 @@ const plHtml = playlists
   .map(plTile)
   .join("\n");
 
-/* -------------------------------------------- this week's drops, in a band -
- *
- * A compact pointer at /drops.html: three rows out of the week's list, high on
- * the page, linking through. Asked for in these words: "easy to just land on
- * home page and see what upcoming pokemon drops to keep an eye out for this
- * week".
- *
- * WHERE IT SITS, AND THE COST OF PUTTING IT THERE. First thing inside <main>,
- * above Greatest Hits. This is the only position that answers what was asked
- * for: at 390x844 the Greatest Hits band alone is 1,656px tall, so anything
- * below it is two screens down and a reader who has to hunt for this week's
- * drops will not come back for them. What that costs is measured rather than
- * waved at: the band is 630px at 390 and 288px at 1440, so the "Greatest Hits"
- * heading sits at 802px on a phone and stays above the fold, and the trophy
- * artwork loses about two thirds of its first-screen showing.
- *
- * RE-MEASURED 17 August 2026 WHEN THE RETAILER MARKS WENT IN, and the earlier
- * figures here (424px band, heading at 791) no longer describe the page: the
- * same harness reads 550 -> 630px and 722 -> 802px across that one change, so
- * the band was already taller than this paragraph claimed before a mark was
- * added. THE SECOND NUMBER IS THE LIVE CONSTRAINT: 802 of an 844px screen is
- * 42px of margin, and the whole case for putting the band first is that the
- * heading under it survives. Re-measure it after anything is added to a row,
- * and do not trust the number written here without checking the date on it. The
- * trade is a strip of text against the top of one booster pack photo, on a page
- * that is 7,267px of the channel's own work either way. If a later editor
- * decides the channel must own the whole first screen, moving this below the
- * .hof section is a one line change in index.html; do not instead shrink it by
- * cutting the lede or the credit, which are the two things it must not lose.
- *
- * IT WAS TEXT AND IT COST NO IMAGE BYTES UNTIL 17 August 2026, when the three
- * rows got the retailers' own marks. That paragraph is kept rather than deleted
- * because the argument in it is still the one to answer before adding anything
- * else here: the home page is the heaviest on-load page on the site and 84% of
- * that is pack art, so a band that fetches anything has to justify itself
- * against the artwork it pushes down.
- *
- * WHAT THE MARKS COST, measured on the built page with one harness, gzipped,
- * cache off, the same band with and without them, and read off the REQUEST LOG
- * rather than off the markup. The figures are in the "4. THIS WEEK'S DROPS
- * BAND" comment beside the CSS below, because that is where somebody deciding
- * whether to add a fourth thing will be reading. The short version is three SVG
- * files, all mirrored locally, none of them hotlinked, and the whole set is
- * smaller than one card scan.
- *
- * THEY ARE lazy AND THAT IS NOT A CONTRADICTION ABOVE THE FOLD. Chrome fetches
- * a lazy image inside or near the viewport anyway, so the attribute costs
- * nothing here; what it buys is that the marks queue behind the artwork rather
- * than in front of it on a slow connection, which is the right order for a
- * picture that only labels a row somebody is already reading.
- *
- * STALENESS IS THE WHOLE RISK AND IT IS WORSE HERE THAN ON /drops.html. "Be
- * ready for a possible drop today" sitting above the fold on the site's front
- * door three days after it was true is the most damaging thing this feature
- * could do. So the band inherits the expiry model from shared/drops.mjs rather
- * than reimplementing it, and it is STRICTER than /drops.html in two ways:
- *
- *   - /drops.html keeps a passed week behind a banner, because last week's
- *     expectations are still worth reading as a pattern. THE BAND DELETES
- *     ITSELF INSTEAD. It is a pointer to what to watch for this week, and last
- *     week's list is not a worse version of that, it is a different thing. The
- *     record stays one tap away on the page that is the record.
- *   - its build clock is the LATER of the drops clock and the real build day.
- *     /drops.html deliberately uses the reproducible clock (newest upload plus
- *     the compiled date) so a stale checkout cannot make an old week look
- *     current. Taking the later of the two can only ever expire MORE rows, so
- *     it keeps that property and adds one: a rebuild that happens after the
- *     week has passed drops the band even if nobody has touched drops.json.
- *
- * And the build-time filter is only half of it. This site's nightly has failed
- * three nights running before now, and CLAUDE.md records that a deploy which
- * stops moving is what turns TODAY into a lie in the largest type above the
- * fold. So the sweep runs AGAIN in the browser on the reader's own clock, and
- * if it takes the last row the band removes itself entirely rather than sitting
- * there as an empty frame. A page nobody rebuilds still tells the truth.
- */
-let dropsHtml = "";
-const dropsLog = [];
-try {
-  const doc = JSON.parse(await readFile(join(ROOT, "data/drops.json"), "utf8"));
-  const R = doc.retailers || {};
-  // The later of the two clocks. See the note above.
-  const DROPS_TODAY = [dropsClock(doc, videos), BUILT].sort().pop();
-
-  if (isStale(doc, DROPS_TODAY)) {
-    dropsLog.push(`drops band: week ended ${doc.weekEnds}, before ${DROPS_TODAY}. No band.`);
-  } else {
-    const known = (doc.drops || []).filter((d) => R[d.retailer]);
-    const { live, expired } = splitByExpiry(doc, known, DROPS_TODAY);
-    const { picked, skipped } = homeBandByRetailer(doc, live);
-
-    // THE COUNT NAMES THE DESTINATION, SO IT IS COUNTED THE WAY THE DESTINATION
-    // COUNTS ITSELF. The sweep below was added precisely because "All 9 drops"
-    // has to mean the size of the list it points at, and then the server render
-    // was handed `known`, which is every row in the file INCLUDING the ones the
-    // build had already expired. On 19 August 2026 that put "9 drops" and "All 9
-    // drops" on the home page over a /drops.html reading "5 in store, 3 online".
-    // The client sweep hid it from anybody running JavaScript, which is what
-    // made it survive: it subtracts the same row again on read and lands on 8.
-    // With scripts off the front door contradicted the page it linked to.
-    //
-    // build-drops.mjs splits on dropsClock alone, so that is what this counts
-    // on. DROPS_TODAY is deliberately the LATER of that clock and the build day
-    // and it stays the filter for the ROWS SHOWN, because a band claiming a drop
-    // today is the loudest thing the site can get wrong; but using it for the
-    // count would undercount the destination on any day the two clocks differ.
-    // data-dx comes off the same list for the same reason: a date already
-    // subtracted here must not be handed to the sweep to subtract twice.
-    const destLive = splitByExpiry(doc, known, dropsClock(doc, videos)).live;
-
-    // The credit, once, at the foot of the band. On /drops.html it repeats on
-    // every card, because there a card is the unit somebody screenshots and it
-    // travels without the page's lede. Here the BAND is that unit: it is one
-    // bordered strip about 400px tall with its own heading, and nobody crops a
-    // single row out of it. What must not be lost either way is the claim the
-    // lede makes, so the band carries "community intelligence, not fact" in its
-    // own words rather than pointing at the page for it.
-    const src = doc.source || {};
-    const credit = src.name
-      ? `${esc(src.name)}${src.read ? `, read ${esc(longDate(src.read))}` : ""}`
-      : "";
-
-    const row = (d) => {
-      const r = R[d.retailer];
-      const ex = dropExpiresOn(doc, d);
-      const dies = isPerishable(doc, d);
-      // data-expires and data-perish are the same contract /drops.html stamps
-      // on its cards, read by the same predicates. A row with no data-perish is
-      // never swept, here or there.
-      //
-      // THE MARK COMES FIRST AND THE CONFIDENCE CHIP STILL COMES LAST, WHICH IS
-      // /drops.html's OWN ORDER. Asked for in these words: "can we add the store
-      // logos to these announcements instead of just the box that says pattern
-      // only". The chip is not what was being complained about, it is what the
-      // row had INSTEAD of a logo, and it is the one thing on this band that
-      // must not move: `pattern` is the weakest tier the site has, it exists
-      // because no retailer publishes a restock schedule, and a row carrying a
-      // retailer's own mark looks more official than the same row in plain text.
-      // The logo is exactly the reason the hedge has to be louder, not quieter.
-      // If a layout change ever costs the chip its prominence, move the mark.
-      return `        <li class="wdr"${dies ? ` data-expires="${esc(ex)}" data-perish="1"` : ""}>
-          <p class="wdr-top">${wdrMark(d.retailer, r.name)}<b>${esc(r.name)}</b><span class="wdr-ch">${
-            d.channel === "store" ? "In store" : "Online"
-          }</span><span class="wdr-cf">${esc(CONF_LABEL[d.confidence] || CONF_LABEL.expected)}</span></p>
-          ${d.when ? `<p class="wdr-when">${esc(d.when)}</p>` : ""}
-          <p class="wdr-what">${esc(d.what)}</p>${
-            dies
-              ? `\n          <p class="wdr-exp">Off this page after <time datetime="${esc(ex)}">${esc(longDate(ex))}</time></p>`
-              : ""
-          }
-        </li>`;
-    };
-
-    /* ONE CARD PER RETAILER, WITH A LINE FOR EACH CHANNEL IT DROPS ON.
-     *
-     * The band used to be three DROPS deduped by retailer, so Target's online
-     * loadout and Walmart's Walmart Wednesday were dropped as duplicates of the
-     * same shops' in-store rows: six of the nine rows in the file never reached
-     * the home page at all. The owner asked for the online ones back, "a high level
-     * way to see what retailers are expecting to drop that week".
-     *
-     * THE PERISHABLE MARK MOVES FROM THE CARD TO THE LINE, and the sweep below
-     * moves with it. A card can now hold one row that dies tonight and one that
-     * runs to Sunday -- Walmart is exactly that -- and marking the whole card
-     * perishable would take the surviving line with it. The sweep removes dead
-     * LINES and then removes any card left with none, which is the same
-     * behaviour one channel at a time.
-     *
-     * THE CONFIDENCE CHIP STAYS ON EVERY LINE. The old row carried one and the
-     * note above it argues at length that it is the one thing on this band that
-     * must not lose prominence, because a card wearing a retailer's own mark
-     * already looks more official than it has any right to. Two channels means
-     * two hedges, not one covering both: Target is `expected` in store and
-     * `expected` online, but Walmart is `expected` in store and `pattern`
-     * online, and printing one chip for that card would upgrade a guess.
-     */
-    const line = (d) => {
-      const ex = dropExpiresOn(doc, d);
-      const dies = isPerishable(doc, d);
-      return `          <li class="wdr-l"${dies ? ` data-expires="${esc(ex)}" data-perish="1"` : ""}>
-            <p class="wdr-lt"><span class="wdr-ch${d.channel === "store" ? "" : " wdr-ch-on"}">${
-              d.channel === "store" ? "In store" : "Online"
-            }</span><span class="wdr-cf">${esc(CONF_LABEL[d.confidence] || CONF_LABEL.expected)}</span>${
-              d.when ? `<span class="wdr-when">${esc(d.when)}</span>` : ""
-            }</p>
-            <p class="wdr-what">${esc(d.what)}</p>
-          </li>`;
-    };
-
-    const card = (g) => {
-      const r = R[g.retailer];
-      return `        <li class="wdr">
-          <p class="wdr-top">${wdrMark(g.retailer, r.name)}<b>${esc(r.name)}</b></p>
-          <ul class="wdr-ls">
-${g.lines.map(line).join("\n")}
-          </ul>
-        </li>`;
-    };
-    void row;
-
-    if (!picked.length) {
-      dropsLog.push("drops band: nothing this week fits the band. No band.");
-    } else {
-      /* THE SWEEP, RUN AGAIN ON THE READER'S CLOCK.
-       *
-       * The build already removed the rows it knew had passed, and that is
-       * sound as far as it goes. What it cannot see is itself: the page is a
-       * static file, so the build's answer is frozen the moment it is written,
-       * and a nightly that stops running leaves "be ready for a possible drop
-       * today" above the fold on the front door for as long as the deploy sits
-       * there. The reader's clock has none of those problems, and this only
-       * ever REMOVES: it cannot resurrect a row and it cannot make the band say
-       * anything the build did not.
-       *
-       * Rows go straight out of the DOM rather than being hidden, the same call
-       * /drops.html and build-shows.mjs make, and for the same reason: there is
-       * nothing to read in a window that has closed.
-       *
-       * THE WEEK IS CHECKED FIRST AND IT TAKES THE WHOLE BAND. This is where
-       * the band parts company with /drops.html: that page bands a passed week
-       * and keeps its rows, because it IS the record. A pointer to what to
-       * watch for this week has nothing left to point at once the week has
-       * gone.
-       *
-       * AN EMPTY BAND IS WORSE THAN NO BAND: a heading, a disclaimer and a link
-       * with nothing between them reads as a broken page and still takes the
-       * space it was arguing for. Rule 4 in homeBandRows keeps at least one row
-       * that runs to the end of the week, so the last line here is the belt to
-       * that braces rather than the expected path.
-       *
-       * INLINE AND IMMEDIATELY AFTER THE BAND, not deferred and not on
-       * DOMContentLoaded, so the band is corrected before it is painted rather
-       * than flashing a dead row and then losing it.
-       *
-       * THE COMMENTS STAY IN THIS FILE AND THE CODE SHIPS BARE, which is the
-       * same trade homeCss makes below and for the same reason: this is the
-       * most visited page on the site and the block is in the critical path.
-       * Written out in full, the argument above cost 1.4KB gzipped of a 13KB
-       * document, which is more than the band's markup.
-       *
-       * THE LINK'S OWN NUMBER IS SWEPT TOO, AND IT WAS THE ONE THING ON THIS
-       * BAND THAT WAS NOT. "All 9 drops" names the size of the list it points
-       * at, and /drops.html sweeps that list on the reader's clock exactly as
-       * the loop above sweeps these three rows, so a count frozen at build time
-       * drifts one row at a time and is at its worst the day somebody first
-       * sees the site. Driven on the tree built 17 August, with the page's clock
-       * faked, the link said 9 every day while the destination showed 8 on the
-       * 18th and 6 on the 20th and the 21st.
-       *
-       * `known` is every row in the file, not the three the band shows, so the
-       * band cannot count the destination out of its own DOM. The perishable
-       * rows' dates travel on the link in `data-dx` and the sweep redoes the
-       * subtraction: same predicate, same clock, same answer /drops.html
-       * reaches. 33 bytes of dates and about 190 of script, uncompressed.
-       * Non-perishable rows carry no date and are never subtracted, which is
-       * what /drops.html does with them: it bands a passed week rather than
-       * removing its ordinary rows.
-       */
-      const sweep = `<script>
-(function () {
-  var band = document.querySelector(".wdrop");
-  if (!band) return;
-${CLIENT_DAY_JS}
-  function drop() { if (band.parentNode) band.parentNode.removeChild(band); }
-  var today = todayIso();
-  var ends = band.getAttribute("data-week-ends");
-  if (isIsoDay(ends) && ends < today) return drop();
-  var rows = [].slice.call(band.querySelectorAll(".wdr-l[data-perish]"));
-  for (var i = 0; i < rows.length; i++) {
-    var ex = rows[i].getAttribute("data-expires");
-    if (isIsoDay(ex) && ex < today && rows[i].parentNode) rows[i].parentNode.removeChild(rows[i]);
-  }
-  var cards = [].slice.call(band.querySelectorAll(".wdr"));
-  for (var k = 0; k < cards.length; k++) {
-    if (!cards[k].querySelectorAll(".wdr-l").length && cards[k].parentNode) cards[k].parentNode.removeChild(cards[k]);
-  }
-  var lk = band.querySelector("[data-dx]");
-  if (lk) {
-    var n = +lk.getAttribute("data-dn") || 0, xs = lk.getAttribute("data-dx");
-    xs = xs ? xs.split(" ") : [];
-    for (var j = 0; j < xs.length; j++) if (isIsoDay(xs[j]) && xs[j] < today) n--;
-    lk.textContent = n > 0 ? n + " drop" + (n === 1 ? "" : "s") : "Drops";
-    var mr = band.querySelector(".wdrop-more a");
-    if (mr) mr.textContent = (n > 0 ? "All " + n + " drop" + (n === 1 ? "" : "s") : "All drops") + " \\u2192";
-  }
-  if (!band.querySelectorAll(".wdr").length) drop();
-})();
-</` + `script>`;
-
-      /* COLLAPSED BY DEFAULT, 18 August 2026. This band sits directly under the
-       * filter rail and above the Hall of Fame, and open it ran about 900px on
-       * a phone: a heading, a four line disclaimer and three rows of week-of
-       * August prose before the first video thumbnail. The most valuable thing
-       * on the home page is the top hit, and a reader landing on the site was
-       * scrolling past a week's restock rumours to reach it. Now one row until
-       * somebody asks for it.
-       *
-       * NATIVE <details>, NOT A JS TOGGLE. It works with the script blocked, it
-       * is keyboard operable and announced as expanded or collapsed for free,
-       * and this is the most visited page on the site so the cheapest correct
-       * thing wins. The summary keeps the h2 so the document outline is
-       * unchanged and aria-labelledby still resolves.
-       *
-       * NO HEIGHT ANIMATION. A <details> cannot animate to auto without JS
-       * measuring the panel first, and the usual fake, a max-height guess, is
-       * either too small and clips the third row or too large and eases at the
-       * wrong speed. An honest instant open beats a transition that jumps.
-       *
-       * THE COUNT MOVES TO THE SUMMARY AND THE LINK STAYS IN THE BODY. A link
-       * inside a <summary> is nested interactive content: the tap toggles and
-       * navigates and browsers disagree about which wins. The number is the
-       * part a reader needs before deciding to open it, so the number is what
-       * the summary carries, and it is swept on the reader's clock exactly as
-       * the link was.
-       */
-      dropsHtml = `<section class="wdrop" aria-labelledby="wdropH" data-week-ends="${esc(doc.weekEnds || "")}">
-  <div class="wrap">
-    <details class="wdrop-d">
-      <summary class="brk wdrop-sum">
-        <h2 id="wdropH">Drops to <span class="hl">watch</span> this week</h2>
-        <span class="wdrop-n" data-dn="${destLive.length}" data-dx="${esc(
-        destLive.map((d) => (isPerishable(doc, d) ? dropExpiresOn(doc, d) : "")).filter(Boolean).join(" ")
-      )}">${destLive.length} drops</span>
-        <span class="ln" aria-hidden="true"></span>
-        <span class="wdrop-chev" aria-hidden="true"></span>
-      </summary>
-      <div class="wdrop-body">
-        <p class="wdrop-lede"><b>Week of ${esc(longDate(doc.weekOf))}.</b> Community intelligence, not fact: nobody
-          announces any of this, and <b>these are not our findings.</b> We are passing on what the trackers said,
-          in the words they hedged it with.</p>
-        <ul class="wdrop-list">
-${picked.map(card).join("\n")}
-        </ul>
-        <p class="wdrop-more"><a href="/drops.html">All ${destLive.length} drops &rarr;</a></p>
-        <p class="wdrop-src">${credit || "Community restock trackers"}. Not a retailer speaking. Logos are the retailers&rsquo; own trademarks, here to name the shop and nothing more.</p>
-      </div>
-    </details>
-  </div>
-</section>
-${sweep}`;
-      const shown = picked.flatMap((g) => g.lines);
-      dropsLog.push(
-        `drops band: ${picked.length} retailer(s) carrying ${shown.length} of ${live.length} live row(s), ${
-          shown.filter((d) => isPerishable(doc, d)).length
-        } perishable: ` +
-          picked.map((g) => `${g.retailer}[${g.lines.map((d) => d.channel).join("+")}]`).join(", ")
-      );
-    }
-    if (expired.length) {
-      dropsLog.push(
-        `  ${expired.length} row(s) already past on ${DROPS_TODAY} and never offered to the band`
-      );
-    }
-    // LOUD, BECAUSE THE ALTERNATIVE IS SILENT. A week written in longer prose
-    // than last week's would shrink or empty the band with nothing to show for
-    // it, and the page would simply stop carrying the feature. Rule 2 in
-    // homeBandRows is deliberate, but it should never be invisible.
-    if (skipped.long.length) {
-      dropsLog.push(
-        `  ${skipped.long.length} row(s) too long to print whole, so left off the band (not truncated): ` +
-          skipped.long.map((d) => `${d.retailer}/${d.channel}`).join(", ")
-      );
-    }
-  }
-} catch (e) {
-  // The band is optional. A missing or broken drops.json costs the home page a
-  // band, not a build: this script owns the site's most important page.
-  dropsLog.push(`drops band: skipped (${e.message})`);
-}
-
 /* ------------------------------------------------- the home page's own CSS -
  *
  * A <style> in index.html's head, generated here so the ARGUMENT can live in
@@ -2583,64 +2184,6 @@ ${sweep}`;
  * instead means raising the art cap from 414 up, which is phone width, and the
  * phone layout is measured and settled; a resize across 544 is not a thing
  * anyone does, and a load either side of it is correct on both sides.
- */
-/* 4. THIS WEEK'S DROPS BAND.
- *
- * Text on paper with one keyline under it, no fill, and ONE PICTURE PER ROW:
- * the retailer's own mark. The palette argument still stands and still rules
- * out a tinted "alert" band, this being black, white and gold on purpose; and
- * the band's own content is a list of hedges, so a shouty frame around it would
- * be the page disagreeing with itself. What changed on 17 August 2026 is the
- * artwork rule, and it was asked for: "can we add the store logos to these
- * announcements instead of just the box that says pattern only".
- *
- * THE MARKS ARE NOT A NEW SYSTEM. shared/brands.mjs and the 21 files
- * scripts/sync-brands.mjs mirrors from Wikimedia Commons already dress
- * /buying.html, /selling.html, /retailers.html and, in its retailer chip,
- * /drops.html itself. The band draws the same box from the same module against
- * the same manifest, so the front door and the page it links to are one feature
- * seen twice rather than two features that happen to list the same shops. A
- * retailer Commons has nothing for gets the site's hatched name tile, which is
- * what a set with no logo already gets.
- *
- * THE CONFIDENCE CHIP DID NOT MOVE AND MUST NOT. Read the ask again: the row
- * had the chip INSTEAD of a logo, not as well as one. `Pattern only` is the
- * weakest tier the site has and its own key says no retailer publishes a
- * restock schedule. A row carrying a retailer's mark reads as more official
- * than the same row in plain text, so the hedge is worth MORE next to a logo,
- * not less. If a layout change ever squeezes the chip, move the mark.
- *
- * ONE COLUMN UNDER 900px, THREE ABOVE. The rows are 40 to 130 characters of
- * prose, so a phone gets them stacked and full width; at 900 the wrap is wide
- * enough that three side by side keeps the whole band to one screen band rather
- * than a fourth of the page. 900 rather than 1000 because the rows are text and
- * have none of the artwork-width problem the carousels have at that boundary.
- *
- * WHAT THE MARKS COST, and this is the number to argue with before adding a
- * fourth thing to this band. Measured with one harness, gzipped the way the
- * host serves, cache off, the same tree with and without them, and the mark
- * files read off the REQUEST LOG rather than off the markup:
- *
- *                          on-load           fully scrolled    band height
- *      390x844  DPR 2   354.0 -> 360.6KB    934.6 -> 941.1KB    550 -> 630px
- *      1440x900 DPR 1   439.8 -> 446.4KB   1798.0 -> 1804.6KB   265 -> 288px
- *
- * Three requests, at every width: pokemon-center.svg 2,878B, walmart.svg
- * 2,174B, target.svg 401B over the wire, 5.3KB the set. The document itself
- * went 15,632 to 16,929 bytes gzipped, which is the markup, this block of CSS
- * and BRAND_STYLE_MIN together. So +6.6KB on load, 1.9% of a phone's, against
- * 84% of that page still being pack art.
- *
- * THE ONE FIGURE TO WATCH IS NOT THE BYTES, IT IS 802. The "Greatest Hits"
- * heading sits at y=802 of an 844px phone screen now, where it sat at 722, and
- * the whole case for putting this band first is that the heading under it stays
- * above the fold. 42px of margin is what is left. A fourth row, a taller mark
- * box or one more line of lede spends it. The 96px width cap on .wdr .bmk below
- * is what keeps a two line row from becoming three.
- *
- * Nothing here transitions, animates or transforms, so there is no
- * prefers-reduced-motion case: the band is the same object at both settings,
- * verified under an emulated reduce with the marks decoding.
  */
 
 /* ================================================================== RIPSTATS
@@ -3133,105 +2676,10 @@ ${rocTiles.join("\n")}
 // specificity than any longhand written above it.
 // ---------------------------------------------------------------------------
 const homeCss = `<style>.hofx-art .play{opacity:.95}
-/* The heading is ui.css's own .brk, the same object "Latest rips" and "Card
-   Pokedex" use further down the page, so the band arrives in the page's own
-   grammar rather than inventing a fifth heading treatment above the fold. It
-   also costs nothing: heading, rule, link, right aligned, already written. The
-   week label went into the lede instead, which is where a reader looking for
-   "is this current" reads next anyway. */
-.wdrop{border-bottom:3px solid var(--keyline);background:var(--paper-2);padding:var(--s4) 0}
-.wdrop-d{margin:0}
-.wdrop-sum{min-height:56px;margin:0;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
-.wdrop-sum::-webkit-details-marker{display:none}
-.wdrop-sum::marker{content:""}
-.wdrop-n{flex:none;font:700 var(--t-micro)/1 var(--mono);color:var(--ink-2);letter-spacing:.04em;text-transform:uppercase}
-/* --chev-bleed: see the note above homeCss. */
-.wdrop-chev{flex:none;width:11px;height:11px;--chev-bleed:calc((11px * 1.41421356 - 11px) / 2);
-  margin:0 var(--chev-bleed) 5px 0;border-right:3px solid var(--ketchup-deep);border-bottom:3px solid var(--ketchup-deep);transform:rotate(45deg)}
-.wdrop-d[open] .wdrop-chev{margin:5px var(--chev-bleed) 0 0;transform:rotate(-135deg)}
-.wdrop-body{padding-top:var(--s4)}
-.wdrop-more{margin-top:var(--s4)}
-/* TEAL, BECAUSE IT GOES SOMEWHERE. Nine section links on this page carry a
-   right arrow and eight of them are the teal route colour; this one was pink
-   and underlined, which is the site's own accent rule inverted -- teal is how
-   you get around, pink is what the site is saying. It is a link to
-   /drops.html and it should look like the other eight. */
-.wdrop-more a{display:inline-flex;align-items:center;min-height:44px;font:700 var(--t-sm)/1 var(--body);color:var(--sky-deep)}
-.wdrop-more a:hover{text-decoration:underline}
-.wdrop-lede{font-size:var(--t-sm);line-height:1.4;color:var(--ink-2);max-width:52em;margin-bottom:var(--s4)}
-.wdrop-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:var(--s3)}
-@media(min-width:900px){.wdrop-list{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
-.wdr{border-left:3px solid var(--keyline);padding-left:var(--s3);min-width:0}
-.wdr-top{display:flex;align-items:center;flex-wrap:wrap;gap:var(--s2)}
-.wdr-top b{font:700 var(--t-label)/1.1 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
-/* THE RETAILER MARK. shared/brands.mjs's box, the same one /drops.html draws in
-   its retailer chip, so the band and the page it links to are visibly one
-   feature rather than two takes on the same list. */
-${BRAND_STYLE_MIN}
-/* A SHORTER BOX THAN THE 34px ONE THE LONG PAGES USE, and it is the only thing
-   about the mark this band changes. A drops card on /drops.html is 3px of
-   keyline around 200px of prose and the chip is its heading; a band row here is
-   four lines of text against a hairline, at a third of the width on a desktop,
-   and 34px of logo is then the tallest thing in the row. 26px keeps the mark
-   the second thing the eye lands on rather than the first, which is the correct
-   order for a row that is somebody's guess about a shop.
-
-   THE WIDTH CAP IS WHAT KEEPS THE CONFIDENCE CHIP WHERE IT IS. At 390 the row
-   has 326px to spend. 96px of mark leaves the retailer name beside it and puts
-   the channel and the chip together on the second line, directly under the
-   logo, at the size they already were. A 124px cap pushes the name onto its own
-   line and strands the chip two lines below the mark it is hedging. */
-.wdr .bmk{height:26px;min-width:44px;max-width:96px;padding:3px 7px;gap:8px}
-/* THE NAME TILE IS THE ONE THING ALLOWED TO BE TALLER, because it holds words
-   rather than a drawing and 26px of fixed height clips the second line of one
-   silently. No retailer in data/drops.json needs it today, every one of the six
-   resolves to a mirrored mark; this is here so that adding a seventh that
-   Commons has nothing for costs the band a slightly uneven row instead of half
-   a word. Clipping is the failure mode that looks intentional. */
-.wdr .bmk-n{height:auto;min-height:26px}
-/* 700, NOT 400, AND IT IS WORTH 9.4KB ABOVE THE FOLD. Every other Space Mono on
-   this page is bold, so a single 400 declaration here fetched a second weight
-   file, space-mono-Xi4EwQ.woff2, that nothing else on the home page wanted:
-   9.4KB and one request, seven times the whole band's 1.3KB of markup. Caught
-   by diffing the request log against the same page with the band stripped out,
-   which is the only way it shows up: the markup, the CSS and the rendering all
-   look correct. The channel reads as secondary through colour instead, which
-   costs nothing. CHECK THE WEIGHT BEFORE ADDING A FONT DECLARATION HERE. */
-.wdr-ch{font:700 var(--t-micro)/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
-/* The confidence rung, in the hatch /drops.html gives its weakest tier. Every
-   row that reaches this band is 'expected' or weaker, so one treatment is
-   honest here; the four-rung ladder stays on the page that explains it. */
-.wdr-cf{font:700 var(--t-micro)/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);
-  padding:3px 7px;border-radius:5px;border:1.5px dashed var(--ink-2);
-  background:repeating-linear-gradient(45deg,var(--paper-3) 0 6px,var(--paper-2) 6px 12px)}
-.wdr-when{font:700 var(--t-sm)/1.3 var(--body);color:var(--ink);margin-top:2px}
-/* THE CHANNEL LINES INSIDE ONE RETAILER'S CARD.
-   Two at most, in-store then online, each carrying its own channel word, its
-   own confidence chip and its own when -- see the argument beside the line
-   this file for why the chip is per line and not per card. The rule between
-   them is a hairline rather than a gap, so a card still reads as one shop. */
-.wdr-ls{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:var(--s2)}
-.wdr-l+.wdr-l{border-top:1px solid var(--keyline);padding-top:var(--s2)}
-.wdr-lt{display:flex;align-items:center;flex-wrap:wrap;gap:var(--s2) 8px}
-/* Online reads as the accent so the two channels separate at a glance, which
-   is the whole point of the regrouping: "a high level way to see what
-   retailers are expecting to drop that week". */
-/* --ketchup-deep, NOT --brand-accent, AND THIS WAS MY OWN BUG FROM THIS
-   MORNING. The channel word is 11px at weight 700, which is nowhere near
-   WCAG's 24px large-text line, so it takes the SMALL pink. #E87EA1 measures
-   3.45:1 on --paper-2 and #EEA0B9 measures 4.51:1. CLAUDE.md states this
-   rule in as many words and says five rules were already caught by it;
-   this was the sixth, added the same day the rule was re-read. */
-.wdr-ch-on{color:var(--ketchup-deep)}
-.wdr-lt .wdr-when{margin-top:0;font-size:var(--t-micro);color:var(--ink-2);flex-basis:100%}
-.wdr-what{font-size:var(--t-sm);line-height:1.35;color:var(--ink-2)}
-.wdr-exp{font:700 var(--t-micro)/1.3 var(--mono);color:var(--ink-2)}
-.wdrop-src{font-size:var(--t-micro);line-height:1.45;color:var(--ink-2);margin-top:var(--s3);max-width:52em}
-/* THE .wdr-ch TRAP ABOVE, FIRING AGAIN. ui.css's .price-note is Space Mono 400,
+/* CHECK THE WEIGHT BEFORE ADDING A FONT DECLARATION HERE. ui.css's .price-note is Space Mono 400,
    the one weight this page does not already load, so the two sourcing notes
    fetched a second cut: +11,352 bytes and a request for 1.1KB of prose,
-   measured. Body font instead, which is what .wdrop-src right above uses for
-   the same job. The rest of the component is ui.css's and is untouched.
+   measured. Body font instead. The rest of the component is ui.css's and is untouched.
    Scoped, because .price-note is not a home-page-only selector. */
 .mwband .price-note,.pokedex .price-note{font-family:var(--body)}
 /* ---------------------------------------------------------------- RIPSTATS.
@@ -3458,8 +2906,6 @@ main:has(>.hof)>:is(.mwband,.pokedex,.tools){order:2}
 .wall > .vcar.is-static{padding-bottom:0}
 /* 4. THE FOLD. Argued in full in note 4 below this template. */
 main{padding-top:0}
-.wdrop{padding:6px 0}
-.wdrop-sum{min-height:44px;row-gap:6px}
 /* 5, the phone half. The column stacks the sentence under "Greatest Hits"
    inside the 44px row that link's tap target already holds open: 22.41 + 4 +
    13.75 = 40.16, so the row does not grow and the trophy does not move. The
@@ -3781,9 +3227,6 @@ main{padding-top:0}
 
 // Regions that live on videos.html / playlists.html and NOT on index.html, so
 // the "index.html carries every marker" check below has to skip them.
-// DROPS is deliberately NOT here: index.html owns it and a missing marker there
-// must fail the build, because an empty region and a deleted marker look the
-// same on the page and only one of them is intended.
 // LIBPRELOAD is the first region this script writes into a <head>, and it is on
 // videos.html only: the packs it names are the first tiles of LIBGRID, so the
 // two have to be generated together or the preload drifts off the grid it was
@@ -3815,9 +3258,6 @@ const REGIONS = {
   LIBPRELOAD: libPreloadHtml,
   PLGRID: plHtml,
   HOMECSS: homeCss,
-  // Empty when the week has passed or nothing fits, and the markers sit OUTSIDE
-  // the <section>, so an empty region is no band rather than an empty frame.
-  DROPS: dropsHtml,
   WANTED: wantedHtml,
   // The sourcing note under each price band. Empty when the band prints no
   // price at all, which is the same "no frame around nothing" rule DROPS uses:
@@ -4018,7 +3458,6 @@ console.log(
     `${num(rocShops)} shops, ${num(rocPlates)} plate places` +
     `\n    ^ these three must match /rochester.html's counted cards`
 );
-for (const line of dropsLog) console.log(`  ${line}`);
 if (noArt.length) console.log(`  sets ripped but with no pack art: ${noArt.join(", ")}`);
 if (untagged) {
   console.log(

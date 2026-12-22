@@ -185,7 +185,6 @@ const PAGES = [
   // shop is a data edit rather than a line in this file.
   ["/retailers.html", "Stores that sell Pokemon cards", "Which shops stock them, what each one carries, which aisle they file them under, and what we have read them asking"],
   ["/complete-a-set.html", "Cost to complete a set", "What every set costs to finish, priced nightly"],
-  ["/drops.html", "Drops this week", "Where stock is expected, in store and online"],
   // THE TITLE LEADS WITH "MSRP" because that is the word somebody types, and the
   // blurb says "should" rather than "does" on purpose: the page next door prices
   // what things actually sell for, this one is the retail figure to measure that
@@ -428,7 +427,7 @@ const desc = `Search everything on Garbage Rips 585: ${index.rips.length} pack o
  */
 const POPULAR = [
   "/sets/", "/cards.html", "/card-shows.html", "/videos.html",
-  "/hall.html", "/what-to-buy.html", "/msrp.html", "/drops.html",
+  "/hall.html", "/what-to-buy.html", "/msrp.html", "/buying.html",
 ].map((url) => {
   const hit = PAGES.find((x) => x[0] === url);
   if (!hit) throw new Error(`build-search: POPULAR names ${url}, which is no longer in PAGES`);

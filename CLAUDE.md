@@ -31,7 +31,7 @@ shared/         modules imported by several builders (chrome, format, taxonomy, 
                 graded-price, show-pages, species-link, fuzzy-text, channel-pitch, and more)
 assets-source/  ui.css and pack-rip.css (the stylesheet SOURCE), js/ (app.js, packplayer.js, games.js),
                 pack art masters, logos, stickers. Not deployed.
-data/           hand-maintained and synced JSON (hits, overrides, shows, shops, drops, set notes, prices),
+data/           hand-maintained and synced JSON (hits, overrides, shows, shops, set notes, prices),
                 plus the *-PLAN.md research files some builders cite by path
 docs/           the detail behind this file. Not deployed.
 .github/workflows/  refresh.yml (nightly), pages.yml (deploy), verify.yml (drift and freshness)
@@ -175,7 +175,7 @@ Rules:
 - Every video band plays IN PLACE; the tile is still an `<a>` and the handler stops the navigation.
 - On a phone (under 545px) both shelves are swipe rows of two tiles and part of a third, and Latest rips sits under Greatest Hits by CSS `order`. The tile and its stage are both 9:16.
 - `main:has(>.hof)` scopes that phone layout to the home page, because six other pages slice index.html's head.
-- The drops band expires rows at build and again in the browser, and removes itself when empty. Never truncate a row; the hedge is the end of the sentence.
+- The weekly drops page and home band were removed on 22 December 2026 at the owner's request. /drops.html is a retired redirect to /retailers.html (build-drops.mjs); do not bring it back.
 - The trophy banner's bottom edge must clear 700px at 390 wide (Safari chrome), not 844.
 - Do not "simplify" the fractional slide counts, reinstate a single centered card, or make the trophy bigger to win LCP.
 - Relative dates are recomputed in the browser; the newest rip's label is derived from its publish date.
@@ -220,7 +220,7 @@ Rules:
 | sync-youtube.mjs, shared/taxonomy.mjs, data/overrides.json | docs/video.md, docs/owner-facts.md |
 | build-pages.mjs (rip pages, rails), build-playlists.mjs, /videos.html | docs/video.md, docs/pack-wrapper.md |
 | Any `<img>`, srcset, `sizes`, lazy loading, pack art (build-packs.py), shared/format.mjs image helpers | docs/card-images.md |
-| build-proto.mjs, index.html, the drops band (shared/drops.mjs) | docs/home-page.md |
+| build-proto.mjs, index.html | docs/home-page.md |
 | build-hall.mjs | docs/pages/hall.md, docs/video.md |
 | build-start.mjs | docs/pages/start.md |
 | build-decks.mjs, build-playable.mjs, sync-decks.mjs, shared/decks.mjs | docs/pages/decks.md |

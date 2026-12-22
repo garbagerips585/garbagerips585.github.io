@@ -49,7 +49,7 @@ import { localDay } from "../shared/today.mjs";
    side of the build, and the two are not interchangeable. localDay is a node
    import: putting its NAME inside the <script> template at the foot of this
    file shipped a call to a function no page defines. See the note there. */
-import { CLIENT_DAY_JS } from "../shared/drops.mjs";
+import { CLIENT_DAY_JS } from "../shared/today.mjs";
 // ONE LIGHTBOX FOR FOUR PAGES. This overlay started here, for the flyers; the
 // logos on /shops.html, /vendors.html and /creators.html now open in the same
 // one, so it lives in shared/ rather than in three more copies of itself.

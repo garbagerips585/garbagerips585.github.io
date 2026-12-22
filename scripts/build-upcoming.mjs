@@ -581,7 +581,7 @@ ${/* THE ONE EMPTY STATE ON THIS SITE THAT HAD NO MASCOT IN IT, 22 August 2026.
           nothing honest to put here yet. It fills up again the moment The Pokemon Company says
           something.</p>
         <p>In the meantime: <a href="/sets/">the set guides</a> cover what is already out,
-          <a href="/drops.html">drops</a> is where stock is expected to turn up, and
+          <a href="/retailers.html">the chain stores page</a> lists which shops carry cards, and
           <a href="/pack-prices.html">pack prices</a> is what a pack costs before anyone marks it up.</p>${
           // THIS BOX IS ABOUT THE ENGLISH LISTS AND SAYS SO. It is shown when
           // the two English arrays are both empty, and the Japanese list is

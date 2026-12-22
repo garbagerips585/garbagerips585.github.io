@@ -165,7 +165,6 @@ measured need. Every one is followed by `node scripts/build-all.mjs`.
 
 | File | Pages | How often | Last dated |
 | --- | --- | --- | --- |
-| `data/drops.json` | /drops.html | weekly; overdue once `weekEnds` passes | week ending 2026-11-15 |
 | `data/shows.json` | /card-shows.html and /shows/ | every two weeks | 2026-11-07 |
 | `data/retailer-prices.json` | retailer pages | every 6 weeks | 2026-09-30 |
 | `data/msrp.json`, `data/pokemon-center-prices.json` | /msrp.html, set guides, what to buy | quarterly, and at each new set | 2026-08-17 |

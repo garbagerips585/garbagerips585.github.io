@@ -21,8 +21,7 @@
  *     before it happened. The client sweep only ever removes rows, so nothing
  *     could bring it back.
  *
- * shared/drops.mjs has said in capitals not to do this since it was written,
- * and ships the same three lines to the browser as CLIENT_DAY_JS so the reader
+ * CLIENT_DAY_JS below ships the same three lines to the browser so the reader
  * and the server answer the same question. This is the server half of that
  * pair. Keep them in step.
  *
@@ -62,3 +61,25 @@ export const daysSince = (iso, now = new Date()) => {
   if (Number.isNaN(a) || Number.isNaN(b)) return null;
   return Math.round((b - a) / 86400000);
 };
+
+/**
+ * For a browser script: is this an ISO day, and what day is it.
+ *
+ * LOCAL MIDNIGHT, NOT UTC, AND THAT IS WHY todayIso IS HAND ROLLED. Reading
+ * "today" from toISOString() gives the UTC date while every published date on
+ * these pages is a local one. West of Greenwich the two disagree for the last
+ * hours of every evening: at 9pm in Rochester it is already tomorrow in UTC, so
+ * every date on the page ages by a day. Four hours a night, five in winter, in
+ * the owner's own timezone. Do not "simplify" this to toISOString().slice(0,10).
+ *
+ * THE COMMENT LIVES HERE AND NOT IN THE STRING. Every call site pastes this into
+ * a page. Same trade homeCss makes in build-proto.mjs: the
+ * argument stays in the source, only the code ships.
+ */
+export const CLIENT_DAY_JS = `
+  function isIsoDay(s) { return /^\\d{4}-\\d{2}-\\d{2}$/.test(s || ""); }
+  function todayIso() {
+    var n = new Date();
+    var m = n.getMonth() + 1, d = n.getDate();
+    return n.getFullYear() + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
+  }`;
