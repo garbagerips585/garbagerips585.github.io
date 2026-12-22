@@ -1299,9 +1299,10 @@ const sourceList = (doc.sources || [])
   )
   .join("\n");
 const liList = (arr) => (arr || []).map((g) => `      <li>${esc(g)}</li>`).join("\n");
+// doc.photosRejected is OUR search log and is never printed: until 22 December 2026
+// it was, 13 working notes long, in capitals, to every reader who opened Sources.
 const photoNotes = PHOTOS.filter((x) => x.placeNote)
   .map((x) => `      <li>${esc(x.placeNote)}</li>`)
-  .concat((doc.photosRejected || []).map((g) => `      <li>${esc(g)}</li>`))
   .join("\n");
 const emailBlock = `<p class="gp-note">NOT SPONSORED AND NOT AFFILIATE LINKS. NOBODY PAID TO BE ON THESE PAGES.
       IF YOU RUN A PLACE AROUND ROCHESTER, NY THAT SERVES A PLATE AND YOU ARE NOT ON HERE, EMAIL ME.</p>

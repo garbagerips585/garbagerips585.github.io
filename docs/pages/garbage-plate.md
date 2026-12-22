@@ -422,3 +422,6 @@ photograph that is correctly licensed but is an **interior door with twelve-year
 that hours come from the business, and a second Rohrbach that is correctly
 licensed and is **the wrong one of their two buildings**. A free license is the
 first gate on this page and it has never been the only one.
+
+**`photosRejected` IS NEVER PRINTED (22 December 2026).** It is our search log, kept so nobody repeats the
+search. The builder used to render it under Sources; the page now lists only the notes for photos it shows.
