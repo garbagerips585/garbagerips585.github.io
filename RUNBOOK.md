@@ -152,7 +152,7 @@ measured need. Every one is followed by `node scripts/build-all.mjs`.
 | --- | --- | --- | --- | --- |
 | `sync-top100.mjs` | `data/top100.json` (TCGplayer sealed prices) | /most-expensive-sealed.html | every 6 weeks | 2026-09-23 |
 | `sync-wanted.mjs` | `public/data/wanted.json` from `data/wanted.json` | /wanted.html, Hall of Fame, home | when the hunt list changes | 2026-08-11 |
-| `sync-decks.mjs` | `data/decks.json` (Limitless deck usage) | /decks.html, /top-100-playable.html | each rotation, or quarterly | 2026-08-16 |
+| `sync-decks.mjs` | `data/decks.json` (Limitless deck usage) | /decks.html, /top-100-playable.html | each rotation, or quarterly | 2026-12-22 |
 | `sync-sets.mjs` | `public/data/sets.json` | every set guide, Pokemon pages, most guides | when a new English set releases | 2026-11-07 |
 | `sync-expansions.mjs` | `public/data/expansions.json` | /expansions.html, /what-set.html, /pack-prices.html | when a new set releases | 2026-11-07 |
 | `sync-extra-products.mjs` | `data/extra-products.json` (pinned sealed products and photos) | /msrp.html, /what-to-buy.html, retailers, openings | when a product is added | 2026-08-18 |

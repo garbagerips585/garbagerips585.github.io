@@ -33,6 +33,7 @@
     "     in Collectible Card Games with no Store, and 12.35% with a Basic Store or",
     "     above, which is a paid subscription. TCGplayer charges 10.75%, 9.25% or",
     "     8.95% depending on seller type.",
+    "     Whatnot's 8% steps down to 6.5% with four-week sales volume.",
     "  4. FLOORS, CAPS AND FIXED FEES. TCGplayer caps commission at $75 per product.",
     "     eBay Live caps commission at $100 per item. Fanatics Collect takes a",
     "     minimum $3 commission per Weekly Auction sale. Goldin charges $5 on a lot",
@@ -89,7 +90,7 @@
     "  consign  you hand the cards over and they sell them for you",
     "  person   cash, face to face"
   ],
-  "checked": "2026-08-15",
+  "checked": "2026-12-22",
   "venues": [
     {
       "id": "ebay",
@@ -165,7 +166,7 @@
           "what": "eBay Live (livestream selling)",
           "rate": "6% commission on the total amount of the sale, capped at $100 per item, plus 2.9% payment processing plus $0.30 per order",
           "appliesTo": "Purchases made during an eBay Live event, and all case break purchases whenever made",
-          "note": "eBay states this as 8.9% + $0.30, and the 6% cap is reached at $1,667, above which only the 2.9% continues. No insertion fee on Live listings. A promotion through December 31, 2026 drops the per-order fee to $0.10 on orders of $10 or less. Different structure and much lower rate than the same seller's ordinary eBay listings."
+          "note": "eBay states this as 8.9% + $0.30, and the 6% cap is reached at $1,667, above which only the 2.9% continues. No insertion fee on Live listings. Different structure and much lower rate than the same seller's ordinary eBay listings."
         }
       ],
       "payout": "Sales proceeds show as Processing, then typically become Available 1 to 2 days after the buyer's payment is confirmed. Payouts default to daily and are initiated about 2 days after payment is confirmed; weekly go out Tuesdays, biweekly every second Tuesday, monthly on the first Tuesday. The bank then typically takes another 1 to 3 business days. Express payout to a verified debit card or eligible bank account arrives in about 30 minutes for a flat $2.00. Must be a checking account or a Visa/Mastercard debit card; a savings account or PayPal cannot receive payouts.",
@@ -173,27 +174,27 @@
       "sources": [
         {
           "url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Category rates, per-order fee, insertion fees, dispute fee, international fee, reserve fee, performance surcharges"
         },
         {
           "url": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Store subscription prices, Store insertion allocations, Store category rates including Collectible Card Games at 12.35%"
         },
         {
           "url": "https://www.ebay.com/help/selling/ebay-live/ebay-live-selling-fees?id=5870",
-          "read": "2026-08-15",
-          "what": "eBay Live commission, cap, processing fee and per-order promotion"
+          "read": "2026-12-22",
+          "what": "eBay Live commission, cap and processing fee"
         },
         {
           "url": "https://www.ebay.com/help/selling/getting-paid/getting-paid-items-sold-?id=4814",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Payout schedules, timing and the $2.00 express payout fee"
         },
         {
           "url": "https://www.ebay.com/help/policies/selling-policies/seller-protections?id=4345",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "What seller protections cover and the eligibility conditions"
         }
       ],
@@ -274,26 +275,26 @@
       "sources": [
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201357836-TCGplayer-Fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The full fee table by seller type, the $75 per-product cap, the Direct Fee tiers, what each fee is taken on. Its own change log shows edits on June 17, 2026."
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/23315007565079-How-to-Understand-Commissions-and-Fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Same commission rates restated as a table, and the note that card-paid commission is taken on item + shipping + tax"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201868548-How-do-seller-levels-work",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Level 1 to 4 listing limits and the requirements to move up"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201897958-When-does-TCGplayer-issue-payments",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Monday and Thursday payment runs, the 24-hour rule, the 21-day international rule, dispute holds"
         }
       ],
-      "note": "TCGplayer's fee page returns 403 to automated fetching. Every figure here was read in a browser on help.tcgplayer.com.",
+      "note": "Every figure here was read on TCGplayer's own help center, help.tcgplayer.com.",
       "group": "market"
     },
     {
@@ -304,13 +305,13 @@
       "format": "Livestream shows with in-stream auctions and Buy It Now, plus a marketplace",
       "bestFor": "Selling in volume in real time: rips, breaks, lots and singles that benefit from being shown on camera.",
       "status": "sourced",
-      "access": "A seller application is required. You must be at least 13, and 13 to 17 needs a parent or guardian's permission and a special application. Most applicants get access within minutes; some categories are gated and need a second approval.",
+      "access": "A seller application is required and you must be at least 18. Many sellers get access within minutes, and some applications go to a review. A few categories need a second approval.",
       "fees": [
         {
-          "what": "Commission, TCG category (US, Canada, Australia)",
-          "rate": "8% on the final sale price up to $1,500, and 0% on the portion above $1,500",
+          "what": "Commission, TCG category (US)",
+          "rate": "8% on the final sale price to start, falling in steps to 6.5% as your sales grow",
           "appliesTo": "The item's final sale price, EXCLUDING shipping and taxes",
-          "note": "Whatnot's own page flags the 0%-above-$1,500 band as limited time. The 8% also covers Comics, Sports Singles and Toys & Hobbies. Coins & Money is 4%."
+          "note": "Your total sales across every category in a four week period set your rate for the NEXT four weeks. Under $15,000 it is 8%. From $15,000 it is 7.75%, from $35,000 7.5%, from $50,000 7.25%, from $100,000 7%, from $250,000 6.75%, and from $500,000 6.5%. Canada and Australia start at 8% too, with their own sales steps."
         },
         {
           "what": "Payment processing fee",
@@ -337,31 +338,31 @@
           "note": "Covering shipping also slightly lowers the processing fee, because the buyer pays less and the total order value falls."
         }
       ],
-      "payout": "For most US sellers earnings become available up to 4 hours after the carrier confirms delivery, then a requested payout reaches the bank in 1 to 2 business days. Sellers eligible for Early Payout get earnings the moment a shipping label is generated instead of waiting for delivery. Shipping methods without standard tracking run on fixed clocks instead: USPS First-Class Mail Letter (plain white envelope) is 10 days after label generation, bring-your-own-label is 7 days after the tracking number is entered.",
-      "protection": "Whatnot covers, and does not charge back to the seller: carrier delays after a timely drop-off, packages lost, undelivered or misdelivered by the carrier, and claims it judges to be abusive or fraudulent buyer behavior. It handles chargebacks and payment disputes itself rather than passing them to the seller. The seller is charged back for late or unverified shipment (orders must ship within two business days with valid drop-off evidence such as an in-app scanner photo or a carrier acceptance scan; from March 2, 2026 sellers are responsible for refunds on late US domestic shipments without that confirmation), for failing to fulfill a high-value item, and for refunds arising from policy violations. Coverage is not unlimited: repeated issues cause Whatnot to reassess eligibility and recover refunded amounts across orders.",
+      "payout": "For most US sellers earnings become available within four hours of when the carrier confirms delivery, then a requested payout reaches the bank in one to four business days. Sellers eligible for Early Payout get earnings the moment a shipping label is generated instead of waiting for delivery. Shipping methods without standard tracking run on fixed clocks instead: USPS First-Class Mail Letter (plain white envelope) is 10 days after label generation, and bring-your-own-label depends on the carrier and service you use.",
+      "protection": "Whatnot covers, and does not charge back to the seller: carrier delays after a timely drop-off, packages lost, undelivered or misdelivered by the carrier, and claims it judges to be abusive or fraudulent buyer behavior. It handles chargebacks and payment disputes itself rather than passing them to the seller. The seller is charged back for late or unverified shipment (orders must ship within two business days with valid drop-off evidence such as an in-app scanner photo or a carrier acceptance scan; from March 2, 2026 sellers are responsible for refunds on late US domestic shipments without that confirmation), for failing to fulfill a high-value item, and for refunds arising from policy violations. Where nobody can tell whose fault it was, Whatnot says it may share the cost of the refund. Coverage is not unlimited: repeated issues cause Whatnot to reassess eligibility and recover refunded amounts across orders.",
       "sources": [
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees",
-          "read": "2026-08-15",
-          "what": "Commission by category and region, the $1,500 band, processing fee, what each is taken on. Page stamped updated August 11, 2026."
+          "read": "2026-12-22",
+          "what": "Commission by category and region, the sales tiers and how the four week periods work, the processing fee, and what each is taken on."
         },
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/360061604191-Understand-the-earnings-payout-timeline",
-          "read": "2026-08-15",
-          "what": "When earnings become available by country, Early Payout, and the fixed clocks for untracked methods. Page stamped August 12, 2026."
+          "read": "2026-12-22",
+          "what": "When earnings become available by country, Early Payout, and the fixed clocks for untracked methods."
         },
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/8442834600333-Apply-to-sell-on-Whatnot",
-          "read": "2026-08-15",
-          "what": "That an application is required, age rules, gated categories. Page stamped August 10, 2026."
+          "read": "2026-12-22",
+          "what": "That an application is required, the 18 and over rule, gated categories."
         },
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/360061195412-Whatnot-Seller-Protection-How-We-Resolve-Order-Issues-Together",
-          "read": "2026-08-15",
-          "what": "What Whatnot absorbs and what it recovers from the seller. Page stamped June 17, 2026."
+          "read": "2026-12-22",
+          "what": "What Whatnot absorbs, what it recovers from the seller, and when it may share a refund."
         }
       ],
-      "note": "help.whatnot.com returns 403 to automated fetching. Every figure here was read in a browser.",
+      "note": "Every figure here was read in a browser on Whatnot's own help center.",
       "group": "market"
     },
     {
@@ -440,26 +441,26 @@
       "sources": [
         {
           "url": "https://www.comc.com/fees.aspx",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Consignment rates by service level, turnarounds, minimum fees, holder removal, eBay auction fees and variable payouts. Resolves to COMC's own support article at comc.zendesk.com, stamped updated 4 days before this check."
         },
         {
           "url": "https://comc.zendesk.com/hc/en-us/articles/360054029273-What-are-the-Consignment-Fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Same article at its canonical url"
         },
         {
           "url": "https://comc.zendesk.com/hc/en-us/articles/360053737993-What-are-the-commission-fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 5% transaction fee and the 10% cash-out fee"
         },
         {
           "url": "https://comc.zendesk.com/hc/en-us/articles/360052957434-What-are-the-Storage-Fees-Enhanced-Security-Fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Storage fee, its exemptions, and the enhanced security fee"
         }
       ],
-      "note": "comc.com returns 403 to automated fetching. Every figure here was read in a browser.",
+      "note": "Every figure here was read in COMC's own help articles. Its old fees page now sends you to the Consignment Fees article.",
       "group": "consign"
     },
     {
@@ -508,12 +509,12 @@
       "sources": [
         {
           "url": "https://www.mercari.com/us/help_center/article/169/",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 10% selling fee, what it applies to, the removal of the processing fee, Instant Pay and direct deposit fees"
         },
         {
           "url": "https://www.mercari.com/us/help_center/topics/account/policies/seller-protection/",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The $200 shipping protection cap, the 3-day drop-off window, the 72-hour rating window"
         }
       ],
@@ -576,24 +577,24 @@
       "payout": "Buy Now purchases are paid by the buyer immediately at checkout. Proceeds land as an account balance, which you either spend on Fanatics Collect or withdraw. Withdrawals are requested on the web dashboard only, and payouts are issued every Wednesday against a midnight-ET Tuesday deadline; miss it and you wait a week. ACH is free and US only; wire costs $50 and is the only international option; a rush payout for next-business-day processing also costs $50. There is no check payment.",
       "protection": "Not established from the pages read. Fanatics Collect holds the cards in its own vault and handles photographing, listing, payment and ownership transfer, so the seller does not ship to the buyer.",
       "conditions": [
-        "Weekly Auction listings open at $5. Premier Auction listings open at $1,000, and all lots are unreserved.",
+        "Weekly Auction listings open at $5. Premier Auction listings open at $1,000, and all lots are unreserved. The Premier Auction is for collectibles with an estimated market value of at least $25,000, and anything lower needs staff approval.",
         "An unsold auction lot returns to your vault and is eligible for one more auction. If it fails again it goes back to the vault and cannot be relisted for 90 days.",
         "Weekly Flash listings from the vault must be submitted by 11:59pm PT Wednesday to close that Sunday."
       ],
       "sources": [
         {
           "url": "https://support.fanaticscollect.com/en_us/selling-on-fanatics-collect-Byq2QAQpel",
-          "read": "2026-08-15",
-          "what": "The three selling routes, what is accepted, no auction seller fee, the 6% Buy Now fee, the $3 vault fee, opening bids, unsold-lot rules"
+          "read": "2026-12-22",
+          "what": "The three selling routes, what is accepted, the $25,000 Premier Auction minimum, no auction seller fee, the 6% Buy Now fee, the $3 vault fee, opening bids, unsold-lot rules"
         },
         {
           "url": "https://support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 6% and 12% Buy Now tiers, no minimum fee, and the rule for accepted offers. Redirects to support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe"
         },
         {
           "url": "https://support.fanaticscollect.com/en_us/how-fanatics-collect-works-S1BsmAX6ee",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 20% buyer's premium on both auctions, FanCash No Fees, and the link to the Commission Overview chart. Redirects to support.fanaticscollect.com."
         },
         {
@@ -608,11 +609,11 @@
         },
         {
           "url": "https://support.fanaticscollect.com/en_us/request-a-payout-rkTQCmpxx",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Wednesday payout schedule, Tuesday midnight ET deadline, free ACH, $50 wire, $50 rush, no checks"
         }
       ],
-      "note": "TWO OF ITS OWN PAGES DISAGREE ON THE PREMIER AUCTION MINIMUM. 'Selling on Fanatics Collect' says collectibles sold through the Premier Auction must have an estimated market value of at least $15,000, with lower values needing staff approval. 'How Fanatics Collect works' says the Premier Auction is reserved for collectibles with a market value of at least $10,000. Both were read on the same day. Neither number is treated as settled here. PWCC is not a separate venue any more: pwccmarketplace.com is Fanatics Collect.",
+      "note": "PWCC is not a separate venue any more: pwccmarketplace.com is Fanatics Collect.",
       "group": "consign"
     },
     {
@@ -641,7 +642,7 @@
           "what": "Published Pokemon buy prices, Near Mint",
           "rate": "Commons / uncommons / trainers $0.02 each, or 1,000 for $27. Common/uncommon reverse holo $0.05. Holo and reverse rare $0.06. V ultra rare $0.75. VSTAR $1.00. VMAX $1.50. Hyper rare VMAX $5.00. Full-sized 10-card booster pack $4.65.",
           "appliesTo": "Their Pokemon Bulk buylist category as published",
-          "note": "Card condition is judged against TCGplayer's conditioning standards, which their own menu links to. These are live prices and they move; treat them as the shape."
+          "note": "These prices were read on August 15, 2026 and could not be read again on December 22, so treat them as the shape rather than a quote. Card condition is judged against TCGplayer's conditioning standards, which their own menu links to."
         }
       ],
       "payout": "UNVERIFIED. Payment method and timing are not currently published anywhere reachable.",
@@ -649,8 +650,8 @@
       "sources": [
         {
           "url": "https://buylist.trollandtoad.com/",
-          "read": "2026-08-15",
-          "what": "The 10% trade-in bonus headline, the cash/credit toggle confirmed by cart arithmetic, the login gate, and the published Pokemon bulk prices"
+          "read": "2026-12-22",
+          "what": "That the buylist is running and the 10% trade-in bonus headline. The cart arithmetic, the login gate and the Pokemon bulk prices were read on August 15, 2026."
         }
       ],
       "note": "PARTIAL, and for a specific and temporary reason: the main storefront is offline for a warehouse move. Every policy page that carries the terms (the buylist FAQ, the how-to-sell guide, the submission instructions) serves a 'we will be back soon' splash, so the minimum order value, who pays shipping, the payment method and the payment timing could not be read. The buylist itself is running. A '25% credit bonus' figure circulates on other sites; it does not appear on any Troll and Toad page and is not recorded here.",
@@ -702,17 +703,17 @@
       "sources": [
         {
           "url": "https://www.dacardworld.com/buying/buy-list/",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That the buy list is sealed product only, the payment methods and 10% credit bonus, the 24 to 36 hour payment window, who pays shipping, the 7-day and 50-pound rules, the 18+ requirement, the $25 UPS promotion, and live Pokemon sealed listings"
         },
         {
           "url": "https://www.dacardworld.com/buying",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 95% collection pickup rate and the NYC cash limitation"
         },
         {
           "url": "https://www.dacardworld.com/buying/sell-your-new-and-vintage-magic-cards-for-cash",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That Pokemon singles are bought, listed as 'Pokemon Cards (Holographics)'"
         }
       ],
@@ -724,7 +725,7 @@
       "name": "Card Cavern",
       "url": "https://www.cardcaverntradingcards.com/pages/selling-policies",
       "type": "Buylist",
-      "format": "Pokemon-specific buylist for singles, bulk and PTCGL codes: look up your cards, submit, ship within 48 hours, get paid",
+      "format": "Pokemon-specific buylist for singles, bulk and PTCGL codes: look up your cards, submit, wait for the approval email, ship within 48 hours of it, get paid in store credit",
       "bestFor": "English Near Mint Pokemon singles and codes. A Pokemon specialist rather than a general card dealer.",
       "status": "partial",
       "access": "An account, and you must be at least 18 or have a parent or guardian's permission.",
@@ -737,14 +738,20 @@
         },
         {
           "what": "Store credit bonus",
-          "rate": "+15%, calculated in the buylist cart",
-          "appliesTo": "Store credit rather than cash",
-          "note": "As of this check they were offering STORE CREDIT ONLY, with cash rates shown for reference. Store credit cannot be cashed out later and only ships within the US."
+          "rate": "+25%",
+          "appliesTo": "Singles and bulk, paid in store credit",
+          "note": "Store credit is the only payment they are offering on singles and bulk right now, with cash marked as not accepting. Store credit cannot be cashed out, and physical items you buy with it only ship within the US."
+        },
+        {
+          "what": "Published Pokemon bulk prices, Near Mint, in store credit",
+          "rate": "Common/uncommon reverse holo $0.08 each. Reverse holo rare $0.09. Holo energy $0.13. ex $0.63. VMAX and VSTAR $0.94. Full art trainers $0.94. Hyper (rainbow) rares $2.81.",
+          "appliesTo": "Their Pokemon bulk buylist",
+          "note": "Each line has a quantity limit and these prices move. Treat them as the shape."
         },
         {
           "what": "Sorting fee",
           "rate": "10% of the submission",
-          "appliesTo": "Submissions not sorted by type as their policy requires",
+          "appliesTo": "Submissions that arrive unsorted: singles in the same order as your submission, bulk bundled by rarity",
           "note": "The one real deduction on this venue, and it is entirely avoidable."
         },
         {
@@ -755,41 +762,36 @@
         },
         {
           "what": "PTCGL code buylist",
-          "rate": "Store credit only. Unlisted and bulk codes $0.005 each; Celebrations $0.03; Dragon Vault $1.00.",
+          "rate": "Store credit only. Up to $0.10 each for Double Crisis and Dragon Vault, $0.03 for Celebrations, $0.02 for Delta Reign, Black Bolt and White Flare, $0.01 for 30th Celebration and Pitch Black. Any pack code not on their list is $0.005.",
           "appliesTo": "Online code cards",
-          "note": "No daily buying limit any more."
+          "note": "No daily limit."
         }
       ],
-      "payout": "Submissions are reviewed within 1 to 2 business days. Processing runs Monday to Friday excluding federal holidays. If they adjust the offer and you do not reply within 3 business days they treat it as accepted. Payments are in USD. The payout METHOD and the number of days to payment are not published.",
+      "payout": "Store credit. They usually check your cards and pay within 2 business days of receiving them. Processing runs Monday to Friday except federal holidays. If they revise the offer and you do not decline it within 2 business days, they treat it as accepted, and anything you decline comes back at your expense.",
       "protection": "Not applicable; outright sale. They recommend buying tracking and insurance on what you send, and will not accept C.O.D.",
       "conditions": [
-        "Near Mint English cards only. Anything received below Near Mint is not accepted.",
-        "Submissions must be postmarked within 48 hours of the buylist being submitted.",
+        "Do not ship until the approval email arrives. The package then has to be postmarked within 48 hours of it, or they may reprice it at the rates on the day it lands.",
+        "Near Mint, English, tournament-legal cards. If too many are below Near Mint they may reject the submission and send it back, and they do not buy damaged cards.",
         "No binders, no pages, no rubber bands."
       ],
       "sources": [
         {
           "url": "https://www.cardcaverntradingcards.com/pages/selling-policies",
-          "read": "2026-08-15",
-          "what": "The 10% sorting fee, the 48-hour postmark rule, the store-credit no-cash-out rule, the 18+ rule, return shipping at seller expense, the 3-business-day offer default, processing days, no C.O.D."
+          "read": "2026-12-22",
+          "what": "Store credit only with the 25% bonus, the approval and 48-hour postmark rules, the 2-business-day offer default and payment time, the 10% sorting fee, the no-cash-out rule, the 18+ rule, return shipping at seller expense, no C.O.D. Page stamped updated December 12, 2026."
         },
         {
           "url": "https://www.cardcaverntradingcards.com/collections/pokemon-singles-buylist",
-          "read": "2026-08-15",
-          "what": "Near Mint English condition bar, the account requirement, the 1 to 2 business day review"
-        },
-        {
-          "url": "https://www.cardcaverntradingcards.com/collections/brilliant-stars-pokemon-singles-buylist",
-          "read": "2026-08-15",
-          "what": "That displayed prices are cash rates and that only store credit at +15% is being offered at present"
+          "read": "2026-12-22",
+          "what": "The live singles and bulk prices, and cash marked as not accepting"
         },
         {
           "url": "https://www.cardcaverntradingcards.com/pages/buylist",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "PTCGL code rates and that codes pay out in store credit"
         }
       ],
-      "note": "THE DOMAIN IS cardcaverntradingcards.com. cardcaverntcg.com does not resolve at all, so a link to it is a dead link. PARTIAL because they publish no minimum order value, do not say who pays inbound shipping, do not name the cash payout method, and do not give a payment day count. Per-card singles and bulk rates were not readable on this check because buy requests were paused: their own page said 'Buy requests are not being accepted currently, check back next week.'",
+      "note": "THE DOMAIN IS cardcaverntradingcards.com. cardcaverntcg.com does not resolve at all, so a link to it is a dead link. PARTIAL because they publish no minimum order value and do not say outright who pays to ship cards in.",
       "group": "buylist"
     },
     {
@@ -850,22 +852,22 @@
       "sources": [
         {
           "url": "https://www.sportlots.com/g/ui/sellers_guide_page2.tpl",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The full monthly fee schedule, the $5/$15 discounting rule and its worked example, no listing fees, seller-paid payment processing, the $1.50 buyer minimum value fee, payout method and timing, the 5-day fulfillment rule. Page states it is aligned to the user agreement effective December 18, 2025."
         },
         {
           "url": "https://www.sportlots.com/guide/guidehelp/sauc.htm",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The $0.15 auction listing fee, the optional highlighting and featured fees, that fees are charged at listing regardless of bids, and the three-day auction rule"
         },
         {
           "url": "https://www.sportlots.com/g/ui/sellers_guide_page1.tpl",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That a payment method must be set up, the credit or PayPal choice, the seller-set loot rebate, and seller-set postage"
         },
         {
           "url": "https://www.sportlots.com/auction/aucbin/dislots_sport.tpl?sportval=Other+Cards",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Live Pokemon listings confirming Pokemon is sold there, under the sport-organized 'Other Cards' category"
         }
       ],
@@ -918,7 +920,7 @@
       "sources": [
         {
           "url": "https://goldin.co/faq",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Auction formats and value thresholds, approved graders, the $5 small-lot fee, the $25 processing fee, the 22% buyer's premium, the 10-business-day payout rule, wire fees, no-reserve $10 opening bids"
         }
       ],
@@ -940,22 +942,22 @@
       "sources": [
         {
           "url": "https://sports.ha.com/consign-your-collectibles.s",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That consignment is by form or hotline, that cash advances are offered, and the item categories accepted. No fee figures on the page."
         },
         {
           "url": "https://www.ha.com/information/how-does-auction-consignment-work.s",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The consignment process described in full. No fee figures."
         },
         {
           "url": "https://www.ha.com/why-consign-with-heritage-auctions.s",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Consignor-facing marketing. No fee figures."
         },
         {
           "url": "https://sports.ha.com/c/ref/faq.zx",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "FAQ index only; the fee answers are behind links that did not resolve to content."
         }
       ],
@@ -996,7 +998,7 @@
       "sources": [
         {
           "url": "/shops.html",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Six shops around Rochester, NY, each verified from the business's own site: Just Games, Millennium Games, LingSter Games, Legacy Games, Great Lakes Gaming, WeTheHobby. Rendered on the card shops page.",
           "from": "data/shops.json"
         }
@@ -1038,7 +1040,7 @@
       "sources": [
         {
           "url": "/card-shows.html",
-          "read": "2026-08-12",
+          "read": "2026-12-22",
           "what": "Every upcoming show across the Rochester, NY, Buffalo and Syracuse regions, each with the listing url it was read from. Rendered on the card shows page.",
           "from": "data/shows.json"
         }

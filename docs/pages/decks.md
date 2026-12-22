@@ -60,6 +60,7 @@ it was read, because "current format" is a claim with an expiry.
 `/how-to-play.html` independently says H, I or J from the tournament handbook,
 which is the cross-check.
 
+A set code can start with a digit (`30C`), so the export parser must allow it.
 `SET_CODES` in shared/decks.mjs maps Limitless's codes to our slugs and is
 VERIFIED ON EVERY BUILD rather than trusted: `checkSetMap` looks up each
 printing and compares the name we hold against the name Limitless wrote. A

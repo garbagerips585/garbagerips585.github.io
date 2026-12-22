@@ -59,7 +59,7 @@
     "  No advice about which venue is safest. The mechanisms differ in kind rather",
     "  than in quality, and the right answer depends on what is being bought."
   ],
-  "checked": "2026-08-15",
+  "checked": "2026-12-22",
   "framing": {
     "question": "Who touched the card before you did, and who is holding the money if it turns out to be wrong?",
     "why": [
@@ -95,7 +95,7 @@
       "alsoRead": [
         "https://help.tcgplayer.com/hc/en-us/articles/201637633-TCGplayer-Safeguard"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "eBay Money Back Guarantee",
@@ -116,7 +116,7 @@
       "counterfeits": "Where there are strong indicators the item is counterfeit, the buyer must request a return but may not be required to ship the item back to the seller. That is the opposite of TCGplayer's rule, and it is the more buyer-favorable of the two.",
       "excluded": "Anything where any part of the payment was completed outside eBay: bank transfer, cash, money orders, escrow. Also sports trading card case breaks, box breaks and pack breaks sold by pre-approved sellers, digital content, classified ads and services.",
       "source": "https://www.ebay.com/help/policies/ebay-money-back-guarantee-policy/ebay-money-back-guarantee-policy?id=4210",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "eBay Authenticity Guarantee",
@@ -125,19 +125,19 @@
         "Eligible listings carry a blue checkmark and go through automatically on purchase. The seller ships to the authentication facility rather than to you.",
         "PSA runs a multi-point inspection on an ungraded card, checking corners, edges, surface and overall condition against the listing description. On a graded card they inspect the sealed holder for tampering and verify that the case and label are authentic to the grader.",
         "No grading or regrading is performed, so a raw card does not come back with a number on it.",
-        "The card then ships to you, with signature confirmation required on cards over $1,500."
+        "The card then ships to you, with signature confirmation required on cards of $1,500 and above."
       ],
       "threshold": "$200 and above for ungraded singles, and $200 and above for autograph, relic and other graded cards. On an auction it is the price it sells for that decides, not the starting price. Accepted graders are PSA, SGC, CGC Cards and BGS.",
       "conditions": [
-        "The buyer must be in the US and the seller in the US or Canada. Puerto Rico, the US Virgin Islands and armed forces addresses are not covered.",
+        "The buyer and the seller must both be in the US. Puerto Rico, the US Virgin Islands and armed forces addresses are not covered.",
         "Single cards only. Sets, lots, kits, decks, boxes, packs, art cards and raw redemption cards are not eligible, so no sealed product is ever inspected.",
         "Local pickup only listings, and items shipped to PO boxes, are not eligible.",
         "A card the seller gifts in free with the order is not covered and may be disposed of."
       ],
       "returns": "Check the seller's return policy first: if they do not accept returns the sale is final even here. The one exception is transit damage, where you can open a return on a final sale card within three days of receiving it. Items shipping internationally into the US are ineligible for returns.",
       "excluded": "The buyer pays nothing. eBay's own answer to whether there is a fee is no, and it says it covers the cost of authentication and the tracked shipping from the facility to you, for a limited time. That last clause is eBay's own and is the part worth re-checking.",
-      "source": "https://www.ebay.com/authenticity-guarantee/tradingcards",
-      "read": "2026-08-15"
+      "source": "https://www.ebay.com/authenticity-guarantee",
+      "read": "2026-12-22"
     },
     {
       "venue": "Whatnot",
@@ -146,15 +146,15 @@
         "Not as described or inauthentic: damaged, defective, counterfeit or fake, or not matching the condition description.",
         "Package not received: lost or delayed in transit, never shipped, misdelivered, or marked delivered and not received."
       ],
-      "cardCarveOut": "Trading Card Games, along with Sports Cards, Coins and Money, Sneakers and Streetwear and Luxury Goods, must be claimed by the earlier of 7 DAYS FROM DELIVERY or 30 days from purchase. The general deadline is the earlier of 30 days from purchase or 14 days from delivery, so cards lose half the delivery-side window.",
+      "cardCarveOut": "Trading Card Games, along with Sports Cards, Coins and Money, Sneakers and Streetwear and Luxury Goods, must be claimed by the earlier of 7 DAYS FROM DELIVERY or 30 days from purchase. The general deadline is the earlier of 30 days from purchase or 14 days from delivery, so cards lose half the delivery-side window. A suspected counterfeit is the exception: 30 days from receiving it, in any category.",
       "returns": "Whatnot may require the item back before refunding, and it must be in the same condition it arrived. Their own example: opening a product or removing tags may disqualify the order or reduce the refund.",
-      "excluded": "Breaks, except where an item is missing, delayed, incorrect or damaged. Tips, which are non-refundable by their own terms. Refusing delivery, and failing to collect a package held for pickup. Customs fees. Any order already disputed with your bank, so a chargeback closes the platform route. Anything transacted off Whatnot.",
+      "excluded": "The outcome of a break. Tips, which are non-refundable by their own terms. Refusing delivery, and failing to collect a package held for pickup. Customs fees. Any order already disputed with your bank, so a chargeback closes the platform route. Anything transacted off Whatnot.",
       "buyerCarries": [
         "The outcome of a break, which is the nature of a break rather than a gap in the policy.",
         "Anything opened before claiming, since that can reduce or void the refund."
       ],
       "source": "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "Amazon A-to-z Guarantee",
@@ -175,7 +175,7 @@
       "alsoRead": [
         "https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "Buying sealed product at retail",
@@ -211,7 +211,7 @@
         "Nobody holds the money, so there is no claim window, no arbiter and no reversal. There is also nothing to ship, so the whole shipping half of this page does not apply.",
         "You inspect the card before the money moves, which is the one thing no online venue offers at any price. What you give up is selection: a shop has what a shop has."
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     }
   ],
   "attacks": [
@@ -220,28 +220,28 @@
       "how": "Not a scam and not anybody's fault, which is why it belongs first: it is the most common way a Pokemon order costs more than expected. Marketplace shipping is charged per SELLER, so a cart assembled by picking the cheapest listing for each card pays a separate shipping charge to every one of them.",
       "note": "TCGplayer's floor for an order under $5 from a seller is $1.49, so a cart of twelve cheap commons from twelve sellers can spend more on postage than on cards. Sorting by price plus shipping rather than by price is the whole fix, and it is what TCGplayer's own default sort control does.",
       "source": "https://help.tcgplayer.com/hc/en-us/articles/23216633721495-Understanding-Shipping-Rates-in-Different-Situations",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The clock that ran out while you were at work",
-      "how": "A trading card claim window is measured in days, not weeks, and it starts when the parcel is delivered or when it was estimated to be. eBay gives three calendar days on a not-as-described claim where the seller does not accept returns. Whatnot gives seven from delivery on trading card games.",
+      "how": "A trading card claim window is measured in days, not weeks, and it starts when the parcel is delivered or when it was estimated to be. eBay gives three calendar days on a not-as-described claim where the seller does not accept returns. Whatnot gives seven from delivery on trading card games, and 30 if you think the card is fake.",
       "why": "Nothing about either venue changes; the deadline simply passes. Open the package the day it lands and check the card against the listing while the claim is still live.",
       "source": "https://www.ebay.com/help/policies/ebay-money-back-guarantee-policy/ebay-money-back-guarantee-policy?id=4210",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The condition word that means two different things",
-      "how": "Near Mint is not a standard, it is a word that several companies define separately. TCGplayer scores it as at most 3 points of imperfection with no surface wear and no bends at all. CoolStuffInc runs three tiers where Played absorbs a range TCGplayer would split in two. Card Cavern stocks only Near Mint and Lightly Played and defines both itself. Dave and Adam's prints the words on singles and publishes no definition anywhere.",
+      "how": "Near Mint is not a standard, it is a word that several companies define separately. TCGplayer scores it as at most 3 points of imperfection with no surface wear and no bends at all. CoolStuffInc runs three tiers where Played absorbs a range TCGplayer would split in two. Card Cavern writes its own five tiers, in descriptions rather than measurements. Dave and Adam's prints the words on singles and publishes no definition anywhere.",
       "note": "So a card described as Lightly Played at one venue is genuinely not the same object as a card described as Lightly Played at another, and the recourse for a condition mismatch is judged against the seller's own published scale rather than a shared one. All four scales, and the absence of the fourth, were read on the companies' own pages.",
       "source": "https://help.tcgplayer.com/hc/en-us/articles/221430307-Card-Conditioning-Overview",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The break you cannot un-open",
-      "how": "A break is a bet on an opening, and both live venues carve it out of ordinary buyer protection. eBay excludes case breaks, box breaks and pack breaks sold by pre-approved sellers from the Money Back Guarantee entirely. Whatnot covers a break purchase only if an item is missing, delayed, incorrect or damaged.",
+      "how": "A break is a bet on an opening, and both live venues carve it out of ordinary buyer protection. eBay excludes case breaks, box breaks and pack breaks sold by pre-approved sellers from the Money Back Guarantee entirely. Whatnot covers a card from a break that is lost or never arrives, and not what came out of the pack.",
       "note": "Neither is a criticism of breaks or of the people running them. No refund policy anywhere can put the cards back in the pack, and both companies say so up front rather than in the small print.",
       "source": "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The final sale nobody read",
@@ -255,21 +255,21 @@
       "how": "On Amazon the same page can be Amazon's own stock, a third-party seller whose goods Amazon holds and posts, or a third party shipping from their own shelf. Which one you are in decides the shipping, the returns route and whether the A-to-z Guarantee applies at all.",
       "note": "Amazon publishes the tell: read the Sold by and Ships from lines under the buy button. Its own pages also warn that a self-shipping third-party seller charges its own shipping fees even when your order clears the free shipping threshold.",
       "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GEF528GN65XSJ7V8",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The off-platform payment request",
-      "how": "Moving a deal into a message, a bank transfer or a payment app strips protection at every venue read here, and every one of them says so in its own words. eBay lists items paid for even partly outside eBay among the things the Money Back Guarantee does not cover; Whatnot says transactions occurring off Whatnot are not eligible for a refund.",
+      "how": "Moving a deal into a message, a bank transfer or a payment app strips protection at every venue read here, and every one of them says so in its own words. eBay lists items paid for even partly outside eBay among the things the Money Back Guarantee does not cover; Whatnot says transactions outside of Whatnot are not eligible for refunds.",
       "note": "It cuts both ways and that is why it gets asked for: a seller asking a buyer to pay off-platform is asking them to give up their refund route in exchange for the seller saving a commission. The request itself is the whole signal.",
       "source": "https://www.ebay.com/help/policies/ebay-money-back-guarantee-policy/ebay-money-back-guarantee-policy?id=4210",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The chargeback that closed the door you wanted",
       "how": "Disputing a card order with your bank feels like the strongest move available and at one venue it removes the option you actually wanted. Whatnot's exclusions state that orders disputed with your financial institution are ineligible for a refund from Whatnot.",
       "note": "The platform route and the bank route are not additive. Use the platform's own process while its clock is running, and keep the bank as the thing you do after it fails rather than alongside it.",
       "source": "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     }
   ],
   "defences": [
@@ -281,13 +281,13 @@
       "name": "Open the parcel the day it arrives, and photograph it before you do",
       "why": "Two of the clocks here are three days and seven days. Nothing else on this page is defeated as often by ordinary life as a deadline that short. TCGplayer adds a specific rule worth knowing in advance: if a package arrives damaged, do NOT open it, because opening it lets the seller refund only the items actually damaged.",
       "source": "https://help.tcgplayer.com/hc/en-us/articles/201642073-What-is-TCGplayer-s-Refund-and-Return-policy",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Sort by price plus shipping, and buy from as few sellers as the cards allow",
       "why": "The single biggest lever on what a marketplace order costs, and it needs no negotiation with anybody. On TCGplayer the Cart Optimizer will rebuild the same cart as a Direct cart, a Verified Sellers cart and an Any Seller cart so the three totals can be compared before you commit.",
       "source": "https://help.tcgplayer.com/hc/en-us/articles/201769673-How-does-the-Cart-Optimizer-work",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "On an expensive raw card, let somebody look at it first",
@@ -297,20 +297,20 @@
         "TCGplayer Direct: no threshold, but the check is described as accuracy and condition rather than authentication, and Direct is free over $50."
       ],
       "why": "These are the only two mechanisms found anywhere that put somebody between the seller and you BEFORE the card ships, rather than paying out after it goes wrong. Everything else on this page is a refund process.",
-      "source": "https://www.ebay.com/authenticity-guarantee/tradingcards",
-      "read": "2026-08-15"
+      "source": "https://www.ebay.com/authenticity-guarantee",
+      "read": "2026-12-22"
     },
     {
       "name": "Read the condition scale of the venue you are on, not the one you know",
       "why": "Near Mint is defined separately by every company that uses it, and one of the four card shops here defines it nowhere at all while still printing it on listings. TCGplayer publishes the most precise scale in the hobby, down to millimeters of edgewear and a points budget per grade, and it is the standard worth learning first even if you shop elsewhere.",
       "source": "https://help.tcgplayer.com/hc/en-us/articles/221430307-Card-Conditioning-Overview",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Check the returns rule before you buy sealed, not after it arrives",
       "why": "Three of the retailers here publish trading cards as final sale or nonreturnable, and one of them states that final sale covers box damage in transit. This is a thirty second check that cannot be done afterwards.",
       "source": "https://www.target.com/help/article/000061982",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Use the platform process before the bank one",

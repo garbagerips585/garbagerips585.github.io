@@ -36,7 +36,7 @@
 // trading cards at all, CGC stops publishing a TCG number below grade 10, and
 // SGC never publishes a back tolerance. A single clean table would be inventing
 // a consensus that does not exist, on a page where being wrong costs the reader
-// a $79.99 submission.
+// a paid submission.
 //
 // EVERY CLAIM CARRIES ITS COMPANY AND ITS LINK, because on this subject the
 // hobby repeats things nobody published. The clearest example is in the data:

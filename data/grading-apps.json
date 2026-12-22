@@ -41,7 +41,7 @@
   "fabricated package id used as a 404 control. Re-read before trusting.",
   "No affiliate links, ever."
  ],
- "checked": "2026-08-24",
+ "checked": "2026-12-22",
  "source": {
   "name": "Apple App Store and Google Play, read directly",
   "note": "Ratings, rating counts, prices and last-updated dates read from the stores' own APIs on the date above."
@@ -57,8 +57,8 @@
    "price": "Free, with a $4.99 one-time unlock. Carries ads.",
    "ios": "https://apps.apple.com/us/app/card-centering-calculator/id6661022837",
    "android": null,
-   "rating": "4.71 from 2,357 ratings",
-   "written": "3.57 across its 93 most recent written reviews",
+   "rating": "4.73 from 2,707 ratings",
+   "written": "3.57 across 93 written reviews read in August 2026",
    "flag": "The manual guides are the trustworthy part. Reviewers report the automatic edge detection giving different readings for the same card, and the ads are aggressive enough that several people complain about them."
   },
   {
@@ -69,9 +69,9 @@
    "price": "Free, with a $3.99 unlock. Carries ads.",
    "ios": "https://apps.apple.com/us/app/grading-calculator-for-pokemon/id6746773340",
    "android": null,
-   "rating": "4.86 from 90 ratings",
+   "rating": "4.81 from 109 ratings",
    "written": null,
-   "flag": "The only Pokemon-only app here, and the only one that answers the question this page is actually about. Last updated September 2025, so it is not being actively worked on."
+   "flag": "The only one here that answers the question this page is actually about. The App Store now lists it as TCG Card Grading Calculator, and it was updated in November 2026."
   },
   {
    "name": "PSA",
@@ -81,7 +81,7 @@
    "price": "Free, with nothing to buy inside it.",
    "ios": "https://apps.apple.com/us/app/psa-card-scanner-grading/id996239729",
    "android": "https://play.google.com/store/apps/details?id=com.psacard.certverification",
-   "rating": "4.83 from 54,362 ratings on iOS, 4.80 from 9,254 on Android",
+   "rating": "4.83 from 67,834 ratings on iOS, 4.77 from 11,978 on Android",
    "written": null,
    "flag": "By far the biggest rating base of any app here, and it is the grading company's own. Worth having once you have decided to send something in. No help at all in deciding, and it does not claim to be."
   }
@@ -112,7 +112,7 @@
  },
  "money": {
   "head": "Run the price past yourself before you subscribe",
-  "body": "SGC will grade a card, slab it and stand behind the number for fifteen dollars. CGC Economy is twenty. Against that, one popular predictor charges $9.99 a week, which is $519 a year, to guess. At those two numbers a subscriber has to correctly talk themselves out of about thirty five bad submissions a year, three a month every month, using a tool readers say scores two visibly different cards the same. Nobody ripping packs on weekends submits thirty five marginal cards a year.",
+  "body": "CGC Economy will grade a single card, slab it and stand behind the number for twenty dollars. Against that, one popular predictor charges $9.99 a week, which is $519 a year, to guess. At those two numbers a subscriber has to correctly talk themselves out of about twenty six bad submissions a year, two a month every month, using a tool readers say scores two visibly different cards the same. Nobody ripping packs on weekends submits twenty six marginal cards a year.",
   "trap": "Several of these listings also have a billing complaint problem that is documented in the stores themselves. On one, a user reported a signup screen showing $0.00 and a $34 charge landing immediately, and the developer replied in public that this has been reported multiple times by different users. On another, a free trial charged a lifetime membership on the spot."
  },
  "instead": {
@@ -135,7 +135,7 @@
  },
  "psa": {
   "head": "The fact that settles it",
-  "body": "PSA bought an AI grading company. Genamint, in April 2021, and its founder became a PSA vice president. So the company holding more graded card data than anyone on earth has owned a computer vision grading operation for five years. Its free app has been downloaded enough to carry fifty four thousand ratings. It identifies your card, prices it, checks certification numbers and builds your submission. It will not tell you what grade the card is going to get. Five years, all that data, and the people who actually assign the number still will not put a prediction in your hand.",
+  "body": "PSA bought an AI grading company. Genamint, in April 2021, and its founder became a PSA vice president. So the company holding more graded card data than anyone on earth has owned a computer vision grading operation for five years. Its free app has been downloaded enough to carry more than sixty seven thousand ratings on the iPhone alone. It identifies your card, prices it, checks certification numbers and builds your submission. It will not tell you what grade the card is going to get. Five years, all that data, and the people who actually assign the number still will not put a prediction in your hand.",
   "cgc": "CGC says out loud what the machines are genuinely for. Its own help pages describe AI automating the time-consuming parts of grading, and it names them: attributing the card, and measuring the centering. Attribution and geometry. Not the grade."
  },
  "test": {

@@ -35,7 +35,7 @@
     "  cgccards.com both return 403 to us, so nobody here has read a grading",
     "  company saying it in its own words."
   ],
-  "checked": "2026-08-15",
+  "checked": "2026-12-22",
   "framing": {
     "question": "Who is holding the money when something goes wrong?",
     "_why_note": "ONE ENTRY PER PARAGRAPH, NEVER PER LINE. build-selling.mjs wraps every element of this array in its own <p>, so a sentence hard-wrapped across four elements rendered as four paragraphs each breaking mid-clause: 'and on every' / 'venue read here the seller's version...'. Wrap in the editor, not in the data.",
@@ -59,7 +59,7 @@
       ],
       "buyerSideDiffers": "The buyer's side of PayPal is a separate policy with its own, longer clocks, which is the asymmetry worth knowing: the person who paid you generally has more time to open a case than you have to respond to one. The exact windows are published on PayPal's buyer protection page rather than the seller one, and are not quoted here because we could not read them cleanly off the page itself.",
       "source": "https://www.paypal.com/us/legalhub/paypal/seller-protection",
-      "read": "2026-08-15",
+      "read": "2026-12-22",
       "verifiedTwice": true,
       "alsoRead": [
         "https://www.paypal.com/us/legalhub/paypal/buyer-protection"
@@ -85,7 +85,7 @@
         "https://www.ebay.com/help/policies/selling-policies/seller-protections?id=4345",
         "https://www.ebay.com/help/policies/member-behavior-policies/signature-confirmation-policy?id=5154"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "eBay Authenticity Guarantee",
@@ -97,8 +97,8 @@
       "threshold": "$200 and above for ungraded singles, and for autograph, relic and other graded cards. Pokemon singles fall under the collectible card game category.",
       "signatureThreshold": "$1,500 and above on the authenticator to buyer leg, which is a different number from eBay's general $750.",
       "excluded": "Local pickup only listings are not eligible.",
-      "source": "https://www.ebay.com/authenticity-guarantee/tradingcards",
-      "read": "2026-08-15"
+      "source": "https://www.ebay.com/authenticity-guarantee",
+      "read": "2026-12-22"
     },
     {
       "venue": "TCGplayer",
@@ -120,7 +120,7 @@
         "https://help.tcgplayer.com/hc/en-us/articles/201637633-TCGplayer-Safeguard",
         "https://help.tcgplayer.com/hc/en-us/articles/115014053928-TCGplayer-Fraud-Protection-Policy"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "Whatnot",
@@ -128,14 +128,14 @@
         "Chargebacks and payment disputes, handled by Whatnot rather than the seller.",
         "Carrier delays after a timely drop-off, and packages lost or misdelivered by the carrier.",
         "Claims involving abusive or fraudulent buyer behavior.",
-        "Where fault cannot be established, Whatnot says it will cover the refund up to a reasonable limit. An explicit shared-responsibility category, which is unusual."
+        "Where fault cannot be established, Whatnot says it may share the cost of the refund, or cover it up to a reasonable limit. An explicit shared-responsibility category, which is unusual."
       ],
       "sellerBilledBackFor": [
         "Late or unverified shipment, against a 2 business day drop-off with proof.",
         "Failure to answer a buyer or support within 2 business days.",
         "Failure to fulfill high value items."
       ],
-      "cardCarveOut": "For trading card games the buyer's claim window is the earlier of 7 days from delivery or 30 days from purchase, against 30 and 14 for general categories.",
+      "cardCarveOut": "For trading card games the buyer's claim window is the earlier of 7 days from delivery or 30 days from purchase, against 30 and 14 for general categories. A counterfeit claim gets longer, 30 days from receiving the card.",
       "highValue": "Liability on a missing high-value card is the full MARKET value of the card, not the seller's earnings on it.",
       "packingVideo": "A documented requirement, not folklore: continuous footage showing the cards packed, the package sealed and the label applied, retained 75 days. Photos are explicitly not accepted as sufficient evidence for a high-value dispute.",
       "shipping": "Items over $20 may not go in a plain white envelope. Signature is auto-applied on certain US shipments of $500 or more, and buyers can opt out at account level.",
@@ -144,7 +144,7 @@
         "https://help.whatnot.com/hc/en-us/articles/360061195412-Whatnot-Seller-Protection-How-We-Resolve-Order-Issues-Together",
         "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "Mercari",
@@ -161,7 +161,7 @@
       "alsoRead": [
         "https://www.mercari.com/us/help_center/topics/account/policies/seller-protection/"
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "venue": "Facebook Marketplace",
@@ -191,7 +191,7 @@
         "Nobody holds the money, so there is no dispute process, no claim window, no arbiter and no reversal.",
         "The exposure is symmetric and it ends when both people walk away."
       ],
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     }
   ],
   "attacks": [
@@ -200,28 +200,28 @@
       "how": "The buyer receives the card, then tells their bank the item was not as described. This runs on card network rules, not the platform's, and eBay says plainly that the final outcome is decided by the buyer's payment institution.",
       "note": "PayPal's seller-side product excludes this category outright, which is the single most useful thing a seller can know before choosing how to take payment.",
       "source": "https://www.ebay.com/help/selling/getting-paid/payment-disputes?id=4799",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The empty box or swapped card return",
       "how": "The buyer opens a not-as-described return, then sends back a different card, a damaged card, or nothing. Every venue names this. eBay allows a deduction of up to 50% and requires the seller to report the buyer within 2 business days.",
       "note": "eBay Authenticity Guarantee is the only place found where the swap is structurally prevented rather than compensated, because the return reaches the authenticator first.",
       "source": "https://www.ebay.com/help/policies/selling-policies/seller-protections?id=4345",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Friends and family, which has no dispute path by design",
       "how": "PayPal states that personal payments are not covered by Purchase Protection. That is the whole mechanism: it is not a purchase, so there is nothing to dispute.",
       "note": "It cuts both ways, and that is why it gets asked for. A buyer asking a seller to accept it is asking them to save the fee; a seller asking a buyer for it is asking them to give up their refund route. Neither request is neutral.",
       "source": "https://www.paypal.com/us/cshelp/article/whats-the-difference-between-friends-and-family-or-goods-and-services-payments-help277",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The off-platform payment request",
       "how": "Moving the deal to a message, a bank transfer or a payment app strips protection on every venue read here, and all four say so in their own words.",
       "note": "eBay also bans sharing a phone number or email before the sale completes, so on that venue the request itself is the tell.",
       "source": "https://www.ebay.com/help/policies/listing-policies/offers-buy-sell-outside-ebay-policy?id=4272",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "The fake payment and the fake-check overpayment",
@@ -235,7 +235,7 @@
       "how": "The buyer has the card and says they do not.",
       "note": "The one attack where seller protection is genuinely strong on every venue, provided tracking shows delivery to the checkout address and signature was used above the threshold.",
       "source": "https://www.paypal.com/us/legalhub/paypal/seller-protection",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     }
   ],
   "defences": [
@@ -247,7 +247,7 @@
       "name": "Tracking, to the address on the order",
       "why": "PayPal requires an online, verifiable tracking number showing delivered, to an address matching the transaction. Shipping somewhere else, even at the buyer's request, voids it.",
       "source": "https://www.paypal.com/us/legalhub/paypal/seller-protection",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Signature confirmation above the threshold, and the threshold is not one number",
@@ -258,19 +258,19 @@
         "USPS price: $5.15 at a Post Office, $4.15 online."
       ],
       "source": "https://www.usps.com/ship/insurance-extra-services.htm",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Film the packing, in one continuous shot",
       "why": "Whatnot requires it for a high-value claim and says photos will not be accepted as sufficient evidence. Keep the footage 75 days. Even where it is not required, it is the only artifact that answers the empty-box claim.",
       "source": "https://help.whatnot.com/hc/en-us/articles/5522583677837-High-Value-Loss-Reimbursement-Policy",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Know what insurance is for",
       "why": "USPS insures up to $5,000 as standard and up to $50,000 by Registered Mail, and claims must be filed within 60 days of mailing. It answers the post office losing the parcel. It does not answer the buyer saying the box was empty.",
       "source": "https://www.usps.com/ship/insurance-extra-services.htm",
-      "read": "2026-08-15"
+      "read": "2026-12-22"
     },
     {
       "name": "Answer the clock",

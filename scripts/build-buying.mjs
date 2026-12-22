@@ -426,7 +426,7 @@ const assertCost = (id, whatRe, rateRe, why) => {
 // SINGLES ORDERS ONLY, and the caption says so. Two of these shops charge a
 // different and much higher threshold on anything containing sealed product,
 // which is a real number and a different question; mixing the two would draw
-// Card Cavern at both $20 and $100 in one column and mean neither.
+// Card Cavern at both $35 and $100 in one column and mean neither.
 //
 // AND THE ROWS CARRY THE COMPANY'S MARK, WHICH IS WHY THIS IS HTML AND NOT AN
 // SVG. It was an SVG first and it read fine, but a chart whose rows are twelve
@@ -445,7 +445,7 @@ const assertCost = (id, whatRe, rateRe, why) => {
 // the name tile, which is the finding rather than a gap. brandMark decides that,
 // not this file, so there is one place to change it.
 const FREE = [
-  { id: "card-cavern", label: "Card Cavern", v: costNum("card-cavern", /^Shipping, singles, packs and supplies$/, /FREE if the order total exceeds \$(\d+)\b/, "Card Cavern's singles threshold") },
+  { id: "card-cavern", label: "Card Cavern", v: costNum("card-cavern", /^Shipping, singles only$/, /FREE at \$(\d+) or more/, "Card Cavern's singles threshold") },
   { id: "pokemon-center", label: "Pokemon Center", v: costNum("pokemon-center", /^Shipping$/, /FREE standard shipping at \$(\d+) or more/, "Pokemon Center's threshold") },
   { id: "coolstuffinc", label: "CoolStuffInc", v: costNum("coolstuffinc", /^Shipping, singles-only orders$/, /FREE at \$(\d+) or more/, "CoolStuffInc's singles threshold") },
   { id: "target", label: "Target", v: costNum("big-box", /^Target shipping$/, /FREE at \$(\d+) or more/, "Target's threshold") },
@@ -454,6 +454,20 @@ const FREE = [
   { id: "tcgplayer", label: "TCGplayer Direct", v: costNum("tcgplayer", /^Direct shipping$/, /FREE on US Direct orders over \$(\d+)/, "TCGplayer Direct's threshold") },
   { id: "dave-and-adams", label: "Dave and Adam's", v: costNum("dave-and-adams", /^Shipping$/, /Over \$(\d+): FREE/, "Dave and Adam's threshold") },
 ].sort((a, b) => a.v - b.v);
+
+// A `read` on a cost row means that figure is older than the rest of the file. The
+// caption names those rows and their date, so it never claims a read that did not happen.
+const OLDER = [
+  ["Pokemon Center", "pokemon-center", /^Shipping$/],
+  ["Walmart", "big-box", /^Walmart shipping$/],
+]
+  .map(([label, id, re]) => ({ label, read: venues.find((v) => v.id === id)?.costs.find((c) => re.test(c.what))?.read }))
+  .filter((r) => r.read && r.read !== money.checked);
+const olderNote = () => {
+  const byDate = new Map();
+  for (const r of OLDER) byDate.set(r.read, [...(byDate.get(r.read) || []), r.label]);
+  return [...byDate].map(([d, names]) => ` ${names.join(" and ")} ${names.length > 1 ? "were" : "was"} last read on ${longDate(d)}.`).join("");
+};
 
 const NOFREE = [
   { label: "Amazon", why: "not published", id: "amazon" },
@@ -506,7 +520,7 @@ ${FREE.map((r) => chartRow(r.id, r.label, `$${r.v}`, +((r.v / MAX) * 100).toFixe
 ${NOFREE.map((r) => chartRow(r.id, r.label, `<span class="bch-none">${esc(r.why)}</span>`, 14, "fs-z")).join("\n")}
         </ul>
         <figcaption>What an order of singles has to reach before shipping stops costing anything, read off each
-          company's own shipping or help page${money.checked ? ` on ${esc(longDate(money.checked))}` : ""}.
+          company's own shipping or help page${money.checked ? ` on ${esc(longDate(money.checked))}` : ""}.${esc(olderNote())}
           Three chains have landed on the same ${esc(
             String(FREE.filter((r) => ["Target", "Walmart", "Best Buy"].includes(r.label))[0].v)
           )} dollar number and none of them says so out loud.

@@ -34,8 +34,8 @@
 // "best deck" is not a claim this site can source at all, so it is never made.
 //
 // THE FORMAT FILTER IS PINNED AND RECORDED. The request is
-// format=standard&rotation=2026&set=PBL, which is Limitless's own name for
-// "Standard, under the 2026 rotation, over the period Pitch Black has been
+// format=standard&rotation=2026&set=DLR, which is Limitless's own name for
+// "Standard, under the 2026 rotation, over the period Delta Reign has been
 // legal". Because every list in the corpus is drawn through that filter, format
 // legality is NOT something this script adjudicates card by card: the lists are
 // legal by construction, and both pages say that is why. The rotation itself
@@ -64,7 +64,7 @@ const CACHE = join(ROOT, ".cache/decks");
 const OUT = join(ROOT, "data/decks.json");
 
 const BASE = "https://play.limitlesstcg.com";
-const FILTER = "format=standard&rotation=2026&set=PBL";
+const FILTER = "format=standard&rotation=2026&set=DLR";
 
 // How wide the corpus is. ARCHETYPES caps the deck list on /decks.html;
 // LISTS_PER caps how many top-finishing lists are collected per archetype and
@@ -167,10 +167,10 @@ for (const m of metaHtml.matchAll(selSet)) {
     rotation = attr(m[1], "data-rotation");
   }
 }
-if (setCode !== "PBL" || rotation !== "2026") {
+if (setCode !== "DLR" || rotation !== "2026") {
   throw new Error(
     `Limitless answered with set=${setCode || "?"} rotation=${rotation || "?"}, ` +
-      `not PBL/2026. The pages describe a specific format and must not be built ` +
+      `not DLR/2026. The pages describe a specific format and must not be built ` +
       `from a different one. Check the filter names on play.limitlesstcg.com.`
   );
 }
@@ -256,7 +256,7 @@ function parseExport(text) {
     // one bug rather than anything wrong upstream. A parser that rejects valid
     // input is worse than one that errors, because the loss looks like a
     // finding about the source.
-    const m = /^(\d+)\s+(.+?)\s+([A-Z][A-Z0-9-]{1,7})\s+([A-Za-z0-9]+)$/.exec(line);
+    const m = /^(\d+)\s+(.+?)\s+([A-Z0-9][A-Z0-9-]{1,7})\s+([A-Za-z0-9]+)$/.exec(line);
     if (!m || !current) return null;
     sections[current].push({
       qty: Number(m[1]),
@@ -343,7 +343,7 @@ const out = {
     "",
     "WHAT THE SAMPLE IS. Online tournaments run on Limitless's own play",
     "platform, played in Pokemon TCG Live, filtered to Standard under the 2026",
-    "rotation over the period Pitch Black has been legal. These are NOT paper",
+    "rotation over the period Delta Reign has been legal. These are NOT paper",
     "Play! Pokemon events. Both pages say so in those words.",
     "",
     "THE ARCHETYPE ORDER IS USAGE SHARE, never win rate and never opinion.",
@@ -357,7 +357,7 @@ const out = {
   source: {
     name: "Limitless TCG",
     what: "online tournaments played in Pokemon TCG Live on Limitless's play platform",
-    filter: "Standard, 2026 rotation, Pitch Black era",
+    filter: "Standard, 2026 rotation, Delta Reign era",
     setLabel,
     setCode,
     rotation,
@@ -373,7 +373,7 @@ const out = {
     paperEffective: "2026-04-10",
     liveEffective: "2026-03-26",
     source: "Pokemon.com, 2026 Pokemon TCG Standard Format Rotation Announcement",
-    read: "2026-08-16",
+    read: "2026-12-22",
   },
   corpus: {
     archetypes: decks.length,

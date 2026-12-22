@@ -2,76 +2,55 @@
   "_readme": [
     "Grading company fees and turnarounds, for /grading.html.",
     "",
-    "THIS FILE GOES STALE FASTER THAN ANYTHING ELSE ON THE SITE. Grading prices",
-    "and wait times change several times a year and sometimes overnight: PSA",
-    "paused two whole tiers in June 2026 with two weeks' notice. Every figure",
-    "carries the date it was read and the page says so loudly. If `checked` is",
-    "more than a couple of months old, treat the numbers as a shape rather than a",
-    "quote and click through to the company.",
+    "THIS FILE GOES STALE FASTER THAN ANYTHING ELSE ON THE SITE. Grading prices and wait times change several times a year and sometimes overnight. Every figure carries the date it was read and the page says so loudly. If `checked` is more than a couple of months old, treat the numbers as a shape rather than a quote and click through to the company.",
     "",
-    "NO AFFILIATE LINKS AND NO RECOMMENDATION. We are not paid by any of these",
-    "and the page does not tell anyone which to use, because the honest answer",
-    "depends on the card and on how long you are willing to wait.",
+    "NO AFFILIATE LINKS AND NO RECOMMENDATION. We are not paid by any of these and the page does not tell anyone which to use, because the honest answer depends on the card and on how long you are willing to wait.",
     "",
-    "Prices are per card at the cheapest ACTIVE tier, in USD, before shipping and",
-    "insurance. `note` carries whatever caveat makes the headline number honest.",
+    "Prices are per card in USD, before shipping and insurance. `cheapest` is the cheapest tier ACTUALLY TAKING SUBMISSIONS that does not need a paid membership: PSA Bulk at $31.99 is Collectors Club only, so PSA's `cheapest` is Value. Sold-out tiers stay in `tiers` with their status in the note, so the page can show why the cheap option is not on the table. `note` carries whatever caveat makes the headline number honest.",
     "",
-    "ALL FOUR RECHECKED 2026-08-13 against each company's own pricing page, in a",
-    "browser, because three of the four were wrong. CGC Economy was listed at $15",
-    "and 100-130 days when it is $20 and 90 days. BGS was given an 'Economy $20'",
-    "tier that does not exist. TAG was given an 'Economy $15' tier that does not",
-    "exist either. PSA's Super Express was $300 against a real $349, and its",
-    "Walk-Through was described as being FOR cards over $10,000 when $10,000 is the",
-    "tier's declared-value CEILING.",
+    "READ 2026-12-22. PSA, CGC and TAG on their own pricing pages, in a browser. SGC and Beckett both put a bot check in front of theirs, which we do not get around, so their figures come from the published price guides listed in each company's `sources`, and their notes tell the reader that.",
     "",
-    "THE HEADLINE PRICE IS NOT THE BUYABLE PRICE. Three of the four companies have",
-    "their cheapest advertised tier unavailable: PSA's Value tiers paused, Beckett's",
-    "three cheapest SOLD OUT, TAG's whole regular lineup at capacity. `cheapest` on",
-    "each company is therefore the cheapest tier ACTUALLY TAKING SUBMISSIONS, which",
-    "is the only number that helps somebody decide. Sold-out and paused tiers stay",
-    "in `tiers` with their status in the note, so the page can show why the cheap",
-    "option is not on the table.",
+    "TAG runs sale prices from time to time. Record the regular price, not the sale price.",
     "",
-    "SGC WAS MISSING UNTIL 2026-08-15 and it is the cheapest of the five, which",
-    "means every 'cheapest slab' figure on the page was wrong while it was absent.",
-    "It took three attempts to source, and the reason is worth recording: gosgc.com",
-    "is an Angular app that serves the same ~4KB shell to every scripted fetch,",
-    "including robots.txt and sitemap.xml, and archive.org holds nothing but that",
-    "shell too. Rendering it in a browser once produced an EMPTY table reading 'No",
-    "records to display', which looked like a dead page and was actually a render",
-    "timing artifact. The rows are hardcoded in SGC's own JS bundle, so they were",
-    "finally confirmed by fetching the bundle and matching it cell for cell against",
-    "the render.",
-    "",
-    "TRAP FOR WHOEVER CHECKS THIS NEXT: that same bundle contains a SECOND price",
-    "array of $24/$22/$20/$18 tiered by card count. It is dead code, it does not",
-    "match what the site renders, and it is an easy thing to grep and believe.",
-    "",
-    "The bundle also carries TotalCards '1-9' on the $15 row where every other row",
-    "says 'Any', and SGC's public table does not render that column at all. That",
-    "reads like a nine card maximum, but it is undisplayed data of unknown",
-    "enforcement, so the note says the limit is unknown rather than asserting a cap",
-    "SGC does not publish."
+    "TRAP ON SGC'S SITE: its JS bundle has carried a second price array of $24/$22/$20/$18 tiered by card count. It does not match what the site renders. Only the rendered table counts."
   ],
-  "checked": "2026-08-13",
+  "checked": "2026-12-22",
   "companies": [
     {
       "id": "psa",
       "name": "PSA",
       "url": "https://www.psacard.com/services/tradingcardgrading",
-      "cheapest": 79.99,
-      "cheapestTier": "Regular",
-      "turnaround": "40 to 50 business days",
+      "cheapest": 39.99,
+      "cheapestTier": "Value",
+      "turnaround": "75 to 85 business days",
       "tiers": [
         {
-          "name": "Regular",
+          "name": "Value Bulk",
+          "price": 31.99,
+          "days": "90 to 110 business days",
+          "note": "Collectors Club members only. 15 card minimum, up to 50 cards a month, up to $500 declared value"
+        },
+        {
+          "name": "Value",
+          "price": 39.99,
+          "days": "75 to 85 business days",
+          "note": "Up to $500 declared value"
+        },
+        {
+          "name": "Standard",
+          "price": 59.99,
+          "days": "60 to 70 business days",
+          "note": "Up to $1,000 declared value"
+        },
+        {
+          "name": "Priority",
           "price": 79.99,
           "days": "40 to 50 business days",
           "note": "Up to $1,500 declared value"
         },
         {
           "name": "Express",
-          "price": 149.0,
+          "price": 199.0,
           "days": "20 to 30 business days",
           "note": "Up to $2,500 declared value"
         },
@@ -82,13 +61,13 @@
           "note": "Up to $5,000 declared value"
         },
         {
-          "name": "Walk-Through",
+          "name": "Premier",
           "price": 599.0,
           "days": "7 to 10 business days",
-          "note": "Up to $10,000 declared value. That is the CEILING, not a minimum: above it PSA sends you to its premium options."
+          "note": "Up to $10,000 declared value"
         }
       ],
-      "note": "PSA paused its Value and Value Bulk tiers on June 2, 2026. Those were the $24.99 and $32.99 options, and until they return the cheapest way into a PSA slab is $79.99. PSA's own backlog tracker put the active backlog at 11.85 million units on August 11, 2026, down from 12.4 million.",
+      "note": "PSA paused its two cheapest tiers in June 2026, when they cost $24.99 and $32.99. Both are taking cards again at a higher price: Value is $39.99 a card for anyone, up to $500 declared value, and Bulk is $31.99 but only for paying Collectors Club members, with a 15 card minimum and a limit of 50 cards a month. The wait is the other half of the price: 75 to 85 business days on Value and 90 to 110 on Bulk.",
       "resale": "The most recognized slab and the easiest to sell, which is why people pay the most to get one. Not automatically the highest price though: on some cards a BGS 10 sells for more than a PSA 10 of the same card."
     },
     {
@@ -97,12 +76,12 @@
       "url": "https://www.cgccards.com/submit/services-fees/cgc-grading/",
       "cheapest": 17,
       "cheapestTier": "Bulk",
-      "turnaround": "150 days",
+      "turnaround": "140 days",
       "tiers": [
         {
           "name": "Bulk",
           "price": 17,
-          "days": "150 days",
+          "days": "140 days",
           "note": "25 card minimum, up to $500 a card"
         },
         {
@@ -130,7 +109,7 @@
           "note": "Up to $100,000 a card"
         }
       ],
-      "note": "The cheapest slab with a turnaround under three months. Bulk needs 25 cards in one submission; Economy at $20 has no minimum. SGC is cheaper still at $15 and has no minimum either, but it is the slowest of the five.",
+      "note": "The cheapest slab of the five. Bulk at $17 needs 25 cards in one submission. Economy at $20 has no minimum and is quicker at 90 days, which makes it the cheapest way here to grade a single card.",
       "resale": "Well recognized and steadily growing, but a CGC 10 generally sells under a PSA 10 for the same card."
     },
     {
@@ -169,60 +148,90 @@
           "name": "Priority with subgrades",
           "price": 124.95,
           "days": "5 business days",
-          "note": null
+          "note": "SOLD OUT"
         }
       ],
-      "note": "Beckett has no Economy tier. Its three cheapest tiers, from $14.95 to $34.95, are all SOLD OUT with a notify-me button, so the cheapest slab you can actually order is $79.95.",
-      "resale": "Strong for Black Label, mixed otherwise."
+      "note": "Express at $79.95 is the only tier listed as taking submissions. The cheaper ones, from $14.95 to $34.95, are listed as sold out, and so is Priority at $124.95. We could not open Beckett's own price page this time, so these come from two published price guides. Confirm with Beckett before you pack anything.",
+      "resale": "Strong for Black Label, mixed otherwise.",
+      "sources": [
+        {
+          "url": "https://graderschoice.com/when-will-beckett-grading-be-available/",
+          "what": "Which Beckett tiers are taking submissions",
+          "read": "2026-12-22"
+        },
+        {
+          "url": "https://waxengine.com/blog/bgs-grading-cost/",
+          "what": "Beckett tier prices",
+          "read": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "tag",
       "name": "TAG",
       "url": "https://taggrading.com/pages/pricing",
-      "cheapest": 149,
-      "cheapestTier": "Priority",
-      "turnaround": "5 business days",
+      "cheapest": 29.95,
+      "cheapestTier": "Value",
+      "turnaround": "90 business days",
       "tiers": [
         {
+          "name": "Value",
+          "price": 29.95,
+          "days": "90 business days",
+          "note": "10 card minimum, up to $250 a card"
+        },
+        {
+          "name": "Base",
+          "price": 39.95,
+          "days": "60 business days",
+          "note": "5 card minimum, up to $500 a card"
+        },
+        {
+          "name": "Standard",
+          "price": 59.95,
+          "days": "45 business days",
+          "note": "Up to $1,000 a card"
+        },
+        {
           "name": "Priority",
-          "price": 149,
-          "days": "5 business days",
-          "note": "Limited slots"
+          "price": 79.95,
+          "days": "30 business days",
+          "note": "Up to $1,500 a card"
         },
         {
-          "name": "Walkthrough",
-          "price": 299,
-          "days": "2 to 3 business days",
-          "note": "Limited slots"
+          "name": "Express",
+          "price": 149.95,
+          "days": "10 business days",
+          "note": "Up to $2,500 a card"
         },
         {
-          "name": "Basic, Standard and Express",
-          "price": null,
-          "days": "15 to 45+ business days",
-          "note": "CURRENTLY AT CAPACITY. TAG does not publish a price for these while they are paused, so we do not either."
+          "name": "Premier",
+          "price": 299.95,
+          "days": "3 to 5 business days",
+          "note": "Up to $5,000 a card, with higher limits available"
         }
       ],
-      "note": "TAG's site carries a standing REGULAR TIERS PAUSED banner. Its whole regular lineup is marked CURRENTLY AT CAPACITY, so the cheapest TAG slab available is $149.",
+      "note": "TAG's regular tiers are open. Value at $29.95 needs 10 cards and only covers cards worth up to $250. Base at $39.95 needs 5, and Standard at $59.95 is the cheapest with no minimum.",
       "resale": "Improving quickly, but the premium is the least predictable here because the sample of sold TAG slabs is still small."
     },
     {
       "id": "sgc",
       "name": "SGC",
       "url": "https://gosgc.com/card-grading/services-pricing",
-      "cheapest": 15,
+      "cheapest": 50,
       "cheapestTier": "Standard",
-      "turnaround": "75+ business days",
+      "turnaround": "40+ business days",
       "tiers": [
         {
           "name": "Standard",
-          "price": 15,
-          "days": "75+ business days",
+          "price": 50,
+          "days": "40+ business days",
           "note": "Up to $1,500 a card"
         },
         {
           "name": "Standard",
           "price": 85,
-          "days": "75+ business days",
+          "days": "40+ business days",
           "note": "Up to $3,500 a card"
         },
         {
@@ -244,13 +253,23 @@
           "note": "Up to $20,000 a card"
         }
       ],
-      "note": "The cheapest way into a slab from any of the five, and it states no minimum submission, so a single card is fine. The trade is time: 75+ business days is the slowest tier here, and the clock only starts once they have unboxed and logged your order. One caveat we cannot settle: SGC's own page does not say whether there is a per order card limit on this tier, and their submission flow is behind a login, so treat it as unknown rather than unlimited.",
+      "note": "SGC was the cheapest of these at $15 until it raised its Standard tier to $50 on September 2, 2026. We could not open SGC's own price page this time, so these figures come from published price guides that agree with each other. Confirm with SGC before you send anything.",
       "resale": "The least established of the five in Pokemon. SGC is long respected in vintage sports cards and its tuxedo slab is distinctive, but an SGC 10 generally sells under a PSA 10 for the same card.",
       "sources": [
         {
-          "url": "https://gosgc.com/card-grading/services-pricing",
-          "what": "Standard size services and pricing",
-          "read": "2026-08-15"
+          "url": "https://cardcollectorcapital.com/grading-companies/sgc",
+          "what": "SGC prices after the September 2, 2026 change",
+          "read": "2026-12-22"
+        },
+        {
+          "url": "https://cardgrading.app/sgc-grading-cost",
+          "what": "SGC prices after the September 2, 2026 change",
+          "read": "2026-12-22"
+        },
+        {
+          "url": "https://www.aamintstore.com/sgc-grading-cost-and-how-to-submit-your-cards/",
+          "what": "SGC prices after the September 2, 2026 change",
+          "read": "2026-12-22"
         }
       ]
     }
@@ -273,8 +292,8 @@
     },
     {
       "what": "PSA Collectors Club",
-      "cost": "$199 a year",
-      "note": "Saves $10 to $15 a card. Worth it only if you are sending a lot."
+      "cost": "$149 or $199 a year",
+      "note": "Unlocks Bulk at $31.99, which is $8 a card under Value, on up to 50 cards a month. At $149 it takes 19 cards in a year to earn it back."
     }
   ],
   "assumedShippingPerCard": 15,

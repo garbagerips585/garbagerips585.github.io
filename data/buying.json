@@ -27,7 +27,7 @@
     "BUYER-SIDE COSTS ARE CONDITIONAL AND THAT IS THE INTERESTING PART. Flattening",
     "a venue to one free-shipping number is how this page would lie. Four things a",
     "single number always hides:",
-    "  1. THE THRESHOLD IS OFTEN TWO THRESHOLDS. Card Cavern runs $20 for singles",
+    "  1. THE THRESHOLD IS OFTEN TWO THRESHOLDS. Card Cavern runs $35 for singles",
     "     and $100 for anything containing sealed product. CoolStuffInc runs $30",
     "     for singles-only orders and $150 for everything else. Dave and Adam's",
     "     runs one $199 line across the board. Putting those three in a column of",
@@ -40,9 +40,7 @@
     "  3. THE CHEAPEST LISTING IS NOT THE CHEAPEST ORDER. See `theArithmetic`.",
     "  4. FREE SHIPPING IS COMPUTED AFTER DISCOUNTS. Target's $35 is 'after all",
     "     applicable promotions and discounts have been applied, not including",
-    "     tax'. Card Cavern's own page warns that store credit is applied as a",
-    "     discount, so a cart paid in credit shows an order total of $0 and does",
-    "     not qualify for free shipping at all.",
+    "     tax'. Card Cavern goes the other way and measures it before store credit.",
     "",
     "THE FINDING THAT SURPRISED THIS PASS: POKEMON CARDS ARE FINAL SALE AT THREE",
     "OF THE FOUR PLACES A BEGINNER WOULD ACTUALLY WALK INTO. Pokemon Center says",
@@ -63,8 +61,8 @@
     "Neither is a warning about breaks; both are the shape of the protection.",
     "",
     "NOBODY USES TCGPLAYER'S CONDITION STANDARD EXCEPT TCGPLAYER. This was the",
-    "expected finding and it came out backwards. Card Cavern publishes its own two",
-    "tier scale and references no external standard. CoolStuffInc publishes its own",
+    "expected finding and it came out backwards. Card Cavern publishes its own",
+    "five tier scale and references no external standard. CoolStuffInc publishes its own",
     "three tier scale and references no external standard. Dave and Adam's prints",
     "'Near Mint' on singles and publishes no definition of it anywhere in its help",
     "centre. So a card graded Near Mint at one venue is not the same object as a",
@@ -86,6 +84,11 @@
     "what comes out of a pack, because The Pokemon Company does not publish that",
     "and this site does not guess at it. See /luck.html.",
     "",
+    "A `read` ON A COST ROW means that one figure is older than `checked`, because its",
+    "page could not be read on the last pass. The free shipping chart prints the older",
+    "date for any row that carries one. Walmart's fee page showed a bot check on",
+    "2026-12-22, and Pokemon Center is only ever read by hand.",
+    "",
     "IF `checked` IS MORE THAN A COUPLE OF MONTHS OLD, treat these as the SHAPE of",
     "each venue's pricing rather than a quote, and click through. TCGplayer's own",
     "change log shows its Direct free-shipping threshold was updated on June 6, 2026",
@@ -104,7 +107,7 @@
     "  shop    one company owns the stock, packs it and answers for it",
     "  retail  sealed product from the maker or the chains that stock it"
   ],
-  "checked": "2026-08-15",
+  "checked": "2026-12-22",
   "theArithmetic": {
     "claim": "On a marketplace the price you compare is per card and the price you pay is per seller. TCGplayer says it plainly on its own shipping page: you are charged one flat shipping fee per store, no matter how many items you order from them. That sentence is usually read as good news, and it is, right up until your cart holds twelve cards from twelve different stores.",
     "because": [
@@ -172,9 +175,9 @@
         },
         {
           "what": "International Direct shipping",
-          "rate": "Canada $7.99, United Kingdom $9.99, Japan $11.99",
+          "rate": "Canada $7.99, United Kingdom $9.99, Japan $11.99, Australia $15.99",
           "appliesTo": "Flat rate per shipment, no matter the order size",
-          "note": "Direct ships to those three countries only, international orders are never eligible for free shipping, and customs duties are the buyer's responsibility."
+          "note": "Direct ships to those four countries only, international orders are never eligible for free shipping, and customs duties are the buyer's responsibility."
         }
       ],
       "stacking": "One flat shipping fee per STORE, in TCGplayer's own words, no matter how many items you order from that store. So the fee scales with the number of sellers in your cart and not with the number of cards. Direct is the escape hatch: it pulls every Direct-qualified card into one package from TCGplayer's own authentication center, at one shipping charge. Direct qualified listings carry an icon, a qualifying order appears as Package #1 in the cart with a blue border, and the Cart Optimizer will rebuild the whole cart three ways, Direct against Verified Sellers against Any Seller, so the totals can be compared before checkout. There is also a Shop Direct filter in the search sidebar, which is not documented in any help article.",
@@ -204,70 +207,70 @@
       ],
       "authenticity": "TCGplayer Safeguard promises a full refund for any counterfeit card, in those words, and there is one hard condition attached: the suspected counterfeit must physically REACH TCGplayer before a refund is eligible. They send a prepaid label, so you do not pay the postage, but you carry the delay and there is no photo-based route. No dollar threshold, no minimum card value and no stated review turnaround is published. Read the Direct branding carefully: TCGplayer describes the Direct check as making sure you get exactly what you ordered in the right condition, and never uses the word counterfeit about it, so Direct is an accuracy and condition inspection rather than a per-card authenticity certificate. The counterfeit remedy is the same Safeguard claim on Direct and Marketplace alike. Sellers are banned from hedging: listings may not say things like cannot guarantee authenticity.",
       "limits": [
-        "Direct ships to the US, Canada, the UK and Japan only.",
+        "Direct ships to the US, Canada, the UK, Japan and Australia only.",
         "Damaged cards, and cards with certain manufacturing defects such as miscuts, are not eligible for Direct at all.",
         "No minimum order value for Direct eligibility is published anywhere. Four of TCGplayer's own pages were checked and none states one, so none is recorded here."
       ],
-      "note": "help.tcgplayer.com returns 403 to automated fetching. Every figure here was read in a browser on TCGplayer's own help center, plus the Card Conditioning Standards PDF that the help center links to.",
+      "note": "Every figure here was read on TCGplayer's own help center, plus the Card Conditioning Standards PDF that the help center links to.",
       "sources": [
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201996857-Buying-from-TCGplayer-Direct",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Direct free shipping threshold and the $3.99 charge, who ships and who handles disputes, the $0.40 card floor, the Direct icon and Package #1 cart behavior, the Cart Optimizer. Its change log dates the threshold to July 8, 2026."
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201996807-How-is-shipping-applied-to-marketplace-orders",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "One flat shipping fee per store, the free shipping badge, and what Shipping: Included means"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/23216633721495-Understanding-Shipping-Rates-in-Different-Situations",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The $1.49 minimum under $5, what happens at $5 and above, that only Level 4 sellers may set $0, and that shipping is priced off the largest item. Change log dates the minimum to May 26, 2026."
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201642073-What-is-TCGplayer-s-Refund-and-Return-policy",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 30 day window from estimated delivery, the three singles exceptions, seller-paid return postage, the 2 business day response rule, the no-photos rule, the counterfeit process and its return requirement"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201637633-TCGplayer-Safeguard",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Safeguard scope, the escalation timeline at 24, 48 and 72 hours, and that refunds are anchored to the price paid"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/221430307-Card-Conditioning-Overview",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The five grades in TCGplayer's own words, the structure, playability and authentication test, and that Mint and Gem Mint are not sold there"
         },
         {
           "url": "https://mktg-assets.tcgplayer.com/web/seller/guides/Card-Conditioning-Standards.pdf",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The point scale, the per-grade point ceilings, the measured limits per flaw type, the 5mm curl rule and the 70/30 centering rule. Stamped Updated March 2025."
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/360035393833-TCGplayer-Subscription-FAQ",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The $8.99 monthly price, that it removes the Direct minimum and does nothing for Marketplace shipping, and the store credit tiers and caps"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/201357836-TCGplayer-Fees",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That every fee TCGplayer enumerates is charged to the seller, which is the basis for recording no buyer fee"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/205004918-Terms-of-Service",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The only buyer-facing mention of a processing fee anywhere, with no amount attached"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/34345149616407-Buying-Internationally-from-TCGplayer-Direct",
-          "read": "2026-08-15",
-          "what": "The Canada, UK and Japan flat rates, and that international Direct orders never qualify for free shipping"
+          "read": "2026-12-22",
+          "what": "The Canada, UK, Japan and Australia flat rates, and that international Direct orders never qualify for free shipping"
         },
         {
           "url": "https://help.tcgplayer.com/hc/en-us/articles/213913788-Why-was-I-charged-sales-tax-on-my-order",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That sales tax is charged on item-level shipping and handling"
         }
       ]
@@ -304,10 +307,10 @@
       "stacking": "Shipping is per listing and per seller, so a multi-seller haul pays every one of them and eBay has no equivalent of TCGplayer Direct. Combined shipping exists but only within a single seller, at that seller's discretion.",
       "recourse": "The eBay Money Back Guarantee, and the trading card carve-out is the number to know. Item not received: report any time after the estimated or actual delivery date and no later than 30 calendar days after it, the seller has 3 business days to respond with tracking or a refund, and you can ask eBay to step in from 3 business days up to 21 business days after the report. Item not as described: 30 calendar days after estimated or actual delivery, and the SELLER pays return postage. But for trading cards specifically, if the seller does not offer returns you must request one no later than 3 CALENDAR DAYS after the estimated or actual delivery date. Every other category gets 30. On a counterfeit claim eBay says you must request a return but may not be required to ship the item back to the seller, which is the opposite of TCGplayer's requirement that the card reach them first. Anything paid for even partly outside eBay is excluded entirely, and so are case breaks, box breaks and pack breaks sold by pre-approved sellers.",
       "conditionStandard": "Not established. No eBay page defining card condition grades was reached on this check, and eBay's marketplace carries sellers using several different scales. Treat a condition word in an eBay listing title as that seller's opinion rather than a standard, and read the photographs.",
-      "authenticity": "eBay Authenticity Guarantee is the only mechanism found anywhere that inspects the card BEFORE it reaches the buyer rather than paying out afterwards. Eligible items carry a blue checkmark and go through automatically on purchase: the seller ships to the authentication facility, PSA performs a multi-point inspection of an ungraded card, or inspects the case and label of a graded one for tampering, and the card is then shipped on to you, with signature confirmation required on cards over $1,500. No grading or regrading is performed. In the US it covers individual sports cards, collectible card games, autograph, relic and non-sport cards at $200 and above ungraded, and $200 and above for autograph, relic and other graded cards. Accepted graders are PSA, SGC, CGC Cards and BGS. On an auction it is the final price that decides eligibility, not the starting price.",
+      "authenticity": "eBay Authenticity Guarantee is the only mechanism found anywhere that inspects the card BEFORE it reaches the buyer rather than paying out afterwards. Eligible items carry a blue checkmark and go through automatically on purchase: the seller ships to the authentication facility, PSA performs a multi-point inspection of an ungraded card, or inspects the case and label of a graded one for tampering, and the card is then shipped on to you, with signature confirmation required on cards of $1,500 and above. No grading or regrading is performed. In the US it covers individual sports cards, collectible card games, autograph, relic and non-sport cards at $200 and above ungraded, and $200 and above for autograph, relic and other graded cards. Accepted graders are PSA, SGC, CGC Cards and BGS. On an auction it is the final price that decides eligibility, not the starting price.",
       "limits": [
         "Sets, lots, kits, decks, boxes, packs, art cards and raw redemption cards are NOT eligible for Authenticity Guarantee. It covers single cards only, so no sealed product is ever inspected.",
-        "The buyer must be in the US and the seller in the US or Canada. Puerto Rico, the US Virgin Islands and armed forces addresses are not covered.",
+        "The buyer and the seller must both be in the US. Puerto Rico, the US Virgin Islands and armed forces addresses are not covered.",
         "Local pickup only listings, and items shipped to PO boxes, are not eligible.",
         "On an Authenticity Guarantee card where the seller does not accept returns the sale is final, except that a card damaged in transit can be returned within three days of receiving it.",
         "A card the seller throws in free is not covered and may be disposed of."
@@ -316,13 +319,13 @@
       "sources": [
         {
           "url": "https://www.ebay.com/help/policies/ebay-money-back-guarantee-policy/ebay-money-back-guarantee-policy?id=4210",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 30 day windows and response clocks for both claim types, seller-paid return postage on not-as-described, the verbatim trading card 3 calendar day rule, the counterfeit clause, the eligible payment methods, and the break exclusion"
         },
         {
-          "url": "https://www.ebay.com/authenticity-guarantee/tradingcards",
-          "read": "2026-08-15",
-          "what": "The $200 thresholds, that the buyer pays nothing, the PSA inspection process, the $1,500 signature rule, the accepted graders, the eligibility exclusions and the three day transit-damage return"
+          "url": "https://www.ebay.com/authenticity-guarantee",
+          "read": "2026-12-22",
+          "what": "The $200 thresholds, that the buyer pays nothing, the inspection process, the $1,500 signature rule, the accepted graders and the eligibility exclusions"
         }
       ]
     },
@@ -349,6 +352,12 @@
           "note": "Alaska, Hawaii, US territories and military addresses are billed at standard USPS commercial pricing rather than Whatnot's rates. Packages over one cubic foot are priced on dimensional weight."
         },
         {
+          "what": "Shipping, UPS Ground Saver on heavy orders",
+          "rate": "6 to 10lb $11.00. 11 to 15lb $12.99. 16 to 20lb $18.40. Over 20lb priced on weight and distance.",
+          "appliesTo": "Packages over 5lb, when the seller ships with UPS",
+          "note": "UPS adds $3.45 for certain rural and small-town ZIP codes, and it is already in the price you see before checkout. Packages of 5lb and under always go USPS."
+        },
+        {
           "what": "Seller shipping discounts",
           "rate": "Free or reduced, at the seller's choice",
           "appliesTo": "Applied automatically at checkout during a show",
@@ -368,33 +377,38 @@
         }
       ],
       "stacking": "Smart Bundling combines multiple purchases from the SAME seller into the cheapest shipment it can, and because 1 to 5lb is a flat $7.75, adding more cards to an existing bundle often costs nothing extra. The limits are the important half: orders can only be bundled if they are from the same seller, and purchases made through different sales channels, such as shows and marketplace, cannot be bundled together. So two wins from the same person in two different places are two shipments and two shipping charges.",
-      "recourse": "The Whatnot Buyer Protection Policy covers incomplete or incorrect items, items that are damaged, defective, counterfeit or not matching the condition description, and packages lost, delayed, misdelivered, never shipped or marked delivered and not received. The clock is short and shorter still for cards: the general deadline is the earlier of 30 days from purchase or 14 days from delivery, and for Trading Card Games it is the earlier of 7 DAYS FROM DELIVERY or 30 days from purchase. Whatnot may require the item back before refunding, in the same condition it arrived, so opening a product can reduce or void the refund. Sellers are asked to ship within two business days and most domestic orders arrive in 5 to 14 business days.",
+      "recourse": "The Whatnot Buyer Protection Policy covers incomplete or incorrect items, items that are damaged, defective, counterfeit or not matching the condition description, and packages lost, delayed, misdelivered, never shipped or marked delivered and not received. The clock is short and shorter still for cards: the general deadline is the earlier of 30 days from purchase or 14 days from delivery, and for Trading Card Games it is the earlier of 7 DAYS FROM DELIVERY or 30 days from purchase. Two things get longer: a suspected counterfeit can be reported within 30 days of receiving it, whatever the category, and a package marked delivered that you never got can be reported within 14 days of the scan. Whatnot may require the item back before refunding, in the same condition it arrived, so opening a product can reduce or void the refund. Sellers are asked to ship within two business days and most domestic orders arrive in 5 to 14 business days.",
       "conditionStandard": "Not established from the pages read. Whatnot's buyer protection covers an item that does not match the condition description, which makes the seller's own stated condition the thing you are protected against, but no Whatnot-published grading scale was found.",
-      "authenticity": "Counterfeit and inauthentic items are named in the Buyer Protection Policy as a covered issue, on the same clock as everything else, which for trading cards is 7 days from delivery. Whatnot publishes a separate Counterfeit Policy and Restricted Branded Items Policy governing what sellers may list.",
+      "authenticity": "Counterfeit and inauthentic items are named in the Buyer Protection Policy as a covered issue, and they get more time than anything else: 30 days from receiving the order, in every category, instead of the 7 days a trading card otherwise gets. Whatnot publishes a separate Counterfeit Policy and Restricted Branded Items Policy governing what sellers may list.",
       "limits": [
-        "BREAKS ARE PARTLY CARVED OUT, and this is the one to read twice. Whatnot's own wording: any items purchased in a break are only eligible for a refund if an item is missing, delayed, incorrect, or damaged. Being unhappy with what came out is not a covered issue, which is the nature of a break rather than a complaint about Whatnot.",
+        "BREAKS. Whatnot's High-Value Card Protection covers a high-value card from a break or a Surprise Set that is lost or never arrives, at its full market value, if you ask within 30 days of purchase. Being unhappy with what came out is not a covered issue, which is the nature of a break rather than a complaint about Whatnot.",
         "Refusing delivery does not qualify an order for a refund, and neither does failing to collect a package held for pickup.",
         "An order disputed with your bank is ineligible for a Whatnot refund, so a chargeback closes the platform route.",
         "Anything transacted off Whatnot is not eligible for a refund at all."
       ],
-      "note": "help.whatnot.com returns 403 to automated fetching. Every figure here was read in a browser. The US buyer shipping page was stamped August 1, 2026 and the Buyer Protection Policy June 17, 2026 when read.",
+      "note": "Every figure here was read in a browser on Whatnot's own help center.",
       "sources": [
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/16369289657741-Shipping-for-buyers-in-the-US",
-          "read": "2026-08-15",
-          "what": "The full Ground Advantage rate card, the other USPS options and their prices, Smart Bundling and its same-seller and same-channel limits, seller discounts, delivery times. Page stamped August 1, 2026."
+          "read": "2026-12-22",
+          "what": "The full Ground Advantage rate card, the UPS Ground Saver rates, the other USPS options and their prices, Smart Bundling and its same-seller and same-channel limits, seller discounts, delivery times."
         },
         {
           "url": "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy",
-          "read": "2026-08-15",
-          "what": "What is covered, the general 30-from-purchase or 14-from-delivery deadline, the Trading Card Games 7-day rule, the return-in-same-condition requirement, and the full exclusions list including breaks, chargebacks and off-platform. Page stamped June 17, 2026."
+          "read": "2026-12-22",
+          "what": "What is covered, the general 30-from-purchase or 14-from-delivery deadline, the Trading Card Games 7-day rule, the 30-day counterfeit window, the return-in-same-condition requirement, and the exclusions including chargebacks and off-platform."
+        },
+        {
+          "url": "https://help.whatnot.com/hc/en-us/articles/5522583677837-High-Value-Loss-Reimbursement-Policy",
+          "read": "2026-12-22",
+          "what": "High-Value Card Protection on breaks and Surprise Sets, the full market value rule and the 30-day request window"
         }
       ]
     },
     {
       "id": "coolstuffinc",
       "name": "CoolStuffInc",
-      "url": "https://www.coolstuffinc.com/page/1100",
+      "url": "https://www.coolstuffinc.com/shipping-policy",
       "type": "Online card shop",
       "format": "Singles, sealed product and accessories held and shipped by one company, with physical stores behind it",
       "bestFor": "A singles order you want to arrive in one package from one place, at a shipping threshold low enough that it is often free. The only shop here that publishes both a condition standard and a split shipping rate.",
@@ -405,7 +419,7 @@
           "what": "Shipping, singles-only orders",
           "rate": "$2.99 flat, and FREE at $30 or more",
           "appliesTo": "Orders containing only singles, contiguous United States",
-          "note": "This is the lowest free-shipping bar of any venue on this page."
+          "note": "One of the lowest free-shipping bars on this page."
         },
         {
           "what": "Shipping, standard orders",
@@ -432,7 +446,7 @@
           "note": "Their own wording: customers are responsible for return shipping charges. If the return results from a CoolStuffInc error they reimburse USPS Ground shipping fees after the return arrives."
         }
       ],
-      "recourse": "A split window, which is unusual and worth reading: unsealed products within SEVEN days, sealed products and accessories within THIRTY. Items must come back in the condition they were received, and sealed products must still be sealed with the original packaging intact. You have to request a Return Merchandise Number before sending anything, and include it, or the refund does not happen. No restocking fee is mentioned. Two gaps: they state they are not responsible for returns lost or damaged on the way back to them and recommend insuring the parcel, and their pages say nothing about an OUTBOUND package that never arrives.",
+      "recourse": "A split window, which is unusual and worth reading: unsealed products within SEVEN days, sealed products and accessories within THIRTY. Items must come back in the condition they were received, and sealed products must still be sealed with the original packaging intact. You have to request a Return Merchandise Number before sending anything, and include it, or the refund does not happen. No restocking fee is mentioned. Two things to know before you order: they state they are not responsible for returns lost or damaged on the way back to them and recommend insuring the parcel, and their conditions of use say the risk of loss passes to you once they hand the order to the carrier, so they do not take responsibility for a package lost, damaged or delayed on the way to you.",
       "conditionStandard": "Their own, in their own words, with no reference to TCGplayer or anyone else. Note it is a three-tier scale rather than the usual five, so their Played band absorbs a range that TCGplayer would split across Lightly and Moderately Played. Do not read across between venues without adjusting for that.",
       "conditionGrades": [
         {
@@ -448,37 +462,32 @@
           "definition": "Moderate to severe significant edge wear, surface scuffing, binder ring dents, signatures, warped foiling, tears, creases, water damage, or other damage, wear or stains not specified. Tournament viability is not guaranteed at this tier."
         }
       ],
-      "authenticity": "A CONDITION guarantee is published and an AUTHENTICITY guarantee is not, and the difference matters. Their about page says they guarantee that the card condition will meet your expectations or they will take the cards back and refund your money, and describes a strict grading policy plus an in-stock promise that anything listed in stock will actually ship. No counterfeit policy appears on any CoolStuffInc POLICY page. A widely repeated 100% authentic claim traces to their blog and article pages rather than a policy page, one of them dated 2018, so it is not recorded here.",
-      "note": "Their canonical shipping page is /page/1100. Two other plausible shipping urls were checked and neither carries rates, so there is no second page to contradict this one.",
+      "authenticity": "They stand behind CONDITION and publish nothing about AUTHENTICITY, and the difference matters. Their grading policy says that if something does not match your expectations they will make it right. No authenticity or counterfeit guarantee appears on any of their policy pages.",
+      "note": "Their policy pages moved to new addresses during 2026. The links here are the current ones.",
       "sources": [
         {
-          "url": "https://www.coolstuffinc.com/page/1100",
-          "read": "2026-08-15",
+          "url": "https://www.coolstuffinc.com/shipping-policy",
+          "read": "2026-12-22",
           "what": "The $2.99 and $30 singles track, the $6.99 and $150 standard track, the contiguous US limit, in-store pickup, and that gift certificates do not count toward the threshold"
         },
         {
-          "url": "https://www.coolstuffinc.com/page/980",
-          "read": "2026-08-15",
+          "url": "https://www.coolstuffinc.com/return-policy",
+          "read": "2026-12-22",
           "what": "The 7 day unsealed and 30 day sealed windows, the Return Merchandise Number requirement, buyer-paid return postage and the USPS Ground reimbursement on their error"
         },
         {
-          "url": "https://www.coolstuffinc.com/page/975",
-          "read": "2026-08-15",
-          "what": "The three condition grades in their own words"
+          "url": "https://www.coolstuffinc.com/grading-policy",
+          "read": "2026-12-22",
+          "what": "The three condition grades in their own words, and their promise to make it right if a card does not match your expectations"
         },
         {
-          "url": "https://www.coolstuffinc.com/page/976",
-          "read": "2026-08-15",
-          "what": "The condition guarantee and the in-stock promise"
+          "url": "https://www.coolstuffinc.com/conditions-of-use",
+          "read": "2026-12-22",
+          "what": "Conditions of use, including that a product not matching its description can be returned for a refund or exchange, and that risk of loss passes to you once the carrier has the package"
         },
         {
-          "url": "https://www.coolstuffinc.com/page/977",
-          "read": "2026-08-15",
-          "what": "Conditions of use, including that a product not matching its description can be returned for a refund or exchange"
-        },
-        {
-          "url": "https://www.coolstuffinc.com/page/974",
-          "read": "2026-08-15",
+          "url": "https://www.coolstuffinc.com/payment-options",
+          "read": "2026-12-22",
           "what": "Payment methods, checked to establish that no buyer fee is attached to any of them"
         }
       ]
@@ -494,22 +503,22 @@
       "group": "shop",
       "costs": [
         {
-          "what": "Shipping, singles, packs and supplies",
-          "rate": "First-Class Package $3, and FREE if the order total exceeds $20. Priority Mail $8, and FREE if the order total exceeds $100.",
-          "appliesTo": "Orders with no sealed product in them",
-          "note": "Both options include tracking. Priority adds up to $100 of insurance. Plain white envelope shipping has been discontinued for the foreseeable future, which is a buyer-side improvement: an envelope has no tracking and nothing to claim against."
+          "what": "Shipping, singles only",
+          "rate": "USPS Ground Advantage $6.99, and FREE at $35 or more. Or a plain white envelope at $1.99 for up to 20 cards and $3.98 for 21 to 40.",
+          "appliesTo": "Orders with nothing but singles in them. The envelope is only offered under $35 and up to 40 cards.",
+          "note": "Ground Advantage includes tracking and up to $100 of insurance. The envelope has no tracking, but if it has not arrived 10 business days after it ships they will resend your cards, or refund you if they are out of stock."
         },
         {
-          "what": "Shipping, anything containing sealed product",
-          "rate": "$9.00 up to $99.99, and FREE over $100",
-          "appliesTo": "Sealed product and any mixed order, via USPS Priority Mail",
-          "note": "Includes tracking and $100 insurance. One sealed item moves the whole order onto this track."
+          "what": "Shipping, packs, sealed product, supplies and mixed orders",
+          "rate": "USPS Ground Advantage $6.99, and FREE at $100 or more",
+          "appliesTo": "Any order with something other than singles in it",
+          "note": "Includes tracking and up to $100 of insurance. One pack moves the whole order onto this track."
         },
         {
-          "what": "The store credit trap",
-          "rate": "Free shipping is computed AFTER credit is applied",
+          "what": "Paying with store credit",
+          "rate": "Free shipping is worked out BEFORE credit is applied",
           "appliesTo": "Any order paid with store credit",
-          "note": "Their own warning: store credit is applied as a discount, so the shipping rates displayed will not show free, as the order total will be $0. A $60 cart paid entirely in credit is a $0 order for threshold purposes."
+          "note": "So credit does not cost you the free shipping. Store credit cannot be used toward the shipping charge itself."
         },
         {
           "what": "Minimum order value",
@@ -524,8 +533,8 @@
           "note": "No fee, surcharge or handling charge appears on the shipping policy or the terms of service."
         }
       ],
-      "recourse": "Narrow and specific: no returns or exchanges at all unless you received the wrong product or it arrived in a condition other than what you ordered. Wrong or damaged gets a replacement where possible or a full refund. A condition mismatch gets a replacement where possible or a PARTIAL refund, and their own page says the choice between those is yours, using the example of receiving a Lightly Played card instead of a Near Mint one. Refunds go back to the original payment method after the return is received and inspected, with 24 to 72 hours for the credit to appear. Exchanges need pre-approval by email. Three gaps, all real: no return WINDOW in days is published anywhere, who pays return postage is not stated, and a package that never arrives is not addressed at all.",
-      "conditionStandard": "Their own, and they reference no external standard. Only two tiers exist because they stock only two, and their page says so in as many words: they deal only with Near Mint and Lightly Played at this time, and will update the guide if that changes. There is no Moderately Played, Heavily Played or Damaged.",
+      "recourse": "Narrow and specific: no returns or exchanges at all unless you received the wrong product or it arrived in a condition other than what you ordered. Wrong or damaged gets a replacement where possible or a full refund. A condition mismatch gets a replacement where possible or a PARTIAL refund, and their own page says the choice between those is yours, using the example of receiving a Lightly Played card instead of a Near Mint one. Refunds go back to the original payment method after the return is received and inspected, with 24 to 72 hours for the credit to appear. Exchanges need pre-approval by email. A plain white envelope that has not arrived 10 business days after it ships is resent, or refunded if the cards are out of stock. For any other late, missing or damaged package they ask you to email with the order number. Two gaps, both real: no return WINDOW in days is published anywhere, and who pays return postage is not stated.",
+      "conditionStandard": "Their own, and they reference no external standard. It is a five tier scale, Near Mint down to Damaged, written in plain descriptions rather than measurements.",
       "conditionGrades": [
         {
           "grade": "Near Mint",
@@ -534,32 +543,44 @@
         {
           "grade": "Lightly Played",
           "definition": "May have a few minor defects that are more noticeable, such as light surface scratches, light corner or edge wear, warping especially on foils, or a noticeable print defect including print lines."
+        },
+        {
+          "grade": "Moderately Played",
+          "definition": "Wear you can see at a glance, such as corner and edge wear or scuffing across the surface, and possibly a minor crease or bend. Playable in a sleeve."
+        },
+        {
+          "grade": "Heavily Played",
+          "definition": "Heavy wear, such as major edge whitening, creases, bends or heavy scuffing, with no tears or missing pieces. Playable in a sleeve."
+        },
+        {
+          "grade": "Damaged",
+          "definition": "Flaws that affect the structure of the card, such as tears, holes, major creases, water damage or writing. May not be tournament-legal even in a sleeve."
         }
       ],
       "authenticity": "Not established. No authenticity guarantee and no counterfeit statement appears on the condition guide, the returns page, the shipping policy, the terms of service or the FAQ.",
       "limits": [
         "They do not ship outside the United States, and offer no local delivery or in-store pickup."
       ],
-      "note": "THE DOMAIN IS cardcaverntradingcards.com. cardcaverntcg.com does not resolve, so a link to it is a dead link. One freshness warning: the holiday closure calendar on their shipping policy still lists 2024 and 2025 dates, so that section of the page is stale even though the rate table reads as current. The rates and the calendar are quoted here separately for that reason, and only the rates are recorded.",
+      "note": "THE DOMAIN IS cardcaverntradingcards.com. cardcaverntcg.com does not resolve, so a link to it is a dead link.",
       "sources": [
         {
           "url": "https://cardcaverntradingcards.com/policies/shipping-policy",
-          "read": "2026-08-15",
-          "what": "The singles and sealed rate tables and both free-shipping thresholds, the discontinued plain white envelope, the store credit warning, and that they do not ship internationally"
+          "read": "2026-12-22",
+          "what": "The singles and mixed-order rates and both free-shipping thresholds, the plain white envelope rules, how store credit counts, lost envelopes, and that physical orders ship within the US only"
         },
         {
           "url": "https://cardcaverntradingcards.com/pages/returns-and-exchanges",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The wrong-product and wrong-condition only rule, the partial refund choice on a condition mismatch, the refund timing, and the absence of any stated window"
         },
         {
           "url": "https://www.cardcaverntradingcards.com/pages/card-condition-guide",
-          "read": "2026-08-15",
-          "what": "The two condition definitions in their own words and the statement that they stock only those two"
+          "read": "2026-12-22",
+          "what": "The five condition definitions in their own words"
         },
         {
           "url": "https://cardcaverntradingcards.com/policies/terms-of-service",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Checked for a minimum order value and a buyer fee. Neither appears."
         }
       ]
@@ -604,32 +625,32 @@
       "sources": [
         {
           "url": "https://help.dacardworld.com/en/articles/880704",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The $199 free shipping threshold and the $9.95 and $12.95 flat rates, free group break shipping, and the customs note"
         },
         {
           "url": "https://help.dacardworld.com/en/articles/880576",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The all sales are final wording and the promise to work with customers"
         },
         {
           "url": "https://help.dacardworld.com/en/articles/880832",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That insertion-ratio and manufacturer-damage complaints are directed to the manufacturer"
         },
         {
           "url": "https://help.dacardworld.com/en/articles/882432",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Standard terms of sale, including the unqualified acceptance clause and the sole remedy clause"
         },
         {
           "url": "https://help.dacardworld.com/en/articles/881152",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Upper Deck authorized internet retailer status and its distribution restrictions"
         },
         {
           "url": "https://help.dacardworld.com/en/categories/226304",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The full help category index, enumerated to establish that no condition or grading guide exists there"
         }
       ]
@@ -650,17 +671,17 @@
       "sources": [
         {
           "url": "https://trollandtoad.com/",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The maintenance notice: temporarily shutting down while inventory moves, orders paused, buylist still running"
         },
         {
           "url": "https://www.trollandtoad.com/shippinginfo",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Served the maintenance splash rather than shipping rates"
         },
         {
           "url": "https://www.trollandtoad.com/return-policy",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Served the maintenance splash rather than a return policy"
         }
       ]
@@ -679,7 +700,8 @@
           "what": "Shipping",
           "rate": "$4.99 per order plus $0.99 per item. FREE standard shipping at $20 or more.",
           "appliesTo": "United States, per their own worked example: a 2 item order is $4.99 + ($0.99 x 2) = $6.97",
-          "note": "The per-item charge on top of the per-order charge is unusual and is the part a cart total hides until checkout. The free shipping offer is described on their own page as promotional and subject to change without notice."
+          "note": "The per-item charge on top of the per-order charge is unusual and is the part a cart total hides until checkout. The free shipping offer is described on their own page as promotional and subject to change without notice.",
+          "read": "2026-08-15"
         },
         {
           "what": "TCG Sleeved Booster Pack return fee",
@@ -783,42 +805,42 @@
       "sources": [
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Free Shipping by Amazon: the stated minimum threshold wording with no number, the self-shipping seller warning, and the special product order and handling fee note. Read twice, independently."
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Prime pricing across all tiers"
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 30 day returns window, free return options, restocking fees up to 50%, and the exceptions list that does not include collectibles or toys"
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GQ37ZCNECJKTFYQV",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The A-to-z Guarantee: what it covers, the claim triggers and their clocks, the 90 day limit, the refund table, and the absence of any dollar cap"
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GEF528GN65XSJ7V8",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "How to tell the three seller types apart from the Sold by and Ships from lines"
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G239KSGYPUFUY8TQ",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Fulfilled by Amazon: that standard Amazon shipping and returns apply, and the commingling sentence"
         },
         {
           "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVMU4A8KZ54WP4MP",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Quantity limits, cross-order enforcement and the reseller restriction"
         },
         {
           "url": "https://sell.amazon.com/brand-registry/transparency",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Transparency described as a serialization and anti-counterfeiting program with buyer-scannable codes"
         }
       ]
@@ -835,15 +857,16 @@
       "costs": [
         {
           "what": "Target shipping",
-          "rate": "$5.99, or FREE at $35 or more, or free with a Target Circle Card, or free with Target Circle 360",
+          "rate": "FREE at $35 or more, or free with a Target Circle Card, or free with Target Circle 360",
           "appliesTo": "The $35 is measured after all applicable promotions and discounts and does not include tax. Excludes Alaska, Hawaii and US protectorates.",
-          "note": "Standard shipping is 3 to 5 business days. Circle 360 is $99 a year or $10.99 a month, $49 a year for Circle Card holders, and $4.99 a month for verified students and government assistance recipients."
+          "note": "Under $35 the charge shows in your cart. Their free shipping page does not state it. Circle 360 is $99 a year or $10.99 a month, $49 a year for Circle Card holders, and $4.99 a month for verified students and government assistance recipients."
         },
         {
           "what": "Walmart shipping",
           "rate": "A below-order-minimum fee of $6.99 under $35, waived for Walmart+ members",
           "appliesTo": "Online orders. Marketplace items may carry separate shipping charges but still count toward the $35.",
-          "note": "Walmart+ is $98 a year or $12.95 a month and gives free shipping with no order minimum on items sold or shipped by Walmart, but not on marketplace-seller, freight or oversized items. Pickup is free over $35."
+          "note": "Walmart+ is $98 a year or $12.95 a month and gives free shipping with no order minimum on items sold or shipped by Walmart, but not on marketplace-seller, freight or oversized items. Pickup is free over $35.",
+          "read": "2026-08-15"
         },
         {
           "what": "Best Buy shipping",
@@ -871,32 +894,32 @@
       "sources": [
         {
           "url": "https://www.target.com/help/article/000061982",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The verbatim final sale list naming trading cards, trading card accessories, Pokemon and binders, and the extra 30 days for Circle members"
         },
         {
           "url": "https://www.target.com/help/article/000057407",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The three routes to free shipping and the after-discounts before-tax definition of the $35"
         },
         {
           "url": "https://www.target.com/help/articles/target-circle/about-target-circle-360",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Circle 360 pricing across all tiers"
         },
         {
           "url": "https://www.target.com/help/article/000061980",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 90 day Target and 30 day Target Plus return windows"
         },
         {
           "url": "https://www.bestbuy.com/site/help-topics/free-shipping/pcmcat276800050002.c?id=pcmcat276800050002",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Free standard shipping at $35, the member waiver, and that Marketplace Products never qualify"
         },
         {
           "url": "https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The 15 and 60 day windows, that member extensions do not apply to marketplace purchases, and the verbatim nonreturnable list naming trading cards including Pokemon cards"
         },
         {
@@ -911,27 +934,27 @@
         },
         {
           "url": "https://www.walmart.com/help/article/walmart-membership/534c4edc29204a6bb15145a61146bf51",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Walmart+ annual and monthly pricing"
         },
         {
           "url": "https://customerservice.costco.com/app/answers/answer_view/a_id/1152/~/what-shipping-methods-are-available-on-costco.com",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "That shipping on most items is included and priced per item rather than per order, and the express surcharge"
         },
         {
           "url": "https://customerservice.costco.com/app/answers/detail/a_id/1191/~/what-is-costcos-return-policy%3F",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The open-ended satisfaction guarantee, the 90 day electronics carve-out, and the full exceptions list, which does not name trading cards"
         },
         {
           "url": "https://customerservice.costco.com/app/answers/answer_view/a_id/857/~/what-is-the-difference-between-each-type-of-membership",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "Membership tiers and their annual fees"
         },
         {
           "url": "https://corporate.target.com/news-features/article/2026/05/pokemon-x-target-drop-2",
-          "read": "2026-08-15",
+          "read": "2026-12-22",
           "what": "The one unit per item per guest limit announced for a specific 2026 Pokemon drop, in store and online"
         }
       ]

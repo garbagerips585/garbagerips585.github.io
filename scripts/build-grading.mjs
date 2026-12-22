@@ -12,10 +12,9 @@
 // channel rips, so the page can do that arithmetic on real cards instead of
 // explaining it in the abstract.
 //
-// IT IS ALSO WHY THE PAGE CAN SAY NO. PSA paused its two cheap tiers in June
-// 2026 and the entry price went from $24.99 to $79.99 overnight, which quietly
-// killed the case for grading most modern cards. A page that only listed fees
-// would not show that. A page that subtracts them does.
+// IT IS ALSO WHY THE PAGE CAN SAY NO. When a company's entry price moves, the
+// case for grading a cheap modern card can disappear overnight. A page that only
+// listed fees would not show that. A page that subtracts them does.
 //
 // The verdict deliberately uses the PSA 10 price as the UPSIDE and says out
 // loud that most cards come back a 9. Presenting the best case as the expected
@@ -193,7 +192,7 @@ const cheapest = g.companies.slice().sort((a, b) => a.cheapest - b.cheapest)[0];
 // THE RESALE ROW FOR WHOEVER IS CURRENTLY CHEAPEST. The "Cheap to grade is not
 // cheap" paragraph derives the company name from `cheapest` and used to pair it
 // with a HARDCODED "a CGC 10 sells for about 0.46x". That worked while CGC was
-// the cheapest slab. It is SGC now, at $15 against CGC's $17, so the paragraph
+// the cheapest slab, then SGC undercut it for a while, so the paragraph
 // named SGC and then evidenced the claim with a different company's multiple:
 // SGC's own figure is 0.60x. The argument survives either way, because the
 // point is that the cheap slab resells below a Beckett one, but it has to be
@@ -344,7 +343,7 @@ const FAQ = faqBlock(
   [
     [
       "How much does it cost to grade a Pokemon card?",
-      `PSA's cheapest active tier is ${moneyRound(psaCo.cheapest)} per card as of ${longDate(g.checked)}, after it paused its Value and Value Bulk tiers in June 2026. The cheapest of the ${coWord} is ${cheapest.name} at about ${moneyRound(cheapest.cheapest)}. Add roughly ${moneyRound(SHIP)} a card for shipping and insurance.`,
+      `PSA's cheapest active tier is ${moneyRound(psaCo.cheapest)} per card as of ${longDate(g.checked)}. The cheapest of the ${coWord} is ${cheapest.name} at about ${moneyRound(cheapest.cheapest)}. Add roughly ${moneyRound(SHIP)} a card for shipping and insurance.`,
     ],
     [
       "Is it worth grading my Pokemon card?",
@@ -455,17 +454,14 @@ ${MENU}
 
     <div class="fk-golden">
       <p class="fk-golden-h">Read this first</p>
-      <h2>PSA got a lot <span class="hl">pricier</span> in June 2026</h2>
+      <h2>PSA's cheap tiers are <span class="hl">back</span>, and cost more</h2>
       <p>${esc(psaCo.note)}</p>
     </div>
 
     <div class="facts" style="margin-top:20px">
       <div class="fact"><div class="n">${moneyCompact(psaCo.cheapest)}</div><div class="l">Cheapest PSA tier</div></div>
-      <!-- "Cheapest anywhere" was a claim about the whole industry made from a
-           table of four companies, which is not the same thing. SGC was the
-           missing fifth and it turned out to be the cheapest of the lot, so the
-           old label was wrong twice over. It is in the data now, and the count
-           is interpolated rather than typed so this cannot go stale again. -->
+      <!-- "Cheapest of these", not "cheapest anywhere": the table is five companies,
+           not the industry. The name, price and count all come from the data. -->
       <div class="fact"><div class="n">${moneyCompact(cheapest.cheapest)}</div><div class="l">Cheapest of these ${coWord} (${esc(cheapest.name)})</div></div>
       ${rows.length ? `<div class="fact"><div class="n">${worth.length}/${rows.length}</div><div class="l">Cards that clear the PSA fee</div></div>` : ""}
       <div class="fact wide"><div class="n" style="font-size:1.15rem">${esc(longDate(g.checked) || g.checked)}</div><div class="l">Fees last checked</div></div>
@@ -588,8 +584,8 @@ ${notWorth.slice(-12).reverse().map(verdictRow).join("\n")}
         ? `<h2 style="margin-bottom:var(--s3)">What the slab is actually <span class="hl">worth</span></h2>
     <p class="lede" style="max-width:42em">The fee tells you what grading costs. This tells you what you get back.
       Same cards, every company's 10, from real sold prices. It reorders the question
-      completely: BGS costs about half what TAG does and its 10 resells for more
-      than either PSA or TAG.
+      completely: the cheapest slab to buy is not the one that sells best, and a
+      Beckett 10 resells for more than either a PSA 10 or a TAG 10.
       Median of ${Object.keys(graded.cards || {}).length} cards read from ${esc(graded.source || "PriceCharting")} on
       ${esc(longDate(graded.checked) || graded.checked)}. A snapshot, not a live feed, and a different source from the
       PSA 10 prices in the fee table above.</p>

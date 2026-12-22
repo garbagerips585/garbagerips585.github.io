@@ -50,7 +50,7 @@
   "",
   "WHERE EACH ENTRY CAME FROM, and when it was read. Every fact below was taken",
   "from the business stating it about itself, not from a directory. Read",
-  "August 15, 2026 unless noted:",
+  "December 22, 2026 unless noted:",
   "  Just Games        justgamesrochester.com/category/pokemon/ states the",
   "                    address, phone and the Mon-Sat noon-9, Sun noon-6 hours.",
   "  Millennium Games  shop.millenniumgames.com footer states the address,",
@@ -96,7 +96,7 @@
   "listings with the identical 'Magic, Pokemon, Yu-Gi-Oh' trio, including a",
   "playing card manufacturer and a craft store."
  ],
- "updated": "2026-08-15",
+ "updated": "2026-12-22",
  "playNote": "Play! Pokemon league schedules change constantly and go quiet between seasons. Call the shop before you drive.",
  "shops": [
   {
@@ -107,7 +107,7 @@
    "phone": "585-287-6308",
    "hours": "Wed to Sat 11am to 9:30pm, Sun 11am to 6pm, closed Mon and Tue",
    "hoursSrc": "https://lingstergames.com/",
-   "hoursRead": "2026-08-25",
+   "hoursRead": "2026-12-22",
    "blurb": "Deep Pokemon singles and sealed, and the first stop when a set drops.",
    "goodFor": [
     "Sealed product",
@@ -126,7 +126,11 @@
    "logo": "lingster-games",
    "logoNote": "Sent by the shop for this use, August 24, 2026.",
    "logoW": 1080,
-   "logoH": 1057
+   "logoH": 1057,
+   "plays": [
+    "Learn to play Pokemon events, on announced dates"
+   ],
+   "playNote": "They ran a Pokemon learn to play event with a Pokemon professor on December 19, 2026, the second one they have held. No regular Pokemon night is published, so check with the shop for the next date."
   },
   {
    "name": "Millennium Games",
@@ -136,7 +140,7 @@
    "phone": "585-427-2190",
    "hours": "Mon to Sat 10am to 10pm, Sun 10am to 6pm",
    "hoursSrc": "https://shop.millenniumgames.com/collections/pokemon-tcg",
-   "hoursRead": "2026-08-25",
+   "hoursRead": "2026-12-22",
    "blurb": "One of the biggest game stores in the area, with a Pokemon section to match and a sanctioned league of its own.",
    "goodFor": [
     "Sealed product",
@@ -167,14 +171,14 @@
    "phone": "585-586-0586",
    "hours": "Mon to Sat noon to 9pm, Sun noon to 6pm",
    "hoursSrc": "https://www.justgamesrochester.com/contact/",
-   "hoursRead": "2026-08-25",
+   "hoursRead": "2026-12-22",
    "blurb": "The flagship game store in Rochester, NY, and the biggest of these. Singles, sealed and a proper events room. Through 2025 it had the busiest Pokemon calendar in the area; that calendar has gone quiet, so read the note below before you plan a trip around it.",
    "goodFor": [
     "Singles",
     "Sealed product",
     "In store"
    ],
-   "playNote": "Their Pokemon events have gone quiet, and it is their own three sources that say so, all read August 26, 2026. The Pokemon page this listing used to link has not been posted to since December 3, 2025 and carries nothing from 2026. Their live events calendar, covering late August to mid October 2026, lists no Pokemon at all: Magic, Lorcana, Star Wars Unlimited, 40K, D&D and Dice Throne, and no Pokemon. And their Play! Pokemon league reads Inactive. They ran prereleases, League Challenges and Cups, a Gym Leader Challenge season and Learn to Play sessions right through 2025, so this may be a gap rather than an ending. Call the counter before you drive out.",
+   "playNote": "Their Pokemon events have gone quiet. Their own events page, read December 22, 2026, lists Battletech, Age of Sigmar, Lorcana and Keyforge, and no Pokemon at all. They ran prereleases, League Challenges and Cups, a Gym Leader Challenge season and Learn to Play sessions right through 2025, so this may be a gap rather than an ending. Call the counter before you drive out.",
    "eventsUrl": "https://www.justgamesrochester.com/events/",
    "visited": false,
    "at": [
@@ -190,7 +194,7 @@
    "phone": "585-866-4263",
    "hours": "Mon to Sat 11am to 9:30pm, Sun noon to 7pm",
    "hoursSrc": "https://legacygamestore.com/",
-   "hoursRead": "2026-08-25",
+   "hoursRead": "2026-12-22",
    "blurb": "The Webster one, and the furthest east of these. They run a separate singles storefront alongside the main site, so you can see which Pokemon singles are actually in the case before you make the drive. They buy cards too. There is a game lounge on the same site as well, three semi-private rooms with consoles and a library of games, which makes it somewhere to stay rather than somewhere to stop, and it is the answer if whoever drove you does not collect.",
    "goodFor": [
     "Singles",
@@ -201,11 +205,12 @@
    ],
    "plays": [
     "Pokemon TCG League, Tuesdays 4:30pm to 9:30pm",
+    "Pokemon weekly tournament, Tuesdays 6pm to 9:30pm",
     "Casual play, Mondays",
     "Release events for new Pokemon sets",
     "Learn to play events, held regularly"
    ],
-   "playNote": "The Monday casual play, the release events and the learn to play sessions come from the store directly, by email on August 27, 2026. The game lounge and the family-friendly framing are from the store's own bio, sent by email on September 1, 2026; the release events they run cover Magic, Pokemon, One Piece, Gundam and Union Arena, and only the Pokemon ones are listed here. The Tuesday league is from their own event pages: $5 to enter and it comes back as store credit, with a Pokemon prize pack on entry. Their calendar only publishes about two weeks ahead, so it shows one Tuesday at a time rather than a weekly series.",
+   "playNote": "The Monday casual play, the release events and the learn to play sessions come from the store directly, by email on August 27, 2026. The game lounge and the family-friendly framing are from the store's own bio, sent by email on September 1, 2026; the release events they run cover Magic, Pokemon, One Piece, Gundam and Union Arena, and only the Pokemon ones are listed here. The Tuesday league is from their own event pages: $5 to enter and it comes back as store credit, with a Pokemon prize pack on entry. The same pages list a weekly tournament on Tuesdays at 6pm, $10 to enter. Their calendar only publishes about two weeks ahead, so it shows one Tuesday at a time rather than a weekly series.",
    "eventsUrl": "https://legacygamestore.com/events/",
    "singlesUrl": "https://singles.legacygamestore.com",
    "logo": "legacy-games",
@@ -231,7 +236,7 @@
    "phone": "585-604-9626",
    "hours": "Wed, Thu and Sun 5pm to 10pm, Fri and Sat 5pm to midnight. Closed Mon and Tue.",
    "hoursSrc": "https://www.glgaminglounges.com/calendar",
-   "hoursRead": "2026-08-26",
+   "hoursRead": "2026-12-22",
    "blurb": "Not a shop front. It is a gaming lounge on the 22nd floor of an office tower downtown that sells Pokemon packs, Elite Trainer Boxes and booster boxes at the counter and gives Wednesday night over to Pokemon.",
    "goodFor": [
     "Sealed product",
@@ -258,16 +263,16 @@
    "phone": "585-730-5819",
    "hours": "Mon to Wed noon to 6pm, Thu and Fri noon to 8pm, Sat 11am to 8pm, Sun 11am to 6pm",
    "hoursSrc": "https://www.wethehobby.com/pages/contact",
-   "hoursRead": "2026-08-25",
+   "hoursRead": "2026-12-22",
    "blurb": "Mostly sports cards, and better known for breaking live online than for a Pokemon singles case. The Arlington Street building is a real shop and lounge you can walk into though, and there is a Pokemon league in it every week.",
    "goodFor": [
     "Organized Play",
     "In store"
    ],
    "plays": [
-    "Pokemon Weekly League, Thursdays"
+    "Pokemon weekly league or Challenge, Thursdays"
    ],
-   "playNote": "Their own events calendar carries the league on every Thursday of the current month, but does not publish a start time. Check the calendar or ask when you walk in.",
+   "playNote": "Their own events calendar puts Pokemon on Thursdays, but not always the same thing. In December 2026 it listed a weekly on the 3rd, Pokemon Challenges on the 10th and 17th, and a Pokemon Cup on Saturday the 19th. It does not publish a start time, so check the calendar or ask when you walk in.",
    "eventsUrl": "https://www.wethehobby.com/pages/events",
    "visited": false,
    "at": [

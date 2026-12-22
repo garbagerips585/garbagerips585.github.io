@@ -46,9 +46,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
  *   PR-SV   Scarlet & Violet Black Star Promos
  */
 export const SET_CODES = {
+  "30C": "30th-celebration",
   ASC: "ascended-heroes",
   BLK: "black-bolt",
   CRI: "chaos-rising",
+  DLR: "delta-reign",
   DRI: "destined-rivals",
   JTG: "journey-together",
   MEG: "mega-evolution",
@@ -103,17 +105,30 @@ export async function loadDecks() {
     byKey.set(`${slug}|${Number(number)}`, { name, slug, number, rarity, price });
   }
 
-  const setNames = idx.sets || {};
+  const setNames = { ...(idx.sets || {}) };
   const imgBase = idx.imgBase || {};
+
+  // A SET WITH NO SHARED IMAGE BASE, OR NOT IN THE INDEX AT ALL, IS READ FROM ITS
+  // OWN FILE. 30th Celebration is left out of card-index.json and Delta Reign's
+  // scans are pinned card by card, so both would lose their pictures here. The
+  // name check in checkSetMap covers these cards exactly like the rest.
+  for (const slug of new Set(Object.values(SET_CODES))) {
+    if (imgBase[slug]) continue;
+    const doc = JSON.parse(await readFile(join(ROOT, `public/data/cards/${slug}.json`), "utf8"));
+    setNames[slug] ||= doc.name;
+    for (const c of doc.cards) {
+      byKey.set(`${slug}|${Number(c.n)}`, { name: c.name, slug, number: c.n, rarity: c.rarity, price: c.price, img: c.img || null });
+    }
+  }
 
   /** Resolve one decklist entry to a card with a picture, or to a bare name. */
   const resolve = (c) => {
     const slug = SET_CODES[c.set];
     const hit = slug ? byKey.get(`${slug}|${Number(c.number)}`) : null;
-    if (!hit || !imgBase[slug]) {
+    if (!hit || !(hit.img || imgBase[slug])) {
       return { ...c, slug: null, img: null, setName: null, rarity: null };
     }
-    const base = `${imgBase[slug]}/${hit.number}`;
+    const base = hit.img || `${imgBase[slug]}/${hit.number}`;
     return {
       ...c,
       slug,
@@ -134,7 +149,9 @@ export async function loadDecks() {
  * rather than only in an exception nobody sees.
  */
 export function checkSetMap(d, byKey) {
-  const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
+  // A two-card LEGEND picture is one card name in a decklist and "(Left)" and
+  // "(Right)" here, one per half.
+  const norm = (s) => String(s).replace(/ \((Left|Right)\)$/, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   const seen = new Map();
   for (const arch of d.decks) {
     for (const list of arch.lists) {
