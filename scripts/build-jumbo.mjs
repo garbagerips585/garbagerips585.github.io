@@ -78,12 +78,19 @@ const cardImg = (pid, alt) => pid == null ? "" :
   ` https://tcgplayer-cdn.tcgplayer.com/product/${pid}_400w.jpg 400w" sizes="132px"` +
   ` alt="${esc(alt)}" loading="lazy" decoding="async" onerror="this.remove()">`;
 
+/* EVERY PRICE ON THIS PAGE COMES FROM THE CATALOGUE, BY PRODUCT ID. Typed copies
+   in data/jumbo.json went stale, and four of them were still PriceCharting
+   figures on 22 December 2026, five weeks after those were meant to be gone. */
+const marketOf = (pid) => cat.cards.find((c) => c.pid === pid)?.market ?? null;
+for (const e of doc.baseline.examples)
+  if (marketOf(e.pid) == null) throw new Error(`jumbo example "${e.name}" (${e.pid}) has no TCGplayer market price; pick another`);
+
 const valueRows = doc.value.map((v) => {
   const tag = v.format === "topper" ? `<span class="jb-tag jb-tag--t">Box topper</span>` : `<span class="jb-tag">Jumbo</span>`;
   // TCGplayer market where it has one, and the PriceCharting page for graded
   // prices: no PriceCharting figure is shown from 13 November 2026.
   const grades =
-    (v.market != null ? `<span><i>TCGplayer market</i> ${money(v.market)}</span>` : `<span><i>TCGplayer market</i> no recent sales</span>`) +
+    (marketOf(v.pid) != null ? `<span><i>TCGplayer market</i> ${money(marketOf(v.pid))}</span>` : `<span><i>TCGplayer market</i> no recent sales</span>`) +
     (v.pc ? `<span>${gradedLinkHtml(`https://www.pricecharting.com/game/${v.pc}`, `${v.name} ${v.sub}`)}</span>` : "");
   return `<li class="jb-v">
       <span class="jb-rank">${v.rank}</span>
@@ -188,7 +195,7 @@ const body = `<main id="main">
 
   <section class="wrap jb-sec">
     <h2>The most valuable ones</h2>
-    <p>${/* {checked} and not a typed date: the note said "read September 21" two days after the prices under it were re-read. */ esc(doc.valueNote).replace("{checked}", dt(doc.checked))}</p>
+    <p>${/* {checked} and not a typed date: the note said "read September 21" two days after the prices under it were re-read. */ esc(doc.valueNote).replace("{checked}", dt(cat.checked))}</p>
     <p class="jb-note">${esc(doc.images.note)}</p>
     <ol class="jb-vlist">
 ${valueRows}
@@ -200,7 +207,7 @@ ${valueRows}
   <section class="wrap jb-sec jb-base">
     <h2>${esc(doc.baseline.headline)}</h2>
     <p>${esc(doc.baseline.body)}</p>
-    <ul class="jb-ex">${doc.baseline.examples.map((e) => `<li><span>${esc(e.name)}</span><b>${money(e.raw)}</b></li>`).join("")}</ul>
+    <ul class="jb-ex">${doc.baseline.examples.map((e) => `<li><span>${esc(e.name)}</span><b>${money(marketOf(e.pid))}</b></li>`).join("")}</ul>
     <p class="jb-warn">${esc(doc.baseline.averages)}</p>
   </section>
 

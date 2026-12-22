@@ -3436,7 +3436,7 @@ const KNOWN_READ = {
   "/fake-cards.html": [["data/fakes.json", "checked"]], // build-fakes.mjs
   "/base-set.html": [["data/base-set.json", "checked"]], // build-base-set.mjs
   "/first-partner-illustration-collection.html": [["data/first-partner.json", "checked"]], // build-first-partner.mjs
-  "/jumbo-cards.html": [["data/jumbo.json", "checked"]], // build-jumbo.mjs
+  "/jumbo-cards.html": [["data/jumbo.json", "checked"], ["data/jumbo-catalogue.json", "checked"]], // build-jumbo.mjs
   "/garbage-plate.html": [["data/garbage-plate.json", "updated"]], // build-garbage-plate.mjs
   "/where-to-get-a-garbage-plate.html": [["data/garbage-plate.json", "updated"]], // build-garbage-plate.mjs
   "/expansions.html": [["public/data/expansions.json", "syncedAt"]], // build-expansions.mjs

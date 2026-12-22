@@ -125,6 +125,8 @@ const SOFT = [
   ["data/shows.json",                         ["checked"],  14, "hand", "card show calendar"],
   ["data/retailer-prices.json",               ["checked"],  45, "hand", "shelf prices read at retailers"],
   ["data/top100.json",                        ["checked"],  45, "hand", "most expensive sealed products (sync-top100.mjs)"],
+  ["data/first-partner.json",                 ["checked"],  45, "hand", "First Partner promo prices (sync-first-partner-prices.mjs)"],
+  ["data/jumbo-catalogue.json",               ["checked"],  45, "hand", "jumbo card prices (sync-jumbo.mjs)"],
   ["data/msrp.json",                          ["readOn"],   90, "hand", "MSRPs read from Pokemon Center"],
   ["data/pokemon-center-prices.json",         ["readOn"],   90, "hand", "Pokemon Center shelf prices"],
   ["data/grading.json",                       ["checked"],  90, "hand", "grading company fees and turnaround"],

@@ -1,694 +1,694 @@
 {
- "_readme": [
-  "The 27 First Partner Illustration Collection promos, MEP 037 to MEP 063.",
-  "",
-  "IDENTITY (name, number, region, series, HP) was read off the official card",
-  "artwork on the three pokemon.com product galleries. TCGdex holds only",
-  "037-045 of this set and carries no image for any of them, so for eighteen",
-  "of these cards the publisher's own picture is the only record that exists.",
-  "",
-  "PRICES are TCGplayer market prices from 13 November 2026, read through",
-  "TCGplayer's own search (set \"ME: Mega Evolution Promo\") and matched on the",
-  "collector number; `tcgp.pid` is the product. They were PriceCharting's until",
-  "then; PriceCharting requires a paid plan to show their prices and the owner",
-  "declined (shared/no-pricecharting.mjs). `pc.url` stays only for the outbound",
-  "\"Graded prices on PriceCharting\" link. No graded figure is held.",
-  "",
-  "PACKAGING is one product shot per series, the image each official gallery",
-  "leads with, mirrored on the same terms as the card scans and cropped to",
-  "the package out of its 16:9 marketing frame. `crop` records the rectangle",
-  "taken. A series with no obtainable shot gets no entry here at all and the",
-  "page names it rather than borrowing another series' box."
- ],
- "checked": "2026-11-13",
- "priceSource": "TCGplayer",
- "priceSourceUrl": "https://www.tcgplayer.com/search/pokemon/me-mega-evolution-promo",
- "imageSource": "pokemon.com product galleries",
- "cards": [
-  {
-   "number": "037",
-   "name": "Bulbasaur",
-   "region": "Kanto",
-   "series": 1,
-   "hp": 80,
-   "attack": "Leech Seed",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-037.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/bulbasaur-37"
-   },
-   "imgLarge": "/assets/first-partner/mep-037-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684461,
-    "market": 18.15
-   }
-  },
-  {
-   "number": "038",
-   "name": "Charmander",
-   "region": "Kanto",
-   "series": 1,
-   "hp": 80,
-   "attack": "Ember",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-038.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/charmander-38"
-   },
-   "imgLarge": "/assets/first-partner/mep-038-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684462,
-    "market": 21.29
-   }
-  },
-  {
-   "number": "039",
-   "name": "Squirtle",
-   "region": "Kanto",
-   "series": 1,
-   "hp": 80,
-   "attack": "Bubble",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-039.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/squirtle-39"
-   },
-   "imgLarge": "/assets/first-partner/mep-039-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684463,
-    "market": 20.04
-   }
-  },
-  {
-   "number": "040",
-   "name": "Turtwig",
-   "region": "Sinnoh",
-   "series": 1,
-   "hp": 90,
-   "attack": "Razor Leaf",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-040.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/turtwig-40"
-   },
-   "imgLarge": "/assets/first-partner/mep-040-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684464,
-    "market": 5.17
-   }
-  },
-  {
-   "number": "041",
-   "name": "Chimchar",
-   "region": "Sinnoh",
-   "series": 1,
-   "hp": 60,
-   "attack": "Fury Swipes",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-041.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/chimchar-41"
-   },
-   "imgLarge": "/assets/first-partner/mep-041-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684465,
-    "market": 4.94
-   }
-  },
-  {
-   "number": "042",
-   "name": "Piplup",
-   "region": "Sinnoh",
-   "series": 1,
-   "hp": 70,
-   "attack": "Peck",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-042.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/piplup-42"
-   },
-   "imgLarge": "/assets/first-partner/mep-042-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684466,
-    "market": 9.92
-   }
-  },
-  {
-   "number": "043",
-   "name": "Rowlet",
-   "region": "Alola",
-   "series": 1,
-   "hp": 70,
-   "attack": "Tackle",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-043.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/rowlet-43"
-   },
-   "imgLarge": "/assets/first-partner/mep-043-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684467,
-    "market": 5.18
-   }
-  },
-  {
-   "number": "044",
-   "name": "Litten",
-   "region": "Alola",
-   "series": 1,
-   "hp": 70,
-   "attack": "Fire Fang",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-044.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/litten-44"
-   },
-   "imgLarge": "/assets/first-partner/mep-044-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684468,
-    "market": 5.73
-   }
-  },
-  {
-   "number": "045",
-   "name": "Popplio",
-   "region": "Alola",
-   "series": 1,
-   "hp": 70,
-   "attack": "Disarming Voice",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "img": "/assets/first-partner/mep-045.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/popplio-45"
-   },
-   "imgLarge": "/assets/first-partner/mep-045-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 684469,
-    "market": 4.32
-   }
-  },
-  {
-   "number": "046",
-   "name": "Chikorita",
-   "region": "Johto",
-   "series": 2,
-   "hp": 70,
-   "attack": "Razor Leaf",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-046.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/chikorita-46"
-   },
-   "imgLarge": "/assets/first-partner/mep-046-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699870,
-    "market": 4.98
-   }
-  },
-  {
-   "number": "047",
-   "name": "Cyndaquil",
-   "region": "Johto",
-   "series": 2,
-   "hp": 70,
-   "attack": "Tackle",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-047.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/cyndaquil-47"
-   },
-   "imgLarge": "/assets/first-partner/mep-047-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699871,
-    "market": 7.26
-   }
-  },
-  {
-   "number": "048",
-   "name": "Totodile",
-   "region": "Johto",
-   "series": 2,
-   "hp": 80,
-   "attack": "Bite",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-048.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/totodile-48"
-   },
-   "imgLarge": "/assets/first-partner/mep-048-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699872,
-    "market": 7.41
-   }
-  },
-  {
-   "number": "049",
-   "name": "Snivy",
-   "region": "Unova",
-   "series": 2,
-   "hp": 60,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-049.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/snivy-49"
-   },
-   "imgLarge": "/assets/first-partner/mep-049-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699873,
-    "market": 3.24
-   }
-  },
-  {
-   "number": "050",
-   "name": "Tepig",
-   "region": "Unova",
-   "series": 2,
-   "hp": 80,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-050.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/tepig-50"
-   },
-   "imgLarge": "/assets/first-partner/mep-050-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699874,
-    "market": 2.66
-   }
-  },
-  {
-   "number": "051",
-   "name": "Oshawott",
-   "region": "Unova",
-   "series": 2,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-051.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/oshawott-51"
-   },
-   "imgLarge": "/assets/first-partner/mep-051-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699875,
-    "market": 4.6
-   }
-  },
-  {
-   "number": "052",
-   "name": "Grookey",
-   "region": "Galar",
-   "series": 2,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-052.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/grookey-52"
-   },
-   "imgLarge": "/assets/first-partner/mep-052-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699876,
-    "market": 2.92
-   }
-  },
-  {
-   "number": "053",
-   "name": "Scorbunny",
-   "region": "Galar",
-   "series": 2,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-053.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/scorbunny-53"
-   },
-   "imgLarge": "/assets/first-partner/mep-053-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699877,
-    "market": 3.5
-   }
-  },
-  {
-   "number": "054",
-   "name": "Sobble",
-   "region": "Galar",
-   "series": 2,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "img": "/assets/first-partner/mep-054.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/sobble-54"
-   },
-   "imgLarge": "/assets/first-partner/mep-054-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 699878,
-    "market": 2.94
-   }
-  },
-  {
-   "number": "055",
-   "name": "Treecko",
-   "region": "Hoenn",
-   "series": 3,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-055.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/treecko-55"
-   },
-   "imgLarge": "/assets/first-partner/mep-055-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709969,
-    "market": 5.57
-   }
-  },
-  {
-   "number": "056",
-   "name": "Torchic",
-   "region": "Hoenn",
-   "series": 3,
-   "hp": 60,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-056.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/torchic-56"
-   },
-   "imgLarge": "/assets/first-partner/mep-056-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709970,
-    "market": 5.48
-   }
-  },
-  {
-   "number": "057",
-   "name": "Mudkip",
-   "region": "Hoenn",
-   "series": 3,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-057.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/mudkip-57"
-   },
-   "imgLarge": "/assets/first-partner/mep-057-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709971,
-    "market": 11.28
-   }
-  },
-  {
-   "number": "058",
-   "name": "Chespin",
-   "region": "Kalos",
-   "series": 3,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-058.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/chespin-58"
-   },
-   "imgLarge": "/assets/first-partner/mep-058-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709972,
-    "market": 2.44
-   }
-  },
-  {
-   "number": "059",
-   "name": "Fennekin",
-   "region": "Kalos",
-   "series": 3,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-059.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/fennekin-59"
-   },
-   "imgLarge": "/assets/first-partner/mep-059-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709973,
-    "market": 2.72
-   }
-  },
-  {
-   "number": "060",
-   "name": "Froakie",
-   "region": "Kalos",
-   "series": 3,
-   "hp": 70,
-   "attack": null,
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-060.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/froakie-60"
-   },
-   "imgLarge": "/assets/first-partner/mep-060-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709974,
-    "market": 3.7
-   }
-  },
-  {
-   "number": "061",
-   "name": "Sprigatito",
-   "region": "Paldea",
-   "series": 3,
-   "hp": 70,
-   "attack": "Leafage",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-061.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/sprigatito-61"
-   },
-   "imgLarge": "/assets/first-partner/mep-061-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709975,
-    "market": 4.2
-   }
-  },
-  {
-   "number": "062",
-   "name": "Fuecoco",
-   "region": "Paldea",
-   "series": 3,
-   "hp": 90,
-   "attack": "Flamethrower",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-062.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/fuecoco-62"
-   },
-   "imgLarge": "/assets/first-partner/mep-062-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709976,
-    "market": 3.93
-   }
-  },
-  {
-   "number": "063",
-   "name": "Quaxly",
-   "region": "Paldea",
-   "series": 3,
-   "hp": 70,
-   "attack": "Wing Attack",
-   "illustrator": "Saboteri",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "img": "/assets/first-partner/mep-063.webp",
-   "imgWidth": 245,
-   "imgHeight": 342,
-   "pc": {
-    "url": "https://www.pricecharting.com/game/pokemon-promo/quaxly-63"
-   },
-   "imgLarge": "/assets/first-partner/mep-063-420.webp",
-   "imgLargeWidth": 420,
-   "imgLargeHeight": 585,
-   "tcgp": {
-    "pid": 709977,
-    "market": 2.76
-   }
-  }
- ],
- "packaging": [
-  {
-   "series": 1,
-   "img": "/assets/first-partner/box-series-1.webp",
-   "imgWidth": 300,
-   "imgHeight": 310,
-   "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-1/first-partner-illustration-collection-169-en.png",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
-   "crop": [
-    140,
-    8,
-    440,
-    318
-   ]
-  },
-  {
-   "series": 2,
-   "img": "/assets/first-partner/box-series-2.webp",
-   "imgWidth": 300,
-   "imgHeight": 310,
-   "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-2/first-partner-illustration-collection-169-en.png",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
-   "crop": [
-    140,
-    8,
-    440,
-    318
-   ]
-  },
-  {
-   "series": 3,
-   "img": "/assets/first-partner/box-series-3.webp",
-   "imgWidth": 300,
-   "imgHeight": 310,
-   "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-3/first-partner-illustration-collection-169-en.png",
-   "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
-   "crop": [
-    140,
-    8,
-    440,
-    318
-   ]
-  }
- ]
+  "_readme": [
+    "The 27 First Partner Illustration Collection promos, MEP 037 to MEP 063.",
+    "",
+    "IDENTITY (name, number, region, series, HP) was read off the official card",
+    "artwork on the three pokemon.com product galleries. TCGdex holds only",
+    "037-045 of this set and carries no image for any of them, so for eighteen",
+    "of these cards the publisher's own picture is the only record that exists.",
+    "",
+    "PRICES are TCGplayer market prices from 13 November 2026, read through",
+    "TCGplayer's own search (set \"ME: Mega Evolution Promo\") and matched on the",
+    "collector number; `tcgp.pid` is the product. They were PriceCharting's until",
+    "then; PriceCharting requires a paid plan to show their prices and the owner",
+    "declined (shared/no-pricecharting.mjs). `pc.url` stays only for the outbound",
+    "\"Graded prices on PriceCharting\" link. No graded figure is held.",
+    "",
+    "PACKAGING is one product shot per series, the image each official gallery",
+    "leads with, mirrored on the same terms as the card scans and cropped to",
+    "the package out of its 16:9 marketing frame. `crop` records the rectangle",
+    "taken. A series with no obtainable shot gets no entry here at all and the",
+    "page names it rather than borrowing another series' box."
+  ],
+  "checked": "2026-12-22",
+  "priceSource": "TCGplayer",
+  "priceSourceUrl": "https://www.tcgplayer.com/search/pokemon/me-mega-evolution-promo",
+  "imageSource": "pokemon.com product galleries",
+  "cards": [
+    {
+      "number": "037",
+      "name": "Bulbasaur",
+      "region": "Kanto",
+      "series": 1,
+      "hp": 80,
+      "attack": "Leech Seed",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-037.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/bulbasaur-37"
+      },
+      "imgLarge": "/assets/first-partner/mep-037-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684461,
+        "market": 18.65
+      }
+    },
+    {
+      "number": "038",
+      "name": "Charmander",
+      "region": "Kanto",
+      "series": 1,
+      "hp": 80,
+      "attack": "Ember",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-038.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/charmander-38"
+      },
+      "imgLarge": "/assets/first-partner/mep-038-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684462,
+        "market": 22.33
+      }
+    },
+    {
+      "number": "039",
+      "name": "Squirtle",
+      "region": "Kanto",
+      "series": 1,
+      "hp": 80,
+      "attack": "Bubble",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-039.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/squirtle-39"
+      },
+      "imgLarge": "/assets/first-partner/mep-039-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684463,
+        "market": 22.14
+      }
+    },
+    {
+      "number": "040",
+      "name": "Turtwig",
+      "region": "Sinnoh",
+      "series": 1,
+      "hp": 90,
+      "attack": "Razor Leaf",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-040.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/turtwig-40"
+      },
+      "imgLarge": "/assets/first-partner/mep-040-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684464,
+        "market": 5.26
+      }
+    },
+    {
+      "number": "041",
+      "name": "Chimchar",
+      "region": "Sinnoh",
+      "series": 1,
+      "hp": 60,
+      "attack": "Fury Swipes",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-041.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/chimchar-41"
+      },
+      "imgLarge": "/assets/first-partner/mep-041-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684465,
+        "market": 5.54
+      }
+    },
+    {
+      "number": "042",
+      "name": "Piplup",
+      "region": "Sinnoh",
+      "series": 1,
+      "hp": 70,
+      "attack": "Peck",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-042.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/piplup-42"
+      },
+      "imgLarge": "/assets/first-partner/mep-042-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684466,
+        "market": 9.97
+      }
+    },
+    {
+      "number": "043",
+      "name": "Rowlet",
+      "region": "Alola",
+      "series": 1,
+      "hp": 70,
+      "attack": "Tackle",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-043.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/rowlet-43"
+      },
+      "imgLarge": "/assets/first-partner/mep-043-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684467,
+        "market": 5.85
+      }
+    },
+    {
+      "number": "044",
+      "name": "Litten",
+      "region": "Alola",
+      "series": 1,
+      "hp": 70,
+      "attack": "Fire Fang",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-044.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/litten-44"
+      },
+      "imgLarge": "/assets/first-partner/mep-044-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684468,
+        "market": 5.91
+      }
+    },
+    {
+      "number": "045",
+      "name": "Popplio",
+      "region": "Alola",
+      "series": 1,
+      "hp": 70,
+      "attack": "Disarming Voice",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "img": "/assets/first-partner/mep-045.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/popplio-45"
+      },
+      "imgLarge": "/assets/first-partner/mep-045-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 684469,
+        "market": 4.5
+      }
+    },
+    {
+      "number": "046",
+      "name": "Chikorita",
+      "region": "Johto",
+      "series": 2,
+      "hp": 70,
+      "attack": "Razor Leaf",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-046.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/chikorita-46"
+      },
+      "imgLarge": "/assets/first-partner/mep-046-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699870,
+        "market": 4.82
+      }
+    },
+    {
+      "number": "047",
+      "name": "Cyndaquil",
+      "region": "Johto",
+      "series": 2,
+      "hp": 70,
+      "attack": "Tackle",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-047.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/cyndaquil-47"
+      },
+      "imgLarge": "/assets/first-partner/mep-047-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699871,
+        "market": 6.51
+      }
+    },
+    {
+      "number": "048",
+      "name": "Totodile",
+      "region": "Johto",
+      "series": 2,
+      "hp": 80,
+      "attack": "Bite",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-048.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/totodile-48"
+      },
+      "imgLarge": "/assets/first-partner/mep-048-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699872,
+        "market": 6.73
+      }
+    },
+    {
+      "number": "049",
+      "name": "Snivy",
+      "region": "Unova",
+      "series": 2,
+      "hp": 60,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-049.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/snivy-49"
+      },
+      "imgLarge": "/assets/first-partner/mep-049-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699873,
+        "market": 3.22
+      }
+    },
+    {
+      "number": "050",
+      "name": "Tepig",
+      "region": "Unova",
+      "series": 2,
+      "hp": 80,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-050.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/tepig-50"
+      },
+      "imgLarge": "/assets/first-partner/mep-050-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699874,
+        "market": 3.02
+      }
+    },
+    {
+      "number": "051",
+      "name": "Oshawott",
+      "region": "Unova",
+      "series": 2,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-051.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/oshawott-51"
+      },
+      "imgLarge": "/assets/first-partner/mep-051-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699875,
+        "market": 4.52
+      }
+    },
+    {
+      "number": "052",
+      "name": "Grookey",
+      "region": "Galar",
+      "series": 2,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-052.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/grookey-52"
+      },
+      "imgLarge": "/assets/first-partner/mep-052-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699876,
+        "market": 2.81
+      }
+    },
+    {
+      "number": "053",
+      "name": "Scorbunny",
+      "region": "Galar",
+      "series": 2,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-053.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/scorbunny-53"
+      },
+      "imgLarge": "/assets/first-partner/mep-053-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699877,
+        "market": 3.22
+      }
+    },
+    {
+      "number": "054",
+      "name": "Sobble",
+      "region": "Galar",
+      "series": 2,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "img": "/assets/first-partner/mep-054.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/sobble-54"
+      },
+      "imgLarge": "/assets/first-partner/mep-054-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 699878,
+        "market": 2.84
+      }
+    },
+    {
+      "number": "055",
+      "name": "Treecko",
+      "region": "Hoenn",
+      "series": 3,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-055.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/treecko-55"
+      },
+      "imgLarge": "/assets/first-partner/mep-055-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709969,
+        "market": 4.85
+      }
+    },
+    {
+      "number": "056",
+      "name": "Torchic",
+      "region": "Hoenn",
+      "series": 3,
+      "hp": 60,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-056.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/torchic-56"
+      },
+      "imgLarge": "/assets/first-partner/mep-056-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709970,
+        "market": 5.17
+      }
+    },
+    {
+      "number": "057",
+      "name": "Mudkip",
+      "region": "Hoenn",
+      "series": 3,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-057.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/mudkip-57"
+      },
+      "imgLarge": "/assets/first-partner/mep-057-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709971,
+        "market": 10.16
+      }
+    },
+    {
+      "number": "058",
+      "name": "Chespin",
+      "region": "Kalos",
+      "series": 3,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-058.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/chespin-58"
+      },
+      "imgLarge": "/assets/first-partner/mep-058-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709972,
+        "market": 2.03
+      }
+    },
+    {
+      "number": "059",
+      "name": "Fennekin",
+      "region": "Kalos",
+      "series": 3,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-059.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/fennekin-59"
+      },
+      "imgLarge": "/assets/first-partner/mep-059-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709973,
+        "market": 2.53
+      }
+    },
+    {
+      "number": "060",
+      "name": "Froakie",
+      "region": "Kalos",
+      "series": 3,
+      "hp": 70,
+      "attack": null,
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-060.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/froakie-60"
+      },
+      "imgLarge": "/assets/first-partner/mep-060-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709974,
+        "market": 2.96
+      }
+    },
+    {
+      "number": "061",
+      "name": "Sprigatito",
+      "region": "Paldea",
+      "series": 3,
+      "hp": 70,
+      "attack": "Leafage",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-061.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/sprigatito-61"
+      },
+      "imgLarge": "/assets/first-partner/mep-061-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709975,
+        "market": 5.04
+      }
+    },
+    {
+      "number": "062",
+      "name": "Fuecoco",
+      "region": "Paldea",
+      "series": 3,
+      "hp": 90,
+      "attack": "Flamethrower",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-062.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/fuecoco-62"
+      },
+      "imgLarge": "/assets/first-partner/mep-062-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709976,
+        "market": 3.79
+      }
+    },
+    {
+      "number": "063",
+      "name": "Quaxly",
+      "region": "Paldea",
+      "series": 3,
+      "hp": 70,
+      "attack": "Wing Attack",
+      "illustrator": "Saboteri",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "img": "/assets/first-partner/mep-063.webp",
+      "imgWidth": 245,
+      "imgHeight": 342,
+      "pc": {
+        "url": "https://www.pricecharting.com/game/pokemon-promo/quaxly-63"
+      },
+      "imgLarge": "/assets/first-partner/mep-063-420.webp",
+      "imgLargeWidth": 420,
+      "imgLargeHeight": 585,
+      "tcgp": {
+        "pid": 709977,
+        "market": 2.77
+      }
+    }
+  ],
+  "packaging": [
+    {
+      "series": 1,
+      "img": "/assets/first-partner/box-series-1.webp",
+      "imgWidth": 300,
+      "imgHeight": 310,
+      "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-1/first-partner-illustration-collection-169-en.png",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-1",
+      "crop": [
+        140,
+        8,
+        440,
+        318
+      ]
+    },
+    {
+      "series": 2,
+      "img": "/assets/first-partner/box-series-2.webp",
+      "imgWidth": 300,
+      "imgHeight": 310,
+      "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-2/first-partner-illustration-collection-169-en.png",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-2",
+      "crop": [
+        140,
+        8,
+        440,
+        318
+      ]
+    },
+    {
+      "series": 3,
+      "img": "/assets/first-partner/box-series-3.webp",
+      "imgWidth": 300,
+      "imgHeight": 310,
+      "source": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/first-partner-illustration-collection/series-3/first-partner-illustration-collection-169-en.png",
+      "gallery": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/first-partner-illustration-collection-series-3",
+      "crop": [
+        140,
+        8,
+        440,
+        318
+      ]
+    }
+  ]
 }

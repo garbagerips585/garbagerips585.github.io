@@ -184,7 +184,6 @@
       "year": 2002,
       "format": "topper",
       "pid": 210841,
-      "market": 1075.0,
       "pc": "pokemon-legendary-collection/charizard-box-topper-s1",
       "why": "One oversized reverse holo topper sat on top of each booster box, so supply is capped at one per box ever opened. PSA's own set registry article notes toppers are prone to edge and surface damage, which is why high grades are scarce."
     },
@@ -196,7 +195,6 @@
       "year": 2003,
       "format": "topper",
       "pid": 210851,
-      "market": null,
       "pc": "pokemon-skyridge/charizard-box-topper-9",
       "why": "A Crystal Transparent box topper, one per booster box, out of a set with a famously small print run."
     },
@@ -208,10 +206,9 @@
       "year": 2005,
       "format": "jumbo",
       "pid": 127168,
-      "market": 200.0,
       "g9": null,
       "psa10": null,
-      "why": "The most valuable actual jumbo on this list. It came out alongside Pokemon XD: Gale of Darkness, and it is the only jumbo of a Shadow Pokemon.",
+      "why": "It came out alongside Pokemon XD: Gale of Darkness, and it is the only jumbo of a Shadow Pokemon.",
       "pc": "pokemon-promo/shadow-lugia-jumbo"
     },
     {
@@ -222,7 +219,6 @@
       "year": 2002,
       "format": "topper",
       "pid": 210844,
-      "market": 299.99,
       "pc": "pokemon-legendary-collection/mewtwo-box-topper-s4",
       "why": "One of the four Legendary Collection toppers, same one per box supply."
     },
@@ -234,9 +230,8 @@
       "year": 2002,
       "format": "topper",
       "pid": 210842,
-      "market": 399.99,
       "pc": "pokemon-legendary-collection/dark-blastoise-box-topper-s2",
-      "why": "The most valuable card in TCGplayer's own jumbo group, where the Charizard toppers carry no market price at all."
+      "why": "Another of the four Legendary Collection toppers, same one per box supply."
     },
     {
       "rank": 6,
@@ -246,7 +241,6 @@
       "year": 2003,
       "format": "topper",
       "pid": 210853,
-      "market": null,
       "pc": "pokemon-skyridge/ho-oh-box-topper-11",
       "why": "The second Skyridge Crystal Transparent topper."
     },
@@ -258,7 +252,6 @@
       "year": 2002,
       "format": "topper",
       "pid": 210843,
-      "market": null,
       "pc": "pokemon-legendary-collection/dark-raichu-box-topper-s3",
       "why": "The fourth Legendary Collection topper."
     },
@@ -270,7 +263,6 @@
       "year": 1999,
       "format": "jumbo",
       "pid": 179079,
-      "market": 350.0,
       "psa10": null,
       "pc": "pokemon-japanese-promo/charizard-corocoro-comics-4",
       "why": "A magazine insert rather than a short print. This one is expensive because it is Charizard and it is old, not because it is scarce."
@@ -283,12 +275,11 @@
       "year": 2023,
       "format": "jumbo",
       "pid": null,
-      "market": null,
       "pc": "pokemon-scarlet-violet-151/mew-ex-jumbo-205",
       "why": "Region lock, not age. It was exclusive to the Brazilian 151 Mew ex and Mewtwo Special Collection; every other region got a different box."
     }
   ],
-  "valueNote": "Chosen in September 2026 for what these cards sell for ungraded. The figure on a row is TCGplayer's market price for that product, read November 13, 2026, where TCGplayer has one; a row with none has had no recent sales there. Seven of the nine are box toppers or a magazine insert rather than modern jumbos, which is the point the section above makes.",
+  "valueNote": "Chosen in September 2026 for what these cards sell for ungraded. The figure on a row is TCGplayer's market price for that product, read {checked}, where TCGplayer has one; a row with none has had no recent sales there. Seven of the nine are box toppers or a magazine insert rather than modern jumbos, which is the point the section above makes.",
   "excluded": [],
   "baseline": {
     "headline": "Most jumbo cards are worth a few dollars",
@@ -296,21 +287,21 @@
     "examples": [
       {
         "name": "Charizard ex [Jumbo] #196",
-        "raw": 4.51
+        "pid": 641615
       },
       {
         "name": "Pikachu VMAX [Jumbo] #SWSH286",
-        "raw": 5.82
+        "pid": 478425
       },
       {
         "name": "Pikachu [Jumbo] #58, Celebrations",
-        "raw": 6.76
+        "pid": 257780
       },
       {
         "name": "Pikachu V-Union [Jumbo]",
-        "raw": 13.56
+        "pid": 251100
       }
     ],
-    "averages": "Two price trackers put the average across the category at $21 and $34. Those are not typical prices: they are averages, pulled up by a handful of $300 to $900 cards. Nobody publishes a median, which is why this section says \"a few dollars\" rather than putting a number on it."
+    "averages": "Be careful with averages for this category. A handful of cards worth hundreds of dollars pull them well above what a typical jumbo sells for."
   }
 }

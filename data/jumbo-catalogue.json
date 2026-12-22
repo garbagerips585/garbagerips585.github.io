@@ -24,22 +24,22 @@
   "group": {
     "id": 1528,
     "name": "Jumbo Cards",
-    "modifiedOn": "2026-08-26T17:04:21.797"
+    "modifiedOn": "2026-12-04T15:35:43.64"
   },
-  "checked": "2026-09-23",
+  "checked": "2026-12-22",
   "counts": {
-    "cards": 345,
-    "priced": 280
+    "cards": 346,
+    "priced": 281
   },
   "cards": [
     {
-      "pid": 210842,
-      "name": "Dark Blastoise - S2/S4 (Box Topper)",
-      "n": "S2/S4",
+      "pid": 179079,
+      "name": "Charizard - 4/102 (CoroCoro Promo)",
+      "n": "004/102",
       "rarity": "Promo",
-      "market": 399.99,
-      "low": 499.99,
-      "sub": "Reverse Holofoil"
+      "market": 350,
+      "low": 203.99,
+      "sub": "Holofoil"
     },
     {
       "pid": 211449,
@@ -47,7 +47,25 @@
       "n": "101/102 + 102/102",
       "rarity": "Promo",
       "market": 299.99,
-      "low": 500,
+      "low": 100,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 127168,
+      "name": "Shadow Lugia (Nintendo World Promo)",
+      "n": null,
+      "rarity": "Promo",
+      "market": 200,
+      "low": 366.99,
+      "sub": "Normal"
+    },
+    {
+      "pid": 211503,
+      "name": "M Mewtwo EX - 64/162",
+      "n": "064/162",
+      "rarity": "Promo",
+      "market": 199.99,
+      "low": 199,
       "sub": "Holofoil"
     },
     {
@@ -55,35 +73,62 @@
       "name": "Crobat - 10/12 (Box Topper)",
       "n": "010/012",
       "rarity": "Promo",
-      "market": 119,
+      "market": 192.99,
       "low": 179.99,
       "sub": "Reverse Holofoil"
+    },
+    {
+      "pid": 180715,
+      "name": "Alakazam - 1/12 (Box Topper)",
+      "n": "001/012",
+      "rarity": "Promo",
+      "market": 160,
+      "low": 275,
+      "sub": "Reverse Holofoil"
+    },
+    {
+      "pid": 211510,
+      "name": "Primal Groudon EX - 97/98",
+      "n": "097/098",
+      "rarity": "Promo",
+      "market": 120,
+      "low": 48.74,
+      "sub": "Holofoil"
     },
     {
       "pid": 211417,
       "name": "Articuno, Moltres, and Zapdos (Warner Bros. Promo)",
       "n": null,
       "rarity": "Promo",
-      "market": 104.75,
-      "low": 99.99,
+      "market": 115.5,
+      "low": 56,
       "sub": "Normal"
     },
     {
-      "pid": 211422,
-      "name": "Charizard EX - XY121 (XY Black Star Promos)",
-      "n": "XY121",
+      "pid": 210845,
+      "name": "Feraligatr - 2/12 (Box Topper)",
+      "n": "002/012",
       "rarity": "Promo",
-      "market": 94.97,
-      "low": 369.63,
-      "sub": "Holofoil"
+      "market": 99.99,
+      "low": 279.99,
+      "sub": "Reverse Holofoil"
     },
     {
       "pid": 211448,
       "name": "Darkrai & Cresselia Legend - 99/102 & 100/102 (Single Oversized Promo)",
       "n": "099/102 & 100/102",
       "rarity": "Promo",
-      "market": 92.14,
-      "low": 800,
+      "market": 99.86,
+      "low": 119.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211487,
+      "name": "Venusaur EX - XY123",
+      "n": "XY123",
+      "rarity": "Promo",
+      "market": 90,
+      "low": 109.99,
       "sub": "Holofoil"
     },
     {
@@ -91,27 +136,45 @@
       "name": "Umbreon & Darkrai GX - SM241",
       "n": "SM241",
       "rarity": "Promo",
-      "market": 79.04,
-      "low": 76.22,
+      "market": 87.04,
+      "low": 66.81,
       "sub": "Holofoil"
     },
     {
-      "pid": 180718,
-      "name": "______'s Oshawott",
-      "n": "N/A",
+      "pid": 211509,
+      "name": "M Rayquaza EX - 98/98",
+      "n": "098/098",
       "rarity": "Promo",
-      "market": 62.18,
-      "low": 54.95,
+      "market": 62.23,
+      "low": 28,
       "sub": "Holofoil"
     },
     {
-      "pid": 678659,
-      "name": "Pikachu at the Museum",
-      "n": null,
+      "pid": 211415,
+      "name": "Arceus - DP50 (DP Black Star Promos)",
+      "n": "DP50",
       "rarity": "Promo",
-      "market": 60.88,
-      "low": 59.99,
-      "sub": "Normal"
+      "market": 61.19,
+      "low": 30,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 484447,
+      "name": "Charizard VSTAR",
+      "n": "018/172",
+      "rarity": "Ultra Rare",
+      "market": 60,
+      "low": 126,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 450093,
+      "name": "Mew V - 069/189",
+      "n": "069/189",
+      "rarity": "Promo",
+      "market": 60,
+      "low": 44,
+      "sub": "Holofoil"
     },
     {
       "pid": 211489,
@@ -127,8 +190,35 @@
       "name": "Zoroark and Legendary Pokemon (World of Illusions Promo)",
       "n": null,
       "rarity": "Promo",
-      "market": 55,
-      "low": 599.86,
+      "market": 59.98,
+      "low": 597.74,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 678659,
+      "name": "Pikachu at the Museum",
+      "n": null,
+      "rarity": "Promo",
+      "market": 58.76,
+      "low": 54.99,
+      "sub": "Normal"
+    },
+    {
+      "pid": 180718,
+      "name": "______'s Oshawott",
+      "n": "N/A",
+      "rarity": "Promo",
+      "market": 54.95,
+      "low": 64.95,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211505,
+      "name": "Regigigas - DP40",
+      "n": "DP40",
+      "rarity": "Promo",
+      "market": 54.49,
+      "low": 70.84,
       "sub": "Holofoil"
     },
     {
@@ -141,39 +231,21 @@
       "sub": "Holofoil"
     },
     {
-      "pid": 211450,
-      "name": "M Gyarados EX - 27/122",
-      "n": "027/122",
-      "rarity": "Promo",
-      "market": 49.99,
-      "low": 49.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211419,
-      "name": "______'s Tepig",
-      "n": "N/A",
-      "rarity": "Promo",
-      "market": 49.29,
-      "low": 45,
-      "sub": "Reverse Holofoil"
-    },
-    {
       "pid": 211418,
       "name": "______'s Snivy",
       "n": "N/A",
       "rarity": "Promo",
-      "market": 48.98,
-      "low": 46,
+      "market": 50.98,
+      "low": 50,
       "sub": "Reverse Holofoil"
     },
     {
-      "pid": 450093,
-      "name": "Mew V - 069/189",
-      "n": "069/189",
+      "pid": 211486,
+      "name": "M Salamence EX - XY171",
+      "n": "XY171",
       "rarity": "Promo",
-      "market": 47.43,
-      "low": 100,
+      "market": 49.95,
+      "low": 14.11,
       "sub": "Holofoil"
     },
     {
@@ -181,17 +253,35 @@
       "name": "Magikarp & Wailord GX - SM166",
       "n": "SM166",
       "rarity": "Promo",
-      "market": 45.85,
-      "low": 44.99,
+      "market": 49.9,
+      "low": 34.75,
       "sub": "Normal"
     },
     {
-      "pid": 211509,
-      "name": "M Rayquaza EX - 98/98",
-      "n": "098/098",
+      "pid": 211419,
+      "name": "______'s Tepig",
+      "n": "N/A",
       "rarity": "Promo",
-      "market": 43.9,
-      "low": 54.77,
+      "market": 46.5,
+      "low": 58.35,
+      "sub": "Reverse Holofoil"
+    },
+    {
+      "pid": 211427,
+      "name": "Darkrai - DP24 (DP Black Star Promos)",
+      "n": "DP24",
+      "rarity": "Promo",
+      "market": 45,
+      "low": 21.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211490,
+      "name": "Victini - 15/101",
+      "n": "015/101",
+      "rarity": "Promo",
+      "market": 45,
+      "low": 45,
       "sub": "Holofoil"
     },
     {
@@ -200,88 +290,16 @@
       "n": "125/197",
       "rarity": "Double Rare",
       "market": 41.99,
-      "low": 50.99,
+      "low": 39.7,
       "sub": "Normal"
-    },
-    {
-      "pid": 180263,
-      "name": "Hitmonchan - 2 (Best of Game 2 Promo)",
-      "n": "002",
-      "rarity": "Promo",
-      "market": 40,
-      "low": 35,
-      "sub": "Normal"
-    },
-    {
-      "pid": 211487,
-      "name": "Venusaur EX - XY123",
-      "n": "XY123",
-      "rarity": "Promo",
-      "market": 39.99,
-      "low": 100,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211486,
-      "name": "M Salamence EX - XY171",
-      "n": "XY171",
-      "rarity": "Promo",
-      "market": 39.96,
-      "low": 14.56,
-      "sub": "Holofoil"
     },
     {
       "pid": 198772,
       "name": "Pikachu EX - XY174",
       "n": "XY174",
       "rarity": "Promo",
-      "market": 39.95,
-      "low": 32,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211415,
-      "name": "Arceus - DP50 (DP Black Star Promos)",
-      "n": "DP50",
-      "rarity": "Promo",
-      "market": 39.58,
-      "low": 100,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211510,
-      "name": "Primal Groudon EX - 97/98",
-      "n": "097/098",
-      "rarity": "Promo",
-      "market": 38.99,
-      "low": 50,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211491,
-      "name": "Volcanion - 26/114",
-      "n": "026/114",
-      "rarity": "Promo",
-      "market": 38,
-      "low": 70,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211512,
-      "name": "Primal Groudon EX - 86/160",
-      "n": "086/160",
-      "rarity": "Promo",
-      "market": 32.29,
-      "low": 24,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 164235,
-      "name": "Raikou, Entei & Suicune",
-      "n": null,
-      "rarity": "Promo",
-      "market": 31.41,
-      "low": 20,
+      "market": 38.04,
+      "low": 14.98,
       "sub": "Holofoil"
     },
     {
@@ -289,17 +307,26 @@
       "name": "Rayquaza GX - 177a/168",
       "n": "177a/168",
       "rarity": "Promo",
-      "market": 31.3,
-      "low": 39.99,
+      "market": 37.33,
+      "low": 42.19,
       "sub": "Holofoil"
     },
     {
-      "pid": 185988,
-      "name": "Alolan Marowak GX - SM187",
-      "n": "SM187",
+      "pid": 180263,
+      "name": "Hitmonchan - 2 (Best of Game 2 Promo)",
+      "n": "002",
       "rarity": "Promo",
-      "market": 31.25,
-      "low": 12.86,
+      "market": 35,
+      "low": 240,
+      "sub": "Normal"
+    },
+    {
+      "pid": 211512,
+      "name": "Primal Groudon EX - 86/160",
+      "n": "086/160",
+      "rarity": "Promo",
+      "market": 34.93,
+      "low": 26.24,
       "sub": "Holofoil"
     },
     {
@@ -307,44 +334,8 @@
       "name": "M Garchomp EX - XY168",
       "n": "XY168",
       "rarity": "Promo",
-      "market": 30.66,
-      "low": 31,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211428,
-      "name": "Deoxys EX - 53/116 (Plasma Freeze)",
-      "n": "053/116",
-      "rarity": "Promo",
-      "market": 30,
-      "low": 16,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211501,
-      "name": "Mewtwo EX - 54/99",
-      "n": "054/099",
-      "rarity": "Promo",
-      "market": 29.33,
-      "low": 20,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 131869,
-      "name": "Arcanine BREAK - XY180 (XY Black Star Promos)",
-      "n": "XY180",
-      "rarity": "Promo",
-      "market": 28.65,
-      "low": 20,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 260878,
-      "name": "Mimikyu (Delta Species) - SWSH136",
-      "n": "SWSH136",
-      "rarity": "Promo",
-      "market": 28.63,
-      "low": 27.18,
+      "market": 34.51,
+      "low": 50,
       "sub": "Holofoil"
     },
     {
@@ -352,98 +343,17 @@
       "name": "Pikachu - 58/102",
       "n": "058/102",
       "rarity": "Promo",
-      "market": 28.09,
-      "low": 34.99,
+      "market": 34.49,
+      "low": 31.1,
       "sub": "Normal"
     },
     {
-      "pid": 211416,
-      "name": "M Blaziken EX - XY86",
-      "n": "XY86",
+      "pid": 211466,
+      "name": "M Swampert EX - XY87",
+      "n": "XY87",
       "rarity": "Promo",
-      "market": 27.47,
-      "low": 15,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 196348,
-      "name": "Reshiram & Charizard GX - SM201",
-      "n": "SM201",
-      "rarity": "Promo",
-      "market": 27.47,
-      "low": 16.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211427,
-      "name": "Darkrai - DP24 (DP Black Star Promos)",
-      "n": "DP24",
-      "rarity": "Promo",
-      "market": 26.63,
-      "low": 49.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211425,
-      "name": "Darkrai - BW73 (BW Black Star Promos)",
-      "n": "BW73",
-      "rarity": "Promo",
-      "market": 26.51,
-      "low": 59.97,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152931,
-      "name": "Espeon GX - SM35 (SM Black Star Promos)",
-      "n": "SM35",
-      "rarity": "Promo",
-      "market": 25.51,
-      "low": 14,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211505,
-      "name": "Regigigas - DP40",
-      "n": "DP40",
-      "rarity": "Promo",
-      "market": 25,
-      "low": 55,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 183564,
-      "name": "Flareon GX - SM171 (SM Black Star Promo)",
-      "n": "SM171",
-      "rarity": "Promo",
-      "market": 24.25,
-      "low": 25.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 148152,
-      "name": "Charizard GX - SM60 (SM Black Star Promos)",
-      "n": "SM60",
-      "rarity": "Promo",
-      "market": 24.2,
-      "low": 9.34,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152932,
-      "name": "Umbreon GX - SM36",
-      "n": "SM36",
-      "rarity": "Promo",
-      "market": 24.19,
-      "low": 19.32,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169940,
-      "name": "Gengar EX - 34/119",
-      "n": "034/119",
-      "rarity": "Promo",
-      "market": 23.3,
-      "low": 17.77,
+      "market": 34.14,
+      "low": 15.49,
       "sub": "Holofoil"
     },
     {
@@ -451,44 +361,152 @@
       "name": "Espeon & Deoxys GX Oversized - SM240 (SM Black Star Promo)",
       "n": "SM240",
       "rarity": "Promo",
-      "market": 21.83,
-      "low": 19.95,
+      "market": 32.33,
+      "low": 25,
       "sub": "Holofoil"
     },
     {
-      "pid": 205164,
-      "name": "Charizard & Braixen GX - SM230 (SM Black Star Promo)",
-      "n": "SM230",
+      "pid": 260878,
+      "name": "Mimikyu (Delta Species) - SWSH136",
+      "n": "SWSH136",
       "rarity": "Promo",
-      "market": 21.3,
-      "low": 6.74,
+      "market": 32.13,
+      "low": 32.13,
       "sub": "Holofoil"
     },
     {
-      "pid": 211429,
-      "name": "Dialga - DP26 (DP Black Star Promo)",
-      "n": "DP26",
+      "pid": 211428,
+      "name": "Deoxys EX - 53/116 (Plasma Freeze)",
+      "n": "053/116",
       "rarity": "Promo",
-      "market": 20.9,
-      "low": 9,
+      "market": 31.5,
+      "low": 16,
       "sub": "Holofoil"
     },
     {
-      "pid": 211466,
-      "name": "M Swampert EX - XY87",
-      "n": "XY87",
+      "pid": 164235,
+      "name": "Raikou, Entei & Suicune",
+      "n": null,
       "rarity": "Promo",
-      "market": 20.69,
+      "market": 31.24,
+      "low": 20,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 185988,
+      "name": "Alolan Marowak GX - SM187",
+      "n": "SM187",
+      "rarity": "Promo",
+      "market": 29.81,
+      "low": 13.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211425,
+      "name": "Darkrai - BW73 (BW Black Star Promos)",
+      "n": "BW73",
+      "rarity": "Promo",
+      "market": 29.7,
+      "low": 19.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211501,
+      "name": "Mewtwo EX - 54/99",
+      "n": "054/099",
+      "rarity": "Promo",
+      "market": 29.45,
+      "low": 20,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211416,
+      "name": "M Blaziken EX - XY86",
+      "n": "XY86",
+      "rarity": "Promo",
+      "market": 28.97,
       "low": 15,
       "sub": "Holofoil"
     },
     {
-      "pid": 198773,
-      "name": "Mewtwo EX - 61/162",
-      "n": "061/162",
+      "pid": 131869,
+      "name": "Arcanine BREAK - XY180 (XY Black Star Promos)",
+      "n": "XY180",
       "rarity": "Promo",
-      "market": 20,
-      "low": 17,
+      "market": 27.25,
+      "low": 16,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 170121,
+      "name": "Tornadus, Thundurus & Landorus (Forces of Nature Promo)",
+      "n": null,
+      "rarity": "Promo",
+      "market": 27.21,
+      "low": 31.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 148152,
+      "name": "Charizard GX - SM60 (SM Black Star Promos)",
+      "n": "SM60",
+      "rarity": "Promo",
+      "market": 25.98,
+      "low": 10.32,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169940,
+      "name": "Gengar EX - 34/119",
+      "n": "034/119",
+      "rarity": "Promo",
+      "market": 25.64,
+      "low": 17.85,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 183564,
+      "name": "Flareon GX - SM171 (SM Black Star Promo)",
+      "n": "SM171",
+      "rarity": "Promo",
+      "market": 25.12,
+      "low": 25.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152931,
+      "name": "Espeon GX - SM35 (SM Black Star Promos)",
+      "n": "SM35",
+      "rarity": "Promo",
+      "market": 25.04,
+      "low": 25.51,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152932,
+      "name": "Umbreon GX - SM36",
+      "n": "SM36",
+      "rarity": "Promo",
+      "market": 24.41,
+      "low": 20.26,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 147232,
+      "name": "Rayquaza EX - XY66",
+      "n": "XY66",
+      "rarity": "Promo",
+      "market": 23.25,
+      "low": 110,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169944,
+      "name": "Ho-Oh GX - SM80 (SM Black Star Promo)",
+      "n": "SM80",
+      "rarity": "Promo",
+      "market": 22.36,
+      "low": 19.96,
       "sub": "Holofoil"
     },
     {
@@ -496,8 +514,35 @@
       "name": "Pikachu V - 043/185 (Vivid Voltage Stamped)",
       "n": "043/185",
       "rarity": "Promo",
-      "market": 20,
-      "low": 17,
+      "market": 22,
+      "low": 30,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 198773,
+      "name": "Mewtwo EX - 61/162",
+      "n": "061/162",
+      "rarity": "Promo",
+      "market": 21,
+      "low": 13.2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 205164,
+      "name": "Charizard & Braixen GX - SM230 (SM Black Star Promo)",
+      "n": "SM230",
+      "rarity": "Promo",
+      "market": 20.64,
+      "low": 7.42,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 274414,
+      "name": "Hisuian Decidueye VSTAR - 084/189",
+      "n": "084/189",
+      "rarity": "Promo",
+      "market": 19.99,
+      "low": 19.99,
       "sub": "Holofoil"
     },
     {
@@ -506,7 +551,7 @@
       "n": "036/098",
       "rarity": "Promo",
       "market": 19.99,
-      "low": 15,
+      "low": 12.09,
       "sub": "Holofoil"
     },
     {
@@ -514,89 +559,8 @@
       "name": "Lunala GX - SM103",
       "n": "SM103",
       "rarity": "Promo",
-      "market": 19.99,
-      "low": 9.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169944,
-      "name": "Ho-Oh GX - SM80 (SM Black Star Promo)",
-      "n": "SM80",
-      "rarity": "Promo",
-      "market": 19.64,
-      "low": 18,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152946,
-      "name": "M Tyranitar EX - 43/98",
-      "n": "043/098",
-      "rarity": "Promo",
-      "market": 19.51,
-      "low": 11.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 147232,
-      "name": "Rayquaza EX - XY66",
-      "n": "XY66",
-      "rarity": "Promo",
-      "market": 19.44,
-      "low": 8,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211496,
-      "name": "Salamence GX - SM139 (SM Black Star Promo)",
-      "n": "SM139",
-      "rarity": "Promo",
-      "market": 19.31,
-      "low": 12.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 257708,
-      "name": "Vaporeon VMAX - SWSH182",
-      "n": "SWSH182",
-      "rarity": "Promo",
-      "market": 18.66,
-      "low": 15,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 183568,
-      "name": "Vaporeon GX - SM172",
-      "n": "SM172",
-      "rarity": "Promo",
-      "market": 18.36,
-      "low": 19.27,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152939,
-      "name": "M Lucario EX - 55a/111",
-      "n": "055a/111",
-      "rarity": "Promo",
-      "market": 18.15,
-      "low": 12.24,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 173081,
-      "name": "Tyrantrum EX - XY70",
-      "n": "XY70",
-      "rarity": "Promo",
-      "market": 18.13,
-      "low": 7.92,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 185252,
-      "name": "Charizard GX - SM195 (SM Black Star Promo)",
-      "n": "SM195",
-      "rarity": "Promo",
-      "market": 18.12,
-      "low": 8.45,
+      "market": 19.97,
+      "low": 6.21,
       "sub": "Holofoil"
     },
     {
@@ -604,17 +568,107 @@
       "name": "Solgaleo GX - SM104",
       "n": "SM104",
       "rarity": "Promo",
-      "market": 17.8,
-      "low": 13.91,
+      "market": 19.92,
+      "low": 5.98,
       "sub": "Holofoil"
     },
     {
-      "pid": 207497,
-      "name": "Alolan Sandslash GX - SM236",
-      "n": "SM236",
+      "pid": 183568,
+      "name": "Vaporeon GX - SM172",
+      "n": "SM172",
       "rarity": "Promo",
-      "market": 17.79,
-      "low": 5.77,
+      "market": 19.6,
+      "low": 15,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 257708,
+      "name": "Vaporeon VMAX - SWSH182",
+      "n": "SWSH182",
+      "rarity": "Promo",
+      "market": 19.53,
+      "low": 18.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152946,
+      "name": "M Tyranitar EX - 43/98",
+      "n": "043/098",
+      "rarity": "Promo",
+      "market": 19.23,
+      "low": 13.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 196348,
+      "name": "Reshiram & Charizard GX - SM201",
+      "n": "SM201",
+      "rarity": "Promo",
+      "market": 18.97,
+      "low": 16.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 253399,
+      "name": "Snorlax VMAX - 142/202",
+      "n": "142/202",
+      "rarity": "Ultra Rare",
+      "market": 18.61,
+      "low": 17.23,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 191625,
+      "name": "Mewtwo GX - SM196",
+      "n": "SM196",
+      "rarity": "Promo",
+      "market": 18.58,
+      "low": 13.21,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 257710,
+      "name": "Jolteon VMAX - SWSH184",
+      "n": "SWSH184",
+      "rarity": "Promo",
+      "market": 18.3,
+      "low": 16.29,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 147233,
+      "name": "M Mawile EX - XY104",
+      "n": "XY104",
+      "rarity": "Promo",
+      "market": 18.3,
+      "low": 12.03,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 147234,
+      "name": "Ho-Oh BREAK - XY154 (XY Black Star Promo)",
+      "n": "XY154",
+      "rarity": "Promo",
+      "market": 18.27,
+      "low": 4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211496,
+      "name": "Salamence GX - SM139 (SM Black Star Promo)",
+      "n": "SM139",
+      "rarity": "Promo",
+      "market": 18.21,
+      "low": 12.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 173081,
+      "name": "Tyrantrum EX - XY70",
+      "n": "XY70",
+      "rarity": "Promo",
+      "market": 18.17,
+      "low": 0.1,
       "sub": "Holofoil"
     },
     {
@@ -622,7 +676,7 @@
       "name": "Aurorus EX - XY102 (XY Black Star Promos)",
       "n": "XY102",
       "rarity": "Promo",
-      "market": 16.95,
+      "market": 17.95,
       "low": 7.8,
       "sub": "Holofoil"
     },
@@ -631,35 +685,17 @@
       "name": "M Metagross EX - XY35",
       "n": "XY35",
       "rarity": "Promo",
-      "market": 16.76,
-      "low": 14.14,
+      "market": 17.9,
+      "low": 10,
       "sub": "Holofoil"
     },
     {
-      "pid": 147233,
-      "name": "M Mawile EX - XY104",
-      "n": "XY104",
+      "pid": 207497,
+      "name": "Alolan Sandslash GX - SM236",
+      "n": "SM236",
       "rarity": "Promo",
-      "market": 16.47,
-      "low": 20.59,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 191625,
-      "name": "Mewtwo GX - SM196",
-      "n": "SM196",
-      "rarity": "Promo",
-      "market": 16.37,
-      "low": 11.44,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 257710,
-      "name": "Jolteon VMAX - SWSH184",
-      "n": "SWSH184",
-      "rarity": "Promo",
-      "market": 16.3,
-      "low": 16.28,
+      "market": 17.83,
+      "low": 7.15,
       "sub": "Holofoil"
     },
     {
@@ -667,17 +703,17 @@
       "name": "Palkia - DP27",
       "n": "DP27",
       "rarity": "Promo",
-      "market": 15.99,
-      "low": 18,
+      "market": 17.5,
+      "low": 31,
       "sub": "Holofoil"
     },
     {
-      "pid": 211464,
-      "name": "Rayquaza EX - XY69",
-      "n": "XY69",
+      "pid": 185252,
+      "name": "Charizard GX - SM195 (SM Black Star Promo)",
+      "n": "SM195",
       "rarity": "Promo",
-      "market": 15.83,
-      "low": 6.74,
+      "market": 17.14,
+      "low": 8.45,
       "sub": "Holofoil"
     },
     {
@@ -685,8 +721,17 @@
       "name": "Jolteon GX - SM173 (SM Black Star Promo)",
       "n": "SM173",
       "rarity": "Promo",
-      "market": 15.65,
-      "low": 9.95,
+      "market": 16.99,
+      "low": 12,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152939,
+      "name": "M Lucario EX - 55a/111",
+      "n": "055a/111",
+      "rarity": "Promo",
+      "market": 16.92,
+      "low": 12.2,
       "sub": "Holofoil"
     },
     {
@@ -694,17 +739,17 @@
       "name": "Charizard EX - XY17 (XY Black Star Promos)",
       "n": "XY17",
       "rarity": "Promo",
-      "market": 15.54,
+      "market": 16.2,
       "low": 11.98,
       "sub": "Holofoil"
     },
     {
-      "pid": 162043,
-      "name": "Lucario GX - SM100",
-      "n": "SM100",
+      "pid": 179036,
+      "name": "Reshiram, Zekrom & Kyurem",
+      "n": null,
       "rarity": "Promo",
-      "market": 15.3,
-      "low": 2.02,
+      "market": 16,
+      "low": 5,
       "sub": "Holofoil"
     },
     {
@@ -712,35 +757,26 @@
       "name": "Flareon VMAX - SWSH180",
       "n": "SWSH180",
       "rarity": "Promo",
-      "market": 15.29,
-      "low": 14.09,
+      "market": 15.93,
+      "low": 14.49,
       "sub": "Holofoil"
     },
     {
-      "pid": 152944,
-      "name": "Charizard EX - 11/106",
-      "n": "011/106",
+      "pid": 180717,
+      "name": "Zoroark BW - BW19",
+      "n": "BW19",
       "rarity": "Promo",
-      "market": 15.17,
-      "low": 9.27,
+      "market": 15.63,
+      "low": 11.92,
       "sub": "Holofoil"
     },
     {
-      "pid": 253399,
-      "name": "Snorlax VMAX - 142/202",
-      "n": "142/202",
-      "rarity": "Ultra Rare",
-      "market": 15.16,
-      "low": 12,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 170121,
-      "name": "Tornadus, Thundurus & Landorus (Forces of Nature Promo)",
-      "n": null,
+      "pid": 131863,
+      "name": "Dragonite EX - 74/111",
+      "n": "074/111",
       "rarity": "Promo",
-      "market": 15,
-      "low": 31.98,
+      "market": 15.02,
+      "low": 6.23,
       "sub": "Holofoil"
     },
     {
@@ -762,201 +798,12 @@
       "sub": "Holofoil"
     },
     {
-      "pid": 147234,
-      "name": "Ho-Oh BREAK - XY154 (XY Black Star Promo)",
-      "n": "XY154",
-      "rarity": "Promo",
-      "market": 14.77,
-      "low": 7.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 179036,
-      "name": "Reshiram, Zekrom & Kyurem",
-      "n": null,
-      "rarity": "Promo",
-      "market": 14.25,
-      "low": 12,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 211490,
-      "name": "Victini - 15/101",
-      "n": "015/101",
-      "rarity": "Promo",
-      "market": 13.99,
-      "low": 49.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 180717,
-      "name": "Zoroark BW - BW19",
-      "n": "BW19",
-      "rarity": "Promo",
-      "market": 13.85,
-      "low": 8,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 131863,
-      "name": "Dragonite EX - 74/111",
-      "n": "074/111",
-      "rarity": "Promo",
-      "market": 13.65,
-      "low": 6.28,
-      "sub": "Holofoil"
-    },
-    {
       "pid": 284277,
       "name": "Arceus VSTAR - 123/172",
       "n": "123/172",
       "rarity": "Promo",
-      "market": 13.53,
+      "market": 14.88,
       "low": 11,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 251100,
-      "name": "Pikachu V-UNION",
-      "n": null,
-      "rarity": "Promo",
-      "market": 13.5,
-      "low": 7.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 260877,
-      "name": "Light Toxtricity - SWSH137",
-      "n": "SWSH137",
-      "rarity": "Promo",
-      "market": 13.08,
-      "low": 12.45,
-      "sub": "Normal"
-    },
-    {
-      "pid": 211457,
-      "name": "Keldeo EX - 49/99",
-      "n": "049/099",
-      "rarity": "Promo",
-      "market": 13,
-      "low": 10,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 127168,
-      "name": "Shadow Lugia (Nintendo World Promo)",
-      "n": null,
-      "rarity": "Promo",
-      "market": 13,
-      "low": 366.99,
-      "sub": "Normal"
-    },
-    {
-      "pid": 131864,
-      "name": "Snorlax GX - SM05",
-      "n": "SM05",
-      "rarity": "Promo",
-      "market": 12.19,
-      "low": 5,
-      "sub": "Normal"
-    },
-    {
-      "pid": 169945,
-      "name": "Incineroar GX - SM38 (SM Black Star Promo)",
-      "n": "SM38",
-      "rarity": "Promo",
-      "market": 12.15,
-      "low": 6,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152934,
-      "name": "Flygon EX - XY61 (XY Black Star Promo)",
-      "n": "XY61",
-      "rarity": "Promo",
-      "market": 11.95,
-      "low": 1.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 156258,
-      "name": "Alolan Raichu - SM65",
-      "n": "SM65",
-      "rarity": "Promo",
-      "market": 11.85,
-      "low": 8.44,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 141939,
-      "name": "Ash-Greninja EX - XY133 (XY Black Star Promos)",
-      "n": "XY133",
-      "rarity": "Promo",
-      "market": 11.66,
-      "low": 4.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 185249,
-      "name": "Melmetal GX - SM178",
-      "n": "SM178",
-      "rarity": "Promo",
-      "market": 11.65,
-      "low": 6.28,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169948,
-      "name": "M Sharpedo EX - XY200",
-      "n": "XY200",
-      "rarity": "Promo",
-      "market": 11.27,
-      "low": 7.3,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 185251,
-      "name": "Greninja GX - SM197 (SM Black Star Promo)",
-      "n": "SM197",
-      "rarity": "Promo",
-      "market": 11.22,
-      "low": 8.51,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 147236,
-      "name": "M Beedrill EX - XY158",
-      "n": "XY158",
-      "rarity": "Promo",
-      "market": 11.16,
-      "low": 7,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 250251,
-      "name": "Greninja V-UNION",
-      "n": null,
-      "rarity": "Promo",
-      "market": 11.13,
-      "low": 10.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 155600,
-      "name": "Guzzlord GX - 63a/111",
-      "n": "063a/111",
-      "rarity": "Promo",
-      "market": 11,
-      "low": 8.09,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 193278,
-      "name": "Blastoise GX - SM189 (Black Star Promos)",
-      "n": "SM189",
-      "rarity": "Promo",
-      "market": 10.8,
-      "low": 7.17,
       "sub": "Holofoil"
     },
     {
@@ -964,8 +811,62 @@
       "name": "Rayquaza VMAX - 111/203",
       "n": "111/203",
       "rarity": "Promo",
-      "market": 10.69,
-      "low": 11.48,
+      "market": 14.75,
+      "low": 11.44,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152944,
+      "name": "Charizard EX - 11/106",
+      "n": "011/106",
+      "rarity": "Promo",
+      "market": 14.38,
+      "low": 8.09,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 174495,
+      "name": "Zygarde GX - SM122",
+      "n": "SM122",
+      "rarity": "Promo",
+      "market": 14.27,
+      "low": 15,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 260877,
+      "name": "Light Toxtricity - SWSH137",
+      "n": "SWSH137",
+      "rarity": "Promo",
+      "market": 14.11,
+      "low": 13.55,
+      "sub": "Normal"
+    },
+    {
+      "pid": 211457,
+      "name": "Keldeo EX - 49/99",
+      "n": "049/099",
+      "rarity": "Promo",
+      "market": 13.95,
+      "low": 2.3,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169948,
+      "name": "M Sharpedo EX - XY200",
+      "n": "XY200",
+      "rarity": "Promo",
+      "market": 13.25,
+      "low": 9.15,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 185249,
+      "name": "Melmetal GX - SM178",
+      "n": "SM178",
+      "rarity": "Promo",
+      "market": 13.2,
+      "low": 5.46,
       "sub": "Holofoil"
     },
     {
@@ -973,8 +874,89 @@
       "name": "M Absol EX - XY63",
       "n": "XY63",
       "rarity": "Promo",
-      "market": 10.5,
-      "low": 6.96,
+      "market": 13.05,
+      "low": 5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 131864,
+      "name": "Snorlax GX - SM05",
+      "n": "SM05",
+      "rarity": "Promo",
+      "market": 12.95,
+      "low": 8,
+      "sub": "Normal"
+    },
+    {
+      "pid": 198533,
+      "name": "Trevenant & Dusknoir GX - SM217",
+      "n": "SM217",
+      "rarity": "Promo",
+      "market": 12.5,
+      "low": 8,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169945,
+      "name": "Incineroar GX - SM38 (SM Black Star Promo)",
+      "n": "SM38",
+      "rarity": "Promo",
+      "market": 12.4,
+      "low": 8,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 250251,
+      "name": "Greninja V-UNION",
+      "n": null,
+      "rarity": "Promo",
+      "market": 12.39,
+      "low": 10.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 141939,
+      "name": "Ash-Greninja EX - XY133 (XY Black Star Promos)",
+      "n": "XY133",
+      "rarity": "Promo",
+      "market": 12.28,
+      "low": 4.72,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 156258,
+      "name": "Alolan Raichu - SM65",
+      "n": "SM65",
+      "rarity": "Promo",
+      "market": 12.15,
+      "low": 16.91,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 155600,
+      "name": "Guzzlord GX - 63a/111",
+      "n": "063a/111",
+      "rarity": "Promo",
+      "market": 12.1,
+      "low": 11.55,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 162043,
+      "name": "Lucario GX - SM100",
+      "n": "SM100",
+      "rarity": "Promo",
+      "market": 11.97,
+      "low": 2.02,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 250252,
+      "name": "Mewtwo V-UNION",
+      "n": null,
+      "rarity": "Promo",
+      "market": 11.72,
+      "low": 8.64,
       "sub": "Holofoil"
     },
     {
@@ -982,17 +964,53 @@
       "name": "M Aerodactyl EX - XY98",
       "n": "XY98",
       "rarity": "Promo",
-      "market": 10.44,
-      "low": 6.98,
+      "market": 11.68,
+      "low": 7.76,
       "sub": "Holofoil"
     },
     {
-      "pid": 198532,
-      "name": "Porygon-Z GX - SM216 (SM Black Star Promo)",
-      "n": "SM216",
+      "pid": 152934,
+      "name": "Flygon EX - XY61 (XY Black Star Promo)",
+      "n": "XY61",
       "rarity": "Promo",
-      "market": 10.1,
-      "low": 3.37,
+      "market": 11.66,
+      "low": 1.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211429,
+      "name": "Dialga - DP26 (DP Black Star Promo)",
+      "n": "DP26",
+      "rarity": "Promo",
+      "market": 11.48,
+      "low": 13,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 251100,
+      "name": "Pikachu V-UNION",
+      "n": null,
+      "rarity": "Promo",
+      "market": 11.43,
+      "low": 7.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 147236,
+      "name": "M Beedrill EX - XY158",
+      "n": "XY158",
+      "rarity": "Promo",
+      "market": 11.26,
+      "low": 7,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 148409,
+      "name": "Primarina GX - SM39",
+      "n": "SM39",
+      "rarity": "Promo",
+      "market": 11.23,
+      "low": 6,
       "sub": "Holofoil"
     },
     {
@@ -1000,8 +1018,80 @@
       "name": "Empoleon BREAK - XY134 (XY Black Star Promos)",
       "n": "XY134",
       "rarity": "Promo",
-      "market": 10.05,
-      "low": 5.97,
+      "market": 11.16,
+      "low": 7,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 185251,
+      "name": "Greninja GX - SM197 (SM Black Star Promo)",
+      "n": "SM197",
+      "rarity": "Promo",
+      "market": 11.13,
+      "low": 10.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 227624,
+      "name": "Dragonite EX - 72/108",
+      "n": "072/108",
+      "rarity": "Promo",
+      "market": 11.12,
+      "low": 6.77,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 149389,
+      "name": "Buzzwole GX - SM69 (SM Black Star Promos)",
+      "n": "SM69",
+      "rarity": "Promo",
+      "market": 10.77,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169950,
+      "name": "Mewtwo EX - XY183",
+      "n": "XY183",
+      "rarity": "Promo",
+      "market": 10.69,
+      "low": 4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 253395,
+      "name": "Reshiram & Charizard GX - SM247",
+      "n": "SM247",
+      "rarity": "Promo",
+      "market": 10.61,
+      "low": 6.85,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 253398,
+      "name": "Pikachu & Zekrom GX - SM248",
+      "n": "SM248",
+      "rarity": "Promo",
+      "market": 10.58,
+      "low": 5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 198532,
+      "name": "Porygon-Z GX - SM216 (SM Black Star Promo)",
+      "n": "SM216",
+      "rarity": "Promo",
+      "market": 10.49,
+      "low": 3.37,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 193278,
+      "name": "Blastoise GX - SM189 (Black Star Promos)",
+      "n": "SM189",
+      "rarity": "Promo",
+      "market": 10.25,
+      "low": 7.17,
       "sub": "Holofoil"
     },
     {
@@ -1009,8 +1099,17 @@
       "name": "Iron Crown ex - 081/162",
       "n": "081/162",
       "rarity": "Promo",
-      "market": 10.05,
-      "low": 7.99,
+      "market": 10.21,
+      "low": 10,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 191618,
+      "name": "Dawn Wings Necrozma GX - 63/156 (Ultra Prism)",
+      "n": "063/156",
+      "rarity": "Promo",
+      "market": 9.99,
+      "low": 5.33,
       "sub": "Holofoil"
     },
     {
@@ -1018,7 +1117,7 @@
       "name": "Kommo-o GX - SM71 (SM Black Star Promo)",
       "n": "SM71",
       "rarity": "Promo",
-      "market": 9.98,
+      "market": 9.99,
       "low": 6.5,
       "sub": "Holofoil"
     },
@@ -1028,25 +1127,7 @@
       "n": "XY25",
       "rarity": "Promo",
       "market": 9.97,
-      "low": 7,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 148409,
-      "name": "Primarina GX - SM39",
-      "n": "SM39",
-      "rarity": "Promo",
-      "market": 9.97,
-      "low": 6,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 450094,
-      "name": "Kyurem V - 048/196",
-      "n": "048/196",
-      "rarity": "Promo",
-      "market": 9.94,
-      "low": 8.13,
+      "low": 5,
       "sub": "Holofoil"
     },
     {
@@ -1054,35 +1135,8 @@
       "name": "Charizard GX - SM211 (SM Black Star Promo)",
       "n": "SM211",
       "rarity": "Promo",
-      "market": 9.93,
+      "market": 9.87,
       "low": 4.87,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 250252,
-      "name": "Mewtwo V-UNION",
-      "n": null,
-      "rarity": "Promo",
-      "market": 9.71,
-      "low": 8.48,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169950,
-      "name": "Mewtwo EX - XY183",
-      "n": "XY183",
-      "rarity": "Promo",
-      "market": 9.7,
-      "low": 5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 253398,
-      "name": "Pikachu & Zekrom GX - SM248",
-      "n": "SM248",
-      "rarity": "Promo",
-      "market": 9.33,
-      "low": 5,
       "sub": "Holofoil"
     },
     {
@@ -1090,71 +1144,8 @@
       "name": "Blastoise VMAX - SWSH103",
       "n": "SWSH103",
       "rarity": "Promo",
-      "market": 9.1,
-      "low": 4.01,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 173082,
-      "name": "Garchomp EX - XY09 (XY Black Star Promo)",
-      "n": "XY09",
-      "rarity": "Promo",
-      "market": 9,
-      "low": 3.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 253395,
-      "name": "Reshiram & Charizard GX - SM247",
-      "n": "SM247",
-      "rarity": "Promo",
-      "market": 8.99,
-      "low": 7.96,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169946,
-      "name": "Lunala GX - 66/149",
-      "n": "066/149",
-      "rarity": "Promo",
-      "market": 8.89,
-      "low": 3,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169947,
-      "name": "M Camerupt EX - XY198",
-      "n": "XY198",
-      "rarity": "Promo",
-      "market": 8.87,
-      "low": 2.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 227625,
-      "name": "Mewtwo EX - 52/108",
-      "n": "052/108",
-      "rarity": "Promo",
-      "market": 8.83,
-      "low": 4.07,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 200274,
-      "name": "Pikachu GX - SM232",
-      "n": "SM232",
-      "rarity": "Promo",
-      "market": 8.77,
-      "low": 5.39,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 564284,
-      "name": "Raging Bolt ex - 123/162",
-      "n": "123/162",
-      "rarity": "Promo",
-      "market": 8.53,
-      "low": 5.99,
+      "market": 9.55,
+      "low": 6.74,
       "sub": "Holofoil"
     },
     {
@@ -1162,44 +1153,35 @@
       "name": "Tapu Lele GX - 60a/145",
       "n": "060a/145",
       "rarity": "Promo",
-      "market": 8.33,
-      "low": 6,
+      "market": 9.43,
+      "low": 8,
       "sub": "Holofoil"
     },
     {
-      "pid": 234375,
-      "name": "Venusaur VMAX - SWSH102",
-      "n": "SWSH102",
+      "pid": 564284,
+      "name": "Raging Bolt ex - 123/162",
+      "n": "123/162",
       "rarity": "Promo",
-      "market": 8.33,
-      "low": 6,
+      "market": 9.33,
+      "low": 9.31,
       "sub": "Holofoil"
     },
     {
-      "pid": 651982,
-      "name": "Blaziken ex",
-      "n": "024/159",
-      "rarity": "Double Rare",
-      "market": 8.19,
-      "low": 4.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 220755,
-      "name": "Cinderace V - SWSH015",
-      "n": "SWSH015",
+      "pid": 227625,
+      "name": "Mewtwo EX - 52/108",
+      "n": "052/108",
       "rarity": "Promo",
-      "market": 8.19,
-      "low": 5.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 191545,
-      "name": "Gallade EX - XY45 (XY Black Star Promo)",
-      "n": "XY45",
-      "rarity": "Promo",
-      "market": 7.97,
+      "market": 9.07,
       "low": 4.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169947,
+      "name": "M Camerupt EX - XY198",
+      "n": "XY198",
+      "rarity": "Promo",
+      "market": 8.97,
+      "low": 1.55,
       "sub": "Holofoil"
     },
     {
@@ -1207,98 +1189,8 @@
       "name": "Scizor EX - 76/122",
       "n": "076/122",
       "rarity": "Promo",
-      "market": 7.93,
-      "low": 4.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 227624,
-      "name": "Dragonite EX - 72/108",
-      "n": "072/108",
-      "rarity": "Promo",
-      "market": 7.55,
-      "low": 3.77,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 149387,
-      "name": "Zoroark GX - SM84",
-      "n": "SM84",
-      "rarity": "Promo",
-      "market": 7.42,
-      "low": 3.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 595035,
-      "name": "Terapagos & Friends",
-      "n": null,
-      "rarity": "Promo",
-      "market": 7.15,
-      "low": 1.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 174495,
-      "name": "Zygarde GX - SM122",
-      "n": "SM122",
-      "rarity": "Promo",
-      "market": 7.13,
-      "low": 14.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169951,
-      "name": "Solgaleo GX - 89/149",
-      "n": "089/149",
-      "rarity": "Promo",
-      "market": 6.97,
-      "low": 4.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 260879,
-      "name": "Hydreigon C - SWSH138",
-      "n": "SWSH138",
-      "rarity": "Promo",
-      "market": 6.92,
-      "low": 6.92,
-      "sub": "Normal"
-    },
-    {
-      "pid": 652029,
-      "name": "Charizard ex - 054/091",
-      "n": "054/091",
-      "rarity": "Double Rare",
-      "market": 6.81,
-      "low": 5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 205168,
-      "name": "Raichu GX - SM213",
-      "n": "SM213",
-      "rarity": "Promo",
-      "market": 6.74,
-      "low": 2.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 257780,
-      "name": "Pikachu - 58/102 (25th Anniversary)",
-      "n": "58/102",
-      "rarity": "Promo",
-      "market": 6.72,
-      "low": 4.95,
-      "sub": "Normal"
-    },
-    {
-      "pid": 152605,
-      "name": "Silvally GX - SM91",
-      "n": "SM91",
-      "rarity": "Promo",
-      "market": 6.67,
-      "low": 4,
+      "market": 8.84,
+      "low": 5.25,
       "sub": "Holofoil"
     },
     {
@@ -1306,17 +1198,107 @@
       "name": "Kingdra EX - 73/124",
       "n": "073/124",
       "rarity": "Promo",
-      "market": 6.44,
-      "low": 4.99,
+      "market": 8.64,
+      "low": 3.73,
       "sub": "Holofoil"
     },
     {
-      "pid": 169938,
-      "name": "Darkrai GX - 88a/147",
-      "n": "088a/147",
+      "pid": 205467,
+      "name": "Meowth VMAX - SWSH005",
+      "n": "SWSH005",
       "rarity": "Promo",
-      "market": 6.43,
-      "low": 3.99,
+      "market": 8.6,
+      "low": 1.4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 595035,
+      "name": "Terapagos & Friends",
+      "n": null,
+      "rarity": "Promo",
+      "market": 8.56,
+      "low": 1.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 263260,
+      "name": "Leafeon VSTAR - SWSH195",
+      "n": "SWSH195",
+      "rarity": "Promo",
+      "market": 8.44,
+      "low": 4.2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 200274,
+      "name": "Pikachu GX - SM232",
+      "n": "SM232",
+      "rarity": "Promo",
+      "market": 8.21,
+      "low": 5.39,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 234375,
+      "name": "Venusaur VMAX - SWSH102",
+      "n": "SWSH102",
+      "rarity": "Promo",
+      "market": 8.12,
+      "low": 7.49,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 450094,
+      "name": "Kyurem V - 048/196",
+      "n": "048/196",
+      "rarity": "Promo",
+      "market": 8.07,
+      "low": 9.94,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 220755,
+      "name": "Cinderace V - SWSH015",
+      "n": "SWSH015",
+      "rarity": "Promo",
+      "market": 7.93,
+      "low": 4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 475655,
+      "name": "Miraidon ex",
+      "n": "081/198",
+      "rarity": "Ultra Rare",
+      "market": 7.85,
+      "low": 47.9,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 257780,
+      "name": "Pikachu - 58/102 (25th Anniversary)",
+      "n": "58/102",
+      "rarity": "Promo",
+      "market": 7.65,
+      "low": 6.05,
+      "sub": "Normal"
+    },
+    {
+      "pid": 205168,
+      "name": "Raichu GX - SM213",
+      "n": "SM213",
+      "rarity": "Promo",
+      "market": 7.62,
+      "low": 3,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 651982,
+      "name": "Blaziken ex",
+      "n": "024/159",
+      "rarity": "Double Rare",
+      "market": 7.35,
+      "low": 5,
       "sub": "Holofoil"
     },
     {
@@ -1324,16 +1306,142 @@
       "name": "Rillaboom V - SWSH014",
       "n": "SWSH014",
       "rarity": "Promo",
-      "market": 6.38,
+      "market": 7.33,
+      "low": 4.97,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 211464,
+      "name": "Rayquaza EX - XY69",
+      "n": "XY69",
+      "rarity": "Promo",
+      "market": 7.19,
+      "low": 59.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 250253,
+      "name": "Zacian V-UNION",
+      "n": null,
+      "rarity": "Promo",
+      "market": 7.19,
+      "low": 4.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 155588,
+      "name": "Raichu GX - SM90",
+      "n": "SM90",
+      "rarity": "Promo",
+      "market": 7.18,
       "low": 4.5,
       "sub": "Holofoil"
     },
     {
-      "pid": 149389,
-      "name": "Buzzwole GX - SM69 (SM Black Star Promos)",
-      "n": "SM69",
+      "pid": 149387,
+      "name": "Zoroark GX - SM84",
+      "n": "SM84",
       "rarity": "Promo",
-      "market": 6.29,
+      "market": 7.06,
+      "low": 2.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 263261,
+      "name": "Glaceon VSTAR - SWSH197",
+      "n": "SWSH197",
+      "rarity": "Promo",
+      "market": 6.89,
+      "low": 2.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 191545,
+      "name": "Gallade EX - XY45 (XY Black Star Promo)",
+      "n": "XY45",
+      "rarity": "Promo",
+      "market": 6.88,
+      "low": 0.1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169938,
+      "name": "Darkrai GX - 88a/147",
+      "n": "088a/147",
+      "rarity": "Promo",
+      "market": 6.83,
+      "low": 3.77,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 192085,
+      "name": "Kangaskhan GX - SM188 (SM Black Star Promo)",
+      "n": "SM188",
+      "rarity": "Promo",
+      "market": 6.83,
+      "low": 4.68,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 152605,
+      "name": "Silvally GX - SM91",
+      "n": "SM91",
+      "rarity": "Promo",
+      "market": 6.8,
+      "low": 4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 260879,
+      "name": "Hydreigon C - SWSH138",
+      "n": "SWSH138",
+      "rarity": "Promo",
+      "market": 6.77,
+      "low": 6.54,
+      "sub": "Normal"
+    },
+    {
+      "pid": 132241,
+      "name": "Bewear GX - SM34 (Black Star Promos)",
+      "n": "SM34",
+      "rarity": "Promo",
+      "market": 6.58,
+      "low": 3.46,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 210765,
+      "name": "Dusk Mane Necrozma GX - 90/156",
+      "n": "090/156",
+      "rarity": "Promo",
+      "market": 6.5,
+      "low": 3.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 191353,
+      "name": "White Kyurem GX - SM141",
+      "n": "SM141",
+      "rarity": "Promo",
+      "market": 6.49,
+      "low": 3.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 478425,
+      "name": "Pikachu VMAX - SWSH286",
+      "n": "SWSH286",
+      "rarity": "Promo",
+      "market": 6.43,
+      "low": 1.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 173082,
+      "name": "Garchomp EX - XY09 (XY Black Star Promo)",
+      "n": "XY09",
+      "rarity": "Promo",
+      "market": 6.42,
       "low": 3.99,
       "sub": "Holofoil"
     },
@@ -1342,8 +1450,17 @@
       "name": "Dragonite V - SWSH154",
       "n": "SWSH154",
       "rarity": "Promo",
-      "market": 6.24,
-      "low": 0.95,
+      "market": 6.19,
+      "low": 4.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 487439,
+      "name": "Mimikyu ex",
+      "n": "004",
+      "rarity": "Promo",
+      "market": 6.15,
+      "low": 3,
       "sub": "Holofoil"
     },
     {
@@ -1351,7 +1468,7 @@
       "name": "Gyarados GX - SM212 (SM Black Star Promo)",
       "n": "SM212",
       "rarity": "Promo",
-      "market": 6.16,
+      "market": 6.12,
       "low": 5,
       "sub": "Holofoil"
     },
@@ -1360,8 +1477,17 @@
       "name": "Lugia ex (Prismatic Evolutions Stamped)",
       "n": "082/131",
       "rarity": "Double Rare",
-      "market": 6.16,
-      "low": 2,
+      "market": 6.06,
+      "low": 3.2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 449525,
+      "name": "Deoxys VSTAR - SWSH268",
+      "n": "SWSH268",
+      "rarity": "Promo",
+      "market": 5.99,
+      "low": 4.63,
       "sub": "Holofoil"
     },
     {
@@ -1369,152 +1495,62 @@
       "name": "Eternatus VMAX - SWSH045",
       "n": "SWSH045",
       "rarity": "Promo",
-      "market": 6.09,
+      "market": 5.96,
       "low": 2.69,
       "sub": "Holofoil"
-    },
-    {
-      "pid": 141631,
-      "name": "Tsareena GX - SM56",
-      "n": "SM56",
-      "rarity": "Promo",
-      "market": 6.01,
-      "low": 5.98,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 191353,
-      "name": "White Kyurem GX - SM141",
-      "n": "SM141",
-      "rarity": "Promo",
-      "market": 5.98,
-      "low": 3.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 192085,
-      "name": "Kangaskhan GX - SM188 (SM Black Star Promo)",
-      "n": "SM188",
-      "rarity": "Promo",
-      "market": 5.96,
-      "low": 1.78,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 191605,
-      "name": "Tapu Fini GX - 39a/147",
-      "n": "039a/147",
-      "rarity": "Promo",
-      "market": 5.9,
-      "low": 169.86,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 155588,
-      "name": "Raichu GX - SM90",
-      "n": "SM90",
-      "rarity": "Promo",
-      "market": 5.84,
-      "low": 3.13,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 713269,
-      "name": "Greninja ex - 099 (30th Celebration)",
-      "n": "099",
-      "rarity": "Promo",
-      "market": 5.83,
-      "low": 3.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 250253,
-      "name": "Zacian V-UNION",
-      "n": null,
-      "rarity": "Promo",
-      "market": 5.8,
-      "low": 4.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 205467,
-      "name": "Meowth VMAX - SWSH005",
-      "n": "SWSH005",
-      "rarity": "Promo",
-      "market": 5.68,
-      "low": 1.4,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 713270,
-      "name": "Sylveon ex - 100 (30th Celebration)",
-      "n": "100",
-      "rarity": "Promo",
-      "market": 5.68,
-      "low": 0.01,
-      "sub": "Normal"
     },
     {
       "pid": 211470,
       "name": "Silvally GX - 90/111",
       "n": "090/111",
       "rarity": "Promo",
-      "market": 5.62,
+      "market": 5.96,
       "low": 4.99,
       "sub": "Holofoil"
     },
     {
-      "pid": 132241,
-      "name": "Bewear GX - SM34 (Black Star Promos)",
-      "n": "SM34",
+      "pid": 733754,
+      "name": "Mewtwo - 104 (30th Celebration)",
+      "n": "104",
       "rarity": "Promo",
-      "market": 5.44,
-      "low": 3.47,
+      "market": 5.52,
+      "low": 2.82,
       "sub": "Holofoil"
     },
     {
-      "pid": 263260,
-      "name": "Leafeon VSTAR - SWSH195",
-      "n": "SWSH195",
+      "pid": 206426,
+      "name": "Toxtricity V - SWSH017",
+      "n": "SWSH017",
       "rarity": "Promo",
-      "market": 5.4,
-      "low": 4,
+      "market": 5.48,
+      "low": 2.32,
       "sub": "Holofoil"
     },
     {
-      "pid": 710794,
-      "name": "Mega Hawlucha ex - 116/217",
-      "n": "116/217",
+      "pid": 733753,
+      "name": "Mew - 105 (30th Celebration)",
+      "n": "105",
+      "rarity": "Promo",
+      "market": 5.33,
+      "low": 1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 652029,
+      "name": "Charizard ex - 054/091",
+      "n": "054/091",
       "rarity": "Double Rare",
-      "market": 5.38,
-      "low": 4,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 477069,
-      "name": "Morpeko V-Union (SWSH287-290)",
-      "n": "SWSH290",
-      "rarity": "Promo",
-      "market": 5.37,
-      "low": 1.58,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 214236,
-      "name": "Polteageist V - SWSH021",
-      "n": "SWSH021",
-      "rarity": "Promo",
-      "market": 5.3,
+      "market": 5.25,
       "low": 3,
       "sub": "Holofoil"
     },
     {
-      "pid": 487439,
-      "name": "Mimikyu ex",
-      "n": "004",
+      "pid": 169951,
+      "name": "Solgaleo GX - 89/149",
+      "n": "089/149",
       "rarity": "Promo",
-      "market": 5.27,
-      "low": 4.06,
+      "market": 5.19,
+      "low": 4.5,
       "sub": "Holofoil"
     },
     {
@@ -1523,151 +1559,16 @@
       "n": "SM37",
       "rarity": "Promo",
       "market": 5.16,
-      "low": 2.52,
+      "low": 3.72,
       "sub": "Holofoil"
     },
     {
-      "pid": 263261,
-      "name": "Glaceon VSTAR - SWSH197",
-      "n": "SWSH197",
+      "pid": 214236,
+      "name": "Polteageist V - SWSH021",
+      "n": "SWSH021",
       "rarity": "Promo",
-      "market": 5.16,
-      "low": 2.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 478425,
-      "name": "Pikachu VMAX - SWSH286",
-      "n": "SWSH286",
-      "rarity": "Promo",
-      "market": 5.14,
-      "low": 2,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 449525,
-      "name": "Deoxys VSTAR - SWSH268",
-      "n": "SWSH268",
-      "rarity": "Promo",
-      "market": 5.07,
-      "low": 3.35,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 191618,
-      "name": "Dawn Wings Necrozma GX - 63/156 (Ultra Prism)",
-      "n": "063/156",
-      "rarity": "Promo",
-      "market": 5,
-      "low": 13.81,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 198533,
-      "name": "Trevenant & Dusknoir GX - SM217",
-      "n": "SM217",
-      "rarity": "Promo",
-      "market": 4.99,
-      "low": 13.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 149388,
-      "name": "Pheromosa GX - SM66",
-      "n": "SM66",
-      "rarity": "Promo",
-      "market": 4.98,
-      "low": 3.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 206426,
-      "name": "Toxtricity V - SWSH017",
-      "n": "SWSH017",
-      "rarity": "Promo",
-      "market": 4.92,
-      "low": 2.32,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 203914,
-      "name": "Zacian V - 138/202",
-      "n": "138/202",
-      "rarity": "Promo",
-      "market": 4.84,
-      "low": 3.73,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 220753,
-      "name": "Inteleon V - SWSH016",
-      "n": "SWSH016",
-      "rarity": "Promo",
-      "market": 4.83,
-      "low": 1,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169955,
-      "name": "Tapu Koko GX - SM50",
-      "n": "SM50",
-      "rarity": "Promo",
-      "market": 4.76,
-      "low": 2.57,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 203916,
-      "name": "Zamazenta V - 139/202",
-      "n": "139/202",
-      "rarity": "Promo",
-      "market": 4.7,
-      "low": 0.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169949,
-      "name": "Marshadow GX - 80/147",
-      "n": "080/147",
-      "rarity": "Promo",
-      "market": 4.65,
-      "low": 9,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 236055,
-      "name": "Galarian Rapidash V - SWSH111",
-      "n": "SWSH111",
-      "rarity": "Promo",
-      "market": 4.63,
-      "low": 1.49,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 641615,
-      "name": "Charizard ex -196",
-      "n": "196",
-      "rarity": "Promo",
-      "market": 4.59,
-      "low": 3.99,
-      "sub": "Normal"
-    },
-    {
-      "pid": 251105,
-      "name": "Dark Sylveon V - SWSH134",
-      "n": "SWSH134",
-      "rarity": "Promo",
-      "market": 4.5,
-      "low": 1.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 639951,
-      "name": "Team Rocket's Mewtwo ex",
-      "n": "205",
-      "rarity": "Promo",
-      "market": 4.43,
-      "low": 1.5,
+      "market": 5.09,
+      "low": 2.54,
       "sub": "Holofoil"
     },
     {
@@ -1675,8 +1576,8 @@
       "name": "Lugia V - SWSH301",
       "n": "SWSH301",
       "rarity": "Promo",
-      "market": 4.39,
-      "low": 2.25,
+      "market": 5.04,
+      "low": 2.6,
       "sub": "Holofoil"
     },
     {
@@ -1684,7 +1585,34 @@
       "name": "Mimikyu ex (Journey Together Stamped)",
       "n": "069/159",
       "rarity": "Double Rare",
-      "market": 4.36,
+      "market": 4.97,
+      "low": 3,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 251105,
+      "name": "Dark Sylveon V - SWSH134",
+      "n": "SWSH134",
+      "rarity": "Promo",
+      "market": 4.92,
+      "low": 1.95,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 203914,
+      "name": "Zacian V - 138/202",
+      "n": "138/202",
+      "rarity": "Promo",
+      "market": 4.85,
+      "low": 4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 149388,
+      "name": "Pheromosa GX - SM66",
+      "n": "SM66",
+      "rarity": "Promo",
+      "market": 4.79,
       "low": 3,
       "sub": "Holofoil"
     },
@@ -1693,44 +1621,8 @@
       "name": "Dragapult ex - 073/131",
       "n": "073/131",
       "rarity": "Double Rare",
-      "market": 4.34,
-      "low": 3.59,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 257242,
-      "name": "Rapid Strike Urshifu VMAX - 088/163",
-      "n": "088/163",
-      "rarity": "Promo",
-      "market": 4.33,
-      "low": 2,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 152945,
-      "name": "Kangaskhan EX - 78/106",
-      "n": "078/106",
-      "rarity": "Promo",
-      "market": 4.26,
-      "low": 2.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 210765,
-      "name": "Dusk Mane Necrozma GX - 90/156",
-      "n": "090/156",
-      "rarity": "Promo",
-      "market": 4.25,
-      "low": 3.98,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 450112,
-      "name": "Duraludon VMAX - 123/203",
-      "n": "123/203",
-      "rarity": "Promo",
-      "market": 4.24,
-      "low": 3,
+      "market": 4.75,
+      "low": 0.48,
       "sub": "Holofoil"
     },
     {
@@ -1738,71 +1630,17 @@
       "name": "Lance's Charizard V - SWSH133",
       "n": "SWSH133",
       "rarity": "Promo",
-      "market": 4.23,
-      "low": 0.01,
+      "market": 4.73,
+      "low": 1.5,
       "sub": "Holofoil"
     },
     {
-      "pid": 663406,
-      "name": "Snorlax ex (Prismatic Evolution Stamped)",
-      "n": "076/131",
-      "rarity": "Double Rare",
-      "market": 4.17,
-      "low": 2.82,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 232614,
-      "name": "Crobat VMAX - SWSH099",
-      "n": "SWSH099",
+      "pid": 169955,
+      "name": "Tapu Koko GX - SM50",
+      "n": "SM50",
       "rarity": "Promo",
-      "market": 4.09,
-      "low": 1.68,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 131866,
-      "name": "Lycanroc GX - SM14",
-      "n": "SM14",
-      "rarity": "Promo",
-      "market": 4.05,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 252817,
-      "name": "Dragapult (Prime) - SWSH132",
-      "n": "SWSH132",
-      "rarity": "Promo",
-      "market": 4.04,
-      "low": 2.03,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 169954,
-      "name": "Tapu Koko GX - 47/145",
-      "n": "047/145",
-      "rarity": "Promo",
-      "market": 4,
-      "low": 2.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 475654,
-      "name": "Koraidon ex",
-      "n": "125/198",
-      "rarity": "Ultra Rare",
-      "market": 3.99,
-      "low": 2.54,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 648584,
-      "name": "Venusaur ex",
-      "n": "001/142",
-      "rarity": "Double Rare",
-      "market": 3.96,
-      "low": 0.78,
+      "market": 4.71,
+      "low": 2,
       "sub": "Holofoil"
     },
     {
@@ -1810,152 +1648,35 @@
       "name": "Zeraora VSTAR - SWSH265",
       "n": "SWSH265",
       "rarity": "Promo",
-      "market": 3.82,
-      "low": 3,
+      "market": 4.71,
+      "low": 50.39,
       "sub": "Holofoil"
     },
     {
-      "pid": 664089,
-      "name": "Incineroar ex - 034/162",
-      "n": "034/162",
-      "rarity": "Double Rare",
-      "market": 3.76,
-      "low": 3.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 475655,
-      "name": "Miraidon ex",
-      "n": "081/198",
-      "rarity": "Ultra Rare",
-      "market": 3.69,
-      "low": 8.47,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 537979,
-      "name": "Meowscarada ex - 078",
-      "n": "078",
+      "pid": 477069,
+      "name": "Morpeko V-Union (SWSH287-290)",
+      "n": "SWSH290",
       "rarity": "Promo",
-      "market": 3.64,
-      "low": 2,
+      "market": 4.68,
+      "low": 1.03,
       "sub": "Holofoil"
     },
     {
-      "pid": 232609,
-      "name": "Dragapult VMAX - SWSH097",
-      "n": "SWSH097",
+      "pid": 169949,
+      "name": "Marshadow GX - 80/147",
+      "n": "080/147",
       "rarity": "Promo",
-      "market": 3.58,
-      "low": 1.34,
+      "market": 4.65,
+      "low": 5.33,
       "sub": "Holofoil"
     },
     {
-      "pid": 646170,
-      "name": "Victini - 208",
-      "n": "208",
+      "pid": 203916,
+      "name": "Zamazenta V - 139/202",
+      "n": "139/202",
       "rarity": "Promo",
-      "market": 3.56,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 214229,
-      "name": "Copperajah V - SWSH030",
-      "n": "SWSH030",
-      "rarity": "Promo",
-      "market": 3.55,
-      "low": 0.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 650725,
-      "name": "Koraidon ex (Unnumbered)",
-      "n": null,
-      "rarity": "Promo",
-      "market": 3.55,
-      "low": 2.49,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 449513,
-      "name": "Origin Forme Dialga VSTAR - SWSH256",
-      "n": "SWSH256",
-      "rarity": "Promo",
-      "market": 3.55,
-      "low": 2.2,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 257241,
-      "name": "Single Strike Urshifu VMAX - 086/163",
-      "n": "086/163",
-      "rarity": "Promo",
-      "market": 3.55,
-      "low": 0.1,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 599671,
-      "name": "Decidueye GX - 12/149 (Decidueye GX Challenge Box)",
-      "n": "12/149",
-      "rarity": "Promo",
-      "market": 3.5,
-      "low": 3.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 584511,
-      "name": "Jirachi V - 299",
-      "n": "SWSH299",
-      "rarity": "Promo",
-      "market": 3.47,
-      "low": 2.4,
-      "sub": "Normal"
-    },
-    {
-      "pid": 599965,
-      "name": "Luxray ex - 068/167 (Meddling Sparks Premium Collection)",
-      "n": "068/167",
-      "rarity": "Promo",
-      "market": 3.35,
-      "low": 1.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 284285,
-      "name": "Lucario V - 146/264",
-      "n": "146/264",
-      "rarity": "Ultra Rare",
-      "market": 3.21,
-      "low": 2,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 245869,
-      "name": "Shadow Rider Calyrex V - SWSH131",
-      "n": "SWSH131",
-      "rarity": "Promo",
-      "market": 3.12,
-      "low": 2.19,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 232443,
-      "name": "Pikachu V - SWSH061",
-      "n": "SWSH061",
-      "rarity": "Promo",
-      "market": 3.11,
-      "low": 0.98,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 260712,
-      "name": "Pikachu V - SWSH198",
-      "n": "SWSH198",
-      "rarity": "Promo",
-      "market": 3.1,
-      "low": 0.95,
+      "market": 4.48,
+      "low": 2.87,
       "sub": "Holofoil"
     },
     {
@@ -1963,17 +1684,242 @@
       "name": "Oinkologne ex - 158/198",
       "n": "158/198",
       "rarity": "Double Rare",
-      "market": 2.97,
+      "market": 4.33,
       "low": 2.34,
       "sub": "Holofoil"
     },
     {
-      "pid": 268305,
-      "name": "Lucario VSTAR - SWSH214",
-      "n": "SWSH214",
+      "pid": 152945,
+      "name": "Kangaskhan EX - 78/106",
+      "n": "078/106",
       "rarity": "Promo",
-      "market": 2.95,
-      "low": 1.48,
+      "market": 4.31,
+      "low": 2.95,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 648584,
+      "name": "Venusaur ex",
+      "n": "001/142",
+      "rarity": "Double Rare",
+      "market": 4.31,
+      "low": 0.93,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 257242,
+      "name": "Rapid Strike Urshifu VMAX - 088/163",
+      "n": "088/163",
+      "rarity": "Promo",
+      "market": 4.29,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 252817,
+      "name": "Dragapult (Prime) - SWSH132",
+      "n": "SWSH132",
+      "rarity": "Promo",
+      "market": 4.28,
+      "low": 2.97,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 639951,
+      "name": "Team Rocket's Mewtwo ex",
+      "n": "205",
+      "rarity": "Promo",
+      "market": 4.26,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 220753,
+      "name": "Inteleon V - SWSH016",
+      "n": "SWSH016",
+      "rarity": "Promo",
+      "market": 4.2,
+      "low": 3.78,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 131866,
+      "name": "Lycanroc GX - SM14",
+      "n": "SM14",
+      "rarity": "Promo",
+      "market": 4.13,
+      "low": 0.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 475654,
+      "name": "Koraidon ex",
+      "n": "125/198",
+      "rarity": "Ultra Rare",
+      "market": 4.08,
+      "low": 2.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 449513,
+      "name": "Origin Forme Dialga VSTAR - SWSH256",
+      "n": "SWSH256",
+      "rarity": "Promo",
+      "market": 4.08,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 232443,
+      "name": "Pikachu V - SWSH061",
+      "n": "SWSH061",
+      "rarity": "Promo",
+      "market": 4.05,
+      "low": 0.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 232609,
+      "name": "Dragapult VMAX - SWSH097",
+      "n": "SWSH097",
+      "rarity": "Promo",
+      "market": 4.04,
+      "low": 1.5,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 236055,
+      "name": "Galarian Rapidash V - SWSH111",
+      "n": "SWSH111",
+      "rarity": "Promo",
+      "market": 4,
+      "low": 1.49,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 232614,
+      "name": "Crobat VMAX - SWSH099",
+      "n": "SWSH099",
+      "rarity": "Promo",
+      "market": 3.93,
+      "low": 1.68,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 664089,
+      "name": "Incineroar ex - 034/162",
+      "n": "034/162",
+      "rarity": "Double Rare",
+      "market": 3.73,
+      "low": 2.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 450112,
+      "name": "Duraludon VMAX - 123/203",
+      "n": "123/203",
+      "rarity": "Promo",
+      "market": 3.7,
+      "low": 3.49,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 599965,
+      "name": "Luxray ex - 068/167 (Meddling Sparks Premium Collection)",
+      "n": "068/167",
+      "rarity": "Promo",
+      "market": 3.7,
+      "low": 1.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 663406,
+      "name": "Snorlax ex (Prismatic Evolution Stamped)",
+      "n": "076/131",
+      "rarity": "Double Rare",
+      "market": 3.64,
+      "low": 0.25,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 641615,
+      "name": "Charizard ex -196",
+      "n": "196",
+      "rarity": "Promo",
+      "market": 3.6,
+      "low": 2,
+      "sub": "Normal"
+    },
+    {
+      "pid": 537979,
+      "name": "Meowscarada ex - 078",
+      "n": "078",
+      "rarity": "Promo",
+      "market": 3.58,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169946,
+      "name": "Lunala GX - 66/149",
+      "n": "066/149",
+      "rarity": "Promo",
+      "market": 3.57,
+      "low": 2,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 214229,
+      "name": "Copperajah V - SWSH030",
+      "n": "SWSH030",
+      "rarity": "Promo",
+      "market": 3.5,
+      "low": 2.75,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 260712,
+      "name": "Pikachu V - SWSH198",
+      "n": "SWSH198",
+      "rarity": "Promo",
+      "market": 3.5,
+      "low": 1.19,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 257241,
+      "name": "Single Strike Urshifu VMAX - 086/163",
+      "n": "086/163",
+      "rarity": "Promo",
+      "market": 3.37,
+      "low": 0.1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 584511,
+      "name": "Jirachi V - 299",
+      "n": "SWSH299",
+      "rarity": "Promo",
+      "market": 3.28,
+      "low": 3.07,
+      "sub": "Normal"
+    },
+    {
+      "pid": 710794,
+      "name": "Mega Hawlucha ex - 116/217",
+      "n": "116/217",
+      "rarity": "Double Rare",
+      "market": 3.24,
+      "low": 1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 284285,
+      "name": "Lucario V - 146/264",
+      "n": "146/264",
+      "rarity": "Ultra Rare",
+      "market": 3.2,
+      "low": 3,
       "sub": "Holofoil"
     },
     {
@@ -1981,35 +1927,17 @@
       "name": "Darkrai VSTAR - 099/189",
       "n": "099/189",
       "rarity": "Promo",
-      "market": 2.94,
-      "low": 1.45,
+      "market": 3.16,
+      "low": 1.5,
       "sub": "Holofoil"
     },
     {
-      "pid": 564470,
-      "name": "Banette ex - 088/198",
-      "n": "088/198",
-      "rarity": "Double Rare",
-      "market": 2.79,
-      "low": 2,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 663178,
-      "name": "Mega Lucario ex - 012",
-      "n": "012",
+      "pid": 268305,
+      "name": "Lucario VSTAR - SWSH214",
+      "n": "SWSH214",
       "rarity": "Promo",
-      "market": 2.77,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 450109,
-      "name": "Shaymin VSTAR - 014/172",
-      "n": "014/172",
-      "rarity": "Promo",
-      "market": 2.77,
-      "low": 1,
+      "market": 3.04,
+      "low": 1.99,
       "sub": "Holofoil"
     },
     {
@@ -2017,35 +1945,35 @@
       "name": "Miraidon ex (Unnumbered)",
       "n": null,
       "rarity": "Promo",
-      "market": 2.74,
-      "low": 1.99,
+      "market": 3.03,
+      "low": 2,
       "sub": "Holofoil"
     },
     {
-      "pid": 234377,
-      "name": "Single Strike Urshifu V - SWSH106",
-      "n": "SWSH106",
+      "pid": 450109,
+      "name": "Shaymin VSTAR - 014/172",
+      "n": "014/172",
       "rarity": "Promo",
-      "market": 2.67,
-      "low": 1,
+      "market": 3.03,
+      "low": 2.13,
       "sub": "Holofoil"
     },
     {
-      "pid": 220274,
-      "name": "Galarian Sirfetch'd V - SWSH043",
-      "n": "SWSH043",
+      "pid": 663178,
+      "name": "Mega Lucario ex - 012",
+      "n": "012",
       "rarity": "Promo",
-      "market": 2.64,
-      "low": 1.75,
+      "market": 3.02,
+      "low": 0.99,
       "sub": "Holofoil"
     },
     {
-      "pid": 245870,
-      "name": "Ice Rider Calyrex V - SWSH130",
-      "n": "SWSH130",
-      "rarity": "Promo",
-      "market": 2.64,
-      "low": 1.72,
+      "pid": 564470,
+      "name": "Banette ex - 088/198",
+      "n": "088/198",
+      "rarity": "Double Rare",
+      "market": 2.96,
+      "low": 2,
       "sub": "Holofoil"
     },
     {
@@ -2053,26 +1981,26 @@
       "name": "Alakazam V - SWSH083",
       "n": "SWSH083",
       "rarity": "Promo",
-      "market": 2.59,
+      "market": 2.93,
       "low": 0.5,
       "sub": "Holofoil"
     },
     {
-      "pid": 449514,
-      "name": "Origin Forme Palkia VSTAR - SWSH254",
-      "n": "SWSH254",
+      "pid": 646170,
+      "name": "Victini - 208",
+      "n": "208",
       "rarity": "Promo",
-      "market": 2.57,
-      "low": 1.73,
+      "market": 2.91,
+      "low": 0.99,
       "sub": "Holofoil"
     },
     {
-      "pid": 251622,
-      "name": "Cramorant V - SWSH086",
-      "n": "SWSH086",
+      "pid": 650725,
+      "name": "Koraidon ex (Unnumbered)",
+      "n": null,
       "rarity": "Promo",
-      "market": 2.52,
-      "low": 1,
+      "market": 2.87,
+      "low": 2.49,
       "sub": "Holofoil"
     },
     {
@@ -2080,17 +2008,53 @@
       "name": "Morpeko V-UNION (SWSH215-218)",
       "n": null,
       "rarity": "Promo",
-      "market": 2.44,
+      "market": 2.82,
       "low": 0.09,
       "sub": "Holofoil"
     },
     {
-      "pid": 529857,
-      "name": "Roaring Moon ex - 067",
-      "n": "067",
+      "pid": 449514,
+      "name": "Origin Forme Palkia VSTAR - SWSH254",
+      "n": "SWSH254",
       "rarity": "Promo",
-      "market": 2.42,
-      "low": 1.5,
+      "market": 2.76,
+      "low": 2.07,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 141631,
+      "name": "Tsareena GX - SM56",
+      "n": "SM56",
+      "rarity": "Promo",
+      "market": 2.65,
+      "low": 2.65,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 245869,
+      "name": "Shadow Rider Calyrex V - SWSH131",
+      "n": "SWSH131",
+      "rarity": "Promo",
+      "market": 2.62,
+      "low": 1.98,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 245870,
+      "name": "Ice Rider Calyrex V - SWSH130",
+      "n": "SWSH130",
+      "rarity": "Promo",
+      "market": 2.55,
+      "low": 1.7,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 234377,
+      "name": "Single Strike Urshifu V - SWSH106",
+      "n": "SWSH106",
+      "rarity": "Promo",
+      "market": 2.55,
+      "low": 1,
       "sub": "Holofoil"
     },
     {
@@ -2098,8 +2062,26 @@
       "name": "Hisuian Zoroark VSTAR - SWSH298",
       "n": "SWSH298",
       "rarity": "Promo",
-      "market": 2.28,
+      "market": 2.48,
       "low": 1.35,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 220274,
+      "name": "Galarian Sirfetch'd V - SWSH043",
+      "n": "SWSH043",
+      "rarity": "Promo",
+      "market": 2.46,
+      "low": 1.75,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 618764,
+      "name": "Blastoise ex - 009/165",
+      "n": "009/165",
+      "rarity": "Double Rare",
+      "market": 2.42,
+      "low": 1,
       "sub": "Holofoil"
     },
     {
@@ -2107,7 +2089,7 @@
       "name": "Infernape V - SWSH252",
       "n": "SWS252",
       "rarity": "Promo",
-      "market": 2.28,
+      "market": 2.36,
       "low": 0.94,
       "sub": "Holofoil"
     },
@@ -2116,116 +2098,26 @@
       "name": "Quaquaval ex - 084",
       "n": "084",
       "rarity": "Promo",
-      "market": 2.28,
-      "low": 0.98,
+      "market": 2.35,
+      "low": 1.2,
       "sub": "Holofoil"
     },
     {
-      "pid": 234378,
-      "name": "Rapid Strike Urshifu V - SWSH107",
-      "n": "SWSH107",
+      "pid": 251622,
+      "name": "Cramorant V - SWSH086",
+      "n": "SWSH086",
       "rarity": "Promo",
-      "market": 2.24,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 576949,
-      "name": "Rayquaza V 100/159",
-      "n": "100/159",
-      "rarity": "Ultra Rare",
-      "market": 2.2,
-      "low": 0.65,
-      "sub": "Normal"
-    },
-    {
-      "pid": 618764,
-      "name": "Blastoise ex - 009/165",
-      "n": "009/165",
-      "rarity": "Double Rare",
-      "market": 2.14,
-      "low": 1,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 648459,
-      "name": "Hearthflame Mask Ogerpon ex (Twilight Masquerade Stamp)",
-      "n": "040/167",
-      "rarity": "Double Rare",
-      "market": 2.02,
-      "low": 1,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 537976,
-      "name": "Skeledirge ex - 081",
-      "n": "081",
-      "rarity": "Promo",
-      "market": 2.02,
-      "low": 1.09,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 704880,
-      "name": "Mega Greninja ex - 081",
-      "n": "022/086",
-      "rarity": "Promo",
-      "market": 1.96,
+      "market": 2.31,
       "low": 0.01,
       "sub": "Holofoil"
     },
     {
-      "pid": 543638,
-      "name": "Mabosstiff ex - Jumbo Card",
-      "n": "086",
+      "pid": 529857,
+      "name": "Roaring Moon ex - 067",
+      "n": "067",
       "rarity": "Promo",
-      "market": 1.95,
-      "low": 0.68,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 243659,
-      "name": "Boltund V - SWSH085",
-      "n": "SWSH085",
-      "rarity": "Promo",
-      "market": 1.93,
-      "low": 0.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 666593,
-      "name": "Great Tusk ex - 072 (Paldean Fates Stamped)",
-      "n": "072",
-      "rarity": "Promo",
-      "market": 1.89,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 531864,
-      "name": "Iron Valiant ex - 068",
-      "n": "068",
-      "rarity": "Promo",
-      "market": 1.87,
-      "low": 0.95,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 548540,
-      "name": "Grafaiai ex - 100 (SV: Scarlet & Violet Promo Cards)",
-      "n": "100",
-      "rarity": "Promo",
-      "market": 1.82,
-      "low": 1,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 664057,
-      "name": "Greninja ex (Stellar Crown Stamped)",
-      "n": "041/142",
-      "rarity": "Double Rare",
-      "market": 1.82,
-      "low": 0.01,
+      "market": 2.31,
+      "low": 1.5,
       "sub": "Holofoil"
     },
     {
@@ -2233,107 +2125,98 @@
       "name": "Mega Venusaur ex - 013",
       "n": "013",
       "rarity": "Promo",
-      "market": 1.81,
-      "low": 0.01,
+      "market": 2.22,
+      "low": 0.95,
       "sub": "Holofoil"
     },
     {
-      "pid": 664137,
-      "name": "Reshiram ex (Journey Together Stamped)",
-      "n": "030/159",
-      "rarity": "Double Rare",
-      "market": 1.69,
-      "low": 0.99,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 451116,
-      "name": "Hisuian Electrode V - SWSH294",
-      "n": "SWSH294",
+      "pid": 234378,
+      "name": "Rapid Strike Urshifu V - SWSH107",
+      "n": "SWSH107",
       "rarity": "Promo",
-      "market": 1.65,
-      "low": 0.75,
+      "market": 2.22,
+      "low": 1.73,
       "sub": "Holofoil"
     },
     {
-      "pid": 520722,
-      "name": "Zapdos ex - 049",
-      "n": "049",
-      "rarity": "Promo",
-      "market": 1.65,
-      "low": 0.5,
-      "sub": "Holofoil"
+      "pid": 576949,
+      "name": "Rayquaza V 100/159",
+      "n": "100/159",
+      "rarity": "Ultra Rare",
+      "market": 2.22,
+      "low": 0.4,
+      "sub": "Normal"
     },
     {
       "pid": 253420,
       "name": "Hoopa V - SWSH176",
       "n": "SWSH176",
       "rarity": "Promo",
-      "market": 1.63,
-      "low": 0.85,
+      "market": 2.19,
+      "low": 0.98,
       "sub": "Holofoil"
     },
     {
-      "pid": 654780,
-      "name": "Lucario ex (Prismatic Evolutions Stamp)",
-      "n": "051/131",
+      "pid": 537976,
+      "name": "Skeledirge ex - 081",
+      "n": "081",
       "rarity": "Promo",
-      "market": 1.58,
-      "low": 0.53,
+      "market": 2.13,
+      "low": 1,
       "sub": "Holofoil"
-    },
-    {
-      "pid": 251623,
-      "name": "Eldegoss V - SWSH084",
-      "n": "SWSH084",
-      "rarity": "Promo",
-      "market": 1.57,
-      "low": 0.8,
-      "sub": "Normal"
     },
     {
       "pid": 545663,
       "name": "Lugia ex - 017/034",
       "n": "017/034",
       "rarity": "Classic Collection",
-      "market": 1.5,
+      "market": 2.09,
       "low": 0.59,
       "sub": "Holofoil"
     },
     {
-      "pid": 605497,
-      "name": "Zacian V - 095/159",
-      "n": "095/159",
-      "rarity": "Ultra Rare",
-      "market": 1.48,
-      "low": 1,
+      "pid": 704880,
+      "name": "Mega Greninja ex - 081",
+      "n": "022/086",
+      "rarity": "Promo",
+      "market": 2.08,
+      "low": 0.2,
       "sub": "Holofoil"
     },
     {
-      "pid": 560085,
-      "name": "Palafin ex - 126",
-      "n": "126",
+      "pid": 543638,
+      "name": "Mabosstiff ex - Jumbo Card",
+      "n": "086",
       "rarity": "Promo",
-      "market": 1.47,
-      "low": 1,
+      "market": 2.07,
+      "low": 0.88,
       "sub": "Holofoil"
     },
     {
-      "pid": 227026,
-      "name": "Orbeetle V - SWSH078",
-      "n": "SWSH078",
+      "pid": 713270,
+      "name": "Sylveon ex - 100 (30th Celebration)",
+      "n": "100",
       "rarity": "Promo",
-      "market": 1.39,
-      "low": 0.75,
+      "market": 2.07,
+      "low": 0.99,
+      "sub": "Normal"
+    },
+    {
+      "pid": 664057,
+      "name": "Greninja ex (Stellar Crown Stamped)",
+      "n": "041/142",
+      "rarity": "Double Rare",
+      "market": 1.96,
+      "low": 1.1,
       "sub": "Holofoil"
     },
     {
-      "pid": 276050,
-      "name": "Kleavor VSTAR - SWSH249",
-      "n": "SWSH249",
+      "pid": 548540,
+      "name": "Grafaiai ex - 100 (SV: Scarlet & Violet Promo Cards)",
+      "n": "100",
       "rarity": "Promo",
-      "market": 1.38,
-      "low": 0.74,
+      "market": 1.93,
+      "low": 1.15,
       "sub": "Holofoil"
     },
     {
@@ -2341,8 +2224,143 @@
       "name": "Salamence ex - 114/159",
       "n": "114/159",
       "rarity": "Double Rare",
-      "market": 1.37,
+      "market": 1.92,
+      "low": 0.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 648459,
+      "name": "Hearthflame Mask Ogerpon ex (Twilight Masquerade Stamp)",
+      "n": "040/167",
+      "rarity": "Double Rare",
+      "market": 1.91,
+      "low": 1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 243659,
+      "name": "Boltund V - SWSH085",
+      "n": "SWSH085",
+      "rarity": "Promo",
+      "market": 1.85,
+      "low": 1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 666593,
+      "name": "Great Tusk ex - 072 (Paldean Fates Stamped)",
+      "n": "072",
+      "rarity": "Promo",
+      "market": 1.83,
+      "low": 0.25,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 520722,
+      "name": "Zapdos ex - 049",
+      "n": "049",
+      "rarity": "Promo",
+      "market": 1.83,
+      "low": 0.44,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 531864,
+      "name": "Iron Valiant ex - 068",
+      "n": "068",
+      "rarity": "Promo",
+      "market": 1.78,
+      "low": 0.25,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 451116,
+      "name": "Hisuian Electrode V - SWSH294",
+      "n": "SWSH294",
+      "rarity": "Promo",
+      "market": 1.74,
+      "low": 0.8,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 713269,
+      "name": "Greninja ex - 099 (30th Celebration)",
+      "n": "099",
+      "rarity": "Promo",
+      "market": 1.73,
+      "low": 0.76,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 595474,
+      "name": "Bloodmoon Ursaluna ex - 177",
+      "n": "141/167",
+      "rarity": "Double Rare",
+      "market": 1.7,
+      "low": 1,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 223756,
+      "name": "Hatterene V - SWSH055",
+      "n": "SWSH055",
+      "rarity": "Promo",
+      "market": 1.67,
+      "low": 0.89,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 227026,
+      "name": "Orbeetle V - SWSH078",
+      "n": "SWSH078",
+      "rarity": "Promo",
+      "market": 1.67,
       "low": 0.75,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 664137,
+      "name": "Reshiram ex (Journey Together Stamped)",
+      "n": "030/159",
+      "rarity": "Double Rare",
+      "market": 1.66,
+      "low": 0.99,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 251623,
+      "name": "Eldegoss V - SWSH084",
+      "n": "SWSH084",
+      "rarity": "Promo",
+      "market": 1.61,
+      "low": 1,
+      "sub": "Normal"
+    },
+    {
+      "pid": 276050,
+      "name": "Kleavor VSTAR - SWSH249",
+      "n": "SWSH249",
+      "rarity": "Promo",
+      "market": 1.58,
+      "low": 0.49,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 276051,
+      "name": "Boltund V - SWSH219",
+      "n": "SWSH219",
+      "rarity": "Promo",
+      "market": 1.57,
+      "low": 0.75,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 560085,
+      "name": "Palafin ex - 126",
+      "n": "126",
+      "rarity": "Promo",
+      "market": 1.57,
+      "low": 0.99,
       "sub": "Holofoil"
     },
     {
@@ -2350,7 +2368,7 @@
       "name": "Mega Kangaskhan ex - 025",
       "n": "025",
       "rarity": "Promo",
-      "market": 1.36,
+      "market": 1.49,
       "low": 0.49,
       "sub": "Holofoil"
     },
@@ -2359,26 +2377,35 @@
       "name": "Virizion V - SWSH295",
       "n": "SWSH295",
       "rarity": "Promo",
-      "market": 1.35,
+      "market": 1.45,
       "low": 0.74,
       "sub": "Holofoil"
     },
     {
-      "pid": 595474,
-      "name": "Bloodmoon Ursaluna ex - 177",
-      "n": "141/167",
-      "rarity": "Double Rare",
-      "market": 1.34,
-      "low": 0.75,
+      "pid": 654780,
+      "name": "Lucario ex (Prismatic Evolutions Stamp)",
+      "n": "051/131",
+      "rarity": "Promo",
+      "market": 1.41,
+      "low": 0.91,
       "sub": "Holofoil"
     },
     {
-      "pid": 223756,
-      "name": "Hatterene V - SWSH055",
-      "n": "SWSH055",
+      "pid": 605497,
+      "name": "Zacian V - 095/159",
+      "n": "095/159",
+      "rarity": "Ultra Rare",
+      "market": 1.37,
+      "low": 0.8,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 596423,
+      "name": "Houndstone ex - 162",
+      "n": "162",
       "rarity": "Promo",
-      "market": 1.3,
-      "low": 0.76,
+      "market": 1.31,
+      "low": 0.5,
       "sub": "Holofoil"
     },
     {
@@ -2387,34 +2414,7 @@
       "n": "SWSH225",
       "rarity": "Promo",
       "market": 1.29,
-      "low": 0.69,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 276051,
-      "name": "Boltund V - SWSH219",
-      "n": "SWSH219",
-      "rarity": "Promo",
-      "market": 1.29,
       "low": 0.75,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 596423,
-      "name": "Houndstone ex - 162",
-      "n": "162",
-      "rarity": "Promo",
-      "market": 1.27,
-      "low": 0.49,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 692117,
-      "name": "Mega Feraligatr ex",
-      "n": "036",
-      "rarity": "Promo",
-      "market": 1.25,
-      "low": 0.8,
       "sub": "Holofoil"
     },
     {
@@ -2422,26 +2422,17 @@
       "name": "Mega Meganium ex",
       "n": "034",
       "rarity": "Promo",
-      "market": 1.21,
-      "low": 0.99,
+      "market": 1.19,
+      "low": 0.88,
       "sub": "Holofoil"
     },
     {
-      "pid": 694604,
-      "name": "Mega Zygarde ex",
-      "n": "047/088",
-      "rarity": "Double Rare",
-      "market": 1.17,
-      "low": 0.81,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 657847,
-      "name": "Mega Latias ex - 011",
-      "n": "011",
+      "pid": 479880,
+      "name": "Regidrago V - SWSH281",
+      "n": "SWSH281",
       "rarity": "Promo",
-      "market": 1.14,
-      "low": 0.01,
+      "market": 1.18,
+      "low": 0.5,
       "sub": "Holofoil"
     },
     {
@@ -2449,8 +2440,53 @@
       "name": "Archaludon ex (Surging Sparks Stamped)",
       "n": "130/191",
       "rarity": "Double Rare",
+      "market": 1.16,
+      "low": 0.4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 694604,
+      "name": "Mega Zygarde ex",
+      "n": "047/088",
+      "rarity": "Double Rare",
+      "market": 1.16,
+      "low": 0.71,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 664142,
+      "name": "Black Kyurem ex (Surging Sparks Stamped)",
+      "n": "048/191",
+      "rarity": "Double Rare",
+      "market": 1.15,
+      "low": 0.7,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 479879,
+      "name": "Regieleki V - SWSH280",
+      "n": "SWSH280",
+      "rarity": "Promo",
+      "market": 1.15,
+      "low": 0.73,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 696460,
+      "name": "Mega Zygarde ex - 071",
+      "n": "071",
+      "rarity": "Promo",
+      "market": 1.13,
+      "low": 0.01,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 692117,
+      "name": "Mega Feraligatr ex",
+      "n": "036",
+      "rarity": "Promo",
       "market": 1.12,
-      "low": 0.95,
+      "low": 0.5,
       "sub": "Holofoil"
     },
     {
@@ -2463,12 +2499,12 @@
       "sub": "Holofoil"
     },
     {
-      "pid": 664142,
-      "name": "Black Kyurem ex (Surging Sparks Stamped)",
-      "n": "048/191",
-      "rarity": "Double Rare",
-      "market": 1.1,
-      "low": 0.87,
+      "pid": 657847,
+      "name": "Mega Latias ex - 011",
+      "n": "011",
+      "rarity": "Promo",
+      "market": 1.05,
+      "low": 0.01,
       "sub": "Holofoil"
     },
     {
@@ -2476,44 +2512,8 @@
       "name": "Dubwool V - SWSH049",
       "n": "SWSH049",
       "rarity": "Promo",
-      "market": 1.05,
-      "low": 0.4,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 479880,
-      "name": "Regidrago V - SWSH281",
-      "n": "SWSH281",
-      "rarity": "Promo",
-      "market": 1.02,
-      "low": 0.5,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 692116,
-      "name": "Mega Emboar ex",
-      "n": "035",
-      "rarity": "Promo",
-      "market": 0.98,
-      "low": 0.6,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 664146,
-      "name": "Melmetal ex (Stellar Crown Stamped)",
-      "n": "105/142",
-      "rarity": "Double Rare",
       "market": 0.93,
-      "low": 0.7,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 479879,
-      "name": "Regieleki V - SWSH280",
-      "n": "SWSH280",
-      "rarity": "Promo",
-      "market": 0.86,
-      "low": 0.5,
+      "low": 0.4,
       "sub": "Holofoil"
     },
     {
@@ -2521,26 +2521,17 @@
       "name": "Lucario V - 078/189",
       "n": "078/189",
       "rarity": "Ultra Rare",
-      "market": 0.85,
-      "low": 0.59,
+      "market": 0.93,
+      "low": 0.75,
       "sub": "Holofoil"
     },
     {
-      "pid": 668961,
-      "name": "Kyurem ex (Black Bolt)",
-      "n": "028/086",
+      "pid": 664146,
+      "name": "Melmetal ex (Stellar Crown Stamped)",
+      "n": "105/142",
       "rarity": "Double Rare",
-      "market": 0.84,
-      "low": 0.25,
-      "sub": "Holofoil"
-    },
-    {
-      "pid": 696460,
-      "name": "Mega Zygarde ex - 071",
-      "n": "071",
-      "rarity": "Promo",
-      "market": 0.82,
-      "low": 0.01,
+      "market": 0.87,
+      "low": 0.4,
       "sub": "Holofoil"
     },
     {
@@ -2548,8 +2539,26 @@
       "name": "Hop's Zacian ex - SVP193",
       "n": "SVP193",
       "rarity": "Double Rare",
-      "market": 0.75,
+      "market": 0.8,
       "low": 0.09,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 668961,
+      "name": "Kyurem ex (Black Bolt)",
+      "n": "028/086",
+      "rarity": "Double Rare",
+      "market": 0.8,
+      "low": 0.4,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 692116,
+      "name": "Mega Emboar ex",
+      "n": "035",
+      "rarity": "Promo",
+      "market": 0.78,
+      "low": 0.5,
       "sub": "Holofoil"
     },
     {
@@ -2562,31 +2571,13 @@
       "sub": null
     },
     {
-      "pid": 180715,
-      "name": "Alakazam - 1/12 (Box Topper)",
-      "n": "001/012",
-      "rarity": "Promo",
-      "market": null,
-      "low": null,
-      "sub": null
-    },
-    {
       "pid": 542981,
       "name": "Blastoise EX - XY122",
       "n": "XY122",
       "rarity": "Promo",
       "market": null,
-      "low": 153.96,
+      "low": 600,
       "sub": "Holofoil"
-    },
-    {
-      "pid": 179079,
-      "name": "Charizard - 4/102 (CoroCoro Promo)",
-      "n": "004/102",
-      "rarity": "Promo",
-      "market": null,
-      "low": null,
-      "sub": null
     },
     {
       "pid": 210851,
@@ -2594,7 +2585,7 @@
       "n": "009/012",
       "rarity": "Promo",
       "market": null,
-      "low": 12000,
+      "low": 5100,
       "sub": "Reverse Holofoil"
     },
     {
@@ -2607,12 +2598,12 @@
       "sub": null
     },
     {
-      "pid": 484447,
-      "name": "Charizard VSTAR",
-      "n": "018/172",
-      "rarity": "Ultra Rare",
+      "pid": 211422,
+      "name": "Charizard EX - XY121 (XY Black Star Promos)",
+      "n": "XY121",
+      "rarity": "Promo",
       "market": null,
-      "low": 60,
+      "low": 600,
       "sub": "Holofoil"
     },
     {
@@ -2621,13 +2612,22 @@
       "n": "061/193",
       "rarity": "Double Rare",
       "market": null,
-      "low": 99.99,
+      "low": 90,
       "sub": "Holofoil"
     },
     {
       "pid": 211423,
       "name": "Combusken - 009 (Nintendo Black Star Promo)",
       "n": "009",
+      "rarity": "Promo",
+      "market": null,
+      "low": null,
+      "sub": null
+    },
+    {
+      "pid": 210842,
+      "name": "Dark Blastoise - S2/S4 (Box Topper)",
+      "n": "S2/S4",
       "rarity": "Promo",
       "market": null,
       "low": null,
@@ -2655,6 +2655,15 @@
       "pid": 211424,
       "name": "Dark Venusaur - 7 (Best of Game 7 Promo)",
       "n": "007",
+      "rarity": "Promo",
+      "market": null,
+      "low": null,
+      "sub": null
+    },
+    {
+      "pid": 599671,
+      "name": "Decidueye GX - 12/149 (Decidueye GX Challenge Box)",
+      "n": "12/149",
       "rarity": "Promo",
       "market": null,
       "low": null,
@@ -2711,7 +2720,7 @@
       "n": "005/012",
       "rarity": "Promo",
       "market": null,
-      "low": 340,
+      "low": 349.98,
       "sub": "Reverse Holofoil"
     },
     {
@@ -2720,8 +2729,8 @@
       "n": "006/012",
       "rarity": "Promo",
       "market": null,
-      "low": null,
-      "sub": null
+      "low": 400,
+      "sub": "Reverse Holofoil"
     },
     {
       "pid": 475409,
@@ -2733,22 +2742,13 @@
       "sub": null
     },
     {
-      "pid": 210845,
-      "name": "Feraligatr - 2/12 (Box Topper)",
-      "n": "002/012",
-      "rarity": "Promo",
-      "market": null,
-      "low": null,
-      "sub": null
-    },
-    {
       "pid": 564282,
       "name": "Garchomp ex - 038/182",
       "n": "038/182",
       "rarity": "Promo",
       "market": null,
-      "low": 99.99,
-      "sub": "Holofoil"
+      "low": null,
+      "sub": null
     },
     {
       "pid": 484446,
@@ -2765,8 +2765,8 @@
       "n": "SWSH057",
       "rarity": "Promo",
       "market": null,
-      "low": 14.95,
-      "sub": "Holofoil"
+      "low": null,
+      "sub": null
     },
     {
       "pid": 211446,
@@ -2787,15 +2787,6 @@
       "sub": null
     },
     {
-      "pid": 274414,
-      "name": "Hisuian Decidueye VSTAR - 084/189",
-      "n": "084/189",
-      "rarity": "Promo",
-      "market": null,
-      "low": null,
-      "sub": null
-    },
-    {
       "pid": 210853,
       "name": "Ho-oh - 11/12 (Box Topper)",
       "n": "011/012",
@@ -2810,7 +2801,7 @@
       "n": "027/149",
       "rarity": "Promo",
       "market": null,
-      "low": 99.99,
+      "low": 104.98,
       "sub": "Holofoil"
     },
     {
@@ -2832,15 +2823,6 @@
       "sub": null
     },
     {
-      "pid": 479881,
-      "name": "Latias (Vstar Universe Japanese Exclusive)",
-      "n": "195/172",
-      "rarity": "Promo",
-      "market": null,
-      "low": 99.99,
-      "sub": "Holofoil"
-    },
-    {
       "pid": 484449,
       "name": "Lugia VSTAR",
       "n": "139/195",
@@ -2855,8 +2837,8 @@
       "n": "117/193",
       "rarity": "Double Rare",
       "market": null,
-      "low": 49.95,
-      "sub": "Holofoil"
+      "low": null,
+      "sub": null
     },
     {
       "pid": 211420,
@@ -2877,6 +2859,15 @@
       "sub": null
     },
     {
+      "pid": 211450,
+      "name": "M Gyarados EX - 27/122",
+      "n": "027/122",
+      "rarity": "Promo",
+      "market": null,
+      "low": null,
+      "sub": null
+    },
+    {
       "pid": 211502,
       "name": "M Mewtwo EX - 63/162",
       "n": "063/162",
@@ -2884,15 +2875,6 @@
       "market": null,
       "low": null,
       "sub": null
-    },
-    {
-      "pid": 211503,
-      "name": "M Mewtwo EX - 64/162",
-      "n": "064/162",
-      "rarity": "Promo",
-      "market": null,
-      "low": 199,
-      "sub": "Holofoil"
     },
     {
       "pid": 707229,
@@ -2945,8 +2927,8 @@
       "n": "XY124",
       "rarity": "Promo",
       "market": null,
-      "low": null,
-      "sub": null
+      "low": 89.99,
+      "sub": "Holofoil"
     },
     {
       "pid": 211511,
@@ -3017,7 +2999,7 @@
       "n": "007/012",
       "rarity": "Promo",
       "market": null,
-      "low": 249.99,
+      "low": 300,
       "sub": "Reverse Holofoil"
     },
     {
@@ -3039,13 +3021,31 @@
       "sub": null
     },
     {
+      "pid": 191605,
+      "name": "Tapu Fini GX - 39a/147",
+      "n": "039a/147",
+      "rarity": "Promo",
+      "market": null,
+      "low": 110,
+      "sub": "Holofoil"
+    },
+    {
+      "pid": 169954,
+      "name": "Tapu Koko GX - 47/145",
+      "n": "047/145",
+      "rarity": "Promo",
+      "market": null,
+      "low": 2.69,
+      "sub": "Holofoil"
+    },
+    {
       "pid": 594779,
       "name": "Terapagos ex - 128/142",
       "n": "128/142",
       "rarity": "Double Rare",
       "market": null,
-      "low": null,
-      "sub": null
+      "low": 35,
+      "sub": "Holofoil"
     },
     {
       "pid": 707232,
@@ -3062,8 +3062,8 @@
       "n": "003/012",
       "rarity": "Promo",
       "market": null,
-      "low": null,
-      "sub": null
+      "low": 129.99,
+      "sub": "Reverse Holofoil"
     },
     {
       "pid": 211485,
@@ -3078,6 +3078,15 @@
       "pid": 210847,
       "name": "Venusaur - 4/12",
       "n": "004/012",
+      "rarity": "Promo",
+      "market": null,
+      "low": null,
+      "sub": null
+    },
+    {
+      "pid": 211491,
+      "name": "Volcanion - 26/114",
+      "n": "026/114",
       "rarity": "Promo",
       "market": null,
       "low": null,

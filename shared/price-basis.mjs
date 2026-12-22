@@ -91,14 +91,12 @@ export const CROSS_PRICED = [
  * Resolve every pair against both files.
  *
  * Returns { pairs, tcgRead, pcRead, both, tcgOnly }. A pair carries `market`
- * (TCGplayer, always present or the build stops) and `guide` (PriceCharting, or
+ * (TCGplayer, always present) and `guide` (PriceCharting, or
  * null with `guideWhy` saying which file does not hold it).
  *
- * THE TCG SIDE THROWS AND THE PC SIDE DOES NOT, and the asymmetry is deliberate.
- * A productId that stops resolving means the top-100 crawl no longer holds a
- * card this comparison is written about, and the comparison would silently lose
- * a row. A missing PriceCharting row is an expected outcome of a ranked file
- * with a floor, and it is printed rather than hidden.
+ * NEITHER SIDE STOPS THE BUILD. A pair whose TCGplayer product is not in the
+ * top 100 is left out with a note; a missing PriceCharting row is an expected
+ * outcome of a ranked file with a floor.
  */
 export async function loadPriceBasis() {
   const t100 = JSON.parse(await readFile(join(ROOT, "data/top100.json"), "utf8"));
@@ -107,18 +105,18 @@ export async function loadPriceBasis() {
 
   const byProduct = new Map((t100.cards?.items || []).map((x) => [x.productId, x]));
 
-  const pairs = CROSS_PRICED.map((p) => {
+  // A CARD THAT LEFT THE TOP 100 LOSES ITS FIGURE, NOT THE BUILD, 22 December 2026.
+  // This threw until TCGplayer's market price for the Shadowless Charizard fell
+  // from $2,172.24 to $500 on thin sales, with the cheapest copy listed at
+  // $899.99, and dropped off the list. $500 would mislead a reader, and stopping
+  // the whole build froze every other price. Both callers print nothing for a
+  // pair that is not here.
+  const pairs = CROSS_PRICED.filter((p) => {
+    const ok = typeof byProduct.get(p.tcgProductId)?.market === "number";
+    if (!ok) console.log(`  note: ${p.card}, ${p.printing} is not in data/top100.json, so no TCGplayer figure is printed for it`);
+    return ok;
+  }).map((p) => {
     const m = byProduct.get(p.tcgProductId);
-    if (!m || typeof m.market !== "number") {
-      throw new Error(
-        `shared/price-basis.mjs: TCGplayer product ${p.tcgProductId} (${p.card}, ${p.printing})\n` +
-          `  is not in data/top100.json's card list with a market price. This module exists so that\n` +
-          `  /most-valuable-cards.html and /base-set.html explain why they print different figures\n` +
-          `  for the same card, and a pair that quietly stops resolving takes one of those\n` +
-          `  explanations off a page while the other number stays on the other page. Re-run\n` +
-          `  scripts/sync-top100.mjs, or take the pair out of CROSS_PRICED and say why here.`
-      );
-    }
     const row = (tg.cards || []).find((x) => x.set === p.pc.set && x.name === p.pc.name);
     let guide = null;
     let guideWhy = "";

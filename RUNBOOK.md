@@ -150,14 +150,15 @@ measured need. Every one is followed by `node scripts/build-all.mjs`.
 
 | Script | Refreshes | Pages that read it | How often | Last run |
 | --- | --- | --- | --- | --- |
-| `sync-top100.mjs` | `data/top100.json` (TCGplayer sealed prices) | /most-expensive-sealed.html | every 6 weeks | 2026-09-23 |
+| `sync-top100.mjs` | `data/top100.json` (TCGplayer sealed prices) | /most-expensive-sealed.html, /most-valuable-cards.html | every 6 weeks | 2026-12-22 |
+| `sync-first-partner-prices.mjs` | the prices in `data/first-partner.json` (TCGplayer) | First Partner guide, Hall of Fame | every 6 weeks | 2026-12-22 |
 | `sync-wanted.mjs` | `public/data/wanted.json` from `data/wanted.json` | /wanted.html, Hall of Fame, home | when the hunt list changes | 2026-08-11 |
 | `sync-decks.mjs` | `data/decks.json` (Limitless deck usage) | /decks.html, /top-100-playable.html | each rotation, or quarterly | 2026-12-22 |
 | `sync-sets.mjs` | `public/data/sets.json` | every set guide, Pokemon pages, most guides | when a new English set releases | 2026-11-07 |
 | `sync-expansions.mjs` | `public/data/expansions.json` | /expansions.html, /what-set.html, /pack-prices.html | when a new set releases | 2026-11-07 |
 | `sync-extra-products.mjs` | `data/extra-products.json` (pinned sealed products and photos) | /msrp.html, /what-to-buy.html, retailers, openings | when a product is added | 2026-08-18 |
 | `sync-30th-tcgplayer.mjs`, `sync-30th-illustrators.mjs` | `data/30th.json`, `data/30th-checklist.json`, `data/30th-illustrators.json` | 30th Celebration pages | when the set's card list changes | 2026-09-23, 2026-09-25 |
-| `sync-jumbo.mjs` | `data/jumbo-catalogue.json` | jumbo cards page | quarterly | 2026-09-23 |
+| `sync-jumbo.mjs` | `data/jumbo-catalogue.json` | every price on the jumbo cards page | every 6 weeks | 2026-12-22 |
 | `import-sheet.mjs` | `data/hits.json`, `data/overrides.json`, `data/manual.json` from the video log workbook | rip pages, Hall of Fame, luck, set guides | after every workbook edit | hits.json committed 2026-11-11 |
 | `import-cards.mjs` | `data/wanted.json` or `data/shops.json` from a CSV export of the Chase Cards or Shops tab | /wanted.html, /shops.html | after editing those sheet tabs | not stamped |
 
