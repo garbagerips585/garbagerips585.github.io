@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 370968,
-    "subscribers": 475,
-    "videos": 443,
-    "readAt": "2026-12-22"
+    "views": 372118,
+    "subscribers": 474,
+    "videos": 444,
+    "readAt": "2026-12-23"
   },
-  "syncedAt": "2026-12-22",
+  "syncedAt": "2026-12-23",
   "videos": [
+    {
+      "id": "aDchyLIK02Q",
+      "title": "Is This Enamorus IR the Best Cupid Art in Pokémon?",
+      "path": "rip/is-this-enamorus-ir-the-best-cupid-art-in-pok-mon-aDchyLIK02Q.html",
+      "published": "2026-12-23",
+      "publishedAt": "2026-12-23T12:22:15Z",
+      "duration": 20,
+      "views": 726,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "blister"
+      ],
+      "pulls": [],
+      "label": "Delta Reign Blister"
+    },
     {
       "id": "HHcYXGiIvwM",
       "title": "Why Is Drifloon Hovering Over Disneyland?!",
@@ -15,7 +34,7 @@
       "published": "2026-12-22",
       "publishedAt": "2026-12-22T12:23:32Z",
       "duration": 22,
-      "views": 764,
+      "views": 1053,
       "vertical": true,
       "short": true,
       "sets": [
@@ -37,7 +56,7 @@
       "published": "2026-12-21",
       "publishedAt": "2026-12-21T14:10:18Z",
       "duration": 22,
-      "views": 922,
+      "views": 1024,
       "vertical": true,
       "short": true,
       "sets": [
@@ -59,7 +78,7 @@
       "published": "2026-12-20",
       "publishedAt": "2026-12-20T11:05:12Z",
       "duration": 19,
-      "views": 1043,
+      "views": 1076,
       "vertical": true,
       "short": true,
       "sets": [
@@ -82,7 +101,7 @@
       "published": "2026-12-19",
       "publishedAt": "2026-12-19T18:25:04Z",
       "duration": 17,
-      "views": 789,
+      "views": 792,
       "vertical": true,
       "short": true,
       "sets": [
@@ -105,7 +124,7 @@
       "published": "2026-12-18",
       "publishedAt": "2026-12-18T11:52:30Z",
       "duration": 24,
-      "views": 1028,
+      "views": 1029,
       "vertical": true,
       "short": true,
       "sets": [
@@ -128,7 +147,7 @@
       "published": "2026-12-17",
       "publishedAt": "2026-12-17T14:13:20Z",
       "duration": 23,
-      "views": 1029,
+      "views": 1038,
       "vertical": true,
       "short": true,
       "sets": [
@@ -150,7 +169,7 @@
       "published": "2026-12-16",
       "publishedAt": "2026-12-16T13:09:20Z",
       "duration": 23,
-      "views": 1115,
+      "views": 1114,
       "vertical": true,
       "short": true,
       "sets": [
@@ -307,7 +326,7 @@
       "published": "2026-12-09",
       "publishedAt": "2026-12-09T14:42:19Z",
       "duration": 23,
-      "views": 1013,
+      "views": 1014,
       "vertical": true,
       "short": true,
       "sets": [
@@ -420,7 +439,7 @@
       "published": "2026-12-04",
       "publishedAt": "2026-12-04T10:05:30Z",
       "duration": 29,
-      "views": 1022,
+      "views": 1024,
       "vertical": true,
       "short": true,
       "sets": [
@@ -486,7 +505,7 @@
       "published": "2026-12-01",
       "publishedAt": "2026-12-01T12:35:00Z",
       "duration": 21,
-      "views": 578,
+      "views": 579,
       "vertical": true,
       "short": true,
       "sets": [
@@ -711,7 +730,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1146,
+      "views": 1147,
       "vertical": true,
       "short": true,
       "sets": [
@@ -801,7 +820,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 1012,
+      "views": 1013,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2319,7 +2338,7 @@
       "published": "2026-09-10",
       "publishedAt": "2026-09-10T10:21:32Z",
       "duration": 23,
-      "views": 1010,
+      "views": 1011,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2363,7 +2382,7 @@
       "published": "2026-09-08",
       "publishedAt": "2026-09-08T10:10:05Z",
       "duration": 21,
-      "views": 1597,
+      "views": 1598,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3586,7 +3605,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1081,
+      "views": 1082,
       "vertical": true,
       "short": true,
       "sets": [
@@ -4291,7 +4310,7 @@
       "published": "2026-07-17",
       "publishedAt": "2026-07-17T23:45:08Z",
       "duration": 23,
-      "views": 701,
+      "views": 703,
       "vertical": true,
       "short": true,
       "sets": [
@@ -8749,7 +8768,7 @@
       "published": "2026-05-15",
       "publishedAt": "2026-05-15T23:36:00Z",
       "duration": 17,
-      "views": 1290,
+      "views": 1291,
       "vertical": true,
       "short": true,
       "sets": [
