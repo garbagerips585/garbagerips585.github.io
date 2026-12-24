@@ -5202,12 +5202,12 @@ Paldea Evolved | 1 | 1over 1 rip | 0 | need 11 more |
 Trubbish108 separate dry spells, the longest 7 rips, and the commonest one is a single rip. Nothing in it, on to the next one.
 
 ### What has actually come out
-Counted from the Hit Card cell of the rip log, which is where the cards that came out are written down by hand, so this is a separate tally from the hit rates above and the two will not line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are counts of rips rather than of cards: 164 tags across 147 rips against the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one by one on the best pulls page. They are totals, not rates: a set that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what came out of the packs we opened, never what will come out of yours.
-73Double Rare
-44Illustration Rare
-31Ultra Rare
+Counted from the Hit Card cell of the rip log, which is where the cards that came out are written down by hand, so this is a separate tally from the hit rates above and the two will not line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are counts of rips rather than of cards: 223 tags across 206 rips against the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one by one on the best pulls page. They are totals, not rates: a set that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what came out of the packs we opened, never what will come out of yours.
+94Double Rare
+70Illustration Rare
+40Ultra Rare
+6Special Illustration Rare
 5Charizard
-3Special Illustration Rare
 3Gold / Hyper Rare
 3Super Rare
 2ACE SPEC Rare

@@ -333,7 +333,7 @@
     function matches(v) {
       if (state.sets.length && !state.sets.some(function (s) { return (v.sets || []).indexOf(s) > -1; })) return false;
       if (state.products.length && !state.products.some(function (s) { return (v.products || []).indexOf(s) > -1; })) return false;
-      if (state.pull && !(v.pulls || []).some(function (p) { return PULL_TIERS.indexOf(p) > -1; })) return false;
+      if (state.pull && !v.hit && !(v.pulls || []).some(function (p) { return PULL_TIERS.indexOf(p) > -1; })) return false;
       if (state.q && !parsed.terms.length && !parsed.neg.length) return false;
       if (parsed.terms.length || parsed.neg.length) {
         var hay = haystack(v);
@@ -450,7 +450,7 @@
         frag.appendChild(el("b", null, String(out.length)));
         frag.appendChild(document.createTextNode(
           " of " + all.length + " rips" +
-          (state.pull ? " with a graded pull" : "") +
+          (state.pull ? " with a hit" : "") +
           (prodNote ? " • " + prodNote : "") +
           (out.length > shown ? " • showing " + shown : "")
         ));

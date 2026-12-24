@@ -43,7 +43,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 5,
       "packNumber": 2,
       "packs": 1,
@@ -65,7 +68,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -156,7 +162,10 @@
       "products": [
         "bundle"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 6,
       "packs": 1,
@@ -178,7 +187,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 2,
       "packs": 1,
@@ -224,6 +236,7 @@
         "collection-box"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 1,
       "packs": 1,
@@ -268,7 +281,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 4,
       "packNumber": 4,
       "packs": 1,
@@ -313,7 +329,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 4,
       "packNumber": 3,
       "packs": 1,
@@ -335,7 +354,10 @@
       "products": [
         "bundle"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -403,7 +425,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 4,
       "packNumber": 1,
       "packs": 1,
@@ -448,7 +473,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 4,
       "packs": 1,
@@ -470,7 +498,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -492,7 +523,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 3,
       "packs": 1,
@@ -583,7 +617,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 1,
       "packs": 1,
@@ -628,7 +665,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 3,
       "packs": 1,
@@ -650,7 +690,10 @@
       "products": [
         "etb"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 7,
       "packs": 1,
@@ -672,7 +715,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -717,7 +763,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 1,
       "packs": 1,
@@ -739,7 +788,10 @@
       "products": [
         "etb"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 5,
       "packs": 1,
@@ -761,7 +813,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "sir"
+      ],
+      "hit": true,
       "boxNumber": 4,
       "packNumber": 3,
       "packs": 1,
@@ -829,7 +884,10 @@
       "products": [
         "etb"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
@@ -851,7 +909,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "sir"
+      ],
+      "hit": true,
       "boxNumber": 4,
       "packNumber": 1,
       "packs": 1,
@@ -897,7 +958,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 3,
       "packs": 1,
@@ -943,6 +1007,7 @@
         "blister"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 2,
       "packs": 1,
@@ -1011,7 +1076,10 @@
       "products": [
         "etb"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
@@ -1056,7 +1124,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -1078,7 +1149,10 @@
       "products": [
         "knock-out"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 1,
       "packs": 1,
@@ -1147,6 +1221,7 @@
         "blister"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -1236,6 +1311,7 @@
         "knock-out"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -1257,7 +1333,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 19,
       "packs": 1,
       "label": "Destined Rivals Pack - Pack 19"
@@ -1323,7 +1402,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 4,
       "packs": 1,
@@ -1345,7 +1427,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 17,
       "packs": 1,
       "label": "Ascended Heroes Pack - Pack 17"
@@ -1366,7 +1451,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 3,
       "packs": 1,
@@ -1411,6 +1499,7 @@
         "ex-premium"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 2,
       "packs": 1,
@@ -1454,7 +1543,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 2,
       "packNumber": 1,
       "packs": 1,
@@ -1476,7 +1568,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 18,
       "packs": 1,
       "label": "Destined Rivals Pack - Pack 18"
@@ -1520,7 +1615,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 14,
       "packs": 1,
       "label": "Ascended Heroes Pack - Pack 14"
@@ -1541,7 +1639,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -1563,7 +1664,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "packNumber": 17,
       "packs": 1,
       "label": "Destined Rivals Pack - Pack 17"
@@ -1584,7 +1688,10 @@
       "products": [
         "collection-box"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
@@ -1628,7 +1735,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 4,
       "packs": 1,
@@ -1650,7 +1760,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 16,
       "packs": 1,
       "label": "Phantasmal Flames Pack - Pack 16"
@@ -1671,7 +1784,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "sir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
@@ -1693,7 +1809,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "packNumber": 13,
       "packs": 1,
       "label": "Ascended Heroes Pack - Pack 13"
@@ -1714,7 +1833,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -1758,7 +1880,10 @@
       "products": [
         "ex-premium"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
@@ -1803,6 +1928,7 @@
         "knock-out"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -1824,7 +1950,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 15,
       "packs": 1,
       "label": "Phantasmal Flames Pack - Pack 15"
@@ -1890,7 +2019,10 @@
       "products": [
         "tin"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 5,
       "packs": 1,
@@ -1912,7 +2044,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 14,
       "packs": 1,
       "label": "Perfect Order Pack - Pack 14"
@@ -1980,6 +2115,7 @@
         "tin"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
@@ -2023,7 +2159,10 @@
       "products": [
         "tin"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -2067,7 +2206,10 @@
       "products": [
         "tin"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
@@ -2089,7 +2231,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 6,
       "packs": 1,
       "label": "Mega Evolution Pack - Pack 6"
@@ -2110,7 +2255,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 3,
       "packs": 1,
@@ -2132,7 +2280,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "packNumber": 14,
       "packs": 1,
       "label": "Phantasmal Flames Pack - Pack 14"
@@ -2154,6 +2305,7 @@
         "blister"
       ],
       "pulls": [],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 2,
       "packs": 1,
@@ -2175,7 +2327,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "packNumber": 11,
       "packs": 1,
       "label": "Ascended Heroes Pack - Pack 11"
@@ -2196,7 +2351,10 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "boxNumber": 1,
       "packNumber": 1,
       "packs": 1,
@@ -2218,7 +2376,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 13,
       "packs": 1,
       "label": "Perfect Order Pack - Pack 13"
@@ -2262,7 +2423,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 2,
       "packs": 1,
       "label": "Journey Together Pack - Pack 2"
@@ -2283,7 +2447,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 14,
       "packs": 1,
       "label": "Destined Rivals Pack - Pack 14"
@@ -2304,7 +2471,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 5,
       "packs": 1,
       "label": "Mega Evolution Pack - Pack 5"
@@ -2391,7 +2561,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "packNumber": 1,
       "packs": 1,
       "label": "Journey Together Pack - Pack 1"
@@ -2434,7 +2607,10 @@
       "products": [
         "etb"
       ],
-      "pulls": [],
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
       "boxNumber": 3,
       "packNumber": 7,
       "packs": 1,
@@ -2456,7 +2632,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 4,
       "packs": 1,
       "label": "Mega Evolution Pack - Pack 4"
@@ -2499,7 +2678,10 @@
       "products": [
         "single-pack"
       ],
-      "pulls": [],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
       "packNumber": 11,
       "packs": 1,
       "label": "Perfect Order Pack - Pack 11"
@@ -2524,6 +2706,7 @@
         "double-rare",
         "ir"
       ],
+      "hit": true,
       "label": "Ninja Spinner (JP) Pack"
     },
     {
@@ -2644,6 +2827,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Dragalge ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -2681,6 +2865,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Ampharos - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -2750,6 +2935,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Darkrai ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -2853,6 +3039,7 @@
       "pulls": [
         "sir"
       ],
+      "hit": true,
       "hitCard": "Gladion’s Final Battle - Double Gold Star - Special Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -2956,6 +3143,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Wailord ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3026,6 +3214,7 @@
       "pulls": [
         "gold"
       ],
+      "hit": true,
       "hitCard": "Mega Greninja ex -Mega Yellow Star - Mega Hyper Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3199,6 +3388,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cinccino ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3336,6 +3526,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Rampardos ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3543,6 +3734,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Bastiodon - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3579,6 +3771,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Skarmory ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3617,6 +3810,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Toucannon - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3721,6 +3915,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Dawn - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3759,6 +3954,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Floette ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3831,6 +4027,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Rampardos ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -3935,6 +4132,7 @@
       "pulls": [
         "sir"
       ],
+      "hit": true,
       "hitCard": "Dawn - Double Gold Star - Special Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4007,6 +4205,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Starmie ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4248,6 +4447,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Excadrill ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4285,6 +4485,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Chandelure ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4322,6 +4523,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Thievul - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4358,6 +4560,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Salazzle ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4464,6 +4667,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Sacred Ash - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4501,6 +4705,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Chespin - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4538,6 +4743,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Lumiose City - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4609,6 +4815,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Ampharos - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4680,6 +4887,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Energy Recycler - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4717,6 +4925,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Scrafty ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4788,6 +4997,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Team Rocket's Transceiver - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -4893,6 +5103,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Scorbunny - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5032,6 +5243,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Scrafty ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5069,6 +5281,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Beedrill ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5209,6 +5422,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Chespin - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5246,6 +5460,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Shiinotic - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5283,6 +5498,7 @@
         "collection-box"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Alola Region Promos : Rowlet, Litten, Popplio",
       "hasHit": true,
       "packsOpened": 3,
@@ -5332,6 +5548,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Floette ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5369,6 +5586,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Salazzle ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5407,6 +5625,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Alola Region Promos : Rowlet, Litten, Popplio ; Phantasmal Flames - Punk Helmet - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -5623,6 +5842,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Dragalge ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5692,6 +5912,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Xerneas - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5728,6 +5949,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Dedenne - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5932,6 +6154,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Larry's Dudunsparce ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -5969,6 +6192,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Krookodile ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6040,6 +6264,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Larry's Dudunsparce ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6179,6 +6404,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Greninja ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6216,6 +6442,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Slurpuff - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6321,6 +6548,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cobalion ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6358,6 +6586,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Hawlucha ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6566,6 +6795,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Chespin - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6670,6 +6900,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Clefable ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6741,6 +6972,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Goldeen - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -6776,6 +7008,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Skarmory ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6813,6 +7046,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Greninja ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -6850,6 +7084,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Manectric - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -6885,6 +7120,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Meowth ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7190,6 +7426,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Pyroar ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7227,6 +7464,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Doublade - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7298,6 +7536,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Decidueye ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7369,6 +7608,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Floette ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7406,6 +7646,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Iono's Bellibolt ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7443,6 +7684,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Decidueye ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7548,6 +7790,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Zygarde ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7585,6 +7828,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Beedrill ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7622,6 +7866,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Eelektross ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7897,6 +8142,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Vikavolt - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7934,6 +8180,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Tyranitar ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -7971,6 +8218,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Team Rocket's Raticate - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8075,6 +8323,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Ethan's Ho-Oh ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8111,6 +8360,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Brock's Scouting - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8148,6 +8398,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cobalion ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8283,6 +8534,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Pyroar ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8319,6 +8571,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Watchog - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8389,6 +8642,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Friends In Paldea - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8426,6 +8680,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Crustle - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8496,6 +8751,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Meowth ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8533,6 +8789,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Crabominable - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 5,
@@ -8568,6 +8825,7 @@
       "pulls": [
         "gold"
       ],
+      "hit": true,
       "hitCard": "Walking Wake ex - Triple Gold Star - Hyper Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8639,6 +8897,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mamoswine ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8711,6 +8970,7 @@
         "super",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Abomasnow ex - RR - Double Rare , Rare Candy - SR - Full Art",
       "hasHit": true,
       "packsOpened": 5,
@@ -8813,6 +9073,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Larry's Staraptor - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8850,6 +9111,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Swinub - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8921,6 +9183,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Meditite - AR - Art Rare ,  Raboot - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 5,
@@ -8956,6 +9219,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cornerstone Mask Ogerpon ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -8993,6 +9257,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Team Rocket's Crobat ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9129,6 +9394,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Clefable ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9200,6 +9466,7 @@
       "pulls": [
         "gold"
       ],
+      "hit": true,
       "hitCard": "Team Rocket’s Mewtwo ex - Triple Gold Star - Hyper Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9305,6 +9572,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Clefable ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9408,6 +9676,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Probopass - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9444,6 +9713,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Larry's Dudunsparce ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9615,6 +9885,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Aurorus - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9752,6 +10023,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Starmie ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9887,6 +10159,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Terapagos ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -9956,6 +10229,7 @@
       "pulls": [
         "super"
       ],
+      "hit": true,
       "hitCard": "Poké Pad - SR - Full Art",
       "hasHit": true,
       "packsOpened": 4,
@@ -9991,6 +10265,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Terapagos ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10025,6 +10300,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Bidoof - Reverse Holo",
       "hasHit": true,
       "packsOpened": 1,
@@ -10062,6 +10338,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Destined Rivals - Marnie's Grimmsnarl ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10104,6 +10381,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Lopunny ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10137,7 +10415,10 @@
       "products": [
         "tin"
       ],
-      "pulls": [],
+      "pulls": [
+        "ultra"
+      ],
+      "hit": true,
       "hitCard": "Mega Froslass ex - Pink and Green Star - Mega Attack Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10207,6 +10488,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Lugia ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10243,6 +10525,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Lillie's Clefairy ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10282,6 +10565,7 @@
         "ir",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Victini - Scarlet & Violet Black Star Promo , Black Bolt - Servine - Single Gold Star - Illustration Rare, Black Bolt - Musharna - Single Gold Star - Illustration Rare, Black Bolt - Excadrill ex - Double Black Star - Double Rare, White Flare - Mienshao - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -10325,6 +10609,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Black Bolt - Excadrill ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10367,6 +10652,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Teal Mask Ogerpon ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -10403,6 +10689,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Raticate - AR - Art Rare, Aurorus - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -10438,6 +10725,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Stunfisk ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -10474,6 +10762,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Acerola's Mischief - Double Siliver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10544,6 +10833,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Nymble - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10580,6 +10870,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Starmie ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10649,6 +10940,7 @@
         "blister"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Silver Tempest - Corviknight V - Trainer Gallery, Silver Tempest - Reshiram V , Lost Origin - Galarian Perrserker V",
       "hasHit": true,
       "packsOpened": 2,
@@ -10691,6 +10983,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Iono's Bellibolt ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10726,6 +11019,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Crown Zenith - Paras - Galarian Gallery - Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10797,6 +11091,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Sinnoh Region Promos: Turtwig, Chimchar, Piplup ; Phantasmal Flames - Mismagius ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -10845,6 +11140,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Spearow - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 5,
@@ -10912,6 +11208,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Fighting Energy - Secret Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10948,6 +11245,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Decidueye ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -10987,6 +11285,7 @@
         "ultra",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Alola Region Promos : Rowlet, Litten, Popplio ; Mega Evolution - Mega Venusaur ex - Double Black Star - Double Rare ; Phantasmal Flames - Empoleon ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -11036,6 +11335,7 @@
       "pulls": [
         "sir"
       ],
+      "hit": true,
       "hitCard": "Volcanion ex - Double Gold Star - Special Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -11138,6 +11438,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Cinderace VMAX",
       "hasHit": true,
       "packsOpened": 1,
@@ -11276,6 +11577,7 @@
         "ir",
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Anthea & Concordia - Double Silver Star - Ultra Rare ; Togekiss - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 5,
@@ -11345,6 +11647,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Egg Incubator - Secret Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -11382,6 +11685,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Surging Sparks - Palossand ex - Double Black Star - Double Rare ; Twilight Masquerade - Bloodmoon Ursaluna ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -11425,6 +11729,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Larry's Dudunsparce ex - Double Black Star - Double Rare ; Dragapult ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -11563,6 +11868,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mabosstiff ex - Black Star Promo ; Paradox Rift - Golisopod ex - Double Black Star - Double Rare ; Silver Tempest - Alolan Vulpix V",
       "hasHit": true,
       "packsOpened": 4,
@@ -11681,6 +11987,7 @@
         "double-rare",
         "charizard"
       ],
+      "hit": true,
       "hitCard": "Mega Charizard Y ex - Black Star Promo ; Journey Together - N's Zoroark ex - Double Black Star - Double Rare ; Mega Evolution - Marshadow - Single Gold Star - Illustration Rare ; Phantasmal Flames - Mega Lopunny ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -11730,6 +12037,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Lapras ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -11767,6 +12075,7 @@
         "ultra",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Dragonite ex - Double Black Star - Double Rare ; Cheren - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -11836,6 +12145,7 @@
         "ir",
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Starmie ex - Double Silver Star - Ultra Rare ; Dedenne - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -11905,6 +12215,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Frogadier - AR - Art Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -11940,6 +12251,7 @@
       "pulls": [
         "charizard"
       ],
+      "hit": true,
       "hitCard": "Radiant Charizard - Radiant Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -12007,6 +12319,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Mewtwo V",
       "hasHit": true,
       "packsOpened": 1,
@@ -12042,6 +12355,7 @@
         "collection-box"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Sinnoh Region Promos: Turtwig, Chimchar, Piplup",
       "hasHit": true,
       "packsOpened": 3,
@@ -12123,6 +12437,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Clefable ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -12160,6 +12475,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Evolution- Premium Power Pro - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -12203,6 +12519,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "First Partner Illustration Collection (Series 1) Alola Region Promos : Rowlet, Litten, Popplio ; Phantasmal Flames - Dewgong - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -12317,6 +12634,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Melmetal V",
       "hasHit": true,
       "packsOpened": 1,
@@ -12385,6 +12703,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Dragonite V",
       "hasHit": true,
       "packsOpened": 1,
@@ -12555,6 +12874,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Drakloak - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -12657,6 +12977,7 @@
         "single-pack"
       ],
       "pulls": [],
+      "hit": true,
       "hitCard": "Cinderace V",
       "hasHit": true,
       "packsOpened": 1,
@@ -12828,6 +13149,7 @@
         "double-rare",
         "charizard"
       ],
+      "hit": true,
       "hitCard": "Mega Charizard Y ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -12867,6 +13189,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Mega Evolution - Air Balloon - Double Silver Star - Ultra Rare ; Mega Venusaur ex - Black Star Promo",
       "hasHit": true,
       "packsOpened": 8,
@@ -12948,6 +13271,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Team Rocket's Mimikyu - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13049,6 +13373,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cyclizar ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -13118,6 +13443,7 @@
       "pulls": [
         "ace-spec"
       ],
+      "hit": true,
       "hitCard": "Enriching Energy - Pink Star - ACE SPEC Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -13154,6 +13480,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Weavile - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13193,6 +13520,7 @@
         "double-rare",
         "charizard"
       ],
+      "hit": true,
       "hitCard": "Mega Charizard X ex - Black Star Promo ; Phantasmal Flames - Empoleon ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -13275,6 +13603,7 @@
         "ultra",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Evolution - Mega Venusaur ex - Double Black Star - Double Rare ; Phantasmal Flames - Empoleon ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -13317,6 +13646,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Jolteon ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13483,6 +13813,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Cinderace ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -13585,6 +13916,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Black Bolt - Panpour - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13627,6 +13959,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Ascended Heroes - Stunfisk ex - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 1,
@@ -13787,6 +14120,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Volcanion ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -13824,6 +14158,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Phantasmal Flames - Rotom ex - Double Black Star- Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13867,6 +14202,7 @@
       "pulls": [
         "ultra"
       ],
+      "hit": true,
       "hitCard": "Ruffian - Double Silver Star - Ultra Rare",
       "hasHit": true,
       "packsOpened": 3,
@@ -13903,6 +14239,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mismagius ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -13938,6 +14275,7 @@
       "pulls": [
         "super"
       ],
+      "hit": true,
       "hitCard": "Incineroar ex - SR - Super Rare",
       "hasHit": true,
       "packsOpened": 6,
@@ -14005,6 +14343,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Lopunny ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -14041,6 +14380,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Surging Sparks - Feebas - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -14125,6 +14465,7 @@
       "pulls": [
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Tsareena ex - Double Black Star - Double Rare",
       "hasHit": true,
       "packsOpened": 2,
@@ -14162,6 +14503,7 @@
       "pulls": [
         "ir"
       ],
+      "hit": true,
       "hitCard": "Mega Kangaskhan ex - Black Star Promo, Mega Evolution - Spearow - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 4,
@@ -14208,6 +14550,7 @@
         "ir",
         "double-rare"
       ],
+      "hit": true,
       "hitCard": "Mega Evolution - Stufful - Single Gold Star - Illustration Rare , Destined Rivals - Marnie's Grimmsnarl ex , Double Black Star - Double Rare , Journey Together - Wailord - Single Gold Star - Illustration Rare",
       "hasHit": true,
       "packsOpened": 6,
@@ -14264,6 +14607,7 @@
         "double-rare",
         "charizard"
       ],
+      "hit": true,
       "hitCard": "Phantasmal Flames - Dawn - Double Silver Star - Ultra Rare, Phantasmal Flames - Mega Gengar ex - Double Black Star - Double Rare , Mega Evolution - Mega Gardevoir ex - Double Silver Star - Ultra Rare , Mega Evolution - Mega Venusaur ex - Double Black Star - Double Rare , Mega Evolution - Marshadow - Single Gold Star - Illustration Rare , Destined Rivals - Cetitan ex - Double Black Star , Destined Rivals - Rotom - Single Gold Star - Illustration Rare, Journey Together - Noibat - Single Gold Star - Illustration Rare, Journey Together - Brock's Scouting - Double Silver Star - Ultra Rare , Journey Together - Blaziken ex - Double Black Star - Double Rare, Surging Sparks - Scramble Switch - Single Pink Star - ACE SPEC Rare , Surging Sparks - Cyrano - Double Silver Star - Ultra Rare, Mega Charizard X UPC Promo - Mega Charizard X ex - Black Star Promo Card , Mega Charizard X UPC Promo - Oricorio ex - Black Star Promo Card",
       "hasHit": true,
       "packsOpened": 18,

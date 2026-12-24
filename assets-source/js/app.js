@@ -657,7 +657,9 @@
       // promising 10: three rips carry `ultra` or `super`, which the taxonomy
       // assigns and the ladder does not rank. A filter that disagrees with the
       // control that opened it is the bug this whole parameter was fixing.
-      if (state.pull && !(v.pulls || []).some(function (p) { return PULL_TIERS.indexOf(p) > -1; })) return false;
+      // SINCE 24 DECEMBER 2026 A LOGGED HIT COUNTS TOO (`hit`, from data/hits.json),
+      // because the one link that opens this says "every rip that hit".
+      if (state.pull && !v.hit && !(v.pulls || []).some(function (p) { return PULL_TIERS.indexOf(p) > -1; })) return false;
       /* A TYPED QUERY THAT PARSES TO NOTHING MATCHES NOTHING. The parser keeps
          only [a-z0-9], so "!!!" or a lone emoji is a non-empty query with no
          terms in it, and this block used to skip itself entirely and report all
@@ -918,7 +920,7 @@
         frag.appendChild(el("b", null, String(out.length)));
         frag.appendChild(document.createTextNode(
           " of " + all.length + " rips" +
-          (state.pull ? " with a graded pull" : "") +
+          (state.pull ? " with a hit" : "") +
           (prodNote ? " • " + prodNote : "") +
           (out.length > shown ? " • showing " + shown : "")
         ));

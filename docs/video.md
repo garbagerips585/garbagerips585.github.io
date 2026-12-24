@@ -24,6 +24,12 @@ CLAUDE.md at the repo root is the index and holds the one-line rules; this file 
   stands, because the bias moved rather than went away: a rip whose Hit Card cell
   is empty produces no tag and would read as a rip that produced nothing, so
   `hasHit` is still the only column that can carry a denominator.
+- **SINCE 24 DECEMBER 2026 THE HIT LOG FEEDS IT TOO.** Hits stopped going into the
+  Hit Card cell in September and went to data/hits.json, so every hit after 2
+  September had no tag, no badge and no place under "Watch every rip that hit".
+  `pullsFromHits()` in shared/taxonomy.mjs now supplies the tags when the cell is
+  empty, and `hit: true` marks every rip with a logged card, which is what
+  /videos.html?pull=1 filters on. The denominator rule above has not changed.
 - **THAT TALLY COUNTS RIPS, NOT CARDS, AND THE PAGE SAYS SO NOW.**
   `pullsFromHitCard` ends `[...new Set(ids)]`, so one video contributes at most
   one tag per rarity: 76 tags across 71 rips against the 93 cards in

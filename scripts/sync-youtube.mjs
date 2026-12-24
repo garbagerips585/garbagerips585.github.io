@@ -19,7 +19,7 @@
 import { writeFile, readFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { deriveTags, isShort, parseDuration } from "../shared/taxonomy.mjs";
+import { deriveTags, isShort, parseDuration, pullsFromHits } from "../shared/taxonomy.mjs";
 import { raritiesIn } from "../shared/rarity.mjs";
 import { ripPath } from "../shared/paths.mjs";
 
@@ -280,6 +280,14 @@ try {
   /* no overrides yet, that is fine */
 }
 
+// Every card logged for every rip. Read for the tags only; see pullsFromHits.
+let hitRows = {};
+try {
+  hitRows = JSON.parse(await readFile(join(ROOT, "data/hits.json"), "utf8")).videos || {};
+} catch {
+  /* no hits logged yet */
+}
+
 
 /**
  * "Hit Rarity" from the spreadsheet -> the pull tag ids the site renders.
@@ -385,7 +393,10 @@ const videos = uploads
       //
       // So: an explicit override wins, then a named card, then nothing. As the
       // log fills in, badges come back one video at a time, each one true.
-      pulls: manual.pulls ?? pullsFromHitCard(log.hitCard) ?? [],
+      pulls: manual.pulls ?? pullsFromHitCard(log.hitCard) ?? pullsFromHits(hitRows[id]) ?? [],
+      // A logged hit of any rarity, which is what "Watch every rip that hit"
+      // filters on: an Ultra Rare or a promo is a hit with no tile badge.
+      ...((hitRows[id] || []).length ? { hit: true } : {}),
       // Everything the spreadsheet can say about a video. This list used to
       // name five fields, so the other eight columns were imported into
       // manual.json and then silently dropped here, which is why nothing ever

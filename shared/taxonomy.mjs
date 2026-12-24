@@ -270,6 +270,37 @@ export const PULL_TAGS = [
   { id: "charizard", label: "Charizard", pattern: /charizard|\bzard\b/i },
 ];
 
+/* THE RARITY A PERSON LOGGED -> THE PULL TAG, for rows in data/hits.json.
+   Hits moved out of the workbook's Hit Card cell and into that file in September
+   2026, and nothing read tags from it, so 79 of 226 rips with a hit had none:
+   "Watch every rip that hit" showed nothing newer than 2 September (found 24
+   December 2026). A rarity with no tag here gets none; it is never promoted. */
+const RARITY_PULL = {
+  "mega hyper rare": "mega-hyper",
+  "hyper rare": "gold",
+  "special illustration rare": "sir",
+  "illustration rare": "ir",
+  "art rare": "ir", // the Japanese rung; pullLabel() below prints its own name
+  "special art rare": "sir",
+  "double rare": "double-rare",
+  "ace spec rare": "ace-spec",
+  "ultra rare": "ultra",
+  "super rare": "super",
+};
+// Richest first, because a tile's badge is the first tag.
+const PULL_ORDER = ["mega-hyper", "gold", "sir", "ir", "double-rare", "ace-spec", "ultra", "super"];
+
+/** Pull tags for one video's rows in data/hits.json, richest first, or null. */
+export function pullsFromHits(rows) {
+  const tags = new Set(
+    (Array.isArray(rows) ? rows : [])
+      .filter((r) => r && r.card)
+      .map((r) => RARITY_PULL[String(r.rarity || "").trim().toLowerCase()])
+      .filter(Boolean),
+  );
+  return tags.size ? PULL_ORDER.filter((t) => tags.has(t)) : null;
+}
+
 const ALL_GROUPS = [
   ["sets", CARD_SETS],
   ["products", PRODUCT_TYPES],
