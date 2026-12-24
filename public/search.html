@@ -537,7 +537,7 @@ function vocabAdd(vocab,normText){
     var i, r;
     if(!VOCAB){
       VOCAB=new Map();
-      for(i=0;i<SITE.pages.length;i++){ r=SITE.pages[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[2])); }
+      for(i=0;i<SITE.pages.length;i++){ r=SITE.pages[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[2])); if(r[3]) vocabAdd(VOCAB,norm(r[3])); }
       for(i=0;i<SITE.sets.length;i++) vocabAdd(VOCAB,norm(SITE.sets[i][0]));
       for(i=0;i<SITE.pokemon.length;i++) vocabAdd(VOCAB,norm(SITE.pokemon[i][0]));
       for(i=0;i<SITE.rips.length;i++){ r=SITE.rips[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[3])); }
@@ -646,7 +646,7 @@ function vocabAdd(vocab,normText){
     for(i=0;i<list.length;i++){
       row=list[i]; sc=0; cnt=0; vias=[];
       for(j=0;j<sp.length;j++){
-        t=termScore(row[0], row[si], sp[j]);
+        t=termScore(row[0], list===SITE.pages&&row[3] ? row[si]+' '+row[3] : row[si], sp[j]);
         if(t){ sc+=t; cnt++; vias[j]=sp[j].via; }
         else if(any){ vias[j]=null; }
         else { cnt=0; break; }

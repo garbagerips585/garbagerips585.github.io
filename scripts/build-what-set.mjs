@@ -33,6 +33,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SITE } from "../shared/site.mjs";
+import { NORM_SRC, norm } from "../shared/search-text.mjs";
 import { faqBlock, FAQ_CSS } from "../shared/faq.mjs";
 // NEITHER packplayer.js NOR packs.css. Nothing on this page plays a rip where
 // it sits, so both attach to nothing: ~11.9KB gzipped and 2 requests for a
@@ -643,9 +644,9 @@ const indexRows = totals
     (n) => `      <li class="ws-row" data-n="${n}" data-names="${esc(
       byTotal
         .get(n)
-        .map((s) => `${s.name} ${s.series}`)
-        .join(" ")
-        .toLowerCase(),
+        // "Base" is how the catalog files what everybody calls Base Set.
+        .map((s) => norm(`${s.name}${s.name === "Base" ? " Set" : ""} ${s.series}`))
+        .join(" | "),
     )}">
       <p class="ws-n">/${n}<span>${byTotal.get(n).length} set${byTotal.get(n).length === 1 ? "" : "s"}</span></p>
       <ul class="ws-sets">
@@ -669,11 +670,14 @@ ${byTotal.get(n).map(setLine).join("\n")}
  */
 const script = `
 (function(){
+  ${NORM_SRC}
   var box=document.getElementById('wsq'), rows=[].slice.call(document.querySelectorAll('.ws-row')),
       out=document.getElementById('wscount'), none=document.getElementById('wsnone');
   if(!box||!rows.length) return;
   function run(){
-    var q=box.value.trim().toLowerCase(), shown=0, digits=/^[0-9]+$/.test(q);
+    // "088", "45/102" and "/102" are what the card in the reader's hand says.
+    var raw=box.value.trim(), num=raw.match(/^(?:[a-z0-9]*\\s*\\/)?\\s*0*([0-9]+)$/i);
+    var digits=!!num, q=digits?num[1]:norm(raw), shown=0;
     for(var i=0;i<rows.length;i++){
       var r=rows[i], hit;
       if(!q) hit=true;
@@ -760,7 +764,7 @@ ${MENU}
 
     <div class="ws-tool">
       <label for="wsq">The number after the slash</label>
-      <input id="wsq" type="search" inputmode="numeric" autocomplete="off" placeholder="102"
+      <input id="wsq" type="search" autocomplete="off" placeholder="102"
              aria-describedby="wshint wscount">
       <p class="ws-hint" id="wshint">Digits look up the set size. Letters search set and era names, so
         "neo" or "sword" works too. Leave it empty to see the whole index.</p>
@@ -770,7 +774,7 @@ ${MENU}
     <ol class="ws-list" id="wslist">
 ${indexRows}
     </ol>
-    <p class="ws-empty" id="wsnone" hidden>No English set was printed at that size. Two things it is usually:
+    <p class="ws-empty" id="wsnone" hidden>No English set matches that. Two things it is usually:
       a promo card, which is numbered inside a running promo series rather than out of a set, or a Japanese card, whose
       sets are sized differently and are not in this index. Try the
       <a href="/expansions.html">full set list</a> or the <a href="/cards.html">card search</a>.</p>

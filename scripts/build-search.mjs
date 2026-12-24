@@ -302,9 +302,29 @@ try {
 // "Pitch Black". sets.json is already read above for the set-guide rows.
 const setNameById = new Map(sets.map((x) => [x.id, x.name]));
 
+/* WORDS PEOPLE TYPE THAT NEITHER THE TITLE NOR THE BLURB USES, 24 December
+ * 2026. "psa" found only Capsakid; "odds", "cgc", "weakness", "checklist",
+ * "contact" and "vintage" found nothing; "how many packs in an etb" found one
+ * rip. Each word names something its page really covers. */
+const KEYWORDS = {
+  "/grading.html": "psa cgc bgs beckett tag graded slab cost price",
+  "/will-it-grade.html": "psa 10 cgc bgs beckett tag graded gem mint centering",
+  "/how-many-packs.html": "how many packs in an a the etb elite trainer box booster bundle tin blister collection upc",
+  "/luck.html": "pull rates pull rate odds chances results",
+  "/rarity.html": "pull rates odds symbols circle diamond star",
+  "/types.html": "weakness resistance energy",
+  "/how-to-play.html": "rules weakness resistance energy",
+  "/base-set.html": "vintage wotc 1999 old cards",
+  "/sets/": "checklist card list card lists",
+  "/complete-a-set.html": "checklist master set",
+  "/about.html": "contact email instagram who",
+};
+for (const u of Object.keys(KEYWORDS)) if (!PAGES.some(([x]) => x === u)) throw new Error(`build-search: KEYWORDS names ${u}, which is not in PAGES`);
+
 const index = {
   pages: [
-    ...PAGES.map(([url, title, sub]) => [title, url, sub]),
+    // A fourth field only where KEYWORDS has one: searched, never shown.
+    ...PAGES.map(([url, title, sub]) => (KEYWORDS[url] ? [title, url, sub, KEYWORDS[url]] : [title, url, sub])),
     // Playlists are named runs people ask for by name ("the Pitch Black ETB
     // marathon"), so they belong in the search rather than only behind the
     // playlists index. Read from the stamped data, never re-slugged here.
@@ -638,7 +658,7 @@ ${/* THE CREDIT IS THE CONDITION OF THE PICTURE, not a nicety. The Garbodor the
     var i, r;
     if(!VOCAB){
       VOCAB=new Map();
-      for(i=0;i<SITE.pages.length;i++){ r=SITE.pages[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[2])); }
+      for(i=0;i<SITE.pages.length;i++){ r=SITE.pages[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[2])); if(r[3]) vocabAdd(VOCAB,norm(r[3])); }
       for(i=0;i<SITE.sets.length;i++) vocabAdd(VOCAB,norm(SITE.sets[i][0]));
       for(i=0;i<SITE.pokemon.length;i++) vocabAdd(VOCAB,norm(SITE.pokemon[i][0]));
       for(i=0;i<SITE.rips.length;i++){ r=SITE.rips[i]; vocabAdd(VOCAB,norm(r[0])); vocabAdd(VOCAB,norm(r[3])); }
@@ -747,7 +767,7 @@ ${/* THE CREDIT IS THE CONDITION OF THE PICTURE, not a nicety. The Garbodor the
     for(i=0;i<list.length;i++){
       row=list[i]; sc=0; cnt=0; vias=[];
       for(j=0;j<sp.length;j++){
-        t=termScore(row[0], row[si], sp[j]);
+        t=termScore(row[0], list===SITE.pages&&row[3] ? row[si]+' '+row[3] : row[si], sp[j]);
         if(t){ sc+=t; cnt++; vias[j]=sp[j].via; }
         else if(any){ vias[j]=null; }
         else { cnt=0; break; }

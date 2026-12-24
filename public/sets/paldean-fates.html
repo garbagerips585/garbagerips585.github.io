@@ -2449,7 +2449,7 @@ height:auto;min-height:44px;padding-block:6px}
     var byName={};
     rows.forEach(function(li){ var n=nameOf(li); (byName[n]=byName[n]||[]).push(li); });
     rows.forEach(function(li){
-      var d=li.dataset, no=txt(li.querySelector('.ig-no'));
+      var d=li.dataset, no=txt(li.querySelector('.ig-no')), fn=d.no||no;
       // data-tp: a set TCGdex has not published yet (Delta Reign) carries each
       // card's TCGplayer product id instead of a TCGdex base, the same scan the
       // chase grid and data/card-shots.json pins use (QA, 7 November 2026).
@@ -2457,7 +2457,7 @@ height:auto;min-height:44px;padding-block:6px}
       if((!base && !tp) || li.hasAttribute('data-x')){ li.insertBefore(noScan(li), li.firstChild); return; }
       var b=document.createElement('button'), nm=nameOf(li), pr=li.querySelector('.ig-pr');
       b.type='button'; b.className='cl-pic cl-zm';
-      b.dataset.img=tp ? tp+'_in_1000x1000.jpg' : base+no+'/high.webp';
+      b.dataset.img=tp ? tp+'_in_1000x1000.jpg' : base+fn+'/high.webp';
       b.dataset.name=nm; b.dataset.rarity=tierOf(li);
       b.dataset.number=of ? no+'/'+of : no;
       b.dataset.price=pr ? txt(pr) : 'No price yet';
@@ -2469,8 +2469,8 @@ height:auto;min-height:44px;padding-block:6px}
       if(alts.length) b.dataset.alts=alts.join(' \u2022 ');
       b.setAttribute('aria-label','Enlarge '+nm+' '+b.dataset.number);
       var pic=document.createElement('picture'), src=document.createElement('source'), img=document.createElement('img');
-      src.type='image/avif'; if(!tp) src.srcset=base+no+'/low.avif';
-      img.src=tp ? tp+'_200w.jpg' : base+no+'/low.webp'; img.alt=''; img.width=245; img.height=337; img.loading='lazy'; img.decoding='async';
+      src.type='image/avif'; if(!tp) src.srcset=base+fn+'/low.avif';
+      img.src=tp ? tp+'_200w.jpg' : base+fn+'/low.webp'; img.alt=''; img.width=245; img.height=337; img.loading='lazy'; img.decoding='async';
       // A FAILED AVIF IS NOT A MISSING SCAN, 14 October 2026: TCGdex lacks
       // the .avif for a few cards whose .webp exists, and a failed <source>
       // fires error on the img without trying its src. Drop the source and

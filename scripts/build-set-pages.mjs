@@ -873,7 +873,7 @@ const companionOf = (setId) => companions[setId] || null;
  * price for any of it anywhere in the tree, so no clause names a figure, and
  * the ones that qualify a figure say which cards that figure covers instead.
  */
-const compClause = (c) => `${c.cards} more cards this page does not cover`;
+const compClause = (c) => `${c.cards} more cards in a separate list`;
 const compChaseNote = (s, c) =>
   `The ${c.cards} cards of ${c.fullName} are not on it, and this site holds no price for any of them, ` +
   `so there is no honest way for this page to tell you whether one of those beats it.`;
@@ -885,12 +885,12 @@ const compChaseNote = (s, c) =>
    at the list. `sub` is compOf(s.id); the unpriced wording below it is kept
    for a subset that loses its prices, which the build check above makes a
    loud event rather than a quiet one. */
-const compUnpricedBand = (s, c) => `<p class="lede comp"><b>There is a second ${esc(s.name)} set and it is not on this page.</b>
+const compUnpricedBand = (s, c) => `<p class="lede comp"><b>There is a second ${esc(s.name)} set and we have no prices for it.</b>
       ${esc(c.name[0].toUpperCase() + c.name.slice(1))} is ${c.cards} cards numbered ${esc(c.numbering)},
       released the same day: ${esc(c.what)}. The card databases this site reads file it as a set of its
-      own, so none of it is in the chase cards, on the checklist, or in any total anywhere on this page,
-      and we hold no price for a single one of those ${c.cards} cards. Everything below is the
-      ${s.total} card checklist, which is not the whole of what carries the ${esc(s.name)} symbol.</p>`;
+      own, so none of it is in the chase cards, on the checklist, or in any total on this page.${
+        compListOf(s.id) ? ` Its cards are named in <a href="#subset">their own list</a>.` : ""} The prices and
+      totals here cover the ${s.total} card checklist only.</p>`;
 const compBand = (s, c) => {
   const sub = compOf(s.id);
   if (!sub) return compUnpricedBand(s, c);
@@ -1420,8 +1420,8 @@ function checklistBand(s, cls, pulled = new Map()) {
       // their subsets were priced: Skyla is the dearest card on this list and
       // not the dearest card in Shining Fates.
       priciest
-        ? compOf(s.id)
-          ? ` The most valuable card on this list is ${esc(priciest.name)} at ${moneyExact(priciest.price)}; ${esc(compOf(s.id).rows[0].label)} cards are listed separately.`
+        ? compListOf(s.id)
+          ? ` The most valuable card on this list is ${esc(priciest.name)} at ${moneyExact(priciest.price)}; ${esc(compListOf(s.id).rows[0].label)} cards are listed separately.`
           : ` The most valuable card in the set is ${esc(priciest.name)} at ${moneyExact(priciest.price)}.`
         : ""
     } Open the list for a picture of every card: filter it by rarity${showChase ? " or to the chase tiers" : ""}, sort it by price, and tap a card to see it larger.</p>
@@ -1506,7 +1506,11 @@ function checklistBand(s, cls, pulled = new Map()) {
               (url ? ` data-url="${esc(affLink(url))}"` : "") +
               (chase && c.pcUrl ? ` data-pc="${esc(c.pcUrl)}"` : "") +
               spData(c.name, c.cat) +
-              (hasScan(c) || c.tcgplayerId ? "" : " data-x");
+              (hasScan(c) || c.tcgplayerId ? "" : " data-x") +
+              // The picture's address uses the catalog's own number. Four sets
+              // file theirs unpadded, so "001" off the row was a 404 and 295
+              // cards said "No scan" (24 December 2026).
+              (hasScan(c) && printedNo(c.n) !== String(c.n) ? ` data-no="${esc(String(c.n))}"` : "");
             // THE TINT WAS THE ONLY MARK AND IT STOPPED BEING GOLD, 2 October
             // 2026. The copy under the list said "the gold rows" months after
             // the palette swap made them a dark teal wash, and a mark carried by
@@ -1579,7 +1583,7 @@ function checklistCSS(s) {
    scroll between the reader and everything under it. The chase grid above
    already carries the subset's dearest cards with pictures. */
 function subsetBand(s, cls, pulled = new Map()) {
-  const sub = compOf(s.id);
+  const sub = compListOf(s.id);
   if (!sub) return "";
   const c = sub.meta;
   const label = sub.rows[0].label;
@@ -1865,7 +1869,11 @@ for (const [setId, c] of Object.entries(companions)) {
   });
   compRowsBySet.set(setId, { meta: c, rows: out, read: cp.checked, priced: out.filter((x) => x.price != null) });
 }
-const compOf = (setId) => compRowsBySet.get(setId) || null;
+// compOf() ANSWERS ONLY FOR A SUBSET THAT HAS PRICES. All three lost theirs on
+// 13 November 2026 and the pages went on saying "the 0 priced cards of the
+// Classic Collection". The card list itself needs no price: compListOf().
+const compListOf = (setId) => compRowsBySet.get(setId) || null;
+const compOf = (setId) => { const c = compListOf(setId); return c && c.priced.length ? c : null; };
 
 let chaseLinks = {};
 try {
@@ -3497,7 +3505,7 @@ function zoomData(s, c, pulled) {
   // the Shiny Vault Ditto V is another printing of the checklist's Ditto V,
   // and a reader holding one wants to know the other exists. Each subset entry
   // names its subset, so "SV118/SV122" cannot read as a checklist number.
-  const comp = compOf(s.id);
+  const comp = compListOf(s.id);
   const cr = compAt(s.id, c.number);
   const alts = [
     ...(doc.cards || [])
@@ -5177,7 +5185,7 @@ ${rows}
     checklists[s.id]?.cards?.length ? tag("checklist", "Card list", (cls) => checklistBand(s, cls, pulled)) : null,
     // Right under the checklist, so the two card lists sit together; the chip
     // names the subset, which is the word a reader came looking for.
-    compOf(s.id) ? tag("subset", compOf(s.id).rows[0].label, (cls) => subsetBand(s, cls, pulled)) : null,
+    compListOf(s.id) ? tag("subset", compListOf(s.id).rows[0].label, (cls) => subsetBand(s, cls, pulled)) : null,
     (() => {
       // EVERY POKEMON IN THE SET, A TO Z, EACH A LINK TO ITS OWN PAGE, 11
       // November 2026. The card list above is up to 245 rows whose names are
@@ -5200,7 +5208,7 @@ ${rows}
         const sp = c.cat && c.cat !== "Pokemon" ? null : speciesLink(c.name);
         if (sp) seen.set(sp.slug, sp);
       }
-      for (const c of [...(compOf(s.id)?.rows || []), ...(s.chase || [])]) {
+      for (const c of [...(compListOf(s.id)?.rows || []), ...(s.chase || [])]) {
         const sp = speciesLink(c.name);
         if (sp) seen.set(sp.slug, sp);
       }
@@ -5677,7 +5685,7 @@ ${footer(priceFooter(`${gradedRows(s).length ? `PSA 10 prices from ${gradedWho(s
     var byName={};
     rows.forEach(function(li){ var n=nameOf(li); (byName[n]=byName[n]||[]).push(li); });
     rows.forEach(function(li){
-      var d=li.dataset, no=txt(li.querySelector('.ig-no'));
+      var d=li.dataset, no=txt(li.querySelector('.ig-no')), fn=d.no||no;
       // data-tp: a set TCGdex has not published yet (Delta Reign) carries each
       // card's TCGplayer product id instead of a TCGdex base, the same scan the
       // chase grid and data/card-shots.json pins use (QA, 7 November 2026).
@@ -5685,7 +5693,7 @@ ${footer(priceFooter(`${gradedRows(s).length ? `PSA 10 prices from ${gradedWho(s
       if((!base && !tp) || li.hasAttribute('data-x')){ li.insertBefore(noScan(li), li.firstChild); return; }
       var b=document.createElement('button'), nm=nameOf(li), pr=li.querySelector('.ig-pr');
       b.type='button'; b.className='cl-pic cl-zm';
-      b.dataset.img=tp ? tp+'_in_1000x1000.jpg' : base+no+'/high.webp';
+      b.dataset.img=tp ? tp+'_in_1000x1000.jpg' : base+fn+'/high.webp';
       b.dataset.name=nm; b.dataset.rarity=tierOf(li);
       b.dataset.number=of ? no+'/'+of : no;
       b.dataset.price=pr ? txt(pr) : 'No price yet';
@@ -5697,8 +5705,8 @@ ${footer(priceFooter(`${gradedRows(s).length ? `PSA 10 prices from ${gradedWho(s
       if(alts.length) b.dataset.alts=alts.join(' \\u2022 ');
       b.setAttribute('aria-label','Enlarge '+nm+' '+b.dataset.number);
       var pic=document.createElement('picture'), src=document.createElement('source'), img=document.createElement('img');
-      src.type='image/avif'; if(!tp) src.srcset=base+no+'/low.avif';
-      img.src=tp ? tp+'_200w.jpg' : base+no+'/low.webp'; img.alt=''; img.width=245; img.height=337; img.loading='lazy'; img.decoding='async';
+      src.type='image/avif'; if(!tp) src.srcset=base+fn+'/low.avif';
+      img.src=tp ? tp+'_200w.jpg' : base+fn+'/low.webp'; img.alt=''; img.width=245; img.height=337; img.loading='lazy'; img.decoding='async';
       // A FAILED AVIF IS NOT A MISSING SCAN, 14 October 2026: TCGdex lacks
       // the .avif for a few cards whose .webp exists, and a failed <source>
       // fires error on the img without trying its src. Drop the source and

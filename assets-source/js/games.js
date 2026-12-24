@@ -462,7 +462,11 @@
       again.type = "button";
       again.className = "gq-btn gq-again";
       again.textContent = "Go again";
+      // It lands where the answer buttons were, so the tap a player was already
+      // making at zero threw the score away. Deaf for its first 0.7 seconds.
+      var shownAt = Date.now();
       again.addEventListener("click", function () {
+        if (Date.now() - shownAt < 700) return;
         start(true);
       });
       dom.choices.appendChild(again);

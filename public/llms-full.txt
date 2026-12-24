@@ -623,7 +623,7 @@ Digits look up the set size. Letters search set and era names, so "neo" or "swor
 - Cosmic Eclipse 2019 - Sun & Moon +36 secret
 /264 1 set
 - Fusion Strike 2021 - Sword & Shield +20 secret
-No English set was printed at that size. Two things it is usually: a promo card, which is numbered inside a running promo series rather than out of a set, or a Japanese card, whose sets are sized differently and are not in this index. Try the full set list or the card search.
+No English set matches that. Two things it is usually: a promo card, which is numbered inside a running promo series rather than out of a set, or a Japanese card, whose sets are sized differently and are not in this index. Try the full set list or the card search.
 Where to look
 
 ### The corner moved in 2017

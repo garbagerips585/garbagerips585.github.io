@@ -106,6 +106,7 @@ function listedFloor(c) {
 // not numbered within the printed total, so it is never in the base set.
 const COMPANIONS = await loadCompanionCards(ROOT);
 const companionNames = [];
+const partialNames = [];
 
 const rows = [];
 // NO SEPARATE `checked` HERE ANY MORE. It held the checklist's date and the two
@@ -178,7 +179,12 @@ for (const f of (await readdir(join(ROOT, "public/data/cards"))).sort()) {
   }
 
   const comp = COMPANIONS.get(doc.set);
-  if (comp) {
+  // A SUBSET WITH NO PRICES IS NOT IN THE BILL, 24 December 2026. Its prices
+  // were withdrawn on 13 November and the page still said "and the subsets",
+  // so three totals passed for master sets that were missing 217 cards.
+  const partial = comp && !comp.cards.some((c) => floorPrice(c) !== null) ? comp.label : null;
+  if (partial) partialNames.push(`${set.name}${/s$/.test(set.name) ? "'" : "'s"} ${partial}`);
+  if (comp && !partial) {
     // "Crown Zenith's" but "Celebrations'" and "Shining Fates'".
     companionNames.push(`${set.name}${/s$/.test(set.name) ? "'" : "'s"} ${comp.label}`);
     for (const c of comp.cards) {
@@ -199,7 +205,8 @@ for (const f of (await readdir(join(ROOT, "public/data/cards"))).sort()) {
     id: doc.set,
     name: set.name,
     released: set.released,
-    total: doc.cards.length + (comp ? comp.cards.length : 0),
+    total: doc.cards.length + (comp && !partial ? comp.cards.length : 0),
+    partial,
     official,
     ...tiers,
     counts,
@@ -233,7 +240,8 @@ const cheapest = rows[0];
 const priciest = rows[rows.length - 1];
 const dearestMaster = rows.slice().sort((a, b) => b.master - a.master)[0];
 // Sets where one card is at least a quarter of the master-set bill.
-const lopsided = rows
+const fullMasters = rows.filter((r) => !r.partial);
+const lopsided = fullMasters
   .filter((r) => r.topShare >= 0.25)
   .sort((a, b) => b.topShare - a.topShare);
 const totalBase = rows.reduce((n, r) => n + r.base, 0);
@@ -316,7 +324,7 @@ const costChart = `<figure class="cc-chart">
         secret rares cost. ${esc(dearestMaster.name)} is the longest one:
         ${moneyRound(dearestMaster.base)} of cards you can find in the checklist and
         ${moneyRound(dearestMaster.master - dearestMaster.base)} of cards numbered past the
-        printed total. Same figures as the table, same order, drawn to the same scale.</figcaption>
+        printed total. Same figures as the table, same order, drawn to the same scale.${partialNames.length ? ` ${esc(rows.filter((r) => r.partial).map((r) => r.name).join(", ").replace(/, ([^,]*)$/, " and $1"))} are drawn without their subsets.` : ""}</figcaption>
     </figure>`;
 
 /**
@@ -492,8 +500,8 @@ const row = (r) => `<tr${r.missing ? ' class="cc-part"' : ""}>
     ? `${moneyRound(r.bulk)}<span class="cc-n">${r.counts.bulk} cards</span>`
     : `<span aria-hidden="true">—</span><span class="sr-only">No commons in this set</span>`}</td>
   <td class="num"><strong>${moneyRound(r.base)}</strong><span class="cc-n">${r.counts.base} cards</span></td>
-  <td class="num">${moneyRound(r.master)}<span class="cc-n">${r.counts.master} cards</span></td>
-  <td class="cc-top">${esc(r.top?.name || "")}${r.top?.subset ? ` <span class="cc-yr">${esc(r.top.subset)}</span>` : ""}<span class="cc-n">${moneyRound(r.top?.price)}, ${pct(r.topShare)} of the master set</span></td>
+  <td class="num">${moneyRound(r.master)}<span class="cc-n">${r.counts.master} cards</span>${r.partial ? `<span class="cc-n">without subset</span>` : ""}</td>
+  <td class="cc-top">${esc(r.top?.name || "")}${r.top?.subset ? ` <span class="cc-yr">${esc(r.top.subset)}</span>` : ""}<span class="cc-n">${moneyRound(r.top?.price)}${r.partial ? "" : `, ${pct(r.topShare)} of the master set`}</span></td>
 </tr>`;
 
 const page = `<!DOCTYPE html>
@@ -614,8 +622,8 @@ ${MENU}
       </article>
       <article class="gc">
         <h3>The master set</h3>
-        <p class="gc-price">${moneyCompact(rows.reduce((n, r) => n + r.master, 0) / rows.length)}<span> average per set</span></p>
-        <p class="gc-note">Everything, secret rares included${companionNames.length ? `, and the subsets that come out of the same packs but are filed separately: ${esc(companionNames.join(", ").replace(/, ([^,]*)$/, " and $1"))}` : ""}. Several times the base set in every case, and in some
+        <p class="gc-price">${moneyCompact(fullMasters.reduce((n, r) => n + r.master, 0) / fullMasters.length)}<span> average per set</span></p>
+        <p class="gc-note">Everything, secret rares included${companionNames.length ? `, and the subsets that come out of the same packs but are filed separately: ${esc(companionNames.join(", ").replace(/, ([^,]*)$/, " and $1"))}` : ""}.${partialNames.length ? ` ${partialNames.length === 3 ? "Three sets" : partialNames.length === 1 ? "One set" : "Two sets"} also have a subset we hold no prices for, so their totals leave it out and they are not in this average: ${esc(partialNames.join(", ").replace(/, ([^,]*)$/, " and $1"))}.` : ""} It is several times the base set in most sets, and in some
           sets a single card is more than a quarter of the bill on its own. Worth knowing that most master-set
           collectors also chase every reverse holo, which is a further tier again and not costed here.</p>
       </article>
@@ -659,7 +667,7 @@ ${MENU}
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>The one card problem</p>
     <h2>When the set <span class="hl">is</span> one card</h2>
-    <p class="lede w40">In ${lopsided.length} of these ${rows.length} sets, a single card is at least
+    <p class="lede w40">In ${lopsided.length} of the ${fullMasters.length} sets we can price in full, a single card is at least
       a quarter of the entire master-set bill. Completing those sets is not really a grind, it is one purchase with a
       long tail attached, and it is worth seeing that number before you decide the set is out of reach.</p>
     <ul class="cs-ones">

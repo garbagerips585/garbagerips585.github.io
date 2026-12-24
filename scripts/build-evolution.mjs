@@ -46,6 +46,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SITE } from "../shared/site.mjs";
+import { NORM_SRC } from "../shared/search-text.mjs";
 // NEITHER packplayer.js NOR packs.css, for the reason build-types.mjs sets out
 // at length: nothing on this page plays a rip where it sits, so both would
 // attach to nothing and cost ~11.9KB gzipped and two requests. If a video tile
@@ -782,11 +783,16 @@ const js = `
     var y=find.getBoundingClientRect().top+window.pageYOffset-h;
     if(window.pageYOffset<y-4) window.scrollTo(0,y);
   }
+  ${NORM_SRC}
+  // Folded, and again with the spaces out, so "farfetchd", "mr mime" and
+  // "hooh" all find the name however it is punctuated.
+  function has(el, s){ if(!el._n){ el._n=' '+norm(el.getAttribute('data-n')); el._j=el._n.replace(/ /g,''); }
+    return el._n.indexOf(s)>-1 || el._j.indexOf(s.replace(/ /g,''))>-1; }
   function apply(){
-    var shown=0, s=q.trim().toLowerCase();
+    var shown=0, s=norm(q);
     for(var i=0;i<cards.length;i++){
       var c=cards[i], ok=true;
-      if(s && c.getAttribute('data-n').indexOf(s)<0) ok=false;
+      if(s && !has(c,s)) ok=false;
       if(ok && gen && c.getAttribute('data-g')!==gen) ok=false;
       if(ok && meth && (' '+c.getAttribute('data-m')+' ').indexOf(' '+meth+' ')<0) ok=false;
       c.hidden=!ok; if(ok) shown++;
@@ -794,7 +800,7 @@ const js = `
     var sShown=0;
     for(var j=0;j<still.length;j++){
       var li=still[j], ok2=!meth;
-      if(ok2 && s && li.getAttribute('data-n').indexOf(s)<0) ok2=false;
+      if(ok2 && s && !has(li,s)) ok2=false;
       if(ok2 && gen && li.getAttribute('data-g')!==gen) ok2=false;
       li.hidden=!ok2; if(ok2) sShown++;
     }

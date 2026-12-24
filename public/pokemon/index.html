@@ -1724,17 +1724,19 @@ border-radius:var(--r-sm);padding:8px 10px;color:var(--ink);text-decoration:none
   // with 47 printings as well as every dex number containing 47. The tile
   // carries no data- attribute for this on purpose: 1,025 of them would be real
   // bytes on the wire and both strings are already in the markup.
+  // Accents, hyphens and apostrophes: "Flabébé", "ho oh", "farfetchd".
+  function fold(x){ return x.normalize('NFD').replace(/[̀-ͯ'’.]/g,'').toLowerCase().replace(/[^a-z0-9#]+/g,' '); }
   var items=[].slice.call(document.querySelectorAll('.dx-item')).map(function(a){
     var nm=a.querySelector('b'), meta=a.querySelector('span');
     var k=(nm?nm.textContent:'')+' '+(meta?meta.textContent.split('•')[0]:'');
-    return {el:a.parentNode, k:k.toLowerCase().replace(/[^a-z0-9 #]/g,'')};
+    return {el:a.parentNode, k:fold(k)};
   });
   var gen='';
   function apply(){
-    var t=(q.value||'').toLowerCase().trim().replace(/[^a-z0-9 #]/g,'');
+    var t=fold(q.value||'').trim(), tj=t.replace(/ /g,'');
     var shown=0;
     for(var i=0;i<items.length;i++){
-      var hit=!t||items[i].k.indexOf(t)>-1;
+      var hit=!t||items[i].k.indexOf(t)>-1||(/[a-z]/.test(t)&&items[i].k.replace(/ /g,'').indexOf(tj)>-1);
       items[i].el.classList.toggle('is-off',!hit);
       if(hit) shown++;
     }

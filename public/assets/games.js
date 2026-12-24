@@ -228,7 +228,9 @@
       again.type = "button";
       again.className = "gq-btn gq-again";
       again.textContent = "Go again";
+      var shownAt = Date.now();
       again.addEventListener("click", function () {
+        if (Date.now() - shownAt < 700) return;
         start(true);
       });
       dom.choices.appendChild(again);
