@@ -1590,7 +1590,7 @@ ${JS_SWEEP}
         var nm = nx && nx.querySelector('h3, .far-t');
         if (nm) {
           up.innerHTML = '<br><button type="button" class="btn btn-sky btn-sm" style="margin-top:12px">See what is next</button>';
-          up.insertBefore(document.createTextNode('Nothing this weekend. The next one is ' + nm.firstChild.textContent.trim() + ' on ' +
+          up.insertBefore(document.createTextNode((S.area === 'all' && !S.q.free && !S.q.pk && !(S.from && S.within) ? 'Nothing this weekend. The next one is ' : 'Nothing matches this weekend. The next match is ') + nm.firstChild.textContent.trim() + ' on ' +
             new Date(nx.dataset.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) + '. '), up.firstChild);
           up.querySelector('button').addEventListener('click', function(){ S.q.weekend = false; apply(true); });
           up.hidden = false;

@@ -89,8 +89,10 @@
   }
   function holdEnd(){
     if(!endTimer) return;
+    var left=endLeft-(Date.now()-endFrom);
+    if(left<=2500) return;
     clearTimeout(endTimer); endTimer=null;
-    endLeft=Math.max(1500,endLeft-(Date.now()-endFrom));
+    endLeft=left;
   }
   root.__replay=function(){ cmd('seekTo',[0,true]); cmd('playVideo'); };
   root.__endReset=function(){

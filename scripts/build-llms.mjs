@@ -26,7 +26,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SITE } from "../shared/site.mjs";
 import { localDay } from "../shared/today.mjs";
-import { showPagePlan } from "../shared/show-pages.mjs";
+import { showPagePlan, toRuns } from "../shared/show-pages.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = async (p) => JSON.parse(await readFile(join(ROOT, p), "utf8"));
@@ -41,7 +41,7 @@ const tally = await read("data/rip-tally.json");
 
 const list = shows.shows || shows;
 const today = localDay(); // Eastern, not UTC
-const upcoming = list.filter((s) => s.date >= today);
+const upcoming = toRuns(list.filter((s) => s.date >= today)); // a two day show is one show
 const allPkmn = upcoming.filter((s) => s.pokemon).length;
 const somePkmn = upcoming.filter((s) => s.pkmn === "some").length;
 const free = upcoming.filter((s) => s.admission === "Free").length;
@@ -173,7 +173,7 @@ ${L("about.html", "About", "who runs this and why")}
 
 ## Optional
 
-${L("llms-full.txt", "The guides as plain text", "the full text of the guides listed above, in one file")}
+${L("llms-full.txt", "The guides as plain text", "the full text of the main written guides, in one file")}
 ${L("sitemap.xml", "Sitemap", "all indexable pages")}
 `;
 
@@ -196,7 +196,10 @@ const toText = (html) => {
     .replace(/<h([1-4])\b[^>]*>/g, (_a, n) => `\n\n${"#".repeat(Number(n) + 1)} `).replace(/<\/h[1-4]>/g, "\n\n")
     .replace(/<li\b[^>]*>/g, "\n- ").replace(/<\/(td|th)>/g, " | ").replace(/<(tr|dt|dd)\b[^>]*>/g, "\n")
     .replace(/<\/?(p|div|section|article|table|ul|ol|dl|summary|details|header|footer|aside|figcaption)\b[^>]*>/g, "\n")
-    .replace(/<br\s*\/?>/g, "\n").replace(/<[^>]+>/g, "");
+    .replace(/<br\s*\/?>/g, "\n")
+    // A space for a tag that sat between two words ("444</b>rips"), nothing for
+    // one beside a space or punctuation.
+    .replace(/([A-Za-z0-9])(?:<[^>]+>)+(?=[A-Za-z0-9])/g, "$1 ").replace(/<[^>]+>/g, "");
   return decode(m).split("\n").map((x) => x.replace(/\s+/g, " ").trim()).filter((x) => x && !/^[-|#\s]+$/.test(x))
     .join("\n").replace(/\n(#+ )/g, "\n\n$1");
 };

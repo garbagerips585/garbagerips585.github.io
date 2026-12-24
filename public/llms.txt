@@ -21,7 +21,7 @@
 
 ## The local scene, which is the part least well covered elsewhere
 
-- [Card shows calendar](https://garbagerips.com/card-shows.html): 74 upcoming shows around Rochester, NY, Buffalo and Syracuse. 30 are all Pokemon, 42 more are mixed shows where Pokemon vendors are confirmed, 63 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
+- [Card shows calendar](https://garbagerips.com/card-shows.html): 71 upcoming shows around Rochester, NY, Buffalo and Syracuse. 30 are all Pokemon, 40 more are mixed shows where Pokemon vendors are confirmed, 62 are free. Each listing names the venue, the full street address, the admission and who confirmed the Pokemon
 - [Card shows near Rochester, NY](https://garbagerips.com/shows/rochester-ny.html): 39 upcoming shows in that area, in date order
 - [Card shows near Buffalo, NY](https://garbagerips.com/shows/buffalo-ny.html): 55 upcoming shows in that area, in date order
 - [Card shows near Syracuse, NY](https://garbagerips.com/shows/syracuse-ny.html): 1 upcoming show in that area, in date order
@@ -105,5 +105,5 @@
 
 ## Optional
 
-- [The guides as plain text](https://garbagerips.com/llms-full.txt): the full text of the guides listed above, in one file
+- [The guides as plain text](https://garbagerips.com/llms-full.txt): the full text of the main written guides, in one file
 - [Sitemap](https://garbagerips.com/sitemap.xml): all indexable pages

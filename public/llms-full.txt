@@ -85,66 +85,66 @@ This is the boring part and it is the reason to trust the rest of it.
 46 of those are written for a person rather than generated for a card, and they are grouped below by the question rather than by where the files live.
 
 #### If you have never opened a pack
-- Start hereSix questions in the order they actually come up, with a short answer to each and a page behind it.
-- How to playHow a game is set up, what a turn looks like, and the three ways to win. Written for somebody who has only ever opened packs.
-- Rarity symbolsWhat the circle, diamond, star and the rest in the bottom corner mean, shown on real cards.
-- What set is this fromLook a card up from the number printed on it.
-- Card typesAll eleven, and what each one is strong against.
-- The code card in every packWhat the extra card in every pack is for, and how the free official game works. The fastest way to learn the rules is to let software enforce them.
+- Start here Six questions in the order they actually come up, with a short answer to each and a page behind it.
+- How to play How a game is set up, what a turn looks like, and the three ways to win. Written for somebody who has only ever opened packs.
+- Rarity symbols What the circle, diamond, star and the rest in the bottom corner mean, shown on real cards.
+- What set is this from Look a card up from the number printed on it.
+- Card types All eleven, and what each one is strong against.
+- The code card in every pack What the extra card in every pack is for, and how the free official game works. The fastest way to learn the rules is to let software enforce them.
 
 #### What a card is worth
-- Card searchEvery printing of every card, with its TCGplayer market price on it.
-- The 100 most valuable raw cardsRanked on TCGplayer market price, with a link on every row so you can check whether the figure still holds.
-- The 100 most expensive sealed productsBoxes and collections rather than cards.
-- 1st Edition, Shadowless or UnlimitedWhich 1999 Base Set print run a card in your hand came from, and why it matters to the price.
-- Topps Pokemon cardsThe Pokemon cards that are not TCG cards at all. Most collectors have never knowingly held one and several are worth real money.
-- Jumbo cardsThe Pokemon Company calls them oversize and will not tell you how big they are. What they are, how you get one, and why almost every valuable one is really a box topper.
-- What it costs to complete a setPriced nightly, and the argument for buying singles instead of opening packs.
+- Card search Every printing of every card, with its TCGplayer market price on it.
+- The 100 most valuable raw cards Ranked on TCGplayer market price, with a link on every row so you can check whether the figure still holds.
+- The 100 most expensive sealed products Boxes and collections rather than cards.
+- 1st Edition, Shadowless or Unlimited Which 1999 Base Set print run a card in your hand came from, and why it matters to the price.
+- Topps Pokemon cards The Pokemon cards that are not TCG cards at all. Most collectors have never knowingly held one and several are worth real money.
+- Jumbo cards The Pokemon Company calls them oversize and will not tell you how big they are. What they are, how you get one, and why almost every valuable one is really a box topper.
+- What it costs to complete a set Priced nightly, and the argument for buying singles instead of opening packs.
 
 #### What sealed product should cost
-- The MSRP check26 kinds of sealed product against the price Pokemon suggests, so you can work out in the aisle how far over you are being asked to go.
-- Pack prices by setWhat one booster pack of each set costs, priced nightly.
-- How many packs are in thatBox, ETB, bundle, tin or blister. The number you divide by before any of the above means anything.
-- What is comingRelease dates and products for the sets that have not landed yet.
+- The MSRP check 26 kinds of sealed product against the price Pokemon suggests, so you can work out in the aisle how far over you are being asked to go.
+- Pack prices by set What one booster pack of each set costs, priced nightly.
+- How many packs are in that Box, ETB, bundle, tin or blister. The number you divide by before any of the above means anything.
+- What is coming Release dates and products for the sets that have not landed yet.
 
 #### Where to buy, and where to sell
-- Buying onlineShipping thresholds and buyer fees read off each company's own page, plus what recourse you have when a card turns up wrong.
-- Which chains stock cardsGameStop to Dollar General: what each one carries, which aisle it is filed in, and a page of its own for 10 of them.
-- Card shops near Rochester, NYThe 7 local shops, with league nights, prereleases and hours.
-- Card showsEvery upcoming show around Rochester, NY, Buffalo and Syracuse, with dates, venues and admission.
-- Where to sellWhat each venue takes off the top, because the fees are the whole decision.
-- Local vendorsWho is set up at the shows and markets around here.
+- Buying online Shipping thresholds and buyer fees read off each company's own page, plus what recourse you have when a card turns up wrong.
+- Which chains stock cards GameStop to Dollar General: what each one carries, which aisle it is filed in, and a page of its own for 10 of them.
+- Card shops near Rochester, NY The 7 local shops, with league nights, prereleases and hours.
+- Card shows Every upcoming show around Rochester, NY, Buffalo and Syracuse, with dates, venues and admission.
+- Where to sell What each venue takes off the top, because the fees are the whole decision.
+- Local vendors Who is set up at the shows and markets around here.
 
 #### Grading, and telling a real card from a fake
-- What grading costsPSA against CGC, BGS and TAG, with the break-even math on real cards. Most cards are not worth grading and the page says so.
-- Will it grade a 10Centering tolerances from all five graders, the flaws that cost a grade, and how to check a card at home before you pay.
-- Spotting a fakeEight physical checks you can do with the card in your hand and nothing else.
+- What grading costs PSA against CGC, BGS and TAG, with the break-even math on real cards. Most cards are not worth grading and the page says so.
+- Will it grade a 10 Centering tolerances from all five graders, the flaws that cost a grade, and how to check a card at home before you pay.
+- Spotting a fake Eight physical checks you can do with the card in your hand and nothing else.
 
 #### The channel's own numbers
-- Every ripAll 444 of them, filterable by set and by what kind of product it was.
-- The Card Hall of FameEvery card that has come out of a pack on this channel. Nothing hand-picked.
-- What actually came outObserved results from the rips, broken down by set and product. Not pull rates: we only print one The Pokemon Company has confirmed, and it rarely publishes any.
-- Most wantedThe cards we are hunting right now.
-- Playlists22 runs, each one playable in order on this site with its total runtime on the front.
-- Sealed products openedOne page per kind of box, with every rip of it in one place.
+- Every rip All 444 of them, filterable by set and by what kind of product it was.
+- The Card Hall of Fame Every card that has come out of a pack on this channel. Nothing hand-picked.
+- What actually came out Observed results from the rips, broken down by set and product. Not pull rates: we only print one The Pokemon Company has confirmed, and it rarely publishes any.
+- Most wanted The cards we are hunting right now.
+- Playlists 22 runs, each one playable in order on this site with its total runtime on the front.
+- Sealed products opened One page per kind of box, with every rip of it in one place.
 
 #### Pokemon beyond the cards
-- Set guides45 of them, English and imported. How many cards are in a set, what is actually rare in it, and what the chase cards are going for.
-- The Card PokedexA page for all 1,025 Pokemon: every card that prints it, what those cards cost, and, where we have opened the set, the rips it came out of.
-- Every set in orderThe whole run, 1999 to now, in one table.
-- Every video gameThe whole official timeline from 1996, with cover art, platforms and release dates.
-- Evolution chartEvery line, and what each stage actually takes.
-- The eight EeveelutionsHow to get each one.
-- Pokedex factsIncluding the entry that settles which two Pokemon this city should have had.
-- Decks people actually playReal decklists in the format the official app imports by paste.
-- Small games5 of them, for the restock line.
+- Set guides 45 of them, English and imported. How many cards are in a set, what is actually rare in it, and what the chase cards are going for.
+- The Card Pokedex A page for all 1,025 Pokemon: every card that prints it, what those cards cost, and, where we have opened the set, the rips it came out of.
+- Every set in order The whole run, 1999 to now, in one table.
+- Every video game The whole official timeline from 1996, with cover art, platforms and release dates.
+- Evolution chart Every line, and what each stage actually takes.
+- The eight Eeveelutions How to get each one.
+- Pokedex facts Including the entry that settles which two Pokemon this city should have had.
+- Decks people actually play Real decklists in the format the official app imports by paste.
+- Small games 5 of them, for the restock line.
 
 #### Rochester, New York
-- The Garbage PlateWhat is on one, how to order it, and where it came from with a source on every claim.
-- Where to get a Garbage PlateAll 52 places around Rochester, NY that serve one, by area, with the hours they post.
-- Card shops and where to playAddresses, hours and what each one is good for.
-- Shows around the regionRochester, NY out to Buffalo and Syracuse.
-- Other people doing this locallyRochester, NY, Buffalo and Syracuse.
+- The Garbage Plate What is on one, how to order it, and where it came from with a source on every claim.
+- Where to get a Garbage Plate All 52 places around Rochester, NY that serve one, by area, with the hours they post.
+- Card shops and where to play Addresses, hours and what each one is good for.
+- Shows around the region Rochester, NY out to Buffalo and Syracuse.
+- Other people doing this locally Rochester, NY, Buffalo and Syracuse.
 
 ### Questions people actually ask
 
@@ -180,16 +180,16 @@ Only when The Pokemon Company confirms one, and it rarely does for paper packs, 
 Grab a fork. Let's rip.
 
 #### The channel
-444rips filmed
-41sets opened
-45set guides
-Feb 2026first rip
+444 rips filmed
+41 sets opened
+45 set guides
+Feb 2026 first rip
 Last updated December 24, 2026.
 
 #### Start with these
-- The biggest pullI Just Pulled a $1,000 Card! 😱🐸
-- Most watchedPokémon GO Pack #12 ⚡ | STILL No Ditto or Mewtwo?! 😬
-- Newest ripIs This Enamorus IR the Best Cupid Art in Pokémon?
+- The biggest pull I Just Pulled a $1,000 Card! 😱🐸
+- Most watched Pokémon GO Pack #12 ⚡ | STILL No Ditto or Mewtwo?! 😬
+- Newest rip Is This Enamorus IR the Best Cupid Art in Pokémon?
 Every one plays on its own page, behind the wrapper. All 444 rips.
 
 #### Find us
@@ -251,9 +251,9 @@ The short version
 
 ### Or just watch someone else do it
 444 pack openings from Rochester, New York, mostly ending in garbage. That is the name.
-- A single packThe Bulk Pile Claims Pack #20 of Destined Rivals! 🚮👀
-- A booster bundleLast Pack Magic?! Wishiwashi ex Saves Pack #6!
-- An Elite Trainer BoxFinal Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀
+- A single pack The Bulk Pile Claims Pack #20 of Destined Rivals! 🚮👀
+- A booster bundle Last Pack Magic?! Wishiwashi ex Saves Pack #6!
+- An Elite Trainer Box Final Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀
 One of each of the three cheapest ways in, so you can see what the money actually buys before you spend any. Every other kind of sealed product has its own page. Card lists and prices for the sets in those rips: Destined Rivals and Delta Reign.
 Watch the rips The good pulls
 
@@ -344,9 +344,9 @@ WAY 3
 Every turn starts with a draw. If their deck is empty when that draw is due, they lose. This is called decking out.
 
 ### So can I actually play?
-- You do not have to build anythingA preconstructed deck is a legal 60 card deck out of the box, and the official product guide says so. It files ex Battle Decks and Battle Academy under "start here", and a Battle Academy box holds more than one deck, so two people can play without buying twice. Which one to buy, and what it should cost.
-- The free way in is Pokemon TCG LiveThe official digital version, on Windows, Mac, iOS and Android. It enforces the rules for you, and the code card in every pack you open is for it: what the code gets you.
-- Then go and play with peopleHobby shops run leagues, and the rulebook tells new players to find one: ask whether your shop is a Play! Pokemon Store. We list the shops around Rochester, NY and which of them run league nights, prereleases and a learn to play session. The card show calendar is for buying, not playing.
+- You do not have to build anything A preconstructed deck is a legal 60 card deck out of the box, and the official product guide says so. It files ex Battle Decks and Battle Academy under "start here", and a Battle Academy box holds more than one deck, so two people can play without buying twice. Which one to buy, and what it should cost.
+- The free way in is Pokemon TCG Live The official digital version, on Windows, Mac, iOS and Android. It enforces the rules for you, and the code card in every pack you open is for it: what the code gets you.
+- Then go and play with people Hobby shops run leagues, and the rulebook tells new players to find one: ask whether your shop is a Play! Pokemon Store. We list the shops around Rochester, NY and which of them run league nights, prereleases and a learn to play session. The card show calendar is for buying, not playing.
 - Is my card even legal?Standard is the normal format and uses cards with regulation mark H, I or J, one letter along the bottom. Expanded goes back much further and never rotates; almost nobody starts there. Standard rotates yearly, so those letters have a shelf life: read from the official tournament handbook on August 15, 2026.
 A legal deck is exactly 60 cards, at most four with the same name except basic Energy, and at least one Basic Pokemon. A preconstructed deck already obeys all three, and older or special cards carry extra rules printed on the card. When you want to build one instead, deck builds you can download has the most played Standard decks written out card by card, and the 100 most played cards is what to look for first in the packs you already own. Start here is the site's other front door: what a card is and what it is worth. This page is the one about the game.
 
@@ -392,236 +392,236 @@ The card already tells you, twice. There is a number at the bottom that reads so
 The number after the slash
 Digits look up the set size. Letters search set and era names, so "neo" or "sword" works too. Leave it empty to see the whole index.
 88 set sizes, 143 sets
-/51 set
+/5 1 set
 - Pokémon Futsal Collection 2020 - Other
-/81 set
+/8 1 set
 - Scarlet & Violet Energies 2023 - Scarlet & Violet
-/161 set
+/16 1 set
 - Pokémon Rumble 2009 - Other
-/182 sets
+/18 2 sets
 - Southern Islands 2001 - Other
 - Detective Pikachu 2019 - Sun & Moon
-/201 set
+/20 1 set
 - Dragon Vault 2012 - Black & White +1 secret
-/252 sets
+/25 2 sets
 - Celebrations 2021 - Sword & Shield
 - Celebrations: Classic Collection 2021 - Sword & Shield
-/304 sets
+/30 4 sets
 - Brilliant Stars Trainer Gallery 2022 - Sword & Shield
 - Astral Radiance Trainer Gallery 2022 - Sword & Shield
 - Lost Origin Trainer Gallery 2022 - Sword & Shield
 - Silver Tempest Trainer Gallery 2022 - Sword & Shield
-/341 set
+/34 1 set
 - Double Crisis 2015 - XY
-/391 set
+/39 1 set
 - Kalos Starter Set 2013 - XY
-/621 set
+/62 1 set
 - Fossil 1999 - Base
-/643 sets
+/64 3 sets
 - Jungle 1999 - Base
 - Neo Revelation 2001 - Neo +2 secret
 - Shrouded Fable 2024 - Scarlet & Violet +35 secret
-/681 set
+/68 1 set
 - Hidden Fates 2019 - Sun & Moon +1 secret
-/702 sets
+/70 2 sets
 - Dragon Majesty 2018 - Sun & Moon +10 secret
 - Crown Zenith Galarian Gallery 2023 - Sword & Shield
-/721 set
+/72 1 set
 - Shining Fates 2021 - Sword & Shield +1 secret
-/732 sets
+/73 2 sets
 - Shining Legends 2017 - Sun & Moon +8 secret
 - Champion's Path 2020 - Sword & Shield +7 secret
-/751 set
+/75 1 set
 - Neo Discovery 2001 - Neo
-/781 set
+/78 1 set
 - Pokémon GO 2022 - Sword & Shield +10 secret
-/821 set
+/82 1 set
 - Team Rocket 2000 - Base +1 secret
-/831 set
+/83 1 set
 - Generations 2016 - XY +34 secret
-/841 set
+/84 1 set
 - Pitch Black 2026 - Mega Evolution +36 secret
-/863 sets
+/86 3 sets
 - Black Bolt 2025 - Scarlet & Violet +86 secret
 - White Flare 2025 - Scarlet & Violet +87 secret
 - Chaos Rising 2026 - Mega Evolution +36 secret
-/881 set
+/88 1 set
 - Perfect Order 2026 - Mega Evolution +36 secret
-/901 set
+/90 1 set
 - HS—Undaunted 2010 - HeartGold & SoulSilver +1 secret
-/911 set
+/91 1 set
 - Paldean Fates 2024 - Scarlet & Violet +154 secret
-/921 set
+/92 1 set
 - Legend Maker 2006 - EX +1 secret
-/942 sets
+/94 2 sets
 - Hidden Fates Shiny Vault 2019 - Sun & Moon
 - Phantasmal Flames 2025 - Mega Evolution +36 secret
-/953 sets
+/95 3 sets
 - Team Magma vs Team Aqua 2004 - EX +2 secret
 - HS—Unleashed 2010 - HeartGold & SoulSilver +1 secret
 - Call of Legends 2011 - HeartGold & SoulSilver +11 secret
-/971 set
+/97 1 set
 - Dragon 2003 - EX +3 secret
-/982 sets
+/98 2 sets
 - Emerging Powers 2011 - Black & White
 - Ancient Origins 2015 - XY +2 secret
-/992 sets
+/99 2 sets
 - Arceus 2009 - Platinum +12 secret
 - Next Destinies 2012 - Black & White +4 secret
-/1004 sets
+/100 4 sets
 - Sandstorm 2003 - EX
 - Crystal Guardians 2006 - EX
 - Majestic Dawn 2008 - Diamond & Pearl
 - Stormfront 2008 - Diamond & Pearl +6 secret
-/1014 sets
+/101 4 sets
 - Hidden Legends 2004 - EX +1 secret
 - Dragon Frontiers 2006 - EX
 - Noble Victories 2011 - Black & White +1 secret
 - Plasma Blast 2013 - Black & White +4 secret
-/1022 sets
+/102 2 sets
 - Base 1999 - Base
 - HS—Triumphant 2010 - HeartGold & SoulSilver +1 secret
-/1031 set
+/103 1 set
 - Delta Reign 2026 - Mega Evolution +38 secret
-/1051 set
+/105 1 set
 - Neo Destiny 2002 - Neo +8 secret
-/1063 sets
+/106 3 sets
 - Emerald 2005 - EX +1 secret
 - Great Encounters 2008 - Diamond & Pearl
 - Flashfire 2014 - XY +4 secret
-/1071 set
+/107 1 set
 - Deoxys 2005 - EX +1 secret
-/1084 sets
+/108 4 sets
 - Power Keepers 2007 - EX
 - Dark Explorers 2012 - Black & White +3 secret
 - Roaring Skies 2015 - XY +4 secret
 - Evolutions 2016 - XY +5 secret
-/1092 sets
+/109 2 sets
 - Ruby & Sapphire 2003 - EX
 - Team Rocket Returns 2004 - EX +2 secret
-/1102 sets
+/110 2 sets
 - Legendary Collection 2002 - Other
 - Holon Phantoms 2006 - EX +1 secret
-/1114 sets
+/111 4 sets
 - Neo Genesis 2000 - Neo
 - Rising Rivals 2009 - Platinum +9 secret
 - Furious Fists 2014 - XY +3 secret
 - Crimson Invasion 2017 - Sun & Moon +15 secret
-/1121 set
+/112 1 set
 - FireRed & LeafGreen 2004 - EX +4 secret
-/1132 sets
+/113 2 sets
 - Delta Species 2005 - EX +1 secret
 - Legendary Treasures 2013 - Black & White +27 secret
-/1142 sets
+/114 2 sets
 - Black & White 2011 - Black & White +1 secret
 - Steam Siege 2016 - XY +2 secret
-/1151 set
+/115 1 set
 - Unseen Forces 2005 - EX +30 secret
-/1161 set
+/116 1 set
 - Plasma Freeze 2013 - Black & White +6 secret
-/1191 set
+/119 1 set
 - Phantom Forces 2014 - XY +5 secret
-/1222 sets
+/122 2 sets
 - BREAKpoint 2016 - XY +4 secret
 - Shining Fates Shiny Vault 2021 - Sword & Shield
-/1232 sets
+/123 2 sets
 - Mysterious Treasures 2007 - Diamond & Pearl +1 secret
 - HeartGold & SoulSilver 2010 - HeartGold & SoulSilver +1 secret
-/1242 sets
+/124 2 sets
 - Dragons Exalted 2012 - Black & White +4 secret
 - Fates Collide 2016 - XY +5 secret
-/1271 set
+/127 1 set
 - Platinum 2009 - Platinum +6 secret
-/1281 set
+/128 1 set
 - 30th Celebration 2026 - Mega Evolution +33 secret
-/1302 sets
+/130 2 sets
 - Base Set 2 2000 - Base
 - Diamond & Pearl 2007 - Diamond & Pearl
-/1312 sets
+/131 2 sets
 - Forbidden Light 2018 - Sun & Moon +19 secret
 - Prismatic Evolutions 2025 - Scarlet & Violet +49 secret
-/1324 sets
+/132 4 sets
 - Gym Heroes 2000 - Gym
 - Gym Challenge 2000 - Gym
 - Secret Wonders 2007 - Diamond & Pearl
 - Mega Evolution 2025 - Mega Evolution +56 secret
-/1351 set
+/135 1 set
 - Plasma Storm 2013 - Black & White +3 secret
-/1421 set
+/142 1 set
 - Stellar Crown 2024 - Scarlet & Violet +33 secret
-/1441 set
+/144 1 set
 - Skyridge 2003 - E-Card +38 secret
-/1451 set
+/145 1 set
 - Guardians Rising 2017 - Sun & Moon +35 secret
-/1462 sets
+/146 2 sets
 - Legends Awakened 2008 - Diamond & Pearl
 - XY 2014 - XY
-/1473 sets
+/147 3 sets
 - Aquapolis 2003 - E-Card +35 secret
 - Supreme Victors 2009 - Platinum +6 secret
 - Burning Shadows 2017 - Sun & Moon +30 secret
-/1492 sets
+/149 2 sets
 - Boundaries Crossed 2012 - Black & White +4 secret
 - Sun & Moon 2017 - Sun & Moon +24 secret
-/1561 set
+/156 1 set
 - Ultra Prism 2018 - Sun & Moon +22 secret
-/1592 sets
+/159 2 sets
 - Crown Zenith 2023 - Sword & Shield +1 secret
 - Journey Together 2025 - Scarlet & Violet +31 secret
-/1601 set
+/160 1 set
 - Primal Clash 2015 - XY +4 secret
-/1622 sets
+/162 2 sets
 - BREAKthrough 2015 - XY +3 secret
 - Temporal Forces 2024 - Scarlet & Violet +56 secret
-/1631 set
+/163 1 set
 - Battle Styles 2021 - Sword & Shield +20 secret
-/1652 sets
+/165 2 sets
 - Expedition Base Set 2002 - E-Card
 - 151 2023 - Scarlet & Violet +42 secret
-/1671 set
+/167 1 set
 - Twilight Masquerade 2024 - Scarlet & Violet +59 secret
-/1681 set
+/168 1 set
 - Celestial Storm 2018 - Sun & Moon +19 secret
-/1721 set
+/172 1 set
 - Brilliant Stars 2022 - Sword & Shield +14 secret
-/1811 set
+/181 1 set
 - Team Up 2019 - Sun & Moon +17 secret
-/1822 sets
+/182 2 sets
 - Paradox Rift 2023 - Scarlet & Violet +84 secret
 - Destined Rivals 2025 - Scarlet & Violet +62 secret
-/1851 set
+/185 1 set
 - Vivid Voltage 2020 - Sword & Shield +18 secret
-/1892 sets
+/189 2 sets
 - Darkness Ablaze 2020 - Sword & Shield +12 secret
 - Astral Radiance 2022 - Sword & Shield +27 secret
-/1911 set
+/191 1 set
 - Surging Sparks 2024 - Scarlet & Violet +61 secret
-/1921 set
+/192 1 set
 - Rebel Clash 2020 - Sword & Shield +17 secret
-/1931 set
+/193 1 set
 - Paldea Evolved 2023 - Scarlet & Violet +86 secret
-/1951 set
+/195 1 set
 - Silver Tempest 2022 - Sword & Shield +20 secret
-/1961 set
+/196 1 set
 - Lost Origin 2022 - Sword & Shield +21 secret
-/1971 set
+/197 1 set
 - Obsidian Flames 2023 - Scarlet & Violet +33 secret
-/1982 sets
+/198 2 sets
 - Chilling Reign 2021 - Sword & Shield +35 secret
 - Scarlet & Violet 2023 - Scarlet & Violet +60 secret
-/2021 set
+/202 1 set
 - Sword & Shield 2020 - Sword & Shield +14 secret
-/2031 set
+/203 1 set
 - Evolving Skies 2021 - Sword & Shield +34 secret
-/2142 sets
+/214 2 sets
 - Lost Thunder 2018 - Sun & Moon +26 secret
 - Unbroken Bonds 2019 - Sun & Moon +20 secret
-/2171 set
+/217 1 set
 - Ascended Heroes 2026 - Mega Evolution +78 secret
-/2362 sets
+/236 2 sets
 - Unified Minds 2019 - Sun & Moon +24 secret
 - Cosmic Eclipse 2019 - Sun & Moon +36 secret
-/2641 set
+/264 1 set
 - Fusion Strike 2021 - Sword & Shield +20 secret
 No English set was printed at that size. Two things it is usually: a promo card, which is numbered inside a running promo series rather than out of a set, or a Japanese card, whose sets are sized differently and are not in this index. Try the full set list or the card search.
 Where to look
@@ -1321,41 +1321,41 @@ Real cards
 Every card from our sets where we hold both a raw price and a PSA 10 price, with $40 plus about $15 shipping subtracted. This is the upside, not the expectation: every figure below assumes the card comes back a 10, and nothing here says how likely that is.
 
 #### Worth it, best first
-- Umbreon ex Prismatic Evolutions - 161 $1,011.54raw $3,845.00PSA 10Pokemon Price Tracker, Dec 9, 2026 +$2,778.47after fees
-- Magikarp Paldea Evolved - 203 $296.76raw $2,931.25PSA 10Pokemon Price Tracker, Dec 23, 2026 +$2,579.50after fees
-- Mega Charizard X ex Phantasmal Flames - 130 $179.75raw $1,792.50PSA 10Pokemon Price Tracker, Dec 24, 2026 +$1,557.76after fees
-- Mega Charizard Y ex Ascended Heroes - 294 $195.46raw $1,712.50PSA 10Pokemon Price Tracker, Dec 24, 2026 +$1,462.05after fees
-- Mew ex Paldean Fates - 232 $743.45raw $2,205.00PSA 10Pokemon Price Tracker, Dec 23, 2026 +$1,406.56after fees
-- Maushold Paldea Evolved - 226 $84.06raw $1,462.00PSA 10Pokemon Price Tracker, Dec 23, 2026 +$1,322.95after fees
-- Seismitoad Black Bolt - 105 $171.21raw $1,316.25PSA 10Pokemon Price Tracker, Dec 9, 2026 +$1,090.05after fees
-- Mega Darkrai ex Pitch Black - 120 $119.17raw $1,107.50PSA 10Pokemon Price Tracker, Dec 22, 2026 +$933.34after fees
-- Ralts Scarlet & Violet - 211 $39.97raw $955.81PSA 10Pokemon Price Tracker, Dec 24, 2026 +$860.85after fees
-- Oshawott White Flare - 105 $67.63raw $952.50PSA 10Pokemon Price Tracker, Dec 9, 2026 +$829.88after fees
-- Slowpoke Scarlet & Violet - 204 $42.54raw $829.50PSA 10Pokemon Price Tracker, Dec 24, 2026 +$731.97after fees
-- Mega Dragonite ex Ascended Heroes - 295 $113.10raw $865.00PSA 10Pokemon Price Tracker, Dec 24, 2026 +$696.91after fees
-- Pikachu ex Ascended Heroes - 276 $538.06raw $1,285.50PSA 10Pokemon Price Tracker, Dec 23, 2026 +$692.45after fees
-- Mega Greninja ex Chaos Rising - 122 $105.07raw $844.58PSA 10Pokemon Price Tracker, Dec 22, 2026 +$684.52after fees
-- Charizard ex 151 - 199 $299.39raw $1,027.51PSA 10Pokemon Price Tracker, Dec 23, 2026 +$673.13after fees
-- Drowzee Scarlet & Violet - 210 $41.97raw $700.00PSA 10Pokemon Price Tracker, Dec 24, 2026 +$603.04after fees
-- Tyranitar Paldea Evolved - 222 $64.44raw $711.25PSA 10Pokemon Price Tracker, Dec 23, 2026 +$591.82after fees
-- Mega Charizard X ex Phantasmal Flames - 125 $521.01raw $1,149.50PSA 10Pokemon Price Tracker, Dec 24, 2026 +$573.50after fees
-- Mega Gengar ex Ascended Heroes - 284 $622.45raw $1,250.00PSA 10Pokemon Price Tracker, Dec 23, 2026 +$572.56after fees
-- Riolu Scarlet & Violet - 215 $25.12raw $600.00PSA 10Pokemon Price Tracker, Dec 24, 2026 +$519.89after fees
+- Umbreon ex Prismatic Evolutions - 161 $1,011.54 raw $3,845.00 PSA 10 Pokemon Price Tracker, Dec 9, 2026 +$2,778.47 after fees
+- Magikarp Paldea Evolved - 203 $296.76 raw $2,931.25 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$2,579.50 after fees
+- Mega Charizard X ex Phantasmal Flames - 130 $179.75 raw $1,792.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$1,557.76 after fees
+- Mega Charizard Y ex Ascended Heroes - 294 $195.46 raw $1,712.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$1,462.05 after fees
+- Mew ex Paldean Fates - 232 $743.45 raw $2,205.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$1,406.56 after fees
+- Maushold Paldea Evolved - 226 $84.06 raw $1,462.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$1,322.95 after fees
+- Seismitoad Black Bolt - 105 $171.21 raw $1,316.25 PSA 10 Pokemon Price Tracker, Dec 9, 2026 +$1,090.05 after fees
+- Mega Darkrai ex Pitch Black - 120 $119.17 raw $1,107.50 PSA 10 Pokemon Price Tracker, Dec 22, 2026 +$933.34 after fees
+- Ralts Scarlet & Violet - 211 $39.97 raw $955.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$860.85 after fees
+- Oshawott White Flare - 105 $67.63 raw $952.50 PSA 10 Pokemon Price Tracker, Dec 9, 2026 +$829.88 after fees
+- Slowpoke Scarlet & Violet - 204 $42.54 raw $829.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$731.97 after fees
+- Mega Dragonite ex Ascended Heroes - 295 $113.10 raw $865.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$696.91 after fees
+- Pikachu ex Ascended Heroes - 276 $538.06 raw $1,285.50 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$692.45 after fees
+- Mega Greninja ex Chaos Rising - 122 $105.07 raw $844.58 PSA 10 Pokemon Price Tracker, Dec 22, 2026 +$684.52 after fees
+- Charizard ex 151 - 199 $299.39 raw $1,027.51 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$673.13 after fees
+- Drowzee Scarlet & Violet - 210 $41.97 raw $700.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$603.04 after fees
+- Tyranitar Paldea Evolved - 222 $64.44 raw $711.25 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$591.82 after fees
+- Mega Charizard X ex Phantasmal Flames - 125 $521.01 raw $1,149.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$573.50 after fees
+- Mega Gengar ex Ascended Heroes - 284 $622.45 raw $1,250.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$572.56 after fees
+- Riolu Scarlet & Violet - 215 $25.12 raw $600.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$519.89 after fees
 Showing the top 20 of 169.
 
 #### Not worth it at PSA's current price
-- Dawn Phantasmal Flames - 129 $16.67raw $51.00PSA 10Pokemon Price Tracker, Dec 24, 2026 -$20.66after fees
-- Mega Sharpedo ex Phantasmal Flames - 127 $15.95raw $51.00PSA 10Pokemon Price Tracker, Dec 24, 2026 -$19.94after fees
-- Mega Clefable ex Perfect Order - 119 $35.30raw $72.50PSA 10Pokemon Price Tracker, Dec 23, 2026 -$17.79after fees
-- Galvantula ex Stellar Crown - 168 $18.70raw $56.92PSA 10Pokemon Price Tracker, Dec 22, 2026 -$16.77after fees
-- Rotom ex Phantasmal Flames - 126 $10.35raw $50.81PSA 10Pokemon Price Tracker, Dec 24, 2026 -$14.53after fees
-- Lillie's Determination Mega Evolution - 184 $49.89raw $91.28PSA 10Pokemon Price Tracker, Dec 24, 2026 -$13.60after fees
-- Jacinthe Perfect Order - 122 $17.18raw $59.99PSA 10Pokemon Price Tracker, Dec 23, 2026 -$12.18after fees
-- Fezandipiti ex Shrouded Fable - 92 $26.37raw $70.10PSA 10Pokemon Price Tracker, Dec 24, 2026 -$11.26after fees
-- Mega Kangaskhan ex Mega Evolution - 182 $64.66raw $109.75PSA 10Pokemon Price Tracker, Dec 22, 2026 -$9.90after fees
-- Volcanion ex Journey Together - 182 $13.08raw $60.00PSA 10Pokemon Price Tracker, Dec 9, 2026 -$8.07after fees
-- Lana's Aid Twilight Masquerade - 219 $27.02raw $74.44PSA 10Pokemon Price Tracker, Dec 22, 2026 -$7.57after fees
-- AZ's Tranquility Chaos Rising - 120 $15.89raw $64.25PSA 10Pokemon Price Tracker, Dec 23, 2026 -$6.63after fees
+- Dawn Phantasmal Flames - 129 $16.67 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$20.66 after fees
+- Mega Sharpedo ex Phantasmal Flames - 127 $15.95 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$19.94 after fees
+- Mega Clefable ex Perfect Order - 119 $35.30 raw $72.50 PSA 10 Pokemon Price Tracker, Dec 23, 2026 -$17.79 after fees
+- Galvantula ex Stellar Crown - 168 $18.70 raw $56.92 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$16.77 after fees
+- Rotom ex Phantasmal Flames - 126 $10.35 raw $50.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$14.53 after fees
+- Lillie's Determination Mega Evolution - 184 $49.89 raw $91.28 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$13.60 after fees
+- Jacinthe Perfect Order - 122 $17.18 raw $59.99 PSA 10 Pokemon Price Tracker, Dec 23, 2026 -$12.18 after fees
+- Fezandipiti ex Shrouded Fable - 92 $26.37 raw $70.10 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$11.26 after fees
+- Mega Kangaskhan ex Mega Evolution - 182 $64.66 raw $109.75 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$9.90 after fees
+- Volcanion ex Journey Together - 182 $13.08 raw $60.00 PSA 10 Pokemon Price Tracker, Dec 9, 2026 -$8.07 after fees
+- Lana's Aid Twilight Masquerade - 219 $27.02 raw $74.44 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$7.57 after fees
+- AZ's Tranquility Chaos Rising - 120 $15.89 raw $64.25 PSA 10 Pokemon Price Tracker, Dec 23, 2026 -$6.63 after fees
 These are cards where the PSA 10 sells for less than the raw card plus the fee. At the old $25 Value tier several of them worked. That is what a fee change does.
 
 ### Five things worth knowing
@@ -1409,91 +1409,91 @@ On shelves now
 Most rows say "no sourced price". That is not a gap in the research, it is the finding: the 7 products below with a price are the ones a seller actually listed a figure for on the day this was read, and nobody listed one for the rest. A number lifted off a comparison site would be a guess about your money, so those are left blank. This is not the same question as what a product is supposed to cost: Pokemon's own shop answers that one, and what sealed product should cost has it for every kind it could source.
 
 #### Booster box
-36packs
+36 packs
 Cards in each pack. 10 cards plus 1 Basic Energy.
 $299.99 at GameStop, which is $8.33 a pack. That is a retailer listed price rather than an MSRP, read on Mega Evolution—Pitch Black Booster Box.
 How sure we are. Thirty-six has held across the Scarlet and Violet and Mega Evolution eras. The Enhanced Booster Display Box is also thirty-six, with one extra stamped promo card.
-Mega Evolution—Pitch Black Product Showcasepokemon.com Mega Evolution Product Showcasepokemon.com Pitch Black Booster BoxGameStopAll read August 15, 2026
+Mega Evolution—Pitch Black Product Showcase pokemon.com Mega Evolution Product Showcase pokemon.com Pitch Black Booster Box GameStop All read August 15, 2026
 
 #### Ultra-Premium Collection (UPC)
-16 to 30packsvaries by product
+16 to 30 packs varies by product
 - 16 Scarlet & Violet—151 Ultra-Premium Collection October 6, 2023
 - 16 Greninja ex Ultra-Premium Collection November 1, 2024
 - 18 Terapagos ex Ultra-Premium Collection November 22, 2024
 - 18 Mega Charizard X ex Ultra-Premium Collection November 14, 2025
-- 30 30th Celebration Ultra-Premium Collection (Day / Night) November 6, 202629 standard 30th Celebration packs plus 1 Classic Collection pack.
+- 30 30th Celebration Ultra-Premium Collection (Day / Night) November 6, 2026 29 standard 30th Celebration packs plus 1 Classic Collection pack.
 Cards in each pack. Not stated on the pokemon.com UPC pages. Packs come from the named expansion, so the expansion's own pack size applies.
 Also in the box. 2 to 3 foil promo cards, sometimes an etched metal card; playmat; deck box; metal or metallic coin; 6 damage-counter dice; condition markers or 65 card sleeves depending on the product; code card for Pokemon TCG Live.
 No sourced price for this one.
 How sure we are. There is no such thing as the UPC pack count. Sixteen, eighteen and thirty are all sourced on separate products, so the only safe way to buy one is by its full name. The 30th Celebration pair is the biggest sealed product on this page after a booster box.
-Scarlet & Violet—151 Ultra-Premium...pokemon.com Greninja ex Ultra-Premium Collectionpokemon.com Terapagos ex Ultra-Premium Collectionpokemon.com Mega Charizard X ex Ultra-Premium Collectionpokemon.com 30th Celebration Ultra-Premium...pokemon.comAll read August 15, 2026
+Scarlet & Violet—151 Ultra-Premium...pokemon.com Greninja ex Ultra-Premium Collection pokemon.com Terapagos ex Ultra-Premium Collection pokemon.com Mega Charizard X ex Ultra-Premium Collection pokemon.com 30th Celebration Ultra-Premium...pokemon.com All read August 15, 2026
 
 #### Super-Premium Collection (SPC)
-10 to 15packsvaries by product
+10 to 15 packs varies by product
 - 10 Charizard ex Super-Premium Collection October 4, 2024
 - 15 Scarlet & Violet—Prismatic Evolutions Super-Premium Collection May 16, 2025
 Also in the box. 1 to 3 foil promo cards; a display figure or a plush deck box, depending on the product; playmat and 65 card sleeves (Prismatic Evolutions); code card for Pokemon TCG Live.
 No sourced price for this one.
 How sure we are. Only two current-era Super-Premium Collections were found and they disagree with each other. Nothing has shipped under this name since May 2025, so treat it as a shelf leftover rather than a live line.
-Charizard ex Super-Premium Collectionpokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.comAll read August 15, 2026
+Charizard ex Super-Premium Collection pokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.com All read August 15, 2026
 
 #### Pokemon Center Elite Trainer Box
-11packs
+11 packs
 Cards in each pack. Same packs as the standard ETB.
 Also in the box. 2 full-art foil promo cards, one carrying the Pokemon Center logo; same accessory set as the standard ETB (sleeves, Energy, dice, coin, collector's box, code card).
 $59.99 at Pokemon Center, which is $5.45 a pack. That is the manufacturer's suggested price, from Pokemon's own shop, read on Pokemon Center Elite Trainer Boxes, Mega Evolution and 30th Celebration era.
 How sure we are. Two more packs and a second promo card than the standard box, held on Paldea Evolved, Prismatic Evolutions, Pitch Black and 30th Celebration. The suggested price is $10 above the standard box, $59.99 against $49.99.
-Mega Evolution—Pitch Black Pokemon Center...pokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.com Pokemon Center search listing, Elite...Pokemon CenterAll read August 15, 2026
+Mega Evolution—Pitch Black Pokemon Center...pokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.com Pokemon Center search listing, Elite...Pokemon Center All read August 15, 2026
 
 #### Elite Trainer Box
-9packs
+9 packs
 Cards in each pack. 10 cards plus 1 Basic Energy, except 30th Celebration packs (see notes).
 Also in the box. 1 full-art foil promo card; 65 card sleeves; Energy cards (count varies: 40, 45, or 16 foil depending on set); player's guide to the expansion; 6 damage-counter dice; 1 competition-legal coin-flip die; 1 plastic coin or 2 plastic condition markers (varies); collector's box with 4 or 6 dividers; code card for Pokemon TCG Live.
 $59.99 at Target, which is $6.67 a pack. That is a retailer listed price rather than an MSRP, read on Mega Evolution—Pitch Black Elite Trainer Box.
 How sure we are. Nine held on every Elite Trainer Box checked, from Destined Rivals in 2025 to 30th Celebration in 2026. What is in the box besides packs does move: the Energy card count runs 40, 45 or 16 foil depending on the set, and you get either a plastic coin or condition markers.
-Mega Evolution—Pitch Black Elite Trainer Boxpokemon.com Scarlet & Violet—Destined Rivals Elite...pokemon.com 30th Celebration Elite Trainer Boxpokemon.com Mega Evolution Pitch Black Elite Trainer BoxTargetAll read August 15, 2026
+Mega Evolution—Pitch Black Elite Trainer Box pokemon.com Scarlet & Violet—Destined Rivals Elite...pokemon.com 30th Celebration Elite Trainer Box pokemon.com Mega Evolution Pitch Black Elite Trainer Box Target All read August 15, 2026
 
 #### ex Premium Collection
-8packs
+8 packs
 Cards in each pack. Packs are drawn from mixed expansions, so the pack size follows whichever expansion the pack is from.
 Also in the box. 1 playable foil promo card; 1 oversize lenticular promo card; 1 tech sticker.
 No sourced price for this one.
 How sure we are. Eight on both 2026 Premium Collections checked. Do not read this row across to the ex Box below it: same family, same shelf, half the packs.
-Mega Greninja ex Premium Collectionpokemon.com Mega Zygarde ex Premium Collectionpokemon.comAll read August 15, 2026
+Mega Greninja ex Premium Collection pokemon.com Mega Zygarde ex Premium Collection pokemon.com All read August 15, 2026
 
 #### Booster Bundle
-6packs
+6 packs
 Cards in each pack. 10 cards, 1 Basic Energy, 1 Pokemon TCG Live code card. 30th Celebration packs differ, see notes.
 $26.94 at Pokemon Center, which is $4.49 a pack. That is the manufacturer's suggested price, from Pokemon's own shop, read on Pitch Black and 30th Celebration Booster Bundles, both $26.94.
 How sure we are. Six, on every bundle checked from the 2023 debut to now. Pokemon Center literally names the product with the count in it. The Booster Bundle is a Scarlet and Violet invention, so a sealed product older than 2023 will never be one.
-Mega Evolution—Pitch Black Booster Bundlepokemon.com Mega Evolution-Pitch Black Booster Bundle...Pokemon CenterAll read August 15, 2026
+Mega Evolution—Pitch Black Booster Bundle pokemon.com Mega Evolution-Pitch Black Booster Bundle...Pokemon Center All read August 15, 2026
 
 #### Holiday Calendar
-6packs
+6 packs
 Also in the box. 8 foil cards with a festive stamp; 7 three-card fun packs, which are not booster packs; 2 coins; 2 sticker sheets; code card for Pokemon TCG Live; 25 doors in total.
 No sourced price for this one.
 How sure we are. Six real booster packs behind twenty-five doors. The seven three-card fun packs are not booster packs and are never added to that total. Sourced from the 2025 calendar; no 2026 one has appeared yet.
-Holiday Calendarpokemon.comAll read August 15, 2026
+Holiday Calendar pokemon.com All read August 15, 2026
 
 #### Collection boxes
-3 to 6packsvaries by product
-- 3 30th Celebration Tech Sticker Collection September 16, 2026Also inside: 1 foil promo card, 1 tech sticker sheet
-- 5 30th Celebration Binder Collection December 4, 2026Also inside: 9-pocket binder
-- 4 Prismatic Evolutions Surprise Box February 7, 2025Also inside: 1 of 9 randomly selected foil promo cards, storage box with 4 dividers, code card
-- 6 Collector Chest (Fall 2025) December 5, 2025Also inside: 3 foil cards, 1 coin, 4 sticker sheets, mini portfolio, metal case
+3 to 6 packs varies by product
+- 3 30th Celebration Tech Sticker Collection September 16, 2026 Also inside: 1 foil promo card, 1 tech sticker sheet
+- 5 30th Celebration Binder Collection December 4, 2026 Also inside: 9-pocket binder
+- 4 Prismatic Evolutions Surprise Box February 7, 2025 Also inside: 1 of 9 randomly selected foil promo cards, storage box with 4 dividers, code card
+- 6 Collector Chest (Fall 2025) December 5, 2025 Also inside: 3 foil cards, 1 coin, 4 sticker sheets, mini portfolio, metal case
 No sourced price for this one.
 How sure we are. The widest spread on the page, and the reason there is no single row for it. Everything from a tech sticker collection to a Collector Chest lands in this family, and the counts run from three to six. Buy these by name.
-30th Celebration Tech Sticker Collectionpokemon.com 30th Celebration Binder Collectionpokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.com Collector Chest (Fall 2025)pokemon.comAll read August 15, 2026
+30th Celebration Tech Sticker Collection pokemon.com 30th Celebration Binder Collection pokemon.com Scarlet & Violet—Prismatic Evolutions...pokemon.com Collector Chest (Fall 2025)pokemon.com All read August 15, 2026
 
 #### ex Special Collection
-5packs
+5 packs
 Also in the box. 1 etched foil promo card; 2 foil cards of the pre-evolutions; 1 oversize lenticular card; code card for Pokemon TCG Live.
 No sourced price for this one.
 How sure we are. One product, one source. Only a single current-era ex Special Collection was found, so five is what that one held rather than what the line holds. If a second one appears this row needs re-reading.
-Charizard ex Special Collectionpokemon.comAll read August 15, 2026
+Charizard ex Special Collection pokemon.com All read August 15, 2026
 
 #### Standard collector tin
-4packs
+4 packs
 - 5 Azure Legends Tin February 21, 2025
 - 5 Slashing Legends Tin May 16, 2025
 - 5 Team Rocket Tin September 5, 2025
@@ -1504,77 +1504,77 @@ Cards in each pack. Tins carry mixed-expansion packs, so pack size follows the e
 Also in the box. 1 foil promo card, usually a choice of two or three characters; code card for Pokemon TCG Live.
 No sourced price for this one.
 How sure we are. The count changed. Every 2025 standard tin checked held five packs and every 2026 one holds four, so four is what is on a shelf now and five is what an older tin still in stock will have. Check the release rather than the shape.
-Mega Forces Tinpokemon.com Mega Moonlit Tinpokemon.com Mega Charizard Tinpokemon.com Team Rocket Tinpokemon.com Slashing Legends Tinpokemon.com Azure Legends Tinpokemon.comAll read August 15, 2026
+Mega Forces Tin pokemon.com Mega Moonlit Tin pokemon.com Mega Charizard Tin pokemon.com Team Rocket Tin pokemon.com Slashing Legends Tin pokemon.com Azure Legends Tin pokemon.com All read August 15, 2026
 
 #### Build & Battle Box
-4packs
+4 packs
 Cards in each pack. 10.
 Also in the box. a 40-card deck ready for the Prerelease format; 1 of 4 unique foil promo cards.
 No sourced price for this one.
 How sure we are. Four packs and a forty-card deck, on both Mega Evolution and Pitch Black, and unchanged since the Sword and Shield era. This is the answer to whether starter products hold packs: this one does.
-Mega Evolution—Pitch Black Product Showcasepokemon.com Mega Evolution Product Showcasepokemon.comAll read August 15, 2026
+Mega Evolution—Pitch Black Product Showcase pokemon.com Mega Evolution Product Showcase pokemon.com All read August 15, 2026
 
 #### ex Box
-4packs
+4 packs
 Also in the box. 1 playable foil promo card; 1 oversize card (lenticular on the Mega Evolution boxes).
 No sourced price for this one.
 How sure we are. Four on all three current ex Boxes checked. This is the distinction most worth getting right on this page, because an ex Box and an ex Premium Collection sit next to each other and differ by four packs.
-Mega Latias ex Boxpokemon.com Mega Kangaskhan ex Boxpokemon.com 30th Celebration Sylveon ex Box and...pokemon.comAll read August 15, 2026
+Mega Latias ex Box pokemon.com Mega Kangaskhan ex Box pokemon.com 30th Celebration Sylveon ex Box and...pokemon.com All read August 15, 2026
 
 #### Poke Ball Tin
-3packs
+3 packs
 Cards in each pack. Pokemon Center states 10 cards and either 1 Basic Energy or 1 VSTAR marker, and that the packs vary by product. These tins carry mixed-expansion packs.
 Also in the box. 2 sticker sheets.
 $14.99 at Pokemon Center, which is $5.00 a pack. That is the manufacturer's suggested price, from Pokemon's own shop, read on Poke Ball Tin.
 How sure we are. Three, on the December 2025 run. The whole ball family is the same shape: Poke Ball, Great Ball, Ultra Ball, Premier Ball, Moon Ball, Lure Ball, Love Ball and Luxury Ball.
-Poke Ball Tinpokemon.com Poke Ball TinPokemon CenterAll read August 15, 2026
+Poke Ball Tin pokemon.com Poke Ball Tin Pokemon Center All read August 15, 2026
 No photo
 
 #### Stacking Tin
-3packs
+3 packs
 Also in the box. 2 sticker sheets.
 No sourced price for this one.
 How sure we are. One current-era source, from March 2025. Stacking Tins carry no promo card, which is what separates them from a standard tin at a similar price.
-Stacking Tinpokemon.comAll read August 15, 2026
+Stacking Tin pokemon.com All read August 15, 2026
 
 #### Three-pack blister
-3packs
+3 packs
 Cards in each pack. 10.
 Also in the box. 1 foil promo card; 1 Pokemon coin.
 $14.99 at Target, which is $5.00 a pack. That is a retailer listed price rather than an MSRP, read on Mega Evolution Chaos Rising Three-Booster Blister.
 How sure we are. Both retailers agree on three packs and disagree about everything else: one lists a foil promo and a coin, the other lists only the packs. There is no pokemon.com page for blisters of any size, so a shop listing is the best source that exists.
-Chaos Rising Three-Booster BlisterGameStop Mega Evolution Chaos Rising Three-Booster...TargetAll read August 15, 2026
+Chaos Rising Three-Booster Blister GameStop Mega Evolution Chaos Rising Three-Booster...Target All read August 15, 2026
 
 #### Knock Out Collection
-2packs
+2 packs
 Also in the box. 1 foil card (choice of two characters); 1 sticker sheet; code card for Pokemon TCG Live.
 No sourced price for this one.
 How sure we are. Two packs on the January 2024 and January 2025 editions, and two again in the 30th Celebration one from September 2026.
-Knock Out Collection (Jan 2025)pokemon.comAll read August 15, 2026
+Knock Out Collection (Jan 2025)pokemon.com All read August 15, 2026
 
 #### Mini Tin
-2packs
+2 packs
 Also in the box. 1 sticker sheet or 1 coin, depending on the release; 1 art card matching the tin lid, part of a set that combines into one image; code card for Pokemon TCG Live (on some releases).
 No sourced price for this one.
 How sure we are. Two on every Mini Tin checked, from Prismatic Evolutions in February 2025 to Lumiose City in June 2026. It is the smallest tin and it is the one most often mistaken for a standard one in a photo.
-Lumiose City Mini Tinpokemon.com Scarlet & Violet—Prismatic Evolutions Mini...pokemon.comAll read August 15, 2026
+Lumiose City Mini Tin pokemon.com Scarlet & Violet—Prismatic Evolutions Mini...pokemon.com All read August 15, 2026
 
 #### Two-pack blister
-2packs
+2 packs
 Cards in each pack. Not stated on the listing, and there is no official page for a blister of any size to check it against.
 No sourced price for this one.
 How sure we are. The weakest sourcing on this page, and it is here because it is a real thing people buy. We found no official Pokemon page for this one when it was read, so the count comes from the product name on a shop listing. Bulbapedia's era pages document a two-pack blister through the Sun and Moon era and then stop naming one, but the configuration still turns up: 30th Celebration has a two-pack blister.
-Prismatic Evolutions 2-Pack Blister [Eevee]TCGplayerAll read August 15, 2026
+Prismatic Evolutions 2-Pack Blister [Eevee]TCGplayer All read August 15, 2026
 
 #### One booster pack
-1pack
+1 pack
 Cards in each pack. 10 cards plus 1 Basic Energy, plus a Pokemon TCG Live code card. 30th Celebration is the exception, see notes.
 $9.99 at GameStop, which is $9.99 a pack. That is a retailer listed price rather than an MSRP, read on Pitch Black Sleeved Booster Pack.
 How sure we are. One pack is one pack, and that part needs no source. The price does: it is one shop's shelf price for a sleeved pack, and it is more than twice what the same pack costs inside a bundle. Take it as that shop on that day, not a baseline.
-Mega Evolution—Pitch Black Product Showcasepokemon.com Pitch Black Sleeved Booster PackGameStopAll read August 15, 2026
+Mega Evolution—Pitch Black Product Showcase pokemon.com Pitch Black Sleeved Booster Pack GameStop All read August 15, 2026
 
 #### Single-pack blister (checklane)
-1pack
+1 pack
 Cards in each pack. 10.
 Also in the box. 1 exclusive foil promo card; 1 themed coin.
 The Target listing read is a third-party marketplace seller, so its price is not a retail or manufacturer price and is deliberately not recorded.
@@ -1586,7 +1586,7 @@ None
 Also in the box. 60 foil cards making a ready-to-play deck; 1 deck box; 1 playmat; 1 coin.
 No sourced price for this one.
 How sure we are. No booster packs at all, and this is the thing a returning buyer gets wrong most often. Sixty foil cards making a ready-to-play deck. Verified on the newest one; League and Deluxe Battle Decks were not individually checked.
-30th Celebration Battle Deck—Espeon ex and...pokemon.comAll read August 15, 2026
+30th Celebration Battle Deck—Espeon ex and...pokemon.com All read August 15, 2026
 
 #### Trick or Trade BOOster Bundle
 None
@@ -1594,7 +1594,7 @@ What it does hold. 35 mini packs of 3 cards each, which are not booster packs an
 Cards in each pack. These are mini packs of 3 cards, not booster packs. Zero booster packs are included.
 No sourced price for this one.
 How sure we are. Zero booster packs, despite the word Bundle in the name. The mini-pack count has moved too, from forty in 2022 to thirty-five in 2024, and no newer edition has appeared. If a listing calls this a bundle and quotes six packs, it is confusing it with the Booster Bundle.
-Trick or Trade BOOster Bundle (2024)pokemon.com Trick or Trade BOOster Bundle (2022)pokemon.comAll read August 15, 2026
+Trick or Trade BOOster Bundle (2024)pokemon.com Trick or Trade BOOster Bundle (2022)pokemon.com All read August 15, 2026
 Product photos are TCGplayer's, from the nightly price pull read December 24, 2026. We are not a shop and we do not sell any of this. There is no in-house photography, so a photo only exists here where TCGplayer lists the exact product the count on that row was read off, and the pictured box's own pack count is the number beside it. Most come out of the per-set price pull. The ones sold outside any expansion, like the tins and the calendar, and the ones whose set listing is a different box from the one the research read, are each pinned by hand instead. 1 of the 23 rows has a hatched box instead, Stacking Tin: TCGplayer lists it across several years and publishes no release date, so picking one would put a photograph of an unknown number beside a sourced one.
 All of it on one screen
 
@@ -1603,28 +1603,28 @@ The same products in the same order, for scanning. The last column is the source
 Packs inside each current sealed Pokemon product, biggest first
 Product | Packs | Cards per pack | Cost per pack |
 Booster box | 36 | 10 | $8.33 GameStop |
-Ultra-Premium Collection (UPC)varies by product | 16 to 30 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Super-Premium Collection (SPC)varies by product | 10 to 15 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
+Ultra-Premium Collection (UPC)varies by product | 16 to 30 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Super-Premium Collection (SPC)varies by product | 10 to 15 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
 Pokemon Center Elite Trainer Box | 11 | 10 | $5.45 Pokemon Center |
 Elite Trainer Box | 9 | 10 | $6.67 Target |
-ex Premium Collection | 8 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
+ex Premium Collection | 8 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
 Booster Bundle | 6 | 10 | $4.49 Pokemon Center |
-Holiday Calendar | 6 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Collection boxesvaries by product | 3 to 6 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-ex Special Collection | 5 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Standard collector tin5 on 2025 releases | 4 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Build & Battle Box | 4 | 10 | no sourced priceNo sourced price for this product |
-ex Box | 4 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
+Holiday Calendar | 6 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Collection boxes varies by product | 3 to 6 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+ex Special Collection | 5 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Standard collector tin 5 on 2025 releases | 4 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Build & Battle Box | 4 | 10 | no sourced price No sourced price for this product |
+ex Box | 4 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
 Poke Ball Tin | 3 | 10 | $5.00 Pokemon Center |
-Stacking Tin | 3 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
+Stacking Tin | 3 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
 Three-pack blister | 3 | 10 | $5.00 Target |
-Knock Out Collection | 2 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Mini Tin | 2 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Two-pack blister | 2 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
+Knock Out Collection | 2 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Mini Tin | 2 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Two-pack blister | 2 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
 One booster pack | 1 | 10 | $9.99 GameStop |
-Single-pack blister (checklane) | 1 | 10 | no sourced priceNo sourced price for this product |
-Battle Deck | 0 | not statedCards per pack not stated for this product | no sourced priceNo sourced price for this product |
-Trick or Trade BOOster Bundle | 0 | 3 | no sourced priceNo sourced price for this product |
+Single-pack blister (checklane) | 1 | 10 | no sourced price No sourced price for this product |
+Battle Deck | 0 | not stated Cards per pack not stated for this product | no sourced price No sourced price for this product |
+Trick or Trade BOOster Bundle | 0 | 3 | no sourced price No sourced price for this product |
 Prices read August 15, 2026 from Pokemon Center, Target, GameStop and the official product pages, each named on the card above. Where the reading came from Pokemon Center it IS the manufacturer's suggested price, because that is the shop the manufacturer runs. Where it came from a retailer it is that shop's own shelf price on one day, which is usually a little above the suggested price and occasionally a long way above it. What packs are actually selling for right now, per set, is on pack prices, which is recomputed from the market every night.
 Ordered by cost per pack, the 7 products where both numbers are sourced run from $4.49 in the booster bundle to $9.99 for one booster pack. That is the comparison this page is for, and it is the whole of it: nothing here says what is inside the packs, because nobody publishes that.
 The one everybody asks
@@ -1633,28 +1633,28 @@ The one everybody asks
 Nine, if it is a main expansion from the Scarlet & Violet era onward, which is everything currently on a shelf. Eleven if it is the Pokemon Center version of the same set. That is the answer, and the reason it needs a sentence of scope rather than a number on its own is that Elite Trainer Boxes have held 6 different counts, plus one product that held two kinds of pack at once.
 7 Plasma Storm, February 2013 Bulbapedia, two pages
 The first Elite Trainer Box. A contemporaneous reveal article lists seven packs, so the count is not resting on one page even though calling it the first one is.
-Elite Trainer BoxBulbapedia Elite Trainer Box has been revealed for...Bulbanews
+Elite Trainer Box Bulbapedia Elite Trainer Box has been revealed for...Bulbanews
 8 Plasma Blast to Silver Tempest Bulbapedia, two pages
 Nine years at eight packs for main expansions, confirmed on the XY, Sun & Moon and Sword & Shield merchandise pages separately. This is the best-supported historical figure here.
-Elite Trainer BoxBulbapedia Sword & Shield TCG Series merchandiseBulbapedia XY TCG Series merchandiseBulbapedia
+Elite Trainer Box Bulbapedia Sword & Shield TCG Series merchandise Bulbapedia XY TCG Series merchandise Bulbapedia
 10 Most special expansions, Generations to Crown Zenith Bulbapedia only
 Which is why a flat claim that Elite Trainer Boxes used to hold eight is wrong for that whole window. Bulbapedia hedges with most, and so does this row.
-Elite Trainer BoxBulbapedia
+Elite Trainer Box Bulbapedia
 9 Scarlet & Violet onward, still current Official and Bulbapedia
 Nine on every main expansion since 2023, confirmed on three official expansion pages including the current one. This is the number on the shelf today.
-Scarlet & Violet-Journey Togethertcg.pokemon.com Mega Evolutiontcg.pokemon.com Scarlet & Violet-Destined Rivalstcg.pokemon.com
+Scarlet & Violet-Journey Together tcg.pokemon.com Mega Evolution tcg.pokemon.com Scarlet & Violet-Destined Rivals tcg.pokemon.com
 11 Pokemon Center version, Scarlet & Violet onward Official and Bulbapedia
 Two more packs and a second promo card for $10 more at MSRP, $59.99 against $49.99. Not a region split, a retail-channel one, and the names differ by two words.
-Elite Trainer BoxBulbapedia Scarlet & Violet-Journey Togethertcg.pokemon.com
+Elite Trainer Box Bulbapedia Scarlet & Violet-Journey Together tcg.pokemon.com
 12 Pokemon Center Pokemon GO and Pokemon Center Crown Zenith Bulbapedia only
 Two products only.
-Elite Trainer BoxBulbapedia
+Elite Trainer Box Bulbapedia
 10 + 5 Celebrations, 2021 Bulbapedia only
 Ten Celebrations packs plus five from other Sword & Shield sets, and thirteen plus six in the Pokemon Center version. Celebrations packs hold four cards, so ten of them is not ten of anything else.
-Elite Trainer BoxBulbapedia CelebrationsBulbapedia
+Elite Trainer Box Bulbapedia Celebrations Bulbapedia
 8 Pokemon Center Chilling Reign, a packing error Bulbapedia only
 It should have held ten. Recorded because it is a real trap on one specific product rather than a rule.
-Elite Trainer BoxBulbapedia
+Elite Trainer Box Bulbapedia
 Why this page says it and the others do not. The pack counts printed next to products elsewhere on this site come from a per-kind label written once in our own sync script, not from any particular box, which is why the Elite Trainer Box page has always refused to state a count for a named set and told you to check the box instead. That was the right call with nothing sourced behind it. This page is where the sourced version lives, so it is the one that gives the number and the years it applies to.
 The historical part
 
@@ -1662,19 +1662,19 @@ The historical part
 The single most useful thing on this page if you are holding older sealed product, and the one most often got wrong. It did not go from eleven straight to ten. There is a nine-card era in the middle and it lasted nearly five years.
 11 Base Set to Neo Destiny 1999 to 2002 Bulbapedia only
 Eleven cards. This is the only era on this list that rests on one sentence on one page, and no individual set page was found repeating it, so treat it as the weakest line here.
-Booster packBulbapedia
+Booster pack Bulbapedia
 9 Expedition Base Set to the end of the EX Series September 2002 to 2007 Bulbapedia, two pages
 Nine cards. This is the era people get wrong. A pack from here is a smaller pack, not a short-packed or tampered one, and it is the era anybody buying vintage sealed product is most likely holding. The set's own page states the drop from eleven independently of the summary article, and it is also where the reverse holo slot arrived.
-Booster packBulbapedia Expedition Base SetBulbapedia
+Booster pack Bulbapedia Expedition Base Set Bulbapedia
 10 Diamond & Pearl onward May 2007 to today Bulbapedia, two pages
 Ten cards, and the game-card count has not moved since. Same double-sourced shape as the drop to nine: the summary article and the set's own page both state the increase.
-Booster packBulbapedia Diamond & PearlBulbapedia
+Booster pack Bulbapedia Diamond & Pearl Bulbapedia
 10 Sun & Moon onward February 2017 to today Bulbapedia, two pages
 Still ten game cards, with a Basic Energy card and a code card added on top. This is why you will see the same pack called ten, eleven or twelve depending on whether a source counts the extras. The number this page uses is the ten.
-Booster packBulbapedia Hidden FatesBulbapedia
+Booster pack Bulbapedia Hidden Fates Bulbapedia
 10 Scarlet & Violet and Mega Evolution Today Official
 The Pokemon Company's own wording on the current expansion pages is 10 cards and 1 Basic Energy. That is the safest sentence on this page, because it is theirs.
-Scarlet & Violet-Journey Togethertcg.pokemon.com Scarlet & Violet-Destined Rivalstcg.pokemon.com
+Scarlet & Violet-Journey Together tcg.pokemon.com Scarlet & Violet-Destined Rivals tcg.pokemon.com
 Why the same pack gets called ten, eleven or twelve. Since Sun & Moon a pack has held ten game cards, a Basic Energy card and a code card. Sources that count the extras arrive at eleven or twelve for the same object. Our sources disagree with each other on exactly this point, so this page uses the ten and lists the extras separately rather than picking a side.
 Same name, different box
 
@@ -1682,25 +1682,25 @@ Same name, different box
 Every one of these is the same product name holding a different number of packs. If you are buying from overseas, or comparing a listing photo to a shelf, these are the ones that cost money.
 Sword & Shield era tins Bulbapedia only
 Five packs in North America and four everywhere else. Same product name, same art.
-Sword & Shield TCG Series merchandiseBulbapedia
+Sword & Shield TCG Series merchandise Bulbapedia
 The European half booster box Bulbapedia only
 An eighteen-pack half display is sold in Europe, notably the UK, alongside the thirty-six. Both get called a booster box.
-Mega Evolution TCG Series merchandiseBulbapedia
+Mega Evolution TCG Series merchandise Bulbapedia
 Japanese booster packs Official
 Five cards a pack against ten in English, stated on the official Japanese page for Battle Partners. Japanese special sets break even that: the 30th Celebration expansion pack is six holo cards.
 Expansion Pack: Battle Partners (sv9)pokemon-card.com MEGA Expansion Pack 30th CELEBRATION (M6a)30th.pokemon-card.com
 Brazilian booster packs Bulbapedia only
 Seven cards a pack, and six before Sun & Moon.
-Booster packBulbapedia
+Booster pack Bulbapedia
 Diamond & Pearl Collector's Tins, September 2007 Bulbapedia only
 Four packs in both regions, but North America got two Mysterious Treasures and two Diamond & Pearl while the international run got four Diamond & Pearl.
-Diamond & Pearl TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia
 Lucario Collector's Tin Bulbapedia only
 Four packs in the 2007 run and three in the 2008 re-issue. Same name, same art.
-Diamond & Pearl TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia
 Elite Trainer Box against Pokemon Center Elite Trainer Box Official
 Nine packs against eleven for the same expansion, at $49.99 and $59.99 MSRP. The two often sit at the same price on a shelf, which is a retailer’s markup on the cheaper one rather than parity.
-Scarlet & Violet-Journey Togethertcg.pokemon.com Scarlet & Violet-Destined Rivalstcg.pokemon.com
+Scarlet & Violet-Journey Together tcg.pokemon.com Scarlet & Violet-Destined Rivals tcg.pokemon.com
 The Japanese box count is deliberately missing. Everybody repeats thirty packs a box. We could only find it on card-shop blogs and marketplace listings, several of which also publish per-box rarity guarantees that this site will not repeat, and the official Japanese page confirms the pack size without the box count. So this page states the five-card pack, which is official, and leaves the box out.
 Products that changed or went away
 
@@ -1708,34 +1708,34 @@ Products that changed or went away
 Everything in this section before 2020 rests on Bulbapedia's era merchandise pages, which are marked as such row by row. That is often the only record there is, so the alternative is not a better source, it is no page.
 Mixed-set blisters Bulbapedia only
 Older blisters routinely held packs from different sets, and the odd one out was often from the previous generation entirely: two Diamond & Pearl packs and one late EX Series pack, or one Diamond & Pearl pack and one POP Series 2 pack. The set named on the packaging is not necessarily the set of every pack inside. Modern blisters are single-set.
-Diamond & Pearl TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia
 The four-pack and five-pack blister Bulbapedia only
 DP Value Pack 2 held four packs and DP Value Pack 1 held five, two of them from Diamond & Pearl and three from three different EX Series sets. Neither configuration survived the Diamond & Pearl era.
-Diamond & Pearl TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia
 The two-pack blister Bulbapedia only
 Documented in the Diamond & Pearl, XY and Sun & Moon merchandise pages and absent from Sword & Shield onward. That absence is not a statement, so the honest phrasing is that it was last documented in the Sun & Moon era rather than that it was discontinued. Shops do still list one, which is the row above.
-Diamond & Pearl TCG Series merchandiseBulbapedia Sun & Moon TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia Sun & Moon TCG Series merchandise Bulbapedia
 Theme Decks Bulbapedia, two pages
 Never contained booster packs at all, confirmed on two separate era pages. Sixty cards, damage counters, a coin, a playmat, a deck box and a code card. We could not verify when the line ended or what replaced it, so this page does not say.
-XY TCG Series merchandiseBulbapedia Sun & Moon TCG Series merchandiseBulbapedia
+XY TCG Series merchandise Bulbapedia Sun & Moon TCG Series merchandise Bulbapedia
 Trainer Kits Bulbapedia only
 The Diamond & Pearl era kits included one booster pack. The XY era kits included none. The pack count changed inside one product line, which is the reason this line is worth knowing about. No source was found for when the line ended.
-Diamond & Pearl TCG Series merchandiseBulbapedia XY TCG Series merchandiseBulbapedia
+Diamond & Pearl TCG Series merchandise Bulbapedia XY TCG Series merchandise Bulbapedia
 Build & Battle Box Official and Bulbapedia
 Four packs plus a forty-card deck, unchanged from the Sword & Shield era to the current one. The one product on this page that has not moved at all.
-Scarlet & Violet TCG Series merchandiseBulbapedia Sword & Shield TCG Series merchandiseBulbapedia
+Scarlet & Violet TCG Series merchandise Bulbapedia Sword & Shield TCG Series merchandise Bulbapedia
 Build & Battle Stadium Bulbapedia only
 Two Build & Battle Boxes plus three loose packs. Eleven packs in total is arithmetic on the quoted contents rather than a figure anybody printed, and it is labeled that way on purpose.
-Scarlet & Violet TCG Series merchandiseBulbapedia
+Scarlet & Violet TCG Series merchandise Bulbapedia
 Celebrations, 2021 Bulbapedia only
 Four cards a pack, fourteen years after ten became the standard, and no booster box was ever made: it could only be bought inside branded merchandise. The best single illustration of why cards per pack is a per-product question and not only a per-era one.
-CelebrationsBulbapedia
+Celebrations Bulbapedia
 Hidden Fates, 2019 Bulbapedia only
 Normal ten-card packs, but again no booster box. Anybody selling you a Hidden Fates booster box is selling something that was never made as a standard product.
-Hidden FatesBulbapedia
+Hidden Fates Bulbapedia
 Collection boxes and tins before 2020 Bulbapedia only
 XY Figure Collections and the Legends of Kalos and Legends of Alola tins held four packs. Collector's Albums held one. The Darkrai Premium Box held two, both from the previous generation. V Boxes are described as typically four, and typically is the source's own hedge, so this page does not turn it into a flat number.
-Sword & Shield TCG Series merchandiseBulbapedia XY TCG Series merchandiseBulbapedia Diamond & Pearl TCG Series merchandiseBulbapedia Sun & Moon TCG Series merchandiseBulbapedia
+Sword & Shield TCG Series merchandise Bulbapedia XY TCG Series merchandise Bulbapedia Diamond & Pearl TCG Series merchandise Bulbapedia Sun & Moon TCG Series merchandise Bulbapedia
 
 #### The 2025 story that was wrong
 In July 2025 the fine print on a Mega Evolution booster box was reported as saying packs would contain either an Energy card or a code card rather than both, which was read as a card being removed. On August 1, 2025 The Pokemon Company said the packaging text was an error and that packs would continue to include both.
@@ -1779,27 +1779,27 @@ Suggested is the whole point. No shop has to honor a suggested price, which is w
 
 #### Elite Trainer Box
 The big one. Booster packs, a storage box, sleeves, dice, damage counters and a promo card.
-$49.99MSRP, per price references
+$49.99 MSRP, per price references
 UnownArchives, 3 more agree, read August 17, 2026 - 9 packs inside - pictured: Pitch Black Elite Trainer Box
 Seen listed at $59.99, which is 1.2x. That is one listing, the Mega Evolution—Pitch Black Elite Trainer Box at Target, read August 15, 2026. It is an example of the sum, not a score for the shop. See the listing
 The most agreed figure on this page, and the one a shop is most likely to be over on. Pokemon Center sells five retail boxes, and every one is old stock. Four Sun and Moon boxes were $39.99 and the Hidden Fates box $49.99 on August 17, 2026. None of them is a current set, so there is still no store reading to check this figure against and it stays on the references.
 
 #### Pokemon Center Elite Trainer Box
 The same box with two extra packs and a stamped promo you cannot get in the retail one. Sold by Pokemon's own store.
-$59.99MSRP, Pokemon's own shop
+$59.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 2 more agree, read August 17, 2026 - 11 packs inside - pictured: Pitch Black Pokemon Center Elite Trainer Box (Exclusive) - read from: Ascended Heroes Pokemon Center Elite Trainer Box, and 12 more at the same price
 Not everybody agrees. $54.99 (Wargamer, written March 26, 2026, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 Thirteen of them at the same figure on one day, from Paldea Evolved in 2023 through to 30th Celebration, so this is as settled as anything on the page. Wargamer had it at $54.99 in March 2026 and it has moved since. Every Sword and Shield era box Pokemon Center still lists is $49.99, which is the older price rather than a bargain, and the two Elite Trainer Box PLUS sets are a bigger product again at $64.99.
 
 #### Booster Bundle
 A sleeve of booster packs and nothing else. No sleeves, no dice, no promo.
-$26.94MSRP, Pokemon's own shop
+$26.94 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 3 more agree, read August 17, 2026 - 6 packs inside - pictured: Pitch Black Booster Bundle - read from: 30th Celebration Booster Bundle (6 Packs), and 17 more at the same price
 Seventeen bundles at $26.94, every Scarlet and Violet and Mega Evolution set Pokemon Center lists. The rise it used to describe is now visible on one page: the Silver Tempest and Crown Zenith bundles, both Sword and Shield era, were still $23.94 on the same day.
 
 #### Sleeved booster pack
 One pack inside a printed outer sleeve, the version that hangs on a peg. A different item from a loose pack out of a box.
-$4.49MSRP, Pokemon's own shop
+$4.49 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 1 more agrees, read August 17, 2026 - 1 pack inside - read from: Journey Together Sleeved Booster Pack (10 Cards), and 8 more at the same price
 Not everybody agrees. $5.00 (bujusjujus, for a sleeved pack, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 Seen listed at $9.99, which is 2.22x. That is one listing, the Pitch Black Sleeved Booster Pack at GameStop, read August 15, 2026. It is an example of the sum, not a score for the shop. See the listing
@@ -1807,138 +1807,138 @@ Nine sleeved packs at $4.49, every Scarlet and Violet and Mega Evolution one on 
 
 #### Loose booster pack
 One pack with no sleeve, out of a display box, sold singly across a counter.
-$4.49MSRP, Pokemon's own shop
+$4.49 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 1 more agrees, read August 17, 2026 - pictured: Pitch Black Booster Pack - read from: Scarlet & Violet-Paradox Rift Booster Pack (10 Cards), and 3 more at the same price
 Not everybody agrees. $3.99 (bujusjujus, a pack out of a 36 pack display box, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 Pokemon Center lists a pack with no sleeve as its own SKU beside the sleeved one, at the same price, for four Scarlet and Violet sets: Stellar Crown for instance is sold both ways and both are $4.49. The Brilliant Stars one is $3.99, which is the Sword and Shield era figure again. What a shop charges over its own counter for a pack out of a box it bought whole is still the shop's decision.
 
 #### Three-pack blister
 A hanging card off a peg with three packs, usually a promo and sometimes a coin.
-$13.99MSRP, Pokemon's own shop
+$13.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 2 more agree, read August 17, 2026 - 3 packs inside - pictured: Shrouded Fable 3 Pack Blister [Pecharunt] - read from: Surging Sparks 3 Booster Packs & Zapdos Promo Card, and 12 more at the same price
 Seen listed at $14.99, which is 1.07x. That is one listing, the Mega Evolution Chaos Rising Three-Booster Blister at Target, read August 15, 2026. It is an example of the sum, not a score for the shop. See the listing
 Pokemon Center does not use the word blister. It lists this as three booster packs and a promo card, which is what a three-pack blister is, and thirteen of them are $13.99 to the cent. The older ones price the whole history of the product in one column: twelve Sun and Moon and Sword and Shield blisters at $12.99, and one XY blister still at $11.99.
 
 #### Mini tin
 A small metal tin with two packs and a promo or a sticker sheet. The cheapest tin there is.
-$9.99MSRP, Pokemon's own shop
+$9.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 3 more agree, read August 17, 2026 - 2 packs inside - pictured: Prismatic Evolutions Mini Tin [Jolteon] - read from: Shrouded Fable Mini Tin (Okidogi), and 36 more at the same price
 The best backed row on the page by a distance: thirty seven mini tins in Pokemon's own shop on one day, all $9.99, plus three reference tables on the same figure. Nine older tins were $8.99 on that page, the Pokemon GO and Sinnoh Stars ones among them, so a tin on a shelf below $9.99 is not automatically a mistake. Eight of them are also sold as one boxed set for $79.92, which is exactly eight times $9.99.
 
 #### Poke Ball Tin
 A ball shaped tin with a few packs and sticker sheets inside it.
-$14.99MSRP, Pokemon's own shop
+$14.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 3 packs inside - pictured: Pokemon - Poke Ball Tin - Poke Ball (Q4 2025) - read from: Poke Ball Tin
 Straight from Pokemon's own shop. Five more ball tins sit beside it at $14.99, the Great, Ultra, Moon, Premier and Lure Ball ones. The Pokemon GO ball tins are a different, older set of three and were $12.99.
 
 #### Build and Battle Box
 A forty card ready to play deck, a foil promo and a few packs. The prerelease product.
-$21.99MSRP, Pokemon's own shop
+$21.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 4 packs inside - pictured: Pitch Black Build & Battle Box - read from: Mega Evolution Build & Battle Box, and 10 more at the same price
 Eleven current boxes are $21.99, every Scarlet and Violet and Mega Evolution set, and six Sword and Shield boxes are $19.99, with nothing crossing between the two.
 
 #### Build and Battle Stadium
 The big prerelease box. Two players' worth of the same forty card decks, and it is priced like an Elite Trainer Box rather than like the box above.
-$59.99MSRP, Pokemon's own shop
+$59.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Paradox Rift Build & Battle Stadium - read from: Paradox Rift Build & Battle Stadium, and 7 more at the same price
 Eight of them and not one is a different figure, which makes this the rare row where the Sword and Shield stock and the Scarlet and Violet stock agree. No reference here prices the type at all, so Pokemon's own shop is the whole of the evidence and it is unanimous.
 
 #### Knock Out Collection
 A small box built around one big ex card, with a couple of packs and a coin.
-$9.99MSRP, Pokemon's own shop
+$9.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 2 packs inside - pictured: Knock Out Collection [Chien-Pao] - read from: 30th Celebration Knock Out Collection, and 5 more at the same price
 Six of them at one figure with nothing older or newer disagreeing. Nothing else on this page prices it, and nothing else needs to.
 
 #### ex Box
 The half sized version of a Premium Collection. One ex promo, an oversize card and a few packs.
-$21.99MSRP, Pokemon's own shop
+$21.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 4 packs inside - pictured: Mega Latias ex Box - read from: Mega Latias ex Box, and 8 more at the same price
 Not everybody agrees. $19.99 (Pokemon Center, the Mimikyu ex Box, a 2023 listing, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 Nine ex Boxes are $21.99, including every current one, and a single 2023 listing sits under them at $19.99. The V Box line these replaced is still on the shelf at $19.99 across all seven of them, which is what the odd one out looks like.
 
 #### Super Premium Collection
 A one-off collector box, bigger than a Premium Collection and rarer than a UPC.
-$79.99MSRP, Pokemon's own shop
+$79.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Prismatic Evolutions Super-Premium Collection - read from: Charizard ex Super-Premium Collection
 ONE BOX, the Charizard ex one, and it is Pokemon's own price for it rather than a figure anybody compiled. Read it as that box. This line is one product per set and the page has no second reading to say whether the type holds at $79.99, which is exactly the limit that keeps the Ultra Premium Collection below unpriced.
 
 #### Binder Collection
 A ring binder with a few packs and a promo card in it.
-$29.99MSRP, Pokemon's own shop
+$29.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 1 more agrees, read August 17, 2026 - pictured: Black Bolt Binder Collection - read from: Scarlet & Violet-Black Bolt Binder Collection, and 2 more at the same price
 Not everybody agrees. $31.99 (Bill's Archive, the 30th Celebration one, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 Two references disagreed by two dollars and neither could settle it. Pokemon's own shop lists three, all $29.99, all from the current line, which is the figure UnownArchives had. Bill's Archive prices only the 30th Celebration binder and that particular box was not on the page, so its $31.99 is not contradicted so much as unchecked. The 151 binder from 2023 is still listed at $24.99.
 
 #### League Battle Deck
 A ready to play sixty card deck with the sleeves, dice and counters to play it. Made to be played rather than opened.
-$29.99MSRP, Pokemon's own shop
+$29.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: League Battle Deck [Charizard ex] - read from: Single Strike Urshifu VMAX League Battle Deck, and 5 more at the same price
 Six of them at the same figure, spanning Sword and Shield decks and the Scarlet and Violet ex decks that replaced them, so this is a price that did not move when the era did. Nothing else on this page prices it.
 
 #### V Battle Deck
 The cheap ready to play deck, built around one big card. Half the price of a League Battle Deck and a smaller box.
-$14.99MSRP, Pokemon's own shop
+$14.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: V Battle Deck [Rayquaza V] - read from: Lycanroc V Battle Deck, and 3 more at the same price
 Four of them at $14.99. V is the Sword and Shield era card, so these are old stock rather than the current line, and the Mega Battle Decks that took their place are $14.99 as well. Do not read the Lycanroc versus Corviknight box at $29.99 as a fifth reading: that one is two decks in a box and it is a different product from either deck sold alone.
 
 #### Pin Collection
 A small box with an enamel pin in it, plus a promo card and a couple of packs. Usually sold around a promotion.
-$14.99MSRP, Pokemon's own shop
+$14.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Crown Zenith Pin Collection [Inteleon] - read from: Pokemon GO Pin Collection (Bulbasaur), and 9 more at the same price
 This rests on ten boxes, across six different promotions and six years. One older box does not join them, the 2017 Shining Legends Zoroark pin at $15.99. The Ascended Heroes First Partners DELUXE Pin Collection at $24.99 is a bigger box and is not a reading about this row.
 
 #### Premium Tournament Collection
 A trainer themed box for people who play: full art promo, sleeves, dice, a deck box and a few packs.
-$39.99MSRP, Pokemon's own shop
+$39.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Lillie Premium Tournament Collection Box - read from: Lillie Premium Tournament Collection, and 3 more at the same price
 Pokemon Center lists four of them, all at one figure. It has run at $39.99 from the Professor Juniper box through to the Lillie one, which is a current SKU.
 
 #### Holiday Calendar
 The advent calendar. Twenty five doors with promo cards, mini packs and a few figures behind them.
-$49.99MSRP, Pokemon's own shop
+$49.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 6 packs inside - pictured: Holiday Calendar 2025 - read from: Holiday Calendar (Glaceon, Crabominable, Articuno), and 3 more at the same price
 Four years of calendar, four times $49.99, including the current one. It is on this page because it appears on a shelf for about six weeks a year and sells out, which is the exact condition under which somebody is asked for double.
 
 #### Collector Chest
 A latching tin with packs, promo cards, stickers and a mini portfolio in it. The one that turns up in a seasonal aisle.
-$29.99MSRP, Pokemon's own shop
+$29.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Fall 2024 Collector Chest - read from: Collector Chest (Fall 2024), and 2 more at the same price
 The split is the usual one, newer against older. The three most recent chests are $29.99 and the three older ones, back to 2016, are $24.99. Two separate SKUs are both called Collector Chest (Fall 2023) and both are $29.99, which is why they can be quoted together.
 
 #### Trainer's Toolkit
 A box of the boring cards that make a deck work: energy, draw supporters, a deck box and sleeves.
-$34.99MSRP, Pokemon's own shop
+$34.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Pokemon TCG: Trainer's Toolkit (2025) - read from: Trainer's Toolkit (2025), and 2 more at the same price
 Priced by the year on the box: the 2023, 2024 and 2025 toolkits are all $34.99 and the 2021 and 2022 ones are $29.99. Pokemon Center still lists all five.
 
 #### Special Collection
 A mid sized box built around one card or one theme, with an oversize or foil promo and several packs.
-$29.99MSRP, Pokemon's own shop
+$29.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Charizard ex Special Collection - read from: Charizard ex Special Collection, and 6 more at the same price
 An unusually flat one: seven boxes from the V-UNION collections through to the current Charizard ex box, all $29.99, with nothing at any other figure. The Shrouded Fable Greninja ex Special ILLUSTRATION Collection is $29.99 too and is left out of the count, because it is a different box with a different name and this page does not pair on a similar one.
 
 #### Battle Academy
 The learn to play box. Three ready made decks, a board, counters and a rulebook. No booster packs at all.
-$24.99MSRP, Pokemon's own shop
+$24.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Pokemon TCG: Battle Academy 2024 - read from: Battle Academy (Armarouge ex, Pikachu ex & Darkrai ex)
 Not everybody agrees. $19.99 (Pokemon Center, the older Cinderace V version, read August 17, 2026). The figure above is Pokemon's own shop price, so it is the one to hold, and this is here because a shelf near you may be priced off the other one.
 This rests on ONE box, the current ex version. The Cinderace V edition it replaced is still listed at $19.99, so this is the newer box at the newer price rather than a type checked twice. It is here because it is the thing a parent buys, and because it has no packs in it, which makes an over-price on it harder to justify than on anything else on this page.
 
 #### My First Battle
 Two tiny seventeen card decks and a paper mat, meant for somebody who has never played. The cheapest way in.
-$9.99MSRP, Pokemon's own shop
+$9.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: My First Battle [Pikachu & Bulbasaur] - read from: My First Battle (Pikachu & Bulbasaur), and 1 more at the same price
 Both versions Pokemon Center lists are $9.99. It is a ten dollar box aimed at a child, which is why a shop asking twenty for it is worth catching.
 
 #### Pokemon TCG Classic
 The three player boxed set, with three fixed decks, a board and the accessories to play on it. One product rather than a product type.
-$399.99MSRP, Pokemon's own shop
+$399.99 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - pictured: Pokemon Trading Card Game Classic - read from: Pokemon TCG Classic
 It is here because it is the single easiest product on this list to be overcharged for, and because being one specific product makes the store price definitive rather than indicative. It is also the one row where Pokemon's own shop is the usual place to buy it.
 
 #### Booster box
 The full display box a shop opens to fill its shelf. Thirty six packs.
-$161.64MSRP, Pokemon's own shop
+$161.64 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 36 packs inside - pictured: Pitch Black Booster Box - read from: Mega Evolution-Chaos Rising Booster Display Box (36 Packs), and 12 more at the same price
 Seen listed at $299.99, which is 1.86x. That is one listing, the Mega Evolution—Pitch Black Booster Box at GameStop, read August 15, 2026. It is an example of the sum, not a score for the shop. See the listing
 Twelve current boxes carry $161.64 to the cent, which is 36 packs at $4.49. One does not: the Temporal Forces box is $161.14, fifty cents under the rest, on the same day. Seventeen Sword and Shield and older boxes are $143.64, which is 36 packs at $3.99, the old pack price still on the shelf rather than a bargain on a current set.
@@ -1960,248 +1960,248 @@ Every listing below is one product, at one shop, on one day, at an address you c
 
 #### What a multiple means
 Divide the asking price by the suggested one. These bands are this site's rule of thumb and not a measurement: the edges are a judgment about what is worth paying, and two people can reasonably draw them somewhere else. Only the bottom of the first one is a fact, because 1x is what the manufacturer itself asks.
-1x to 1.15xAbout retail
+1x to 1.15x About retail
 At or near the suggested price. This is what the manufacturer's own shop charges by definition, and what a chain usually lists a new product at before it sells out.
-1.15x to 1.5xA shop's margin
+1.15x to 1.5x A shop's margin
 Over the suggestion, but the sort of over that pays for a building and somebody standing in it. A local shop with the box actually in stock is often here, and stock in your hands today is worth something.
-1.5x to 2xScarcity pricing
+1.5x to 2x Scarcity pricing
 You are paying for the fact that it is hard to find rather than for the cardboard. Sometimes that is a fair trade to you. It is worth knowing that is the trade you are making.
-2x and upDouble and up
+2x and up Double and up
 At twice the suggested price you can buy two of them for what one costs, if you can wait and find them. Reprints and restocks happen. Very little sealed product is genuinely a last chance.
 
 #### 58 listings, with the sums done
 Every one of these is a reading on a date, not a standing fact about a shop. Prices move daily, differ between two branches of one chain and differ between two boxes on one peg. Check the price in front of you against the figure above and do your own division.
 These are every dated, sourced shop listing this site holds, in full, cheapest product first: 58 of them, at 7 shops, read August 15 to September 30, 2026. They are here as worked examples of the arithmetic. Nothing here ranks one shop against another, adds them up, or says anything about why a price was set: one product page on one afternoon cannot support any of that.
 The same 58 are on which stores sell Pokemon cards, shop by shop and with the seller named on each, out of the same two research files and divided by the same suggested figures printed above. Neither page holds a listing the other does not.
-1.22xthe suggested price
+1.22x the suggested price
 $5.50 asked, $4.49 suggested. 5.50 / 4.49 = 1.22.
 Pokemon Trading Card Game Sword & Shield Booster Pack - Assorted, 10 ct at Dollar General, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.dollargeneral.com/p/pokemon-trading-card-game-sword-shield-booster-pack-assorted-10-ct/820650801563
-1.34xthe suggested price
+1.34x the suggested price
 $6.00 asked, $4.49 suggested. 6.00 / 4.49 = 1.34.
 Pokemon Trading Card Game, Scarlet & Violet Destined Rivals Booster Expansion Pack at Five Below, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.fivebelow.com/products/pokmon-trading-card-game-scarlet-violet-destined-rivals-booster-expansion-pack-9179259
-1.34xthe suggested price
+1.34x the suggested price
 $6.00 asked, $4.49 suggested. 6.00 / 4.49 = 1.34.
 Pokemon Trading Card Game, Scarlet & Violet Destined Rivals Booster Expansion Pack at Five Below, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.fivebelow.com/products/pokmon-trading-card-game-scarlet-violet-destined-rivals-booster-expansion-pack-9179259
-2.22xthe suggested price
+2.22x the suggested price
 $9.99 asked, $4.49 suggested. 9.99 / 4.49 = 2.22.
 Pokemon Trading Card Game: Perfect Order Sleeved Booster Pack at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-sleeved-booster-pack/438941.html
-2.22xthe suggested price
+2.22x the suggested price
 $9.99 asked, $4.49 suggested. 9.99 / 4.49 = 2.22.
 Pitch Black Sleeved Booster Pack at GameStop, read August 15, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-pitch-black-sleeved-booster-pack/20034824.html
-1xthe suggested price
+1x the suggested price
 $9.99 asked, $9.99 suggested. 9.99 / 9.99 = 1.
 Pokemon Trading Card Game: 30th Celebration Knock Out Collection at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-knock-out-collection/JJG2TL3WZ5/sku/6685567
-1.2xthe suggested price
+1.2x the suggested price
 $12.00 asked, $9.99 suggested. 12.00 / 9.99 = 1.2.
 Pokemon Trading Card Game Mini Tin, Assorted at Dollar General, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.dollargeneral.com/p/pokemon-trading-card-game-mini-tin-assorted/820650105838
-1.2xthe suggested price
+1.2x the suggested price
 $12.00 asked, $9.99 suggested. 12.00 / 9.99 = 1.2.
 Pokemon Trading Card Game Mini Tin, Assorted at Dollar General, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.dollargeneral.com/p/pokemon-trading-card-game-mini-tin-assorted/820650105838
-1.3xthe suggested price
+1.3x the suggested price
 $12.99 asked, $9.99 suggested. 12.99 / 9.99 = 1.3.
 Pokemon TCG Mega Evolution Ascended Heroes Mini Tin, Assorted Designs at CVS, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.cvs.com/shop/brand-shop/p/pokemon
-1.3xthe suggested price
+1.3x the suggested price
 $12.99 asked, $9.99 suggested. 12.99 / 9.99 = 1.3.
 Pokemon TCG 30th Anniversary Mini Tin, Assorted Designs at CVS, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.cvs.com/shop/pok-mon-tcg-30th-anniversary-mini-tin-assorted-designs-prodid-662589
-1.5xthe suggested price
+1.5x the suggested price
 $14.99 asked, $9.99 suggested. 14.99 / 9.99 = 1.5.
 Pokemon TCG 30th Anniversary Knockout Collection, Assorted Packs at CVS, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.cvs.com/shop/pok-mon-tcg-30th-anniversary-knockout-collection-assorted-packs-prodid-619797
-2xthe suggested price
+2x the suggested price
 $19.99 asked, $9.99 suggested. 19.99 / 9.99 = 2.
 Pokemon Trading Card Game: 30th Celebration Knock Out Collection at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-knock-out-collection/452277.html
-2.5xthe suggested price
+2.5x the suggested price
 $24.99 asked, $9.99 suggested. 24.99 / 9.99 = 2.5.
 Pokemon Trading Card Game: Ascended Heroes Mini Tin (Styles May Vary) at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-ascended-heroes-mini-tin-styles-may-vary/437100.html
-1.07xthe suggested price
+1.07x the suggested price
 $14.99 asked, $13.99 suggested. 14.99 / 13.99 = 1.07.
 Pokemon Trading Card Game: Mega Evolution Chaos Rising Three-Booster Blister at Target, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-chaos-rising-three-booster-blister/-/A-95298174
-1.07xthe suggested price
+1.07x the suggested price
 $14.99 asked, $13.99 suggested. 14.99 / 13.99 = 1.07.
 Mega Evolution Chaos Rising Three-Booster Blister at Target, read August 15, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-chaos-rising-three-booster-blister/-/A-95298174
-1.29xthe suggested price
+1.29x the suggested price
 $17.99 asked, $13.99 suggested. 17.99 / 13.99 = 1.29.
 Pokemon Mega Evolutions 3Pk Blister at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/pokemon-mega-evolutions-3pk-blister/19621413610.html
-2.14xthe suggested price
+2.14x the suggested price
 $29.99 asked, $13.99 suggested. 29.99 / 13.99 = 2.14.
 Pokemon Trading Card Game: Perfect Order 3-Pack Booster Blister at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-3-pack-booster-blister/438992.html
-1.33xthe suggested price
+1.33x the suggested price
 $19.99 asked, $14.99 suggested. 19.99 / 14.99 = 1.33.
 2025 Pokemon Trading Card Games Poke Ball Tins at Meijer, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/departments/toys/trading-cards.html
-1.33xthe suggested price
+1.33x the suggested price
 $19.99 asked, $14.99 suggested. 19.99 / 14.99 = 1.33.
 2025 Pokemon Trading Card Games Poke Ball Tins at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/2025-pokemon-trading-card-games-poke-ball-tins/19621413045.html
-1.45xthe suggested price
+1.45x the suggested price
 $21.79 asked, $14.99 suggested. 21.79 / 14.99 = 1.45.
 Pokemon Poke Ball Tin with 3 Trading Card Packs & Coin, Blind Capsule at CVS, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.cvs.com/shop/brand-shop/p/pokemon
-1.45xthe suggested price
+1.45x the suggested price
 $21.79 asked, $14.99 suggested. 21.79 / 14.99 = 1.45.
 Pokemon Poke Ball Tin with 3 Trading Card Packs & Coin, Blind Capsule at CVS, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.cvs.com/shop/pok-mon-poke-ball-tin-with-3-trading-card-packs-coin-blind-capsule-prodid-444357
-1.23xthe suggested price
+1.23x the suggested price
 $26.99 asked, $21.99 suggested. 26.99 / 21.99 = 1.23.
 Pokemon Trading Card Games Mega Kangaskhan Ex Box at Meijer, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/departments/toys/trading-cards.html
-1.23xthe suggested price
+1.23x the suggested price
 $26.99 asked, $21.99 suggested. 26.99 / 21.99 = 1.23.
 Pokemon Trading Card Games Mega Kangaskhan Ex Box at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/pokemon-trading-card-games-mega-kangaskhan-ex-box/19621413454.html
-2.27xthe suggested price
+2.27x the suggested price
 $49.99 asked, $21.99 suggested. 49.99 / 21.99 = 2.27.
 Pokemon Trading Card Game: 30th Celebration Ex Box (Styles May Vary) at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-ex-box-styles-may-vary/452022.html
-1xthe suggested price
+1x the suggested price
 $26.94 asked, $26.94 suggested. 26.94 / 26.94 = 1.
 Pokemon Trading Card Game: 30th Celebration Booster Bundle at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-booster-bundle/JJG2TL8X2V
-1xthe suggested price
+1x the suggested price
 $26.94 asked, $26.94 suggested. 26.94 / 26.94 = 1.
 Pokemon Trading Card Game: Mega Evolution Chaos Rising Booster Bundle at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-chaos-rising-booster-bundle/JJG2TL34H9/sku/6673721
-1xthe suggested price
+1x the suggested price
 $26.94 asked, $26.94 suggested. 26.94 / 26.94 = 1.
 Pokemon Trading Card Game: Mega Evolution Perfect Order Booster Bundle at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-perfect-order-booster-bundle/JJG2TL3QK2/sku/6668627
-1xthe suggested price
+1x the suggested price
 $26.94 asked, $26.94 suggested. 26.94 / 26.94 = 1.
 Pokemon Trading Card Game: Mega Evolution Ascended Heroes Booster Bundle at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-ascended-heroes-booster-bundle/JJG2TL3JP8/sku/6665401
-1xthe suggested price
+1x the suggested price
 $26.94 asked, $26.94 suggested. 26.94 / 26.94 = 1.
 Pokemon Trading Card Game: Mega Evolution Phantasmal Flames 6Pk Booster Bundle at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-phantasmal-flames-6pk-booster-bundle/JJG2TL3XY4
-1.3xthe suggested price
+1.3x the suggested price
 $34.99 asked, $26.94 suggested. 34.99 / 26.94 = 1.3.
 Pokemon Mega Evolutions Booster Bundle at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/pokemon-mega-evolutions-booster-bundle/19621411554.html
-1.67xthe suggested price
+1.67x the suggested price
 $44.99 asked, $26.94 suggested. 44.99 / 26.94 = 1.67.
 Pokemon Trading Card Game: Perfect Order Booster Bundle at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-booster-bundle/438991.html
-1.67xthe suggested price
+1.67x the suggested price
 $44.99 asked, $26.94 suggested. 44.99 / 26.94 = 1.67.
 Pokemon Trading Card Game: Chaos Rising Booster Bundle Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-chaos-rising-booster-bundle-box/443852.html
-1.86xthe suggested price
+1.86x the suggested price
 $49.99 asked, $26.94 suggested. 49.99 / 26.94 = 1.86.
 Pokemon Trading Card Game: Perfect Order Booster Bundle at GameStop, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-booster-bundle/438991.html
-2.23xthe suggested price
+2.23x the suggested price
 $59.99 asked, $26.94 suggested. 59.99 / 26.94 = 2.23.
 Pokemon Trading Card Game: 30th Celebration Booster Bundle Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-booster-bundle-box/452105.html
-3.71xthe suggested price
+3.71x the suggested price
 $99.99 asked, $26.94 suggested. 99.99 / 26.94 = 3.71.
 Pokemon Trading Card Game: Ascended Heroes Booster Bundle at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-ascended-heroes-booster-bundle/437101.html
-1xthe suggested price
+1x the suggested price
 $29.99 asked, $29.99 suggested. 29.99 / 29.99 = 1.
 Pokemon Trading Card Game: Team Rocket Mewtwo ex League Battle Deck at GameStop, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-team-rocket-mewtwo-ex-league-battle-deck/430762.html
-1xthe suggested price
+1x the suggested price
 $29.99 asked, $29.99 suggested. 29.99 / 29.99 = 1.
 Pokemon Trading Card Game: Team Rocket Mewtwo ex League Battle Deck at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-team-rocket-mewtwo-ex-league-battle-deck/430762.html
-1.17xthe suggested price
+1.17x the suggested price
 $34.99 asked, $29.99 suggested. 34.99 / 29.99 = 1.17.
 Pokemon 2025 Fall Collectors Chest at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/pokemon-2025-fall-collectors-chest/19621413453.html
-1.23xthe suggested price
+1.23x the suggested price
 $36.99 asked, $29.99 suggested. 36.99 / 29.99 = 1.23.
 Pokemon SV 10.5 White Flare Binder Collection Box at Meijer, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.meijer.com/shopping/product/pokemon-sv-10-5-white-flare-binder-collection-box/19621412922.html
-1xthe suggested price
+1x the suggested price
 $49.99 asked, $49.99 suggested. 49.99 / 49.99 = 1.
 Pokemon Trading Card Game: 30th Celebration Elite Trainer Box at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-elite-trainer-box/JJG2TL8XCJ/sku/6685559
-1xthe suggested price
+1x the suggested price
 $49.99 asked, $49.99 suggested. 49.99 / 49.99 = 1.
 Pokemon Trading Card Game: Mega Evolution Chaos Rising Elite Trainer Box at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-chaos-rising-elite-trainer-box/JJG2TL34RT/sku/6673725
-1xthe suggested price
+1x the suggested price
 $49.99 asked, $49.99 suggested. 49.99 / 49.99 = 1.
 Pokemon Trading Card Game: Mega Evolution Perfect Order Elite Trainer Box at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-perfect-order-elite-trainer-box/JJG2TL3W86/sku/6668618
-1xthe suggested price
+1x the suggested price
 $49.99 asked, $49.99 suggested. 49.99 / 49.99 = 1.
 Pokemon Trading Card Game: Mega Evolution Ascended Heroes Elite Trainer Box at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-ascended-heroes-elite-trainer-box/JJG2TLXSFV/sku/6665449
-1xthe suggested price
+1x the suggested price
 $49.99 asked, $49.99 suggested. 49.99 / 49.99 = 1.
 Pokemon Trading Card Game: Mega Evolution Pitch Black Elite Trainer Box at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-pitch-black-elite-trainer-box/JJG2TL8J45/sku/6678361
-1.2xthe suggested price
+1.2x the suggested price
 $59.99 asked, $49.99 suggested. 59.99 / 49.99 = 1.2.
 Pokemon Trading Card Game: Mega Evolution Pitch Black Elite Trainer Box at Target, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-pitch-black-elite-trainer-box/-/A-1011483406
-1.2xthe suggested price
+1.2x the suggested price
 $59.99 asked, $49.99 suggested. 59.99 / 49.99 = 1.2.
 Mega Evolution—Pitch Black Elite Trainer Box at Target, read August 15, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-pitch-black-elite-trainer-box/-/A-1011483406
-1.4xthe suggested price
+1.4x the suggested price
 $69.99 asked, $49.99 suggested. 69.99 / 49.99 = 1.4.
 Pokemon Trading Card Game: 30th Celebration Elite Trainer Box at Target, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-elite-trainer-box/-/A-1010892076
-1.7xthe suggested price
+1.7x the suggested price
 $84.99 asked, $49.99 suggested. 84.99 / 49.99 = 1.7.
 Pokemon Trading Card Game: Perfect Order Elite Trainer Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-elite-trainer-box/438990.html
-1.7xthe suggested price
+1.7x the suggested price
 $84.99 asked, $49.99 suggested. 84.99 / 49.99 = 1.7.
 Pokemon Trading Card Game: Chaos Rising Elite Trainer Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-chaos-rising-elite-trainer-box/443858.html
-1.7xthe suggested price
+1.7x the suggested price
 $84.99 asked, $49.99 suggested. 84.99 / 49.99 = 1.7.
 Pokemon Trading Card Game: Pitch Black Elite Trainer Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-pitch-black-elite-trainer-box/445744.html
-2xthe suggested price
+2x the suggested price
 $99.99 asked, $49.99 suggested. 99.99 / 49.99 = 2.
 Pokemon Trading Card Game: Pitch Black Elite Trainer Box at GameStop, read August 17, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-pitch-black-elite-trainer-box/445744.html
-2xthe suggested price
+2x the suggested price
 $99.99 asked, $49.99 suggested. 99.99 / 49.99 = 2.
 Pokemon Trading Card Game: 30th Celebration Elite Trainer Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-elite-trainer-box/448552.html
-2.4xthe suggested price
+2.4x the suggested price
 $119.99 asked, $49.99 suggested. 119.99 / 49.99 = 2.4.
 Pokemon Trading Card Game: Ascended Heroes Elite Trainer Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-ascended-heroes-elite-trainer-box/437099.html
-1xthe suggested price
+1x the suggested price
 $160.99 asked, $161.64 suggested. 160.99 / 161.64 = 1.
 Pokemon Trading Card Game: Mega Evolution Chaos Rising Booster Box (36 Packs) at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-chaos-rising-booster-box-36-packs/JJG2TL34TS
-1xthe suggested price
+1x the suggested price
 $160.99 asked, $161.64 suggested. 160.99 / 161.64 = 1.
 Pokemon Trading Card Game: Mega Evolution Perfect Order Booster Box (36 Packs) at Best Buy, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-perfect-order-booster-box-36-packs/JJG2TL3QWS/sku/6668619
-1.55xthe suggested price
+1.55x the suggested price
 $249.99 asked, $161.64 suggested. 249.99 / 161.64 = 1.55.
 Pokemon Trading Card Game: Perfect Order Booster Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-perfect-order-booster-box/438940.html
-1.55xthe suggested price
+1.55x the suggested price
 $249.99 asked, $161.64 suggested. 249.99 / 161.64 = 1.55.
 Pokemon Trading Card Game: Chaos Rising Booster Box at GameStop, read September 30, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-chaos-rising-booster-box/443861.html
-1.86xthe suggested price
+1.86x the suggested price
 $299.99 asked, $161.64 suggested. 299.99 / 161.64 = 1.86.
 Mega Evolution—Pitch Black Booster Box at GameStop, read August 15, 2026.
 One listing, one product, one day, sold by the shop itself. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-pitch-black-booster-box/20034821.html
@@ -2242,48 +2242,48 @@ These are here because leaving them out would make the list look more complete t
 
 #### Collector tin
 The big metal tin, built around one card, with more packs than a mini tin and an oversize or foil promo.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, across five different prices in Pokemon's own shop on one day.
 No single price. The sources run $19.99 to $28.99: $19.99 (Pokemon Center, the V Heroes and Hidden Fates tins), $21.99 (Pokemon Center, the Mega Charizard, Slashing Legends and Azure Legends tins), $24.99 (Pokemon Center, the Crown Zenith, Divergent Powers and Power Partnership tins), $26.99 (Pokemon Center, the Paldea Partners and Paradox Destinies tins), $28.99 (Pokemon Center, the three Paldean Fates tins), $24.99 (UnownArchives, the line generally). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 No single price, because Pokemon Center does not have one. Twenty two collector tins on one page on one day land on five different prices, and the split is not generational: the newest tins here, the Mega Charizard pair, are $21.99, while 2023 tins are $28.99. The nine dollar spread is real and no figure in it is the collector tin's price. Two different tins are even called V Heroes Tin (Espeon V), one at $19.99 and one at $24.99.
 
 #### Tech Sticker Collection
 A few packs, a promo and a sheet of stickers for a phone or a laptop.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, five current boxes at each of two figures.
 No single price. The sources run $14.99 to $15.99: $14.99 (Pokemon Center, both 30th Celebration boxes and all three Prismatic Evolutions ones), $15.99 (Pokemon Center, both Ascended Heroes boxes, Black Bolt, White Flare and Paldean Fates), $15.99 (UnownArchives, the line generally), $14.99 (Bill's Archive, the 30th Celebration ones). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 No single figure, because Pokemon Center has five boxes at $14.99 and five at $15.99, all of them Pokemon's own price, all of them current. 30th Celebration is the newest line on the page and is the cheaper one, Ascended Heroes is 2026 and is the pricier one, so there is no old stock story to tell here and no figure to print. Both reference tables were right about the boxes they were each looking at.
 
 #### Premium Collection
 A box built around one ex card, with a promo, an oversize card and a stack of packs.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, across a twenty dollar spread in Pokemon's own shop.
 No single price. The sources run $39.99 to $59.99: $39.99 (Pokemon Center, the Charizard ex, Eternatus VMAX and Origin Forme Dialga VSTAR boxes), $49.99 (Pokemon Center, all three Paldean Fates ex boxes, plus the Pokemon GO and TAG TEAM ones), $59.99 (Pokemon Center, the Combined Powers box), $39.99 (bujusjujus, the line generally), $39.99 (Bill's Archive, the line generally). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 No single price, because Pokemon Center does not have one. Of the ten it listed, three are $39.99, six are $49.99 and one is $59.99, and the three Paldean Fates boxes at $49.99 are literally called ex Premium Collections. A twenty dollar spread inside one type is not a number.
 
 #### Poster Collection
 A few packs, some promo cards and a folded poster.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, and the newest of the three is the priciest.
 No single price. The sources run $14.99 to $18.99: $14.99 (Pokemon Center, the Prismatic Evolutions and 151 posters), $18.99 (Pokemon Center, the Unova poster, the newest of the three), $14.99 (bujusjujus, the line generally), $14.99 (Bill's Archive, the line generally). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 Two price references agree on $14.99, and Pokemon's own shop does not settle it. Pokemon Center has two at $14.99 and the newest one, the Unova poster, at $18.99. Three is a thin sample and the priciest of them is the current SKU, which is the wrong way around for an old stock story, so no figure is printed until there is more to go on. bujusjujus separately names this line as one Target itself lists at $40.
 
 #### Ultra Premium Collection
 The largest sealed product a set sells. A lot of packs, a metal or oversize card and a full art promo.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, and the 30th Celebration box is sixty dollars over the rest.
 No single price. The sources run $119.99 to $179.99: $119.99 (Pokemon Center, the Terapagos ex one, in Pokemon's own shop), $119.99 (Pokemon Center, the Sword and Shield Charizard one), $119.99 (Wargamer, the usual UPC), $179.99 (Bill's Archive, the 30th Celebration UPC). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 A store reading normally settles a row and this one deliberately does not, even now there are two of them. Pokemon's own shop had the Terapagos ex box and the Sword and Shield Charizard box both at $119.99 on August 17, 2026, and the 30th Celebration UPC is $60 more, so the type still has no single price to print. bujusjujus gives the whole line as a range, which is the same answer in different words.
 
 #### Single-pack blister
 One pack on a hanging card, usually with a coin or a promo. The checklane one by the register.
-Not sourcedno figure found
+Not sourced no figure found
 Why: only one source found, and the one store listing is seven years old.
 The full category read turned up exactly one of these, a Sun and Moon Team Up pack with a coin and a Pikachu promo at $4.99. That is a 2019 box at a 2019 price, next to a row above where the same era's loose pack was $3.99 and the current one is $4.49, so it says nothing usable about what a checklane blister costs today.
 
 #### Stacking tin
 The tin shaped to stack on the next one, sold by energy type rather than by set.
-Varies by productno single price
+Varies by product no single price
 Why: the price varies by product, by energy type rather than by era.
 No single price. Pokemon Center itself runs $12.99 to $14.99: $12.99 (Pokemon Center, the Fire, Darkness, Fighting and Lightning tins), $14.99 (Pokemon Center, the Psychic, Metal and Dragon tins). Treat that as the rough shape of the answer rather than a price to hold a shop to.
 No single figure here either: seven stacking tins, four at $12.99 and three at $14.99, one product line sold by energy type with no old and new about it. Every one of them is Pokemon's own price and there is still no single figure to print.
@@ -2355,12 +2355,12 @@ Find the one that sounds like you. Every price below is what the manufacturer su
 Five, six, seven. They love Pokemon, they have never opened a pack, and they have definitely never played the game. You want the thing that will not confuse them.
 
 ##### Get this: My First Battle
-$9.99Pokemon's own shop price - Pokemon Center, read August 17, 2026
+$9.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026
 This is the one. It is built for somebody who has never played anything, it works straight out of the box with no rules to learn first, and it is the cheapest box on this page that comes with a game to play. A grown up can sit down with them and play it in about ten minutes.
 Pictured: My First Battle [Pikachu & Bulbasaur].
 
 ##### Or: Mini tin
-$9.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
+$9.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
 If what they actually want is the opening bit, get this instead. Two packs, a promo card, and a tin they will still be keeping pencils in when they are fifteen.
 Pictured: Prismatic Evolutions Mini Tin [Jolteon].
 How the game works
@@ -2369,12 +2369,12 @@ How the game works
 They know what they are doing. They have a binder. What they want is more packs, and everything you hand them that is not a pack is going in a drawer.
 
 ##### Get this: Booster Bundle
-$26.94Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 6 packs inside
+$26.94 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 6 packs inside
 Packs and nothing else. No dice they will lose, no board they will not use, no sleeves they will not put on. At the suggested prices a pack in here costs exactly what a pack in the giant thirty six pack box costs, so this is the cheap way to buy packs without committing to a whole box.
 Pictured: Pitch Black Booster Bundle.
 
 ##### Or: Three-pack blister
-$13.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 3 packs inside
+$13.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 3 packs inside
 The half sized version of the same idea, and the one that hangs on a peg where you can actually reach it. It has a promo card showing through the front, so there is one card they can see before you buy it.
 Pictured: Shrouded Fable 3 Pack Blister [Pecharunt].
 See each one opened
@@ -2383,7 +2383,7 @@ See each one opened
 A kid whose friends play at school, or a grown up who has decided this year is the year. They need two decks and the rules, not a pile of loose cards.
 
 ##### Get this: Battle Academy
-$24.99Pokemon's own shop price - Pokemon Center, read August 17, 2026
+$24.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026
 Three finished decks, a board, counters and a rulebook, and not a single booster pack, which is the entire point. You cannot learn this game out of booster packs, and almost everything else on that shelf is booster packs. Two people can open this and be playing in twenty minutes.
 Pictured: Pokemon TCG: Battle Academy 2024.
 The rules, short version The free official app
@@ -2392,12 +2392,12 @@ The rules, short version The free official app
 They have played, they know what a Trainer card does, and the deck they built out of packs is sixty cards of chaos that loses to everything.
 
 ##### Get this: League Battle Deck
-$29.99Pokemon's own shop price - Pokemon Center, read August 17, 2026
+$29.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026
 A finished sixty card deck, built to be played, with the sleeves, dice and counters to play it. Open it, shuffle it, take it to a league night. Nothing to build and nothing missing.
 Pictured: League Battle Deck [Charizard ex].
 
 ##### Or: V Battle Deck
-$14.99Pokemon's own shop price - Pokemon Center, read August 17, 2026
+$14.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026
 The cheaper one. Smaller box, one big card at the center of it, and still a real deck rather than a pile you have to finish yourself.
 Pictured: V Battle Deck [Rayquaza V].
 Shops with a league night Decks people actually play
@@ -2406,12 +2406,12 @@ Shops with a league night Decks people actually play
 Birthday, Christmas, end of a rough semester. You want to hand over one box that is obviously A Present and not have to explain what any of it is.
 
 ##### Get this: Elite Trainer Box
-$49.99agreed by price references - UnownArchives, read August 17, 2026 - 9 packs inside
+$49.99 agreed by price references - UnownArchives, read August 17, 2026 - 9 packs inside
 This is the birthday box and it is why everybody keeps saying those three letters at you. Packs to open, a lidded box to keep the cards in afterwards, sleeves so the good ones stop getting bent, dice and counters for when they start playing. It is the only product that covers the opening and the keeping and the playing in one go.
 Pictured: Pitch Black Elite Trainer Box.
 
 ##### Or: Pokemon Center Elite Trainer Box
-$59.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 11 packs inside
+$59.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 11 packs inside
 Pokemon's own version of the same box: a couple of extra packs and a stamped promo card you cannot get in the shop one. It costs a bit more and it has to be ordered rather than carried home, so it is a plan-ahead present rather than a Saturday one.
 Pictured: Pitch Black Pokemon Center Elite Trainer Box (Exclusive).
 What every box should cost
@@ -2420,22 +2420,22 @@ What every box should cost
 A stocking, a party bag, a reward for a decent report card, or just this is what there is this week. Nobody should feel bad about this bracket. It is where most of the fun is anyway.
 
 ##### Get this: Mini tin
-$9.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
+$9.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
 The best ten dollars on the shelf. Two packs, a promo card and a tin that survives a school bag. It also stacks, which matters more than you would think when there are four of them.
 Pictured: Prismatic Evolutions Mini Tin [Jolteon].
 
 ##### Or: Three-pack blister
-$13.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 3 packs inside
+$13.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 3 packs inside
 A few dollars more buys three packs and a promo card you can see through the front before you pay for it. Per pack it works out a shade above a bundle, and it is the smallest thing on the shelf that still unwraps like a proper present.
 Pictured: Shrouded Fable 3 Pack Blister [Pecharunt].
 What a pack costs across every set
 
 #### Watch one opened before you buy it
 One video per kind of box named above, newest first, filmed on this channel. It is what comes out of that box on one day, not a claim about what is in any other one.
-- Mini tin30th Celebration Tin Finale 🔥 | 4 HITS IN 1 TIN?! Scraggy Illustration Rare! 💥
-- Booster BundleLast Pack Magic?! Wishiwashi ex Saves Pack #6!
-- Three-pack blisterIs This Enamorus IR the Best Cupid Art in Pokémon?
-- Elite Trainer BoxFinal Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀
+- Mini tin 30th Celebration Tin Finale 🔥 | 4 HITS IN 1 TIN?! Scraggy Illustration Rare! 💥
+- Booster Bundle Last Pack Magic?! Wishiwashi ex Saves Pack #6!
+- Three-pack blister Is This Enamorus IR the Best Cupid Art in Pokémon?
+- Elite Trainer Box Final Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀
 Card lists and prices for the sets in those videos: 30th Celebration and Delta Reign.
 
 #### They want one specific card
@@ -2470,36 +2470,36 @@ The problem is not the one you think. You are not being asked to pick something 
 
 #### Three questions that decide it
 You cannot judge their taste and you should stop trying. You can judge the product, and these three questions do it without knowing anything about the person.
-1Could they already have this exact thing?
+1 Could they already have this exact thing?
 A sealed pack cannot be. Nobody knows what is inside one until it is opened, so there is no version of it already sitting in their binder. A specific card can be, and for anybody who has collected a while, the obvious cards usually are.
-2Do they still get to decide something?
+2 Do they still get to decide something?
 Sealed product hands the choice over instead of making it for them: open it, keep it shut, trade it. The more serious the collector, the stronger their opinions about sealed against opened, this era against that one, graded against raw, and none of those are opinions you can guess.
-3Is it from what is on the shelf right now?
+3 Is it from what is on the shelf right now?
 The current line is what everybody is opening this month, which makes it the least likely thing to land oddly. Buying something older blind means picking an era for somebody who has already picked their own.
 
 #### Four things that pass all three
 Cheapest first. Each one shows what the manufacturer suggests and, beside it, the figure to put the box down over: 2 times the suggestion. That line is this site's rule of thumb rather than a measurement, and the evidence for it is directly below.
 
 ##### Mini tin
-$9.99Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
+$9.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 2 packs inside
 Walk away over $19.98
 The small, safe, nobody-minds one. Two packs and a promo, and the tin itself is genuinely useful. If you are buying for a group, or you want something to go with a card you already bought, this is the one that never feels like a mistake.
 Pictured: Prismatic Evolutions Mini Tin [Jolteon].
 
 ##### Booster Bundle
-$26.94Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 6 packs inside
+$26.94 Pokemon's own shop price - Pokemon Center, read August 17, 2026 - 6 packs inside
 Walk away over $53.88
 Packs and nothing else, from whatever set is out now. This is the purest version of the whole idea: you are handing over the part they enjoy and none of the part you had to guess at. Somebody who has collected for ten years still has not opened these particular packs.
 Pictured: Pitch Black Booster Bundle.
 
 ##### Binder Collection
-$29.99Pokemon's own shop price - Pokemon Center, read August 17, 2026
+$29.99 Pokemon's own shop price - Pokemon Center, read August 17, 2026
 Walk away over $59.98
 A ring binder with a few packs in it, and the only thing here that is half supplies. Every collector fills binders and then needs another one, and a spare binder is not a duplicate in a way that stings. It is the closest thing on the shelf to a gift that gets used every week.
 Pictured: Black Bolt Binder Collection.
 
 ##### Elite Trainer Box
-$49.99agreed by price references - UnownArchives, read August 17, 2026 - 9 packs inside
+$49.99 agreed by price references - UnownArchives, read August 17, 2026 - 9 packs inside
 Walk away over $99.98
 The safest big one. Packs to open, plus sleeves, dice, counters and a box to keep cards in, and those bits get used on whatever they collect rather than on what you guessed they collect. It is also the product most likely to be marked up in a hurry, so check the number below before you pay.
 Pictured: Pitch Black Elite Trainer Box.
@@ -3521,55 +3521,55 @@ The card pictures on this page have OVERSIZE CARD stamped across them, and that 
 
 #### Charizard Box topper
 Box Topper #S1 - Legendary Collection - 2002
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 One oversized reverse holo topper sat on top of each booster box, so supply is capped at one per box ever opened. PSA's own set registry article notes toppers are prone to edge and surface damage, which is why high grades are scarce.
 - 2
 
 #### Charizard Box topper
 Box Topper #9 - Skyridge - 2003
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 A Crystal Transparent box topper, one per booster box, out of a set with a famously small print run.
 - 3
 
 #### Shadow Lugia Jumbo
 Jumbo - English promo - 2005
-TCGplayer market $200.00Graded prices on PriceCharting
+TCGplayer market $200.00 Graded prices on PriceCharting
 It came out alongside Pokemon XD: Gale of Darkness, and it is the only jumbo of a Shadow Pokemon.
 - 4
 
 #### Mewtwo Box topper
 Box Topper #S4 - Legendary Collection - 2002
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 One of the four Legendary Collection toppers, same one per box supply.
 - 5
 
 #### Dark Blastoise Box topper
 Box Topper #S2 - Legendary Collection - 2002
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 Another of the four Legendary Collection toppers, same one per box supply.
 - 6
 
 #### Ho-oh Box topper
 Box Topper #11 - Skyridge - 2003
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 The second Skyridge Crystal Transparent topper.
 - 7
 
 #### Dark Raichu Box topper
 Box Topper #S3 - Legendary Collection - 2002
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 The fourth Legendary Collection topper.
 - 8
 
 #### Charizard Jumbo
 CoroCoro Comics #4 - Japanese promo - 1999
-TCGplayer market $350.00Graded prices on PriceCharting
+TCGplayer market $350.00 Graded prices on PriceCharting
 A magazine insert rather than a short print. This one is expensive because it is Charizard and it is old, not because it is scarce.
 - 9
 
 #### Mew ex Jumbo
 Jumbo #205 - Scarlet & Violet 151, Portuguese - 2023
-TCGplayer market no recent salesGraded prices on PriceCharting
+TCGplayer market no recent sales Graded prices on PriceCharting
 Region lock, not age. It was exclusive to the Brazilian 151 Mew ex and Mewtwo Special Collection; every other region got a different box.
 
 ### Most jumbo cards are worth a few dollars
@@ -4194,11 +4194,11 @@ The reason is roughly this. Topps' cards were treated as the cheap ones at the t
 What this page will not tell you is how hard any of them were to pull. Topps published insert odds for some of these sets, and we have not recorded them: this site only prints odds the publisher itself confirmed, and nobody has checked those printed odds against a wrapper yet.
 
 #### Five of the standouts
-- 1Charmander [Rainbow Foil] #41999 Topps TV
-- 2Charizard [Flames Embossed] #61999 Topps TV
-- 3Charizard [Foil] #61999 Topps TV
-- 4Charizard [Rainbow Foil] #61999 Topps TV
-- 5Ninetales #381999 Topps TV
+- 1 Charmander [Rainbow Foil] #4 1999 Topps TV
+- 2 Charizard [Flames Embossed] #6 1999 Topps TV
+- 3 Charizard [Foil] #6 1999 Topps TV
+- 4 Charizard [Rainbow Foil] #6 1999 Topps TV
+- 5 Ninetales #38 1999 Topps TV
 All 156 standout cards, by set, each with a link to its prices on PriceCharting.
 The sets
 
@@ -4549,19 +4549,19 @@ Start with the thing almost everybody has wrong, in Pokemon's own words.
 The digital booster pack will not necessarily contain the same cards as the physical booster pack from which you received the code.
 Pokemon's own Code Card Redemption FAQ, read August 16, 2026.
 So the digital pack is not a copy of the pack you just opened. It is its own pack from the same set, and pulling a hit does not hand you a second one.
-- A deck code is the exceptionA code from a preconstructed deck gives you that same deck digitally, containing the same cards. That contrast is the thing to remember: a deck code gives you the same cards, a pack code does not.
-- Bigger boxes vary, and they changed in 2025The packs inside an Elite Trainer Box each carry their own code, and the box's own code might be packs, a promo card, currency or cosmetics. Pokemon widened that list in July 2025 and said plainly that contents vary by product, which is why there is no product-by-product table here.
-- You never have to guessEnter a code and the app names what you are about to receive before you claim it, and how many codes you have already redeemed for that product. Read the screen first.
-- One code, one time, one accountA code works once, ever, and it stays on the account you entered it into. Pokemon allows one account per person and says it cannot transfer cards or decks between them.
-- Old code cards are worth tryingPokemon publishes no expiry date for pack codes and nothing official says they run out. That is not a promise that they never will, but a shoebox of old ones is worth an evening. Campaign codes are a different thing and do carry end dates.
-- There is a soft limit, and it is highPast 400 booster codes from one expansion, further codes from it pay out a little in-game currency instead of a pack. Most people never get near it; if you open cases on camera, it is closer than it sounds.
+- A deck code is the exception A code from a preconstructed deck gives you that same deck digitally, containing the same cards. That contrast is the thing to remember: a deck code gives you the same cards, a pack code does not.
+- Bigger boxes vary, and they changed in 2025 The packs inside an Elite Trainer Box each carry their own code, and the box's own code might be packs, a promo card, currency or cosmetics. Pokemon widened that list in July 2025 and said plainly that contents vary by product, which is why there is no product-by-product table here.
+- You never have to guess Enter a code and the app names what you are about to receive before you claim it, and how many codes you have already redeemed for that product. Read the screen first.
+- One code, one time, one account A code works once, ever, and it stays on the account you entered it into. Pokemon allows one account per person and says it cannot transfer cards or decks between them.
+- Old code cards are worth trying Pokemon publishes no expiry date for pack codes and nothing official says they run out. That is not a promise that they never will, but a shoebox of old ones is worth an evening. Campaign codes are a different thing and do carry end dates.
+- There is a soft limit, and it is high Past 400 booster codes from one expansion, further codes from it pay out a little in-game currency instead of a pack. Most people never get near it; if you open cases on camera, it is closer than it sounds.
 
 ### How many have come out of our packs?
 Every rip here gets its packs counted, and a code card comes in every one, so counting packs counts code cards. The answer is 523, across 421 filmed openings. The counting is not for this page: it is where every kind of sealed product we have opened gets its numbers.
-- English packs onlyThe 65 Japanese, Korean and Chinese packs opened here are held out. Pokemon says nothing either way about whether a non-English pack carries a code the English app takes, and the smaller honest number beats one that quietly picked an answer.
-- It is a floor, not a totalOnly the openings where somebody wrote the count down are in it, so the real figure is higher.
-- Not one set, 28 of themA booster code gives a digital pack of the expansion it came out of, and these came from 28 different English expansions.
-- Still nowhere near that soft limitThe biggest single pile counted here is 81 packs of Ascended Heroes, against the 400 above. If a channel that opens this much is not close, you are not close.
+- English packs only The 65 Japanese, Korean and Chinese packs opened here are held out. Pokemon says nothing either way about whether a non-English pack carries a code the English app takes, and the smaller honest number beats one that quietly picked an answer.
+- It is a floor, not a total Only the openings where somebody wrote the count down are in it, so the real figure is higher.
+- Not one set, 28 of them A booster code gives a digital pack of the expansion it came out of, and these came from 28 different English expansions.
+- Still nowhere near that soft limit The biggest single pile counted here is 81 packs of Ascended Heroes, against the 400 above. If a channel that opens this much is not close, you are not close.
 
 ### How to redeem one
 Two routes, and they do the same job. Use whichever is in front of you.
@@ -4577,10 +4577,10 @@ Two routes, and they do the same job. Use whichever is in front of you.
 - Log in to the account you use for TCG Live.
 - Enter the code and select Submit Code.
 - Select Claim Now.
-- It did not fail, it went to your InboxSome rewards land straight in your collection. Others, booster packs included, go to the Inbox under the Menu. That is where people decide a code did not work.
-- Check whose account you are in firstBeing logged in on pokemon.com is not the same as being logged in here, and Pokemon says you may have to log in again on the TCG Live site.
-- If Redeem is not in the app on your phone, use the websiteIt works from any browser on any device and does exactly the same job.
-- Do not throw the card away until the reward has landedSupport asks for the code number, the screen name you redeemed to, and where you tried it, and says a claim without that information may be dismissed. If you are filming an opening, that is a floor covered in little cards and no way to prove anything about them.
+- It did not fail, it went to your Inbox Some rewards land straight in your collection. Others, booster packs included, go to the Inbox under the Menu. That is where people decide a code did not work.
+- Check whose account you are in first Being logged in on pokemon.com is not the same as being logged in here, and Pokemon says you may have to log in again on the TCG Live site.
+- If Redeem is not in the app on your phone, use the website It works from any browser on any device and does exactly the same job.
+- Do not throw the card away until the reward has landed Support asks for the code number, the screen name you redeemed to, and where you tried it, and says a claim without that information may be dismissed. If you are filming an opening, that is a floor covered in little cards and no way to prove anything about them.
 
 ### Getting the app
 Four platforms: iPhone and iPad, Android, Windows and Mac. There is no play-in-a-browser version, so you are downloading an app. The only thing you do on the web is redeem codes.
@@ -4591,15 +4591,15 @@ You want a broadband connection and around 3GB free. The floors are Windows 10, 
 
 ### Same rules. Everything around them is different.
 The rules are the rules. If you have never played at all, read those first. Everything below is only what changes when the game is software instead of cardboard.
-- It teaches you, then it enforces the rulesThe Learn tab holds the Learning Lab: guided lessons against the computer, replayable in any order. Conceding one costs you nothing, not your level and not your ranked win streak.
-- You start with decks already builtA handful of ready-made decks come with the account, so your first real game is five minutes away.
-- You do not need luck to own a cardYou spend Trade Credits in the deck editor, pick the card and the version you want, and it is yours. It is final and not refundable, so spend them on what a deck needs.
-- Duplicates are not wastePast the four copies you may hold, extras turn themselves into Trade Credits. A fifth copy is progress toward the card you want. Trainer Points, the other currency, come from quests and leveling up and buy packs.
-- Rarity is cosmetic hereThe same card exists in several finishes and you pick one. The fancy print plays identically, which is the point our rarity guide makes about cardboard.
-- A free Battle Pass every setEach expansion brings one, unlocked by playing, paying out packs, decks and cosmetics at no cost.
-- No chatNo text or voice chat at all. A few preset reactions during a game.
-- Standard, and Expanded with gapsExpanded reaches further back and never rotates, but Live does not support every Expanded card.
-- Three rules change on January 21, 2027A tiebreaker goes to the first player with fewer Prize cards left than their opponent. "As many as you like" and "up to" on an attack can mean zero. Returning no cards to your deck no longer shuffles it.
+- It teaches you, then it enforces the rules The Learn tab holds the Learning Lab: guided lessons against the computer, replayable in any order. Conceding one costs you nothing, not your level and not your ranked win streak.
+- You start with decks already built A handful of ready-made decks come with the account, so your first real game is five minutes away.
+- You do not need luck to own a card You spend Trade Credits in the deck editor, pick the card and the version you want, and it is yours. It is final and not refundable, so spend them on what a deck needs.
+- Duplicates are not waste Past the four copies you may hold, extras turn themselves into Trade Credits. A fifth copy is progress toward the card you want. Trainer Points, the other currency, come from quests and leveling up and buy packs.
+- Rarity is cosmetic here The same card exists in several finishes and you pick one. The fancy print plays identically, which is the point our rarity guide makes about cardboard.
+- A free Battle Pass every set Each expansion brings one, unlocked by playing, paying out packs, decks and cosmetics at no cost.
+- No chat No text or voice chat at all. A few preset reactions during a game.
+- Standard, and Expanded with gaps Expanded reaches further back and never rotates, but Live does not support every Expanded card.
+- Three rules change on January 21, 2027 A tiebreaker goes to the first player with fewer Prize cards left than their opponent. "As many as you like" and "up to" on an attack can mean zero. Returning no cards to your deck no longer shuffles it.
 
 ### There are two free official apps
 Live is the card game itself, digitally: the same rules, the same 60 card decks, and a use for the code cards out of your packs. Pocket is a smaller, faster game of its own on a phone, with free packs every day and nothing at all to do with those codes. The sharpest practical difference is the third row. Live wants a free Pokemon account before you play; Pocket never asks you for one. Both are official, both are free, and installing both costs nothing.
@@ -4678,10 +4678,10 @@ The rules of Pokemon TCG Pocket are different from the Pokemon Trading Card Game
 Pokemon's own Pokemon TCG Pocket Gameplay FAQ, last edited July 30, 2026, read August 16, 2026.
 Start with what carries over, because it is most of it. Basic, Stage 1 and Stage 2 Pokemon, and evolving one onto another. Attacks that cost Energy. Weakness. Retreat. Abilities. Trainer and Supporter cards. One Active Pokemon facing your opponent's with the rest on the Bench. Drawing a card at the start of your turn. Knock Outs. That is the shape of the card game, and it is why watching this thing play teaches you something real.
 Then four things that do not carry over, each of which would trip you up at a table.
-- The deck is 20 cards, not 60And at most two copies of a name, where the game your cards play allows up to 4 copies of a card, basic Energy excepted.
-- There are no Energy cardsThis is the one that matters. An Energy Zone hands you one Energy a turn and you attach it wherever you like. Nothing in the deck, nothing to draw. Somebody who learned here builds a real deck with no Energy in it and then cannot attack.
-- There are no Prize cardsYou score three points by knocking Pokemon out instead. There is no row of 6 cards counted off to the side, nothing to take, and none of the tension that gives a real game.
-- The Bench is smallerSmaller than the 5 you get with physical cards.
+- The deck is 20 cards, not 60 And at most two copies of a name, where the game your cards play allows up to 4 copies of a card, basic Energy excepted.
+- There are no Energy cards This is the one that matters. An Energy Zone hands you one Energy a turn and you attach it wherever you like. Nothing in the deck, nothing to draw. Somebody who learned here builds a real deck with no Energy in it and then cannot attack.
+- There are no Prize cards You score three points by knocking Pokemon out instead. There is no row of 6 cards counted off to the side, nothing to take, and none of the tension that gives a real game.
+- The Bench is smaller Smaller than the 5 you get with physical cards.
 The cards themselves are their own thing too. Pocket's expansions carry their own codes, many of its cards have never been printed on cardboard, and none of them are in our set guides.
 So it teaches you the shape and not the numbers, and the numbers are what somebody corrects you on. When you want the real ones, the rules of the game you play with actual cards are the ones to have in your head at a table.
 
@@ -4711,12 +4711,12 @@ You are not asked for a Pokemon account. You pick a country and region, confirm 
 As of July 2026 Pokemon asks for a phone from the last several years with 3GB of memory, running iOS 15 or Android 7 or later, and says even that is not a guarantee on every device. If your app store has it, you can play.
 
 ### What is actually in it
-- Two free packs a dayOn a twelve-hour timer. That is the whole pitch and it costs nothing: pack opening, every day, forever. For anybody who watches this channel it is the cheap version of the same feeling.
-- Pack points, which is the good oneOpening packs from an expansion earns pack points for that expansion, and those points buy one specific card from it. They do not expire. If the card you want never turns up, you go and get it. Nothing in the physical hobby works like that, and it is the thing most worth knowing about the app.
-- Wonder PickYou take one card from a set of face-down cards out of a pack somebody else opened. It runs on its own timer, and adding friends puts their openings into yours.
-- Trading, which Live does not haveFriends only, unlocked two weeks after you start, and both cards have to match on rarity. The app carries the current list of what is eligible and shows what a trade costs before you confirm. The app called Trading Card Game Live does not trade. The casual one does.
-- Solo and versusSolo battles, step-up battles that ladder up in difficulty, and limited-time solo events, all against the computer. Versus is against people and there is a ranked ladder running in seasons. Battles are not there the moment you install: they unlock at player level 3.
-- The paid partsPoke gold is a currency you buy and it mostly buys speed, shortening the waits. The premium pass is a monthly subscription and the app shows what it costs. Neither is required and the free packs are the game.
+- Two free packs a day On a twelve-hour timer. That is the whole pitch and it costs nothing: pack opening, every day, forever. For anybody who watches this channel it is the cheap version of the same feeling.
+- Pack points, which is the good one Opening packs from an expansion earns pack points for that expansion, and those points buy one specific card from it. They do not expire. If the card you want never turns up, you go and get it. Nothing in the physical hobby works like that, and it is the thing most worth knowing about the app.
+- Wonder Pick You take one card from a set of face-down cards out of a pack somebody else opened. It runs on its own timer, and adding friends puts their openings into yours.
+- Trading, which Live does not have Friends only, unlocked two weeks after you start, and both cards have to match on rarity. The app carries the current list of what is eligible and shows what a trade costs before you confirm. The app called Trading Card Game Live does not trade. The casual one does.
+- Solo and versus Solo battles, step-up battles that ladder up in difficulty, and limited-time solo events, all against the computer. Versus is against people and there is a ranked ladder running in seasons. Battles are not there the moment you install: they unlock at player level 3.
+- The paid parts Poke gold is a currency you buy and it mostly buys speed, shortening the waits. The premium pass is a monthly subscription and the app shows what it costs. Neither is required and the free packs are the game.
 There is a collecting half as well: a card dex, binders and display boards you arrange and can show other players, and cosmetic flair on cards. It runs its own ladder of rarity marks, and they are not the ones printed on your cards, which is what our rarity guide is about.
 
 ### Tips for your first week
@@ -4773,24 +4773,24 @@ Espeon#196
 Level up+with friendship 160 or higher+at night
 Umbreon#197
 6 different answers, by game
-Level up+near the special rock at Eterna ForestDiamond and Pearl
-Level up+near the special rock at Pinwheel ForestBlack and White
-Level up+near the special rock at Petalburg WoodsOmega Ruby and Alpha Sapphire
-Level up+near the special rock at Kalos Route 20X and Y
-Level up+near the special rock at Lush JungleSun and Moon
-Use a Leaf StoneSword and Shield
+Level up+near the special rock at Eterna Forest Diamond and Pearl
+Level up+near the special rock at Pinwheel Forest Black and White
+Level up+near the special rock at Petalburg Woods Omega Ruby and Alpha Sapphire
+Level up+near the special rock at Kalos Route 20 X and Y
+Level up+near the special rock at Lush Jungle Sun and Moon
+Use a Leaf Stone Sword and Shield
 Leafeon#470
 6 different answers, by game
-Level up+near the special rock at Sinnoh Route 217Diamond and Pearl
-Level up+near the special rock at Twist MountainBlack and White
-Level up+near the special rock at Shoal CaveOmega Ruby and Alpha Sapphire
-Level up+near the special rock at Frost CavernX and Y
-Level up+near the special rock at Mount LanakilaSun and Moon
-Use an Ice StoneSword and Shield
+Level up+near the special rock at Sinnoh Route 217 Diamond and Pearl
+Level up+near the special rock at Twist Mountain Black and White
+Level up+near the special rock at Shoal Cave Omega Ruby and Alpha Sapphire
+Level up+near the special rock at Frost Cavern X and Y
+Level up+near the special rock at Mount Lanakila Sun and Moon
+Use an Ice Stone Sword and Shield
 Glaceon#471
 2 different answers, by game
-Level up+with 2 or more affection hearts+knowing a Fairy type moveX and Y
-Level up+with friendship 160 or higher+knowing a Fairy type moveSword and Shield
+Level up+with 2 or more affection hearts+knowing a Fairy type move X and Y
+Level up+with friendship 160 or higher+knowing a Fairy type move Sword and Shield
 Sylveon#700
 
 ### Eevee, and the eight it becomes
@@ -4873,12 +4873,12 @@ Exactly Espeon's condition with the clock moved. Friendship 160 or higher, a lev
 #470
 What it takes
 6 different answers, by game
-Level up+near the special rock at Eterna ForestDiamond and Pearl
-Level up+near the special rock at Pinwheel ForestBlack and White
-Level up+near the special rock at Petalburg WoodsOmega Ruby and Alpha Sapphire
-Level up+near the special rock at Kalos Route 20X and Y
-Level up+near the special rock at Lush JungleSun and Moon
-Use a Leaf StoneSword and Shield
+Level up+near the special rock at Eterna Forest Diamond and Pearl
+Level up+near the special rock at Pinwheel Forest Black and White
+Level up+near the special rock at Petalburg Woods Omega Ruby and Alpha Sapphire
+Level up+near the special rock at Kalos Route 20 X and Y
+Level up+near the special rock at Lush Jungle Sun and Moon
+Use a Leaf Stone Sword and Shield
 - A place
 - Use an item
 The one that changed the most. Our source files six different answers for Leafeon, and five of them are a place: a particular rock in a particular forest, in a different forest in every generation. The sixth is a Leaf Stone. Every one of them is listed above with the games it belongs to, because there is no single true answer to give.
@@ -4892,12 +4892,12 @@ The one that changed the most. Our source files six different answers for Leafeo
 #471
 What it takes
 6 different answers, by game
-Level up+near the special rock at Sinnoh Route 217Diamond and Pearl
-Level up+near the special rock at Twist MountainBlack and White
-Level up+near the special rock at Shoal CaveOmega Ruby and Alpha Sapphire
-Level up+near the special rock at Frost CavernX and Y
-Level up+near the special rock at Mount LanakilaSun and Moon
-Use an Ice StoneSword and Shield
+Level up+near the special rock at Sinnoh Route 217 Diamond and Pearl
+Level up+near the special rock at Twist Mountain Black and White
+Level up+near the special rock at Shoal Cave Omega Ruby and Alpha Sapphire
+Level up+near the special rock at Frost Cavern X and Y
+Level up+near the special rock at Mount Lanakila Sun and Moon
+Use an Ice Stone Sword and Shield
 - A place
 - Use an item
 Leafeon's twin, and it changed the same way at the same times. Five different cold places across five sets of games, then an Ice Stone. Both are above with their games. If you have been told one answer for Glaceon and it did not work, this is why.
@@ -4911,8 +4911,8 @@ Leafeon's twin, and it changed the same way at the same times. Five different co
 #700
 What it takes
 2 different answers, by game
-Level up+with 2 or more affection hearts+knowing a Fairy type moveX and Y
-Level up+with friendship 160 or higher+knowing a Fairy type moveSword and Shield
+Level up+with 2 or more affection hearts+knowing a Fairy type move X and Y
+Level up+with friendship 160 or higher+knowing a Fairy type move Sword and Shield
 - Friendship
 - A move
 The only one with a move condition. It wants a Fairy type move known, and the other half of the condition changed: affection in one set of games, friendship in another. Both are printed above, and the move requirement is in both of them.
@@ -4973,171 +4973,171 @@ Source: https://garbagerips.com/luck.html
 
 ## Luck, measured
 The Pokemon Company rarely publishes pull rates, so this page does the next best thing: it counts what actually came out of packs opened on camera, one rip at a time. It is one person's luck, not the odds.
-588packs opened on camera
-444rip videos
-285hit cards pulled
-226rips that hit, of 443
+588 packs opened on camera
+444 rip videos
+285 hit cards pulled
+226 rips that hit, of 443
 51%hit rate per rip
-2.1packs per hit card
+2.1 packs per hit card
 Chase cards pulled Counts of cards, rarest tier first
-1Mega Hyper Rare
-2Hyper Rare
-6Special Illustration Rare
-67Illustration Rare
-43Ultra Rare
-100Double Rare
+1 Mega Hyper Rare
+2 Hyper Rare
+6 Special Illustration Rare
+67 Illustration Rare
+43 Ultra Rare
+100 Double Rare
 
 ### What we have opened
 Ordered by hits, which is the question asked. That order is a count, not a verdict: the kind with the most hits is usually the kind we opened most of, so every card carries the rate and the rips it is over, at the same size, right underneath. Most hits is single pack. The best RATE over 12 or more answered rips is collection box at 86.4%.
 Rips are videos, packs are packs, and boxes are neither. An elite trainer box holds 9 packs and this channel films them one at a time, so 72 elite trainer box rips are nothing like 72 boxes: they came out of 8. Packs is packs ripped on camera. Boxes is every box opened on camera, counted one at a time: each one carries its own number in our log, so the videos out of one box count once. Across elite trainer boxes and booster bundles, which always hold the same number of packs, those boxes hold 132 packs between them and the rips of them count 132. They match: every one of those boxes was ripped all the way through on camera.
 
-#### Single Packno photo we can publishMOST HITS
+#### Single Pack no photo we can publish MOST HITS
 Rips
 139
-Packsripped
-147over 139 rips
+Packs ripped
+147 over 139 rips
 Hits
 62
 44.6%62 of 139 answered rips
-Best cardTeam Rocket's Mewtwo ex$43.81Destined Rivals Best PSA 10Radiant Charizard$149Pokémon GOPSA 10 from Pokemon Price Tracker, Dec 24, 2026
+Best card Team Rocket's Mewtwo ex$43.81 Destined Rivals Best PSA 10 Radiant Charizard$149 Pokémon GO PSA 10 from Pokemon Price Tracker, Dec 24, 2026
 
-#### ex Premium CollectionMega Zygarde ex shown
+#### ex Premium Collection Mega Zygarde ex shown
 Rips
 68
-Packsripped
-84over 68 rips
-Boxesopened
+Packs ripped
+84 over 68 rips
+Boxes opened
 17
 Hits
 39
 57.4%39 of 68 answered rips
-Best cardJirachi ex$21.0330th Celebration Best PSA 10Dawn$51.00Phantasmal FlamesPSA 10 from Pokemon Price Tracker, Dec 24, 2026
+Best card Jirachi ex$21.03 30th Celebration Best PSA 10 Dawn$51.00 Phantasmal Flames PSA 10 from Pokemon Price Tracker, Dec 24, 2026
 
-#### Elite Trainer BoxPitch Black shown
+#### Elite Trainer Box Pitch Black shown
 Rips
 72
-Packsripped
-72over 72 rips
-Boxesopened
-872 packs in them
+Packs ripped
+72 over 72 rips
+Boxes opened
+8 72 packs in them
 Hits
 28
 38.9%28 of 72 answered rips
-Best cardMega Greninja ex$105Chaos Rising Best PSA 10Mega Greninja ex$845Chaos RisingPSA 10 from Pokemon Price Tracker, Dec 22, 2026
+Best card Mega Greninja ex$105 Chaos Rising Best PSA 10 Mega Greninja ex$845 Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 22, 2026
 
-#### Booster BundlePitch Black shown
+#### Booster Bundle Pitch Black shown
 Rips
 60
-Packsripped
-60over 60 rips
-Boxesopened
-1060 packs in them
+Packs ripped
+60 over 60 rips
+Boxes opened
+10 60 packs in them
 Hits
 25
 41.7%25 of 60 answered rips
-Best cardVolcanion ex$13.08Journey Together Best PSA 10Mega Greninja ex$81.49Chaos RisingPSA 10 from Pokemon Price Tracker, Dec 23, 2026
+Best card Volcanion ex$13.08 Journey Together Best PSA 10 Mega Greninja ex$81.49 Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 23, 2026
 
-#### BlisterPitch Black shown
+#### Blister Pitch Black shown
 Rips
 29
-Packsripped
-41over 28 rips
-Boxesopened
+Packs ripped
+41 over 28 rips
+Boxes opened
 17
 Hits
 20
 71.4%20 of 28 answered rips
-Best cardMewtwo ex$29.0430th Celebration
+Best card Mewtwo ex$29.04 30th Celebration
 
-#### Collection BoxPrismatic Evolutions shown
+#### Collection Box Prismatic Evolutions shown
 Rips
 22
-Packsripped
-54over 22 rips
-Boxesopened
+Packs ripped
+54 over 22 rips
+Boxes opened
 16
 Hits
 19
 86.4%19 of 22 answered rips
-Best cardGengar (Prime)$36.0830th Celebration
+Best card Gengar (Prime)$36.08 30th Celebration
 
-#### TinPrismatic Evolutions shown
+#### Tin Prismatic Evolutions shown
 Rips
 17
-Packsripped
-31over 17 rips
-Boxesopened
+Packs ripped
+31 over 17 rips
+Boxes opened
 12
 Hits
 14
 82.4%14 of 17 answered rips
-Best cardPanpour$9.69Black Bolt
+Best card Panpour$9.69 Black Bolt
 
-#### Japanese Booster PackAbyss Eye (JP) shown
+#### Japanese Booster Pack Abyss Eye (JP) shown
 Rips
 17
-Packsripped
-57over 16 rips
+Packs ripped
+57 over 16 rips
 Hits
 11
 64.7%11 of 17 answered rips
-Best cardGoldeen$5.87Abyss Eye (JP)
+Best card Goldeen$5.87 Abyss Eye (JP)
 
-#### Knock Out CollectionKnock Out Collection shown
+#### Knock Out Collection Knock Out Collection shown
 Rips
 8
-Packsripped
-10over 8 rips
-Boxesopened
+Packs ripped
+10 over 8 rips
+Boxes opened
 5
 Hits
 4
 4 of 8 answered rips - too few for a rate
-Best cardN$7.3330th Celebration
+Best card N$7.33 30th Celebration
 
-#### Poke Ball TinPoke Ball Tin shown
+#### Poke Ball Tin Poke Ball Tin shown
 Rips
 6
-Packsripped
-6over 6 rips
-Boxesopened
+Packs ripped
+6 over 6 rips
+Boxes opened
 2
 Hits
 3
 3 of 6 answered rips - too few for a rate
-Best cardShiinotic$3.03Surging Sparks
+Best card Shiinotic$3.03 Surging Sparks
 
-#### UPC151 shown
+#### UPC 151 shown
 Rips
 1
-Packsripped
-18over 1 rip
-Boxesopened
+Packs ripped
+18 over 1 rip
+Boxes opened
 1
 Hits
 1
 1 of 1 answered rip - too few for a rate
-Best cardMarshadow$8.57Mega Evolution
+Best card Marshadow$8.57 Mega Evolution
 
-#### Korean Booster PackKorean packs, Garbage Rips art shown
+#### Korean Booster Pack Korean packs, Garbage Rips art shown
 Rips
 4
-Packsripped
-7over 4 rips
+Packs ripped
+7 over 4 rips
 Hits
 0
 0 of 4 answered rips - too few for a rate
-Best cardnothing from this one carries a market price yet
+Best card nothing from this one carries a market price yet
 
-#### Chinese Booster PackChinese packs, Garbage Rips art shown
+#### Chinese Booster Pack Chinese packs, Garbage Rips art shown
 Rips
 1
-Packsripped
-1over 1 rip
+Packs ripped
+1 over 1 rip
 Hits
 0
 0 of 1 answered rip - too few for a rate
-Best cardnothing from this one carries a market price yet
+Best card nothing from this one carries a market price yet
 
 ### The best cards, three ways
 "Best" is not one thing. The first two land on the same card at the moment, which is not the usual case and will not stay true: they are two different measurements and the ungraded top and the graded top come apart as soon as a cheaper card with a strong graded price turns up. Ungraded figures are TCGplayer market prices for an ungraded copy, via TCGdex, read December 22, 2026. PSA 10 figures come from pokemonpricetracker.com, read between Dec 9, 2026 and Dec 24, 2026, and are a different measurement from the ungraded market price above.
@@ -5155,74 +5155,74 @@ The oldest superstition in the hobby, and this log can test it, because the rip 
 Hit rate is the share of answered rips from that set that produced something worth keeping. Sets with fewer than 12 answered rips do not get a number: at that size it would be noise dressed up as a fact. Rips is every rip of that set, and where some of them have no answer yet the cell says how many do, because the rate is only over those. Packs is packs ripped on camera, from the rip log's own set by set breakdown, so a rip that opened two sets charges each of them its own packs rather than both of them all of them.
 Rips, packs ripped, hits and hit rate by Set
 Set | Rips | Packs | Hits | Hit rate |
-Mega Evolution | 26 | 32over 26 rips | 20 | 76.9% |
-30th Celebration | 50 | 50over 50 rips | 37 | 74% |
-Phantasmal Flames | 29 | 38over 29 rips | 21 | 72.4% |
-Journey Together | 22 | 32over 22 rips | 15 | 68.2% |
-Surging Sparks | 12 | 14over 12 rips | 7 | 58.3% |
-Destined Rivals | 25 | 32over 25 rips | 14 | 56% |
-Perfect Order | 53 | 55over 53 rips | 29 | 54.7% |
-Prismatic Evolutions | 13 | 19over 13 rips | 7 | 53.8% |
-Pokémon GO | 12 | 12over 12 rips | 6 | 50% |
-Ascended Heroes | 67 | 81over 67 rips | 30 | 44.8% |
-Delta Reign | 2120 answered | 20over 20 rips | 8 | 40% |
-Chaos Rising | 62 | 62over 62 rips | 24 | 38.7% |
-Pitch Black | 27 | 27over 27 rips | 10 | 37% |
-Black Bolt | 3 | 4over 3 rips | 3 | need 9 more |
-White Flare | 3 | 4over 3 rips | 3 | need 9 more |
-Ninja Spinner (JP) | 2 | 4over 1 rip | 2 | need 10 more |
-Nihil Zero (JP) | 2 | 8over 2 rips | 2 | need 10 more |
-Lost Origin | 1 | 1over 1 rip | 1 | need 11 more |
-Crown Zenith | 1 | 1over 1 rip | 1 | need 11 more |
-Mega Brave (JP) | 1 | 5over 1 rip | 1 | need 11 more |
-Chilling Reign | 1 | 1over 1 rip | 1 | need 11 more |
-Cyber Judge (JP) | 1 | 6over 1 rip | 1 | need 11 more |
-Silver Tempest | 3 | 3over 3 rips | 2 | need 9 more |
-Stellar Miracle (JP) | 3 | 13over 3 rips | 2 | need 9 more |
-Paradox Rift | 4 | 6over 4 rips | 2 | need 8 more |
-Mega Symphonia (JP) | 2 | 10over 2 rips | 1 | need 10 more |
-Obsidian Flames | 2 | 2over 2 rips | 1 | need 10 more |
-Rebel Clash | 2 | 2over 2 rips | 1 | need 10 more |
-Shining Fates | 2 | 2over 2 rips | 1 | need 10 more |
-Abyss Eye (JP) | 5 | 10over 5 rips | 2 | need 7 more |
-Twilight Masquerade | 7 | 8over 7 rips | 2 | need 5 more |
-Temporal Forces | 2 | 2over 2 rips | 0 | need 10 more |
-Celebrations | 1 | 1over 1 rip | 0 | need 11 more |
-Clay Burst (KR) | 1 | 2over 1 rip | 0 | need 11 more |
-Battle Partners (KR) | 1 | 3over 1 rip | 0 | need 11 more |
-Crimson Haze (KR) | 1 | 1over 1 rip | 0 | need 11 more |
-151 | 1 | 2over 1 rip | 0 | need 11 more |
-Mask of Change (KR) | 1 | 1over 1 rip | 0 | need 11 more |
-Violet ex (JP) | 1 | 1over 1 rip | 0 | need 11 more |
-Gem Pack Vol. 2 (CN) | 1 | 1over 1 rip | 0 | need 11 more |
-Paldea Evolved | 1 | 1over 1 rip | 0 | need 11 more |
+Mega Evolution | 26 | 32 over 26 rips | 20 | 76.9% |
+30th Celebration | 50 | 50 over 50 rips | 37 | 74% |
+Phantasmal Flames | 29 | 38 over 29 rips | 21 | 72.4% |
+Journey Together | 22 | 32 over 22 rips | 15 | 68.2% |
+Surging Sparks | 12 | 14 over 12 rips | 7 | 58.3% |
+Destined Rivals | 25 | 32 over 25 rips | 14 | 56% |
+Perfect Order | 53 | 55 over 53 rips | 29 | 54.7% |
+Prismatic Evolutions | 13 | 19 over 13 rips | 7 | 53.8% |
+Pokémon GO | 12 | 12 over 12 rips | 6 | 50% |
+Ascended Heroes | 67 | 81 over 67 rips | 30 | 44.8% |
+Delta Reign | 21 20 answered | 20 over 20 rips | 8 | 40% |
+Chaos Rising | 62 | 62 over 62 rips | 24 | 38.7% |
+Pitch Black | 27 | 27 over 27 rips | 10 | 37% |
+Black Bolt | 3 | 4 over 3 rips | 3 | need 9 more |
+White Flare | 3 | 4 over 3 rips | 3 | need 9 more |
+Ninja Spinner (JP) | 2 | 4 over 1 rip | 2 | need 10 more |
+Nihil Zero (JP) | 2 | 8 over 2 rips | 2 | need 10 more |
+Lost Origin | 1 | 1 over 1 rip | 1 | need 11 more |
+Crown Zenith | 1 | 1 over 1 rip | 1 | need 11 more |
+Mega Brave (JP) | 1 | 5 over 1 rip | 1 | need 11 more |
+Chilling Reign | 1 | 1 over 1 rip | 1 | need 11 more |
+Cyber Judge (JP) | 1 | 6 over 1 rip | 1 | need 11 more |
+Silver Tempest | 3 | 3 over 3 rips | 2 | need 9 more |
+Stellar Miracle (JP) | 3 | 13 over 3 rips | 2 | need 9 more |
+Paradox Rift | 4 | 6 over 4 rips | 2 | need 8 more |
+Mega Symphonia (JP) | 2 | 10 over 2 rips | 1 | need 10 more |
+Obsidian Flames | 2 | 2 over 2 rips | 1 | need 10 more |
+Rebel Clash | 2 | 2 over 2 rips | 1 | need 10 more |
+Shining Fates | 2 | 2 over 2 rips | 1 | need 10 more |
+Abyss Eye (JP) | 5 | 10 over 5 rips | 2 | need 7 more |
+Twilight Masquerade | 7 | 8 over 7 rips | 2 | need 5 more |
+Temporal Forces | 2 | 2 over 2 rips | 0 | need 10 more |
+Celebrations | 1 | 1 over 1 rip | 0 | need 11 more |
+Clay Burst (KR) | 1 | 2 over 1 rip | 0 | need 11 more |
+Battle Partners (KR) | 1 | 3 over 1 rip | 0 | need 11 more |
+Crimson Haze (KR) | 1 | 1 over 1 rip | 0 | need 11 more |
+151 | 1 | 2 over 1 rip | 0 | need 11 more |
+Mask of Change (KR) | 1 | 1 over 1 rip | 0 | need 11 more |
+Violet ex (JP) | 1 | 1 over 1 rip | 0 | need 11 more |
+Gem Pack Vol. 2 (CN) | 1 | 1 over 1 rip | 0 | need 11 more |
+Paldea Evolved | 1 | 1 over 1 rip | 0 | need 11 more |
 
 ### Most rips produce nothing
 217 of the 443 answered rips produced nothing worth keeping, which is 49% of them. That is the channel, not a bad patch: it is why it is called Garbage Rips. The drawing is every run of the same result in a row, so you can see how long the bad ones actually go.
-Trubbish108 separate dry spells, the longest 7 rips, and the commonest one is a single rip. Nothing in it, on to the next one.
+Trubbish 108 separate dry spells, the longest 7 rips, and the commonest one is a single rip. Nothing in it, on to the next one.
 
 ### What has actually come out
 Counted from the Hit Card cell of the rip log, which is where the cards that came out are written down by hand, so this is a separate tally from the hit rates above and the two will not line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are counts of rips rather than of cards: 223 tags across 206 rips against the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one by one on the best pulls page. They are totals, not rates: a set that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what came out of the packs we opened, never what will come out of yours.
-94Double Rare
-70Illustration Rare
-40Ultra Rare
-6Special Illustration Rare
-5Charizard
-3Gold / Hyper Rare
-3Super Rare
-2ACE SPEC Rare
+94 Double Rare
+70 Illustration Rare
+40 Ultra Rare
+6 Special Illustration Rare
+5 Charizard
+3 Gold / Hyper Rare
+3 Super Rare
+2 ACE SPEC Rare
 
 ### Cold streaks and hot ones
 The longest of each, and the rips they are made of.
 Longest drought 7 rips
 Jul 19, 2026 to Jul 22, 2026, nothing worth keeping.
-- Where it startedThe Mega Greninja Streak is DEAD 💀
-- Where it endedWhere Did the Hits Go?! 😱 Mega Greninja Box
-- The rip that broke itThis Mini Tin is GLOWING! ✨ Mega Starmie ex
+- Where it started The Mega Greninja Streak is DEAD 💀
+- Where it ended Where Did the Hits Go?! 😱 Mega Greninja Box
+- The rip that broke it This Mini Tin is GLOWING! ✨ Mega Starmie ex
 Best run 8 rips
 Apr 25, 2026 to Apr 29, 2026, a hit every time.
-- Where it startedPrismatic Evolutions Mini Tin #1 ✨ | First Tin Magic!?
-- Where it endedAscended Heroes Pack #6 ⚡ | STILL No Big Hits… 😬
+- Where it started Prismatic Evolutions Mini Tin #1 ✨ | First Tin Magic!?
+- Where it ended Ascended Heroes Pack #6 ⚡ | STILL No Big Hits… 😬
 
 ### Month by month
 Every rip by the month it went up, split into what came out of it. The hatched part of a column is the part of that month nobody has answered yet, so this is the coverage picture as well as the run rate: it fills in from the bottom as the log is worked through.

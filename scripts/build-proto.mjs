@@ -416,6 +416,7 @@ const views = (n) => viewCount(n).toUpperCase();
 // The pull ladder, richest first. These are the tags shared/taxonomy.mjs
 // assigns, and the label is what the card's own rarity symbol means.
 const PULL_RANK = [
+  ["mega-hyper", "&starf;&starf;&starf; MEGA HYPER"],
   ["gold", "&starf;&starf;&starf; HYPER"],
   ["sir", "&starf;&starf; SIR"],
   ["ir", "&starf; IR"],

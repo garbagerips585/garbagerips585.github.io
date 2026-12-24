@@ -228,8 +228,11 @@ const takenSlugs = new Map();
   const atHome = (p) => p.path === `playlists/${naturalSlug(p)}.html`;
   for (const p of [...filled.filter(atHome), ...filled.filter((p) => !atHome(p))]) {
     const s = naturalSlug(p);
-    if (!takenSlugs.has(s)) { takenSlugs.set(s, p.id); continue; }
     const own = `${s}-${slugify(p.id.slice(-6)) || takenSlugs.size}`;
+    // Once a page has lived at the longer address it stays there, even after
+    // the other playlist is renamed.
+    if (p.path === `playlists/${own}.html`) { takenSlugs.set(own, p.id); continue; }
+    if (!takenSlugs.has(s)) { takenSlugs.set(s, p.id); continue; }
     takenSlugs.set(own, p.id);
     console.warn(`  two playlists are named "${p.title}"; the newer page is /playlists/${own}.html. Rename one on YouTube.`);
   }

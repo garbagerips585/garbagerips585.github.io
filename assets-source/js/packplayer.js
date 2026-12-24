@@ -227,8 +227,12 @@
 
   function holdEnd(){
     if(!endTimer) return;
+    // In the last second or so, leave the timer alone: a Short can finish on a
+    // "paused" and never send 0, and then nothing else would bring the card.
+    var left=endLeft-(Date.now()-endFrom);
+    if(left<=2500) return;
     clearTimeout(endTimer); endTimer=null;
-    endLeft=Math.max(1500,endLeft-(Date.now()-endFrom));
+    endLeft=left;
   }
 
   // Watch again. seekTo before playVideo, because a player sitting on state 0
