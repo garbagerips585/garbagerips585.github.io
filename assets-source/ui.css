@@ -4350,6 +4350,8 @@ button.show-logo:hover img{outline:1px solid var(--ink);outline-offset:1px}
    Measured 8 October 2026 at 390: a far row opened from its hash at y=72 with
    the rail ending at 132. */
 .cs-unit{scroll-margin-top:calc(var(--bar-h) + var(--rail-h,0px) + 56px)}
+/* Tabbing backwards parked a show's buttons under the sticky day heading. */
+html:has(.cs-rail) .cs-unit :focus{scroll-margin-top:calc(var(--bar-h) + var(--rail-h,0px) + 56px)}
 
 /* ===================================================== card show redesign
    8 October 2026. The owner asked for the site's busiest page to be "the best
@@ -5970,7 +5972,7 @@ inherited from the UA default, so the promotion moves nothing on screen. */
 .hofx::before{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;
   background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.16) 46%,
     rgba(255,255,255,.30) 50%,rgba(255,255,255,.16) 54%,transparent 62%);
-  background-size:280% 100%;animation:hofSheen 6.5s ease-in-out infinite}
+  background-size:280% 100%;animation:hofSheen 6.5s ease-in-out 3}
 @keyframes hofSheen{
   0%,72%{background-position:180% 0}
   100%{background-position:-80% 0}

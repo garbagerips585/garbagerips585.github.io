@@ -474,6 +474,14 @@ const style = `
   .gr-title{font-size:var(--t-l);margin-bottom:4px}
   .gr-hud{margin:var(--s2) 0}
 }
+/* A PHONE HELD SIDEWAYS, 24 December 2026: the title and score sat above the
+   board and pushed its lower third, Start included, off a 390px tall screen.
+   They go beside it. The column is a fixed width because fit() reads the
+   board's own width, and an auto track would shrink with the canvas. */
+@media (max-height: 500px) and (orientation: landscape) and (max-width: 999px) {
+  .gr-layout{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto 1fr;
+    grid-template-areas:"title board" "hud board" "lede lede" "how how" "other other"}
+}
 
 /* DESKTOP HAD NEVER BEEN DESIGNED and the numbers said so. Measured before this
    block: the board was 323x523 at both 1280x900 and 1440x900 and 414x670 at

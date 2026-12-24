@@ -124,7 +124,8 @@ const style = `
 .cs-how ul{margin:0;padding-left:1.1em;display:grid;gap:var(--s2)}
 .cs-how li{max-width:75ch}
 .cs-tools{background:var(--page);padding:var(--s3) 0;border-bottom:1px solid var(--hair)}
-@media (min-width:760px) and (min-height:700px){.cs-tools{position:sticky;top:0;z-index:5}}
+@media (min-width:760px) and (min-height:700px){.cs-tools{position:sticky;top:var(--bar-h);z-index:5}
+  html:has(.cs-tools) .cs-out:focus{scroll-margin-top:calc(var(--bar-h) + 264px)}}
 .cs-q{width:100%;min-height:48px;font:500 1rem var(--body);padding:0 var(--s4);border-radius:var(--r-pill);border:2px solid var(--keyline);background:var(--card);color:var(--ink)}
 .cs-q::placeholder{color:var(--ink-2)}
 .cs-cats{display:flex;gap:var(--s2);overflow-x:auto;padding:var(--s3) 0 var(--s2);scrollbar-width:none}
