@@ -118,6 +118,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const d = JSON.parse(await readFile(join(ROOT, "data/tcg-live.json"), "utf8"));
 
 if (!d.checked) throw new Error("tcg-live.json has no checked date");
+const rules2027 = d.sources.forumRules2027;
+if (!rules2027?.starts || !rules2027?.posted) throw new Error("tcg-live.json is missing sources.forumRules2027");
 
 // PULL THE FACTS OUT OF THE FILE RATHER THAN RETYPING THEM, so a research
 // refresh that changes a number changes the page. Each of these throws rather
@@ -675,23 +677,23 @@ ${pileFig()}` : `
             and not your ranked win streak.</li>
           <li><b>You start with decks already built</b>A handful of ready-made decks come with the account, so
             your first real game is five minutes away.</li>
-          <li><b>You do not need luck to own a card</b>The one nobody expects. You spend Trade Credits in the deck
+          <li><b>You do not need luck to own a card</b>You spend Trade Credits in the deck
             editor, pick the card and the version you want, and it is yours. It is final and not refundable, so
-            spend them on what a deck actually needs.</li>
+            spend them on what a deck needs.</li>
           <li><b>Duplicates are not waste</b>Past the four copies you may hold, extras turn themselves into Trade
-            Credits. A fifth copy is not a dud, it is progress toward the card you want, the opposite of how
-            opening cardboard feels. Trainer Points, the other currency, come from quests and leveling up and buy
+            Credits. A fifth copy is progress toward the card you want. Trainer Points, the other currency, come from quests and leveling up and buy
             packs.</li>
           <li><b>Rarity is cosmetic here</b>The same card exists in several finishes and you pick one. The fancy
             print plays identically, which is the point <a href="/rarity.html">our rarity guide</a> makes about
             cardboard.</li>
           <li><b>A free Battle Pass every set</b>Each expansion brings one, unlocked by playing, paying out packs,
             decks and cosmetics at no cost.</li>
-          <li><b>No chat</b>No text or voice chat at all. A few preset reactions during a game and nothing
-            else.</li>
+          <li><b>No chat</b>No text or voice chat at all. A few preset reactions during a game.</li>
           <li><b>Standard, and Expanded with gaps</b>Expanded reaches further back and never rotates, but Live
-            does not support every Expanded card: in an article last edited in July 2026, Pokemon said phased
-            support for more was expected during 2026.</li>
+            does not support every Expanded card.</li>
+          <li><b>Three rules change on ${esc(longDate(rules2027.starts))}</b>A tiebreaker goes to the first player with fewer
+            Prize cards left than their opponent. "As many as you like" and "up to" on an attack can mean
+            zero. Returning no cards to your deck no longer shuffles it.</li>
         </ul>
       </section>
 
@@ -778,12 +780,11 @@ ${FAQ.html}
         ${esc(longDate(d.checked))}: the Code Card Redemption FAQ and the support articles on installing, on
         currencies, on Trade Credits, on the Learning Lab, on deck validity, on trading and on child accounts, plus
         the official Pokemon TCG Live site, the App Store listing, Pokemon's July 2025 announcement about code
-        cards and the Pokemon Terms of Use. Two things here do not rest on Pokemon. The description of how ranked
+        cards and the Pokemon Terms of Use. The rule changes are from Pokemon's forum letter of
+        ${esc(longDate(rules2027.posted))}. Two things here do not rest on Pokemon. The description of how ranked
         seasons work is documented publicly only on a community wiki, which is why this page names the Arceus
         League and no numbers. And nothing official says whether pack codes expire, so the page says Pokemon
-        publishes no expiry date rather than saying they never do. This is software and it moves: system
-        requirements have been raised twice in eighteen months and what non-booster codes give changed in July
-        2025. If the app disagrees with this page, the app is right. ${appCredit("live")}</p>
+        publishes no expiry date rather than saying they never do. This is software and it moves. If the app disagrees with this page, the app is right. ${appCredit("live")}</p>
 `;
 
 // UNDER THE PLAN'S BUDGET, CHECKED RATHER THAN INTENDED, the same guard

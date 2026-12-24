@@ -195,6 +195,18 @@
       "reachable": true,
       "note": "www.pokemon.com DID answer this time, contrary to the Imperva note carried into this task. Treat that as luck rather than a fixed fact: it has blocked before and the support host still does."
     },
+    "forumRules2027": {
+      "id": "forumRules2027",
+      "title": "Letter to the Community - December 10, 2026",
+      "url": "https://community.pokemon.com/en-us/discussion/27253/letter-to-the-community-december-10-2026",
+      "publisher": "The Pokemon Company International (official forums)",
+      "posted": "2026-12-10",
+      "starts": "2027-01-21",
+      "read": "2026-12-24",
+      "reachable": true,
+      "quote": "Starting January 21, 2027, some rules in Pok\u00e9mon TCG Live are changing to align with new Mega Evolution Series rulings.",
+      "note": "Three changes: the tiebreaker, choosing 0 for 'as many as you like' and 'up to', and no shuffle when 0 cards return to the deck. The letter speaks for the app only; it does not date the change for cardboard."
+    },
     "forumSysReq": {
       "id": "forumSysReq",
       "title": "System Requirements Update for iOS and Mac Devices - 04/16/26",

@@ -142,7 +142,9 @@ function mineImg(url) {
   const two = /^https:\/\/assets\.tcgdex\.net\/.+\/low\.webp$/.test(url);
   const ladder = two
     ? ` srcset="${esc(url)} 245w, ${esc(url.replace(/low\.webp$/, "high.webp"))} 600w" sizes="${MINE_SIZES}"`
-    : tpLadder(url, MINE_SIZES);
+    /* 210, not 194: at 1600 the tile is 203px, and 200w against 194 let the browser
+       keep the soft file there (browser sweep, 24 December 2026). */
+    : tpLadder(url, MINE_SIZES.replace("194px", "210px"));
   return avifPicture(
     `<img class="mine-img" src="${esc(url)}"${ladder} alt="" loading="lazy" onerror="this.remove()" decoding="async"${imgDims(url)}>`,
   );
