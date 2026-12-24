@@ -788,8 +788,10 @@ const style = `
 /* Two tracks per venue on the clock chart, each with its own number. */
 .bch-2 li{gap:6px}
 .bch-r{display:flex;align-items:center;gap:var(--s2)}
-.bch-r .bch-t{flex:1 1 auto}
-.bch-r .bch-v{margin-left:0;flex:none;font-weight:700}
+/* ONE LABEL WIDTH, 24 December 2026. Each track took what its own label left, so
+   two bars in one row were drawn on two scales: $26.94 was 28px and 34px. */
+.bch-r .bch-t{flex:1 1 0;min-width:0}
+.bch-r .bch-v{margin-left:0;flex:none;width:20ch;text-align:right;font-weight:700}
 .ck-gv{color:var(--ink-2);font-weight:400}
 /* Weight, not hue: the card window is solid ink and the general one is the
    page's paper tone with a hairline, which is the same ranking-by-ink the

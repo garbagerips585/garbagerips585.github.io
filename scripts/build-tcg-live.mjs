@@ -191,28 +191,27 @@ const cardDexOff = dateOf("Card Dex");
 // Inline SVG, like the board diagram on /how-to-play.html: one request that is
 // already paid for, scales to any width, legible at 390px, and ours.
 const step = (x, label, sub) =>
-  `<g class="ow-b"><rect x="${x}" y="18" width="82" height="34" rx="5"/>` +
-  `<text x="${x + 41}" y="34" text-anchor="middle">${label}</text>` +
-  `<text class="ow-sub" x="${x + 41}" y="44" text-anchor="middle">${sub}</text></g>`;
+  `<g class="ow-b"><rect x="${x}" y="8" width="82" height="48" rx="5"/>` +
+  `<text x="${x + 41}" y="23" text-anchor="middle">${label}</text>` +
+  sub.map((t, i) => `<text class="ow-sub" x="${x + 41}" y="${36 + i * 11}" text-anchor="middle">${t}</text>`).join("") +
+  `</g>`;
 
-const ARROW = `<svg class="ow" viewBox="0 0 300 108" role="img"
+const ARROW = `<svg class="ow" viewBox="0 0 300 92" role="img"
   aria-label="A physical booster pack gives a code card, and the code card gives a digital pack inside Pokemon TCG Live. The arrow back from the app to your physical cards is drawn crossed out: nothing comes back the other way.">
   <defs><marker id="ow-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
     <path d="M0 0 L8 4 L0 8 z"/></marker></defs>
-  ${step(6, "BOOSTER PACK", "the one in your hands")}
-  ${/* Sub-labels are capped at about 21 characters. SVG text does not wrap and
+  ${step(6, "BOOSTER PACK", ["the one in", "your hands"])}
+  ${/* Sub-labels are two lines of about 15 characters. SVG text does not wrap and
         does not clip to its box, so a longer one silently runs out over the
         arrows on both sides at 390px. "the one you throw in a pile" did exactly
         that and looked like a rendering bug. */ ""}
-  ${step(109, "CODE CARD", "the one nobody keeps")}
-  ${step(212, "DIGITAL PACK", "opened in the app")}
-  <line class="ow-l" x1="90" y1="35" x2="105" y2="35" marker-end="url(#ow-a)"/>
-  <line class="ow-l" x1="193" y1="35" x2="208" y2="35" marker-end="url(#ow-a)"/>
-  <line class="ow-back" x1="248" y1="66" x2="56" y2="66" marker-end="url(#ow-a)"/>
-  <line class="ow-x" x1="140" y1="58" x2="164" y2="74"/>
-  <line class="ow-x" x1="164" y1="58" x2="140" y2="74"/>
-  <text class="ow-k" x="150" y="88" text-anchor="middle">Nothing goes back the other way. There is no path from</text>
-  <text class="ow-k" x="150" y="99" text-anchor="middle">a digital collection to a card you can hold.</text>
+  ${step(109, "CODE CARD", ["the one", "nobody keeps"])}
+  ${step(212, "DIGITAL PACK", ["opened", "in the app"])}
+  <line class="ow-l" x1="90" y1="32" x2="105" y2="32" marker-end="url(#ow-a)"/>
+  <line class="ow-l" x1="193" y1="32" x2="208" y2="32" marker-end="url(#ow-a)"/>
+  <line class="ow-back" x1="248" y1="75" x2="56" y2="75" marker-end="url(#ow-a)"/>
+  <line class="ow-x" x1="140" y1="67" x2="164" y2="83"/>
+  <line class="ow-x" x1="164" y1="67" x2="140" y2="83"/>
 </svg>`;
 
 // ---------------------------------------------------------------------------
@@ -377,6 +376,7 @@ const style = `
 .tl-s{margin-top:var(--s6);scroll-margin-top:calc(var(--bar-h,60px) + var(--s5))}
 .tl-s > p{max-width:44em;line-height:1.6}
 .tl-s > p + p{margin-top:var(--s3)}
+.tl-s > figure + p{margin-top:var(--s4)}
 .tl-jump{display:flex;flex-wrap:wrap;gap:8px;margin:var(--s5) 0 0}
 /* min-height 44, not 40. WCAG 2.5.5 asks for 44x44 and these chips are the
    page's primary navigation on a phone: they are the only way to reach a
@@ -415,8 +415,8 @@ const style = `
 .tl-fig figcaption{margin-top:var(--s2);font-size:var(--t-micro);color:var(--ink-2);line-height:1.5}
 .ow{width:100%;height:auto;display:block;background:var(--paper-2);border-radius:8px;padding:6px 0}
 .ow-b rect{fill:var(--card);stroke:var(--ink);stroke-width:1.2}
-.ow-b text{font:700 6px var(--mono);fill:var(--ink);letter-spacing:.04em}
-.ow-b .ow-sub{font:400 5px var(--mono);fill:var(--ink-2);letter-spacing:0}
+.ow-b text{font:700 9px var(--mono);fill:var(--ink)}
+.ow-b .ow-sub{font:400 8.5px var(--mono);fill:var(--ink-2);letter-spacing:0}
 .ow-l{stroke:var(--ink);stroke-width:1.6}
 .ow-back{stroke:var(--ketchup);stroke-width:1.4;stroke-dasharray:4 3}
 .ow-x{stroke:var(--ketchup);stroke-width:2.4;stroke-linecap:round}

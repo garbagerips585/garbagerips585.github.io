@@ -820,8 +820,10 @@ const STYLE = `
 .bch-b{display:block;height:100%;border-radius:3px;min-width:3px}
 .bch-2 li{gap:6px}
 .bch-r{display:flex;align-items:center;gap:var(--s2)}
-.bch-r .bch-t{flex:1 1 auto}
-.bch-r .bch-v{margin-left:0;flex:none;font-weight:700}
+/* ONE LABEL WIDTH, 24 December 2026. Each track took what its own label left, so
+   two bars in one row were drawn on two scales: $26.94 was 28px and 34px. */
+.bch-r .bch-t{flex:1 1 0;min-width:0}
+.bch-r .bch-v{margin-left:0;flex:none;width:19ch;text-align:right;font-weight:700}
 /* WEIGHT, NOT HUE, which is what a black white and gold palette has to do and
    is the same ranking build-buying.mjs's claim window chart uses: the asked
    price is solid ink and the suggested one is the page's paper tone with a

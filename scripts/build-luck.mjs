@@ -1178,14 +1178,14 @@ const row = (r, hrefBase) => {
   const name = hrefBase ? `<a href="${hrefBase}${esc(r.key)}">${esc(r.label)}</a>` : esc(r.label);
   return `        <tr${enough ? "" : ' class="thin"'}>
           <th scope="row">${name}</th>
-          <td class="num">${r.all}${r.rips !== r.all ? `<em>${r.rips} answered</em>` : ""}</td>
-          <td class="num">${r.packs ? `${r.packs}<em>over ${r.packRips} rip${r.packRips === 1 ? "" : "s"}</em>` : '<span class="thin-note">none say</span>'}</td>
-          <td class="num">${r.hits}</td>
           <td class="rate">${
             enough
               ? `<span class="lbar" style="--w:${Math.max(2, r.rate)}%"><b>${r.rate}%</b></span>`
               : `<span class="thin-note">need ${MIN_SAMPLE - r.rips} more</span>`
           }</td>
+          <td class="num">${r.hits}</td>
+          <td class="num">${r.all}${r.rips !== r.all ? `<em>${r.rips} answered</em>` : ""}</td>
+          <td class="num">${r.packs ? `${r.packs}<em>over ${r.packRips} rip${r.packRips === 1 ? "" : "s"}</em>` : '<span class="thin-note">none say</span>'}</td>
         </tr>`;
 };
 
@@ -1208,10 +1208,10 @@ const row = (r, hrefBase) => {
 // 166px hidden at 320.
 const table = (rows, what, hrefBase) =>
   rows.length
-    ? `    <div class="luck-scroll" tabindex="0" role="region" aria-label="Rips, packs, hits and hit rate by ${what}, scrollable table">
+    ? `    <div class="luck-scroll" tabindex="0" role="region" aria-label="Hit rate, hits, rips and packs by ${what}, scrollable table">
       <table class="luck-table">
-        <caption class="sr-only">Rips, packs ripped, hits and hit rate by ${what}</caption>
-        <thead><tr><th scope="col">${what}</th><th scope="col">Rips</th><th scope="col">Packs</th><th scope="col">Hits</th><th scope="col">Hit rate</th></tr></thead>
+        <caption class="sr-only">Hit rate, hits, rips and packs ripped by ${what}</caption>
+        <thead><tr><th scope="col">${what}</th><th scope="col">Hit rate</th><th scope="col">Hits</th><th scope="col">Rips</th><th scope="col">Packs</th></tr></thead>
         <tbody>
 ${rows.map((r) => row(r, hrefBase)).join("\n")}
         </tbody>
@@ -1329,9 +1329,11 @@ const style = `
 /* Number first, bar second. With the bar leading, the percentage was pushed
    past the right edge of a 375px viewport and the one value the row exists to
    communicate was the one you had to scroll sideways to see. */
-.lbar{display:flex;align-items:center;gap:8px}
-.lbar b{flex:none;min-width:3.4em;font:700 var(--t-sm)/1 var(--body);font-variant-numeric:tabular-nums}
-.lbar::after{content:"";height:10px;width:var(--w);min-width:3px;max-width:100%;flex:0 1 auto;
+/* A GRID, so the bar's percentage is of the space beside the number. In a flex
+   row it was of the whole row and then shrank, and 71% and 86% drew alike. */
+.lbar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px}
+.lbar b{min-width:3.4em;font:700 var(--t-sm)/1 var(--body);font-variant-numeric:tabular-nums}
+.lbar::after{content:"";height:10px;width:var(--w);min-width:3px;max-width:100%;
   background:var(--mustard);border:1px solid var(--gold-deep);border-radius:99px}
 
 .pull-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s3)}
@@ -2228,7 +2230,8 @@ ${runFigure()}
                  already published once. It now says what it measures. */
               widestGap ? `, and the widest gap on one rip is ${widestGap.cards} cards under ${widestGap.tags} tag${widestGap.tags === 1 ? "" : "s"}` : ""
             }. That is on purpose: this band is about how often a rip produces each kind of card, and counting
-      one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one
+      one opening five times would let a single lucky box outweigh a month of them. Japanese Art Rares count here
+      as Illustration Rares. The cards themselves are listed one
       by one on the <a href="/hall.html">best pulls page</a>.`
           : ""
       }`

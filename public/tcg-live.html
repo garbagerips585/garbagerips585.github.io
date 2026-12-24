@@ -29,6 +29,7 @@
 .tl-s{margin-top:var(--s6);scroll-margin-top:calc(var(--bar-h,60px) + var(--s5))}
 .tl-s > p{max-width:44em;line-height:1.6}
 .tl-s > p + p{margin-top:var(--s3)}
+.tl-s > figure + p{margin-top:var(--s4)}
 .tl-jump{display:flex;flex-wrap:wrap;gap:8px;margin:var(--s5) 0 0}
 .tl-jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s3);
   border:1px solid var(--hair);border-radius:var(--r-pill);background:var(--card);color:inherit;
@@ -58,8 +59,8 @@
 .tl-fig figcaption{margin-top:var(--s2);font-size:var(--t-micro);color:var(--ink-2);line-height:1.5}
 .ow{width:100%;height:auto;display:block;background:var(--paper-2);border-radius:8px;padding:6px 0}
 .ow-b rect{fill:var(--card);stroke:var(--ink);stroke-width:1.2}
-.ow-b text{font:700 6px var(--mono);fill:var(--ink);letter-spacing:.04em}
-.ow-b .ow-sub{font:400 5px var(--mono);fill:var(--ink-2);letter-spacing:0}
+.ow-b text{font:700 9px var(--mono);fill:var(--ink)}
+.ow-b .ow-sub{font:400 8.5px var(--mono);fill:var(--ink-2);letter-spacing:0}
 .ow-l{stroke:var(--ink);stroke-width:1.6}
 .ow-back{stroke:var(--ketchup);stroke-width:1.4;stroke-dasharray:4 3}
 .ow-x{stroke:var(--ketchup);stroke-width:2.4;stroke-linecap:round}
@@ -525,21 +526,19 @@
       <section class="tl-s" id="worth">
         <h2>Does any of it actually <span class="hl">mean</span> anything?</h2>
         <figure class="tl-fig">
-          <svg class="ow" viewBox="0 0 300 108" role="img"
+          <svg class="ow" viewBox="0 0 300 92" role="img"
   aria-label="A physical booster pack gives a code card, and the code card gives a digital pack inside Pokemon TCG Live. The arrow back from the app to your physical cards is drawn crossed out: nothing comes back the other way.">
   <defs><marker id="ow-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
     <path d="M0 0 L8 4 L0 8 z"/></marker></defs>
-  <g class="ow-b"><rect x="6" y="18" width="82" height="34" rx="5"/><text x="47" y="34" text-anchor="middle">BOOSTER PACK</text><text class="ow-sub" x="47" y="44" text-anchor="middle">the one in your hands</text></g>
+  <g class="ow-b"><rect x="6" y="8" width="82" height="48" rx="5"/><text x="47" y="23" text-anchor="middle">BOOSTER PACK</text><text class="ow-sub" x="47" y="36" text-anchor="middle">the one in</text><text class="ow-sub" x="47" y="47" text-anchor="middle">your hands</text></g>
   
-  <g class="ow-b"><rect x="109" y="18" width="82" height="34" rx="5"/><text x="150" y="34" text-anchor="middle">CODE CARD</text><text class="ow-sub" x="150" y="44" text-anchor="middle">the one nobody keeps</text></g>
-  <g class="ow-b"><rect x="212" y="18" width="82" height="34" rx="5"/><text x="253" y="34" text-anchor="middle">DIGITAL PACK</text><text class="ow-sub" x="253" y="44" text-anchor="middle">opened in the app</text></g>
-  <line class="ow-l" x1="90" y1="35" x2="105" y2="35" marker-end="url(#ow-a)"/>
-  <line class="ow-l" x1="193" y1="35" x2="208" y2="35" marker-end="url(#ow-a)"/>
-  <line class="ow-back" x1="248" y1="66" x2="56" y2="66" marker-end="url(#ow-a)"/>
-  <line class="ow-x" x1="140" y1="58" x2="164" y2="74"/>
-  <line class="ow-x" x1="164" y1="58" x2="140" y2="74"/>
-  <text class="ow-k" x="150" y="88" text-anchor="middle">Nothing goes back the other way. There is no path from</text>
-  <text class="ow-k" x="150" y="99" text-anchor="middle">a digital collection to a card you can hold.</text>
+  <g class="ow-b"><rect x="109" y="8" width="82" height="48" rx="5"/><text x="150" y="23" text-anchor="middle">CODE CARD</text><text class="ow-sub" x="150" y="36" text-anchor="middle">the one</text><text class="ow-sub" x="150" y="47" text-anchor="middle">nobody keeps</text></g>
+  <g class="ow-b"><rect x="212" y="8" width="82" height="48" rx="5"/><text x="253" y="23" text-anchor="middle">DIGITAL PACK</text><text class="ow-sub" x="253" y="36" text-anchor="middle">opened</text><text class="ow-sub" x="253" y="47" text-anchor="middle">in the app</text></g>
+  <line class="ow-l" x1="90" y1="32" x2="105" y2="32" marker-end="url(#ow-a)"/>
+  <line class="ow-l" x1="193" y1="32" x2="208" y2="32" marker-end="url(#ow-a)"/>
+  <line class="ow-back" x1="248" y1="75" x2="56" y2="75" marker-end="url(#ow-a)"/>
+  <line class="ow-x" x1="140" y1="67" x2="164" y2="83"/>
+  <line class="ow-x" x1="164" y1="67" x2="140" y2="83"/>
 </svg>
           <figcaption>The code card is the only bridge between the two, and it runs one way.</figcaption>
         </figure>

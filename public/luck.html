@@ -82,9 +82,9 @@ color:var(--ink-2);background:var(--page)}
 .luck-table .rate{width:40%;min-width:120px}
 .luck-table tr.thin th,.luck-table tr.thin td{border-bottom-style:dashed}
 .thin-note{font:700 var(--t-micro)/1 var(--mono);color:var(--ink-2);letter-spacing:.04em;text-transform:uppercase}
-.lbar{display:flex;align-items:center;gap:8px}
-.lbar b{flex:none;min-width:3.4em;font:700 var(--t-sm)/1 var(--body);font-variant-numeric:tabular-nums}
-.lbar::after{content:"";height:10px;width:var(--w);min-width:3px;max-width:100%;flex:0 1 auto;
+.lbar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px}
+.lbar b{min-width:3.4em;font:700 var(--t-sm)/1 var(--body);font-variant-numeric:tabular-nums}
+.lbar::after{content:"";height:10px;width:var(--w);min-width:3px;max-width:100%;
 background:var(--mustard);border:1px solid var(--gold-deep);border-radius:99px}
 .pull-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s3)}
 .pull{background:var(--card);border:1px solid var(--hair);border-radius:var(--r);padding:var(--s4);
@@ -688,297 +688,297 @@ grid-template-rows:auto auto 1fr;gap:0 var(--s6);align-items:start}
         them have no answer yet the cell says how many do, because the rate is only over those. Packs is
         packs ripped on camera, from the rip log's own set by set breakdown, so a rip that opened two sets
         charges each of them its own packs rather than both of them all of them.</p>
-    <div class="luck-scroll" tabindex="0" role="region" aria-label="Rips, packs, hits and hit rate by Set, scrollable table">
+    <div class="luck-scroll" tabindex="0" role="region" aria-label="Hit rate, hits, rips and packs by Set, scrollable table">
       <table class="luck-table">
-        <caption class="sr-only">Rips, packs ripped, hits and hit rate by Set</caption>
-        <thead><tr><th scope="col">Set</th><th scope="col">Rips</th><th scope="col">Packs</th><th scope="col">Hits</th><th scope="col">Hit rate</th></tr></thead>
+        <caption class="sr-only">Hit rate, hits, rips and packs ripped by Set</caption>
+        <thead><tr><th scope="col">Set</th><th scope="col">Hit rate</th><th scope="col">Hits</th><th scope="col">Rips</th><th scope="col">Packs</th></tr></thead>
         <tbody>
         <tr>
           <th scope="row"><a href="/videos.html?set=mega-evolution">Mega Evolution</a></th>
+          <td class="rate"><span class="lbar" style="--w:76.9%"><b>76.9%</b></span></td>
+          <td class="num">20</td>
           <td class="num">26</td>
           <td class="num">32<em>over 26 rips</em></td>
-          <td class="num">20</td>
-          <td class="rate"><span class="lbar" style="--w:76.9%"><b>76.9%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=30th-celebration">30th Celebration</a></th>
+          <td class="rate"><span class="lbar" style="--w:74%"><b>74%</b></span></td>
+          <td class="num">37</td>
           <td class="num">50</td>
           <td class="num">50<em>over 50 rips</em></td>
-          <td class="num">37</td>
-          <td class="rate"><span class="lbar" style="--w:74%"><b>74%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=phantasmal-flames">Phantasmal Flames</a></th>
+          <td class="rate"><span class="lbar" style="--w:72.4%"><b>72.4%</b></span></td>
+          <td class="num">21</td>
           <td class="num">29</td>
           <td class="num">38<em>over 29 rips</em></td>
-          <td class="num">21</td>
-          <td class="rate"><span class="lbar" style="--w:72.4%"><b>72.4%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=journey-together">Journey Together</a></th>
+          <td class="rate"><span class="lbar" style="--w:68.2%"><b>68.2%</b></span></td>
+          <td class="num">15</td>
           <td class="num">22</td>
           <td class="num">32<em>over 22 rips</em></td>
-          <td class="num">15</td>
-          <td class="rate"><span class="lbar" style="--w:68.2%"><b>68.2%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=surging-sparks">Surging Sparks</a></th>
+          <td class="rate"><span class="lbar" style="--w:58.3%"><b>58.3%</b></span></td>
+          <td class="num">7</td>
           <td class="num">12</td>
           <td class="num">14<em>over 12 rips</em></td>
-          <td class="num">7</td>
-          <td class="rate"><span class="lbar" style="--w:58.3%"><b>58.3%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=destined-rivals">Destined Rivals</a></th>
+          <td class="rate"><span class="lbar" style="--w:56%"><b>56%</b></span></td>
+          <td class="num">14</td>
           <td class="num">25</td>
           <td class="num">32<em>over 25 rips</em></td>
-          <td class="num">14</td>
-          <td class="rate"><span class="lbar" style="--w:56%"><b>56%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=perfect-order">Perfect Order</a></th>
+          <td class="rate"><span class="lbar" style="--w:54.7%"><b>54.7%</b></span></td>
+          <td class="num">29</td>
           <td class="num">53</td>
           <td class="num">55<em>over 53 rips</em></td>
-          <td class="num">29</td>
-          <td class="rate"><span class="lbar" style="--w:54.7%"><b>54.7%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=prismatic-evolutions">Prismatic Evolutions</a></th>
+          <td class="rate"><span class="lbar" style="--w:53.8%"><b>53.8%</b></span></td>
+          <td class="num">7</td>
           <td class="num">13</td>
           <td class="num">19<em>over 13 rips</em></td>
-          <td class="num">7</td>
-          <td class="rate"><span class="lbar" style="--w:53.8%"><b>53.8%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=pokemon-go">Pokémon GO</a></th>
+          <td class="rate"><span class="lbar" style="--w:50%"><b>50%</b></span></td>
+          <td class="num">6</td>
           <td class="num">12</td>
           <td class="num">12<em>over 12 rips</em></td>
-          <td class="num">6</td>
-          <td class="rate"><span class="lbar" style="--w:50%"><b>50%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=ascended-heroes">Ascended Heroes</a></th>
+          <td class="rate"><span class="lbar" style="--w:44.8%"><b>44.8%</b></span></td>
+          <td class="num">30</td>
           <td class="num">67</td>
           <td class="num">81<em>over 67 rips</em></td>
-          <td class="num">30</td>
-          <td class="rate"><span class="lbar" style="--w:44.8%"><b>44.8%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=delta-reign">Delta Reign</a></th>
+          <td class="rate"><span class="lbar" style="--w:40%"><b>40%</b></span></td>
+          <td class="num">8</td>
           <td class="num">21<em>20 answered</em></td>
           <td class="num">20<em>over 20 rips</em></td>
-          <td class="num">8</td>
-          <td class="rate"><span class="lbar" style="--w:40%"><b>40%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=chaos-rising">Chaos Rising</a></th>
+          <td class="rate"><span class="lbar" style="--w:38.7%"><b>38.7%</b></span></td>
+          <td class="num">24</td>
           <td class="num">62</td>
           <td class="num">62<em>over 62 rips</em></td>
-          <td class="num">24</td>
-          <td class="rate"><span class="lbar" style="--w:38.7%"><b>38.7%</b></span></td>
         </tr>
         <tr>
           <th scope="row"><a href="/videos.html?set=pitch-black">Pitch Black</a></th>
+          <td class="rate"><span class="lbar" style="--w:37%"><b>37%</b></span></td>
+          <td class="num">10</td>
           <td class="num">27</td>
           <td class="num">27<em>over 27 rips</em></td>
-          <td class="num">10</td>
-          <td class="rate"><span class="lbar" style="--w:37%"><b>37%</b></span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=black-bolt">Black Bolt</a></th>
+          <td class="rate"><span class="thin-note">need 9 more</span></td>
+          <td class="num">3</td>
           <td class="num">3</td>
           <td class="num">4<em>over 3 rips</em></td>
-          <td class="num">3</td>
-          <td class="rate"><span class="thin-note">need 9 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=white-flare">White Flare</a></th>
+          <td class="rate"><span class="thin-note">need 9 more</span></td>
+          <td class="num">3</td>
           <td class="num">3</td>
           <td class="num">4<em>over 3 rips</em></td>
-          <td class="num">3</td>
-          <td class="rate"><span class="thin-note">need 9 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-ninja-spinner">Ninja Spinner (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">2</td>
           <td class="num">2</td>
           <td class="num">4<em>over 1 rip</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-nihil-zero">Nihil Zero (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">2</td>
           <td class="num">2</td>
           <td class="num">8<em>over 2 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=lost-origin">Lost Origin</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">1</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=crown-zenith">Crown Zenith</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">1</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-mega-brave">Mega Brave (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">1</td>
           <td class="num">1</td>
           <td class="num">5<em>over 1 rip</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=chilling-reign">Chilling Reign</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">1</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-cyber-judge">Cyber Judge (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">1</td>
           <td class="num">1</td>
           <td class="num">6<em>over 1 rip</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=silver-tempest">Silver Tempest</a></th>
+          <td class="rate"><span class="thin-note">need 9 more</span></td>
+          <td class="num">2</td>
           <td class="num">3</td>
           <td class="num">3<em>over 3 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 9 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-stellar-miracle">Stellar Miracle (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 9 more</span></td>
+          <td class="num">2</td>
           <td class="num">3</td>
           <td class="num">13<em>over 3 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 9 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=paradox-rift">Paradox Rift</a></th>
+          <td class="rate"><span class="thin-note">need 8 more</span></td>
+          <td class="num">2</td>
           <td class="num">4</td>
           <td class="num">6<em>over 4 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 8 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-mega-symphonia">Mega Symphonia (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">1</td>
           <td class="num">2</td>
           <td class="num">10<em>over 2 rips</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=obsidian-flames">Obsidian Flames</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">1</td>
           <td class="num">2</td>
           <td class="num">2<em>over 2 rips</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=rebel-clash">Rebel Clash</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">1</td>
           <td class="num">2</td>
           <td class="num">2<em>over 2 rips</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=shining-fates">Shining Fates</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">1</td>
           <td class="num">2</td>
           <td class="num">2<em>over 2 rips</em></td>
-          <td class="num">1</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-abyss-eye">Abyss Eye (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 7 more</span></td>
+          <td class="num">2</td>
           <td class="num">5</td>
           <td class="num">10<em>over 5 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 7 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=twilight-masquerade">Twilight Masquerade</a></th>
+          <td class="rate"><span class="thin-note">need 5 more</span></td>
+          <td class="num">2</td>
           <td class="num">7</td>
           <td class="num">8<em>over 7 rips</em></td>
-          <td class="num">2</td>
-          <td class="rate"><span class="thin-note">need 5 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=temporal-forces">Temporal Forces</a></th>
+          <td class="rate"><span class="thin-note">need 10 more</span></td>
+          <td class="num">0</td>
           <td class="num">2</td>
           <td class="num">2<em>over 2 rips</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 10 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=celebrations">Celebrations</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ko-clay-burst">Clay Burst (KR)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">2<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ko-battle-partners">Battle Partners (KR)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">3<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ko-crimson-haze">Crimson Haze (KR)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=151">151</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">2<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ko-mask-of-change">Mask of Change (KR)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=ja-violet-ex">Violet ex (JP)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=zh-gem-pack-2">Gem Pack Vol. 2 (CN)</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         <tr class="thin">
           <th scope="row"><a href="/videos.html?set=paldea-evolved">Paldea Evolved</a></th>
+          <td class="rate"><span class="thin-note">need 11 more</span></td>
+          <td class="num">0</td>
           <td class="num">1</td>
           <td class="num">1<em>over 1 rip</em></td>
-          <td class="num">0</td>
-          <td class="rate"><span class="thin-note">need 11 more</span></td>
         </tr>
         </tbody>
       </table>
@@ -1024,7 +1024,8 @@ grid-template-rows:auto auto 1fr;gap:0 var(--s6);align-items:start}
       line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are
       counts of rips rather than of cards: 223 tags across 206 rips against
       the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting
-      one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one
+      one opening five times would let a single lucky box outweigh a month of them. Japanese Art Rares count here
+      as Illustration Rares. The cards themselves are listed one
       by one on the <a href="/hall.html">best pulls page</a>. They are totals, not rates: a set
       that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what
       came out of the packs we opened, never what will come out of yours.</p>

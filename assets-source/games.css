@@ -112,6 +112,8 @@
    to prevent. svh is the small viewport, chrome showing. */
 .gq-stage {
   position: relative;
+  /* max-height narrows the box through aspect-ratio, so it has to be centered. */
+  margin-inline: auto;
   aspect-ratio: 1 / 1;
   max-height: min(34svh, 330px);
   display: grid;

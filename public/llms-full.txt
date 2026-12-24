@@ -1110,7 +1110,7 @@ Holding something from 1999? A real Base Set card can have no drop shadow around
 No HP, no attack, a photo on the front? Then it is probably not a fake, it is probably not a Pokemon TCG card at all. Topps made its own Pokemon cards from 1999 to 2004: real, licensed trading cards with an episode summary on the back instead of game text. They fail almost every test on this page while being completely genuine. How to spot a Topps card, and why some of them are worth thousands.
 The checks
 
-### 8 tests, hardest first
+### 8 tests, best first
 1
 
 ### Compare the back
@@ -5153,56 +5153,56 @@ The oldest superstition in the hobby, and this log can test it, because the rip 
 
 ### Which sets have been kind
 Hit rate is the share of answered rips from that set that produced something worth keeping. Sets with fewer than 12 answered rips do not get a number: at that size it would be noise dressed up as a fact. Rips is every rip of that set, and where some of them have no answer yet the cell says how many do, because the rate is only over those. Packs is packs ripped on camera, from the rip log's own set by set breakdown, so a rip that opened two sets charges each of them its own packs rather than both of them all of them.
-Rips, packs ripped, hits and hit rate by Set
-Set | Rips | Packs | Hits | Hit rate |
-Mega Evolution | 26 | 32 over 26 rips | 20 | 76.9% |
-30th Celebration | 50 | 50 over 50 rips | 37 | 74% |
-Phantasmal Flames | 29 | 38 over 29 rips | 21 | 72.4% |
-Journey Together | 22 | 32 over 22 rips | 15 | 68.2% |
-Surging Sparks | 12 | 14 over 12 rips | 7 | 58.3% |
-Destined Rivals | 25 | 32 over 25 rips | 14 | 56% |
-Perfect Order | 53 | 55 over 53 rips | 29 | 54.7% |
-Prismatic Evolutions | 13 | 19 over 13 rips | 7 | 53.8% |
-Pokémon GO | 12 | 12 over 12 rips | 6 | 50% |
-Ascended Heroes | 67 | 81 over 67 rips | 30 | 44.8% |
-Delta Reign | 21 20 answered | 20 over 20 rips | 8 | 40% |
-Chaos Rising | 62 | 62 over 62 rips | 24 | 38.7% |
-Pitch Black | 27 | 27 over 27 rips | 10 | 37% |
-Black Bolt | 3 | 4 over 3 rips | 3 | need 9 more |
-White Flare | 3 | 4 over 3 rips | 3 | need 9 more |
-Ninja Spinner (JP) | 2 | 4 over 1 rip | 2 | need 10 more |
-Nihil Zero (JP) | 2 | 8 over 2 rips | 2 | need 10 more |
-Lost Origin | 1 | 1 over 1 rip | 1 | need 11 more |
-Crown Zenith | 1 | 1 over 1 rip | 1 | need 11 more |
-Mega Brave (JP) | 1 | 5 over 1 rip | 1 | need 11 more |
-Chilling Reign | 1 | 1 over 1 rip | 1 | need 11 more |
-Cyber Judge (JP) | 1 | 6 over 1 rip | 1 | need 11 more |
-Silver Tempest | 3 | 3 over 3 rips | 2 | need 9 more |
-Stellar Miracle (JP) | 3 | 13 over 3 rips | 2 | need 9 more |
-Paradox Rift | 4 | 6 over 4 rips | 2 | need 8 more |
-Mega Symphonia (JP) | 2 | 10 over 2 rips | 1 | need 10 more |
-Obsidian Flames | 2 | 2 over 2 rips | 1 | need 10 more |
-Rebel Clash | 2 | 2 over 2 rips | 1 | need 10 more |
-Shining Fates | 2 | 2 over 2 rips | 1 | need 10 more |
-Abyss Eye (JP) | 5 | 10 over 5 rips | 2 | need 7 more |
-Twilight Masquerade | 7 | 8 over 7 rips | 2 | need 5 more |
-Temporal Forces | 2 | 2 over 2 rips | 0 | need 10 more |
-Celebrations | 1 | 1 over 1 rip | 0 | need 11 more |
-Clay Burst (KR) | 1 | 2 over 1 rip | 0 | need 11 more |
-Battle Partners (KR) | 1 | 3 over 1 rip | 0 | need 11 more |
-Crimson Haze (KR) | 1 | 1 over 1 rip | 0 | need 11 more |
-151 | 1 | 2 over 1 rip | 0 | need 11 more |
-Mask of Change (KR) | 1 | 1 over 1 rip | 0 | need 11 more |
-Violet ex (JP) | 1 | 1 over 1 rip | 0 | need 11 more |
-Gem Pack Vol. 2 (CN) | 1 | 1 over 1 rip | 0 | need 11 more |
-Paldea Evolved | 1 | 1 over 1 rip | 0 | need 11 more |
+Hit rate, hits, rips and packs ripped by Set
+Set | Hit rate | Hits | Rips | Packs |
+Mega Evolution | 76.9% | 20 | 26 | 32 over 26 rips |
+30th Celebration | 74% | 37 | 50 | 50 over 50 rips |
+Phantasmal Flames | 72.4% | 21 | 29 | 38 over 29 rips |
+Journey Together | 68.2% | 15 | 22 | 32 over 22 rips |
+Surging Sparks | 58.3% | 7 | 12 | 14 over 12 rips |
+Destined Rivals | 56% | 14 | 25 | 32 over 25 rips |
+Perfect Order | 54.7% | 29 | 53 | 55 over 53 rips |
+Prismatic Evolutions | 53.8% | 7 | 13 | 19 over 13 rips |
+Pokémon GO | 50% | 6 | 12 | 12 over 12 rips |
+Ascended Heroes | 44.8% | 30 | 67 | 81 over 67 rips |
+Delta Reign | 40% | 8 | 21 20 answered | 20 over 20 rips |
+Chaos Rising | 38.7% | 24 | 62 | 62 over 62 rips |
+Pitch Black | 37% | 10 | 27 | 27 over 27 rips |
+Black Bolt | need 9 more | 3 | 3 | 4 over 3 rips |
+White Flare | need 9 more | 3 | 3 | 4 over 3 rips |
+Ninja Spinner (JP) | need 10 more | 2 | 2 | 4 over 1 rip |
+Nihil Zero (JP) | need 10 more | 2 | 2 | 8 over 2 rips |
+Lost Origin | need 11 more | 1 | 1 | 1 over 1 rip |
+Crown Zenith | need 11 more | 1 | 1 | 1 over 1 rip |
+Mega Brave (JP) | need 11 more | 1 | 1 | 5 over 1 rip |
+Chilling Reign | need 11 more | 1 | 1 | 1 over 1 rip |
+Cyber Judge (JP) | need 11 more | 1 | 1 | 6 over 1 rip |
+Silver Tempest | need 9 more | 2 | 3 | 3 over 3 rips |
+Stellar Miracle (JP) | need 9 more | 2 | 3 | 13 over 3 rips |
+Paradox Rift | need 8 more | 2 | 4 | 6 over 4 rips |
+Mega Symphonia (JP) | need 10 more | 1 | 2 | 10 over 2 rips |
+Obsidian Flames | need 10 more | 1 | 2 | 2 over 2 rips |
+Rebel Clash | need 10 more | 1 | 2 | 2 over 2 rips |
+Shining Fates | need 10 more | 1 | 2 | 2 over 2 rips |
+Abyss Eye (JP) | need 7 more | 2 | 5 | 10 over 5 rips |
+Twilight Masquerade | need 5 more | 2 | 7 | 8 over 7 rips |
+Temporal Forces | need 10 more | 0 | 2 | 2 over 2 rips |
+Celebrations | need 11 more | 0 | 1 | 1 over 1 rip |
+Clay Burst (KR) | need 11 more | 0 | 1 | 2 over 1 rip |
+Battle Partners (KR) | need 11 more | 0 | 1 | 3 over 1 rip |
+Crimson Haze (KR) | need 11 more | 0 | 1 | 1 over 1 rip |
+151 | need 11 more | 0 | 1 | 2 over 1 rip |
+Mask of Change (KR) | need 11 more | 0 | 1 | 1 over 1 rip |
+Violet ex (JP) | need 11 more | 0 | 1 | 1 over 1 rip |
+Gem Pack Vol. 2 (CN) | need 11 more | 0 | 1 | 1 over 1 rip |
+Paldea Evolved | need 11 more | 0 | 1 | 1 over 1 rip |
 
 ### Most rips produce nothing
 217 of the 443 answered rips produced nothing worth keeping, which is 49% of them. That is the channel, not a bad patch: it is why it is called Garbage Rips. The drawing is every run of the same result in a row, so you can see how long the bad ones actually go.
 Trubbish 108 separate dry spells, the longest 7 rips, and the commonest one is a single rip. Nothing in it, on to the next one.
 
 ### What has actually come out
-Counted from the Hit Card cell of the rip log, which is where the cards that came out are written down by hand, so this is a separate tally from the hit rates above and the two will not line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are counts of rips rather than of cards: 223 tags across 206 rips against the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting one opening five times would let a single lucky box outweigh a month of them. The cards themselves are listed one by one on the best pulls page. They are totals, not rates: a set that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what came out of the packs we opened, never what will come out of yours.
+Counted from the Hit Card cell of the rip log, which is where the cards that came out are written down by hand, so this is a separate tally from the hit rates above and the two will not line up. A rip counts once per rarity however many cards of that rarity came out of it, so these are counts of rips rather than of cards: 223 tags across 206 rips against the 285 cards the log records, and the widest gap on one rip is 14 cards under 5 tags. That is on purpose: this band is about how often a rip produces each kind of card, and counting one opening five times would let a single lucky box outweigh a month of them. Japanese Art Rares count here as Illustration Rares. The cards themselves are listed one by one on the best pulls page. They are totals, not rates: a set that gets opened more will show more of everything. A fuller log makes these counts more complete, not more predictive: they say what came out of the packs we opened, never what will come out of yours.
 94 Double Rare
 70 Illustration Rare
 40 Ultra Rare

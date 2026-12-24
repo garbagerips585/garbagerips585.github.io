@@ -994,7 +994,7 @@ const CARDS = [
   // without deciding whether they know enough to enjoy it. It is also the only
   // one on this hub whose pool is a page the site already publishes, which is
   // the sentence the blurb spends its length on.
-  ["chase-match.html", "Memory", "Chase Match", "Cards face down, tap two, keep the pairs. The deck is the 100 most valuable ungraded cards in Pokemon, so every match is a card you will probably never hold.",
+  ["chase-match.html", "Memory", "Chase Match", "Cards face down, tap two, keep the pairs. The deck is the most valuable ungraded cards in Pokemon, so every match is a card you will probably never hold.",
     "chase-match"],
   ["whos-that-pokemon.html", "Silhouettes", "Who's That Pokemon?", `Name the shape. All ${whos.length.toLocaleString("en-US")} of them, or just the original 151.`,
     "whos-that-pokemon"],
@@ -1185,7 +1185,7 @@ const hub = shell({
   // the count was three and never recounted. Kept to ~175 characters, which is
   // long-normal for this site (median 141, longest 270) and short enough that
   // the arcade run and the memory board both land ahead of the cut.
-  desc: `Quick Pokemon games for your phone: a Trubbish arcade run, a memory board dealt from the 100 most valuable cards, silhouettes, card scans, and ${shuffled.length.toLocaleString("en-US")} trivia questions. No sign up, no app.`,
+  desc: `Quick Pokemon games for your phone: a Trubbish arcade run, a memory board dealt from the most valuable cards, silhouettes, card scans, and ${shuffled.length.toLocaleString("en-US")} trivia questions. No sign up, no app.`,
   h1: `Games for the <span class="hl">wait</span>`,
   kicker: "585 &bull; Something to do in line",
   lede:

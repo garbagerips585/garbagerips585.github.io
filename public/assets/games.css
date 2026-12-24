@@ -39,6 +39,7 @@
 .g-hero + section .crumbs { margin-top: var(--s5); }
 .gq-stage {
   position: relative;
+  margin-inline: auto;
   aspect-ratio: 1 / 1;
   max-height: min(34svh, 330px);
   display: grid;

@@ -1564,7 +1564,12 @@ ${/* THE ROW LINK'S ACCESSIBLE NAME WAS THE SET AND NOTHING ELSE.
         }, opens on tcgplayer.com">${esc(r.name)}</a>`
       : esc(r.name)
   }</span></th><td>${esc(moneyExact(r.market))}</td><td>${
-    typeof r.low === "number" ? esc(moneyExact(r.low)) : "<span class=\"op-no\">not listed</span>"
+    // Under 40% of market is an empty box or a loose accessory filed under the
+    // sealed product ($4.99 against $129.14), so it is not printed as a price
+    // for one. Same threshold as the set guides' "Cheapest listing" line.
+    typeof r.low === "number" && (!r.market || r.low / r.market >= 0.4)
+      ? esc(moneyExact(r.low))
+      : `<span class="op-no">${typeof r.low === "number" ? "unclear" : "not listed"}</span>`
   }</td><td>${typeof r.listings === "number" ? r.listings : `<span class="op-no">not listed</span>`}</td></tr>`).join("\n")}
           </tbody>
         </table>

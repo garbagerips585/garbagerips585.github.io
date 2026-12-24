@@ -29,6 +29,7 @@
 .tp-s{margin-top:var(--s6);scroll-margin-top:calc(var(--bar-h,60px) + var(--s5))}
 .tp-s > p{max-width:44em;line-height:1.6}
 .tp-s > p + p{margin-top:var(--s3)}
+.tp-s > figure + p{margin-top:var(--s4)}
 .tp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:var(--s5) 0 0}
 .tp-jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s3);
   border:1px solid var(--hair);border-radius:var(--r-pill);background:var(--card);color:inherit;
@@ -62,8 +63,9 @@
 .tb-p text{fill:var(--on-accent)}
 .tb-d rect{stroke-dasharray:3 2}
 .tb-h{font:700 6px var(--mono);fill:var(--ink);letter-spacing:.1em}
-.tb-div{stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3;opacity:.5}
-.tb-k{font:400 5px var(--mono);fill:var(--ink-2)}
+.tb-2{display:grid;gap:var(--s4)}
+@media(min-width:640px){.tb-2{grid-template-columns:1fr 1fr}}
+.tb-k{font:400 6px var(--mono);fill:var(--ink-2)}
 .ff{width:100%;height:auto;display:block;background:var(--paper-2);border-radius:8px;padding:6px 0}
 .ff-n{font:700 9px var(--mono);fill:var(--ink)}
 .ff-ax{font:700 9px var(--mono);fill:var(--gold-deep);letter-spacing:.04em}
@@ -331,27 +333,25 @@
         <p>The cards themselves are their own thing too. Pocket's expansions carry their own codes, many of its
           cards have never been printed on cardboard, and none of them are in our set guides.</p>
         <figure class="tp-fig">
-          <svg class="tb" viewBox="0 0 300 148" role="img"
-  aria-label="The two games side by side. With physical cards you have one Active Pokemon, a Bench of up to 5, 6 Prize cards set aside and Energy cards in your 60 card deck. In Pokemon TCG Pocket you have one Active Pokemon, a smaller Bench, three points to win instead of Prize cards, and an Energy Zone that hands you one Energy a turn instead of Energy cards.">
+          <div class="tb-2"><div><svg class="tb" viewBox="0 0 148 96" role="img"
+  aria-label="With physical cards you have one Active Pokemon, a Bench of up to 5, 6 Prize cards set aside and Energy cards in your 60 card deck.">
   <text class="tb-h" x="74" y="9" text-anchor="middle">WITH YOUR CARDS</text>
   <g class="tb-s "><rect x="8" y="14" width="24" height="16" rx="3"/><text x="20" y="24.2" text-anchor="middle">Bench</text></g><g class="tb-s "><rect x="35" y="14" width="24" height="16" rx="3"/><text x="47" y="24.2" text-anchor="middle">Bench</text></g><g class="tb-s "><rect x="62" y="14" width="24" height="16" rx="3"/><text x="74" y="24.2" text-anchor="middle">Bench</text></g><g class="tb-s "><rect x="89" y="14" width="24" height="16" rx="3"/><text x="101" y="24.2" text-anchor="middle">Bench</text></g><g class="tb-s "><rect x="116" y="14" width="24" height="16" rx="3"/><text x="128" y="24.2" text-anchor="middle">Bench</text></g>
   <g class="tb-s tb-a"><rect x="52" y="36" width="44" height="20" rx="3"/><text x="74" y="48.2" text-anchor="middle">ACTIVE</text></g>
   <g class="tb-s tb-p"><rect x="8" y="62" width="60" height="16" rx="3"/><text x="38" y="72.2" text-anchor="middle">Prizes x6</text></g>
   <g class="tb-s tb-d"><rect x="76" y="62" width="64" height="16" rx="3"/><text x="108" y="72.2" text-anchor="middle">Deck + Energy</text></g>
-  <text class="tb-k" x="74" y="94" text-anchor="middle">60 cards. Energy cards live in the deck.</text>
-  <text class="tb-k" x="74" y="105" text-anchor="middle">Take all 6 of your Prizes to win.</text>
-  <text class="tb-k" x="74" y="116" text-anchor="middle">Up to 5 on the Bench.</text>
-  <line class="tb-div" x1="150" y1="4" x2="150" y2="126"/>
+  <text class="tb-k" x="74" y="91" text-anchor="middle">60 card deck</text>
+</svg></div>
+  <div><svg class="tb" viewBox="152 0 148 96" role="img"
+  aria-label="In Pokemon TCG Pocket you have one Active Pokemon, a smaller Bench, three points to win instead of Prize cards, and an Energy Zone that hands you one Energy a turn instead of Energy cards.">
   <text class="tb-h" x="226" y="9" text-anchor="middle">IN POCKET</text>
   <g class="tb-s "><rect x="160" y="14" width="132" height="16" rx="3"/><text x="226" y="24.2" text-anchor="middle">Bench, smaller</text></g>
   <g class="tb-s tb-a"><rect x="204" y="36" width="44" height="20" rx="3"/><text x="226" y="48.2" text-anchor="middle">ACTIVE</text></g>
   <g class="tb-s tb-p"><rect x="160" y="62" width="60" height="16" rx="3"/><text x="190" y="72.2" text-anchor="middle">3 points</text></g>
   <g class="tb-s tb-d"><rect x="228" y="62" width="64" height="16" rx="3"/><text x="260" y="72.2" text-anchor="middle">Energy Zone</text></g>
-  <text class="tb-k" x="226" y="94" text-anchor="middle">20 cards. No Energy cards at all.</text>
-  <text class="tb-k" x="226" y="105" text-anchor="middle">Three points to win. No Prize cards.</text>
-  <text class="tb-k" x="226" y="116" text-anchor="middle">The Bench holds fewer.</text>
-</svg>
-          <figcaption>The same game shape with different furniture. The left half is the one your cards play.</figcaption>
+  <text class="tb-k" x="226" y="91" text-anchor="middle">20 card deck</text>
+</svg></div></div>
+          <figcaption>The same game shape with different furniture.</figcaption>
         </figure>
         <p>So it teaches you the shape and not the numbers, and the numbers are what somebody corrects you on.
           When you want the real ones, <a href="/how-to-play.html">the rules of the game you play with actual

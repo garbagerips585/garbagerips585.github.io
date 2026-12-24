@@ -178,18 +178,18 @@ function layerDiagram() {
       <rect x="20" y="46" width="120" height="9" fill="#22384F"/>
       <rect x="20" y="55" width="120" height="12" fill="#F1EDD2" stroke="#22384F" stroke-width="2"/>
       <text x="150" y="43" class="fk-note">front</text>
-      <text x="150" y="53" class="fk-note">black core</text>
+      <text x="150" y="53" class="fk-note">core</text>
       <text x="150" y="65" class="fk-note">back</text>
     </g>
     <g>
       <rect x="180" y="40" width="110" height="20" fill="#F1EDD2" stroke="#22384F" stroke-width="2"/>
-      <text x="235" y="75" class="fk-note" text-anchor="middle">one layer, no core</text>
+      <text x="235" y="32" class="fk-note" text-anchor="middle">one layer, no core</text>
     </g>
     <g stroke="#F5A62B" stroke-width="3" stroke-linecap="round">
       <path d="M40 118 L40 80"/><path d="M70 118 L70 80"/><path d="M110 118 L110 80"/>
     </g>
     <g stroke="#F5A62B" stroke-width="3" stroke-linecap="round" opacity=".95">
-      <path d="M200 118 L200 34"/><path d="M235 118 L235 34"/><path d="M270 118 L270 34"/>
+      <path d="M200 118 L200 40"/><path d="M235 118 L235 40"/><path d="M270 118 L270 40"/>
     </g>
     <text x="80" y="138" class="fk-cap" text-anchor="middle">light stops</text>
     <text x="240" y="138" class="fk-cap" text-anchor="middle">light passes through</text>
@@ -274,13 +274,15 @@ function rosetteDiagram() {
  * nothing showed WHERE on the card each one happens. Numbers match the test
  * numbers below it.
  *
- * THE COUNT IN THE aria-label IS PASSED IN, not written down. It read "each of
- * the eight checks" as a literal on a page that computes d.tests.length for its
- * own <title>, its <h2> and its meta description, so the one figure a sighted
- * reader never sees was the one figure that would have gone stale silently the
- * first time a ninth test was added to data/fakes.json.
+ * EVERY NUMBER IS LOOKED UP BY TEST ID. They were typed by hand and seven of
+ * the eight pointed at the wrong test by 24 December 2026.
  */
-function anatomyDiagram(nTests) {
+const nth = (id) => {
+  const i = d.tests.findIndex((t) => t.id === id);
+  if (i < 0) throw new Error(`build-fakes: no test "${id}" in data/fakes.json`);
+  return i + 1;
+};
+function anatomyDiagram() {
   // THE CALLOUTS ARE THE HALF OF THIS FIGURE WITH NO PLATE UNDER IT. The card
   // below keeps its navy ink because it is drawn on its own yellow, blue and
   // cream; the leader line and the numbered disc sit on the bare figure slab,
@@ -296,7 +298,7 @@ function anatomyDiagram(nTests) {
       <text x="${tx}" y="${ty + 22}" text-anchor="middle" class="fk-cap">${label}</text>
     </g>`;
   return `<figure class="fk-fig fk-fig-wide">
-  <svg viewBox="0 0 420 300" role="img" aria-label="Diagram of a card showing where each of the ${nTests} checks is made">
+  <svg viewBox="0 0 420 300" role="img" aria-label="Diagram of a card marking where the numbered tests below are made">
     <rect x="120" y="30" width="180" height="250" rx="10" fill="#F5C518" stroke="#22384F" stroke-width="3"/>
     <rect x="132" y="42" width="156" height="120" rx="4" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
     <text x="210" y="106" text-anchor="middle" class="fk-cap fk-cap-in">artwork</text>
@@ -308,16 +310,15 @@ function anatomyDiagram(nTests) {
       <rect x="140" y="204" width="100" height="3" rx="1.5" opacity=".35"/>
     </g>
     <rect x="132" y="252" width="120" height="4" rx="2" fill="#22384F" opacity=".45"/>
-    ${call(4, 126, 50, 46, 50, "border: print")}
-    ${call(3, 200, 100, 46, 130, "art: texture")}
-    ${call(5, 150, 182, 46, 214, "energy symbols")}
-    ${call(5, 190, 205, 46, 262, "small text")}
-    ${call(2, 300, 155, 374, 92, "edge: core")}
-    ${call(1, 296, 60, 374, 40, "light through")}
-    ${call(7, 296, 250, 374, 214, "weight")}
-    ${call(6, 210, 278, 374, 268, "the back")}
+    ${call(nth("print"), 126, 50, 46, 50, "border: print")}
+    ${call(nth("texture"), 200, 100, 46, 130, "art: texture")}
+    ${call(nth("energy"), 150, 182, 46, 214, "energy symbols")}
+    ${call(nth("energy"), 190, 205, 46, 262, "small text")}
+    ${call(nth("edge"), 300, 155, 374, 92, "edge: core")}
+    ${call(nth("weight"), 296, 250, 374, 180, "weight")}
+    ${call(nth("back"), 210, 278, 374, 262, "the back")}
   </svg>
-  <figcaption>Every check, and where on the card it happens. A schematic, not a real card: the numbers match the tests below.</figcaption>
+  <figcaption>Where on the card to look. A schematic, not a real card: the numbers match the tests below. Tests ${nth("scan")} and ${nth("read")} take in the whole card, so they have no marker.</figcaption>
 </figure>`;
 }
 
@@ -417,7 +418,7 @@ function sealedDiagram() {
     return d;
   };
   return `<figure class="fk-fig fk-fig-wide">
-  <svg viewBox="0 0 560 170" role="img" aria-label="A real booster pack seal, flat and tight, against a fake one with a wavy seal and loose cards">
+  <svg class="fk-pack" viewBox="0 0 560 170" role="img" aria-label="A real booster pack seal, flat and tight, against a fake one with a wavy seal and loose cards">
     <text x="140" y="18" text-anchor="middle" class="fk-lbl">REAL</text>
     <rect x="24" y="30" width="232" height="110" rx="4" fill="#F1EDD2" stroke="#22384F" stroke-width="3"/>
     <line x1="24" y1="46" x2="256" y2="46" stroke="#22384F" stroke-width="2"/>
@@ -430,7 +431,7 @@ function sealedDiagram() {
     <rect x="304" y="30" width="232" height="110" rx="4" fill="#F1EDD2" stroke="#22384F" stroke-width="3"/>
     <g transform="translate(280,0)"><path d="${zig(46)}" fill="none" stroke="#22384F" stroke-width="2"/></g>
     <g transform="translate(280,0)"><path d="${zig(124)}" fill="none" stroke="#22384F" stroke-width="2"/></g>
-    <rect x="336" y="66" width="150" height="40" rx="3" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
+    <rect x="332" y="66" width="176" height="40" rx="3" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
     <text x="420" y="90" text-anchor="middle" class="fk-cap fk-cap-in">loose, room to move</text>
     <text x="420" y="158" text-anchor="middle" class="fk-cap">seal ribbed or wavy</text>
   </svg>
@@ -548,6 +549,8 @@ ${STYLES}
    file covers at DPR2 with room to spare, and it is what sizes="280px" says. */
 .fk-fig.fk-photo img{max-width:280px;margin-inline:0}
 .fk-fig.fk-photo{max-width:44em}
+/* 560 units across a phone drew 9 unit type at under 6px. */
+@media(max-width:640px){.fk-pack .fk-cap{font-size:14px}.fk-pack .fk-lbl{font-size:16px}}
 .fk-fig.fk-photo figcaption{margin-top:var(--s2);font-size:var(--t-micro);color:var(--ink-2);
   line-height:1.5;max-width:40em}
 .fk-fig.fk-photo figcaption b{color:var(--ink)}
@@ -676,8 +679,8 @@ ${MENU}
 <section class="tight">
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>The checks</p>
-    <h2>${d.tests.length} tests, <span class="hl">hardest first</span></h2>
-    ${anatomyDiagram(d.tests.length)}
+    <h2>${d.tests.length} tests, <span class="hl">best first</span></h2>
+    ${anatomyDiagram()}
 ${d.tests.map(testCard).join("\n")}
   </div>
 </section>

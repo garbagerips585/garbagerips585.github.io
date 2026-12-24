@@ -435,7 +435,7 @@ const slabDiagram = () => `<figure class="gloss-fig is-diagram">
                    #0E6E96 and #D9482B. -->
               <rect x="6" y="6" width="208" height="288" rx="10" fill="#E6E4DD" stroke="#111111" stroke-width="3"/>
               <rect x="14" y="14" width="192" height="272" rx="7" fill="none" stroke="#767676" stroke-width="1.5" stroke-dasharray="4 4"/>
-              <rect x="24" y="26" width="172" height="58" rx="4" fill="#F4F3EF" stroke="#111111" stroke-width="2"/>
+              <rect x="24" y="24" width="172" height="76" rx="4" fill="#F4F3EF" stroke="#111111" stroke-width="2"/>
               <!-- All the small type in here was #5A6150, the olive meant for the
                    cream page. On the slab's own fills it measured 2.79:1 (CARD NAME
                    & SET), 3.11:1 (the sealed-edge line) and 4.10:1 (GRADE), all under
@@ -444,7 +444,7 @@ const slabDiagram = () => `<figure class="gloss-fig is-diagram">
                    and measures 14.84:1 on the worst of these fills now.
                    The 7px labels also go to 8px: the viewBox is 220 wide and renders
                    at 132px, so 7px in the box is about 4.2 real pixels. -->
-              <text x="34" y="46" font-family="monospace" font-size="9" fill="#111111">CARD NAME &amp; SET</text>
+              <text x="34" y="43" font-family="monospace" font-size="15" fill="#111111">CARD NAME &amp; SET</text>
               ${/* GEM MT 10, NOT "MINT 10", AND THE OLD LABEL WAS A REAL ERROR.
                     PSA prints GEM MT on a 10 and MINT on a NINE, so this diagram
                     was showing a beginner a grade label that PSA has never
@@ -452,15 +452,14 @@ const slabDiagram = () => `<figure class="gloss-fig is-diagram">
                     because "a beginner cannot tell when a guide is wrong".
                     Caught 24 August 2026 while sourcing a photograph to replace
                     this schematic. */ ""}
-              <text x="34" y="72" font-family="monospace" font-size="22" font-weight="bold" fill="#111111">GEM MT 10</text>
-              <text x="150" y="72" font-family="monospace" font-size="8" fill="#111111">GRADE</text>
-              <text x="34" y="83" font-family="monospace" font-size="8" fill="#111111">CERT 000000000</text>
-              <rect x="34" y="96" width="152" height="176" rx="4" fill="#F1EFE8" stroke="#5B5B5B" stroke-width="2"/>
-              <text x="110" y="190" font-family="monospace" font-size="9" fill="#5B5B5B" text-anchor="middle">the card, sealed inside</text>
+              <text x="34" y="69" font-family="monospace" font-size="22" font-weight="bold" fill="#111111">GEM MT 10</text>
+              <text x="34" y="91" font-family="monospace" font-size="15" fill="#111111">CERT 000000000</text>
+              <rect x="34" y="108" width="152" height="168" rx="4" fill="#F1EFE8" stroke="#5B5B5B" stroke-width="2"/>
+              <text x="110" y="188" font-family="monospace" font-size="15" fill="#5B5B5B" text-anchor="middle">the card,</text>
+              <text x="110" y="208" font-family="monospace" font-size="15" fill="#5B5B5B" text-anchor="middle">sealed inside</text>
               <path d="M6 150 L14 150 M206 150 L214 150" stroke="#405D49" stroke-width="3"/>
-              <text x="110" y="292" font-family="monospace" font-size="8" fill="#111111" text-anchor="middle">sealed edge: opening it voids the grade</text>
             </svg>
-            <figcaption>A schematic, not a photo of a real slab</figcaption>
+            <figcaption>A schematic, not a photo of a real slab. Opening the sealed edge voids the grade.</figcaption>
           </figure>`;
 
 const slangCard = (s) => {
@@ -686,7 +685,7 @@ const style = `
 }
 .rr-chase{font:700 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;
   background:var(--mustard);border:1px solid var(--gold-deep);color:var(--on-accent);
-  padding:4px 7px;border-radius:var(--r-pill);vertical-align:middle}
+  padding:4px 7px;border-radius:var(--r-pill);vertical-align:middle;display:inline-block;margin:3px 0}
 /* --on-accent, not --ink, for the same reason .tip carries it: this is a
    filled accent pill and --mustard is light. --ink measured 1.99:1 on it,
    --on-accent measures 7.22:1, and at 9px this is small text needing 4.5. */

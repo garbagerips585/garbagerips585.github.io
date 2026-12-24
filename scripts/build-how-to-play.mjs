@@ -169,7 +169,7 @@ const slot = (x, y, w, h, label, cls = "") =>
   `<g class="bd-s ${cls}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4"/>` +
   `<text x="${x + w / 2}" y="${y + h / 2 + 3.5}" text-anchor="middle">${label}</text></g>`;
 
-const BOARD = `<svg class="bd" viewBox="0 0 300 214" role="img"
+const BOARD = `<svg class="bd" viewBox="0 0 300 176" role="img"
   aria-label="A Pokemon card game table. Each player has an Active Pokemon in the middle, a Bench of up to five Pokemon behind it, their own deck and discard pile to one side, and their own six Prize cards to the other.">
   <text class="bd-h" x="150" y="10" text-anchor="middle">YOUR OPPONENT</text>
   ${[0, 1, 2, 3, 4].map((i) => slot(64 + i * 35, 16, 30, 22, "Bench")).join("")}
@@ -185,9 +185,6 @@ const BOARD = `<svg class="bd" viewBox="0 0 300 214" role="img"
   ${slot(6, 132, 52, 22, "Prizes x6", "bd-p")}
   ${slot(242, 132, 52, 22, "Deck", "bd-d")}
   <text class="bd-h" x="150" y="170" text-anchor="middle">YOU</text>
-  <text class="bd-k" x="150" y="186" text-anchor="middle">Only the Active Pokemon can attack. The Bench waits.</text>
-  <text class="bd-k" x="150" y="199" text-anchor="middle">The Prize cards you take are your OWN six,</text>
-  <text class="bd-k" x="150" y="209" text-anchor="middle">and you do not know what they are until you take them.</text>
 </svg>`;
 
 // The labelled card. Real scan, never a drawing: the whole point is that the
@@ -465,7 +462,7 @@ const style = `
 .hp-fig figcaption{margin-top:var(--s2);font-size:var(--t-micro);color:var(--ink-2);line-height:1.5}
 .bd{width:100%;height:auto;display:block;background:var(--paper-2);border-radius:8px;padding:6px 0}
 .bd-s rect{fill:var(--card);stroke:var(--ink);stroke-width:1}
-.bd-s text{font:700 5px var(--mono);fill:var(--ink-2);letter-spacing:.04em}
+.bd-s text{font:700 8px var(--mono);fill:var(--ink-2);letter-spacing:0}
 /* THE TWO FILLED SLOTS TAKE INK MEANT FOR AN ACCENT, WHICH IS NOT --ink. Both
    labels were written when --mustard and --gold were yellows and the page's ink
    was #111111. Both tokens are teals now (#70B5D9 and #609CBB) and --ink is
@@ -473,17 +470,16 @@ const style = `
    brown #2A2005 that happened to survive at 5.33 by accident rather than by
    rule. var(--on-accent) is the token for exactly this job: 7.22:1 on --mustard
    and 5.41:1 on --gold, and it follows the palette if the accents move again.
-   Both are 5px type in a 300 unit box, which renders near 6px on a phone, so
+   Both are 8px type in a 300 unit box, which renders near 9px on a phone, so
    the 4.5:1 gate is the one that applies. */
 .bd-a rect{fill:var(--mustard);stroke-width:1.6}
 .bd-a text{fill:var(--on-accent)}
 .bd-p rect{fill:var(--gold);stroke-width:1.6}
 .bd-p text{fill:var(--on-accent)}
 .bd-d rect{stroke-dasharray:3 2}
-.bd-h{font:700 6px var(--mono);fill:var(--ink);letter-spacing:.1em}
+.bd-h{font:700 8.5px var(--mono);fill:var(--ink);letter-spacing:.1em}
 .bd-net{stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3;opacity:.5}
-.bd-net-t{font:400 4.6px var(--mono);fill:var(--ink-2)}
-.bd-k{font:400 5px var(--mono);fill:var(--ink-2)}
+.bd-net-t{font:400 8px var(--mono);fill:var(--ink-2)}
 /* 190px WAS TOO NARROW ONCE THE CARD CARRIED CALLOUTS ON IT, and this is the
    only reason it moved. The chips are drawn in the card's own 245 unit space,
    so their rendered size is whatever the column is divided by 245: at 190px a
@@ -733,8 +729,8 @@ ${(setup.steps || []).map((s) => `          <li>${esc(s.plain)}</li>`).join("\n"
         </ol>
         <figure class="hp-fig">
           ${BOARD}
-          <figcaption>The table once both players have set up. Five is the hard limit on the Bench, and you always
-            have exactly one Active Pokemon.</figcaption>
+          <figcaption>The table once both players have set up. Five is the hard limit on the Bench, and only your one
+            Active Pokemon can attack. The Prize cards you take are your own six, unseen until you take them.</figcaption>
         </figure>
         <div class="hp-call">
           <b>No Basic Pokemon in your seven?</b>

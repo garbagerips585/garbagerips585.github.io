@@ -35,6 +35,7 @@
   padding:var(--s5);margin-top:var(--s4)}.fk-see-h{font:400 var(--t-m)/1.2 var(--display)}.fk-see-list{list-style:none;display:grid;gap:var(--s3);margin-top:var(--s4)}@media(min-width:820px){.fk-see-list{grid-template-columns:repeat(3,1fr)}}</style>
 <style>.fk-fig.fk-photo img{max-width:280px;margin-inline:0}
 .fk-fig.fk-photo{max-width:44em}
+@media(max-width:640px){.fk-pack .fk-cap{font-size:14px}.fk-pack .fk-lbl{font-size:16px}}
 .fk-fig.fk-photo figcaption{margin-top:var(--s2);font-size:var(--t-micro);color:var(--ink-2);
   line-height:1.5;max-width:40em}
 .fk-fig.fk-photo figcaption b{color:var(--ink)}
@@ -234,9 +235,9 @@
 <section class="tight">
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>The checks</p>
-    <h2>8 tests, <span class="hl">hardest first</span></h2>
+    <h2>8 tests, <span class="hl">best first</span></h2>
     <figure class="fk-fig fk-fig-wide">
-  <svg viewBox="0 0 420 300" role="img" aria-label="Diagram of a card showing where each of the 8 checks is made">
+  <svg viewBox="0 0 420 300" role="img" aria-label="Diagram of a card marking where the numbered tests below are made">
     <rect x="120" y="30" width="180" height="250" rx="10" fill="#F5C518" stroke="#22384F" stroke-width="3"/>
     <rect x="132" y="42" width="156" height="120" rx="4" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
     <text x="210" y="106" text-anchor="middle" class="fk-cap fk-cap-in">artwork</text>
@@ -252,7 +253,7 @@
     <g class="fk-call">
       <line x1="126" y1="50" x2="46" y2="50" stroke-width="1.5" stroke-dasharray="3 3"/>
       <circle cx="46" cy="50" r="10"/>
-      <text x="46" y="53.5" text-anchor="middle" class="fk-num">4</text>
+      <text x="46" y="53.5" text-anchor="middle" class="fk-num">5</text>
       <text x="46" y="72" text-anchor="middle" class="fk-cap">border: print</text>
     </g>
     
@@ -266,46 +267,39 @@
     <g class="fk-call">
       <line x1="150" y1="182" x2="46" y2="214" stroke-width="1.5" stroke-dasharray="3 3"/>
       <circle cx="46" cy="214" r="10"/>
-      <text x="46" y="217.5" text-anchor="middle" class="fk-num">5</text>
+      <text x="46" y="217.5" text-anchor="middle" class="fk-num">6</text>
       <text x="46" y="236" text-anchor="middle" class="fk-cap">energy symbols</text>
     </g>
     
     <g class="fk-call">
       <line x1="190" y1="205" x2="46" y2="262" stroke-width="1.5" stroke-dasharray="3 3"/>
       <circle cx="46" cy="262" r="10"/>
-      <text x="46" y="265.5" text-anchor="middle" class="fk-num">5</text>
+      <text x="46" y="265.5" text-anchor="middle" class="fk-num">6</text>
       <text x="46" y="284" text-anchor="middle" class="fk-cap">small text</text>
     </g>
     
     <g class="fk-call">
       <line x1="300" y1="155" x2="374" y2="92" stroke-width="1.5" stroke-dasharray="3 3"/>
       <circle cx="374" cy="92" r="10"/>
-      <text x="374" y="95.5" text-anchor="middle" class="fk-num">2</text>
+      <text x="374" y="95.5" text-anchor="middle" class="fk-num">4</text>
       <text x="374" y="114" text-anchor="middle" class="fk-cap">edge: core</text>
     </g>
     
     <g class="fk-call">
-      <line x1="296" y1="60" x2="374" y2="40" stroke-width="1.5" stroke-dasharray="3 3"/>
-      <circle cx="374" cy="40" r="10"/>
-      <text x="374" y="43.5" text-anchor="middle" class="fk-num">1</text>
-      <text x="374" y="62" text-anchor="middle" class="fk-cap">light through</text>
+      <line x1="296" y1="250" x2="374" y2="180" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="374" cy="180" r="10"/>
+      <text x="374" y="183.5" text-anchor="middle" class="fk-num">8</text>
+      <text x="374" y="202" text-anchor="middle" class="fk-cap">weight</text>
     </g>
     
     <g class="fk-call">
-      <line x1="296" y1="250" x2="374" y2="214" stroke-width="1.5" stroke-dasharray="3 3"/>
-      <circle cx="374" cy="214" r="10"/>
-      <text x="374" y="217.5" text-anchor="middle" class="fk-num">7</text>
-      <text x="374" y="236" text-anchor="middle" class="fk-cap">weight</text>
-    </g>
-    
-    <g class="fk-call">
-      <line x1="210" y1="278" x2="374" y2="268" stroke-width="1.5" stroke-dasharray="3 3"/>
-      <circle cx="374" cy="268" r="10"/>
-      <text x="374" y="271.5" text-anchor="middle" class="fk-num">6</text>
-      <text x="374" y="290" text-anchor="middle" class="fk-cap">the back</text>
+      <line x1="210" y1="278" x2="374" y2="262" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="374" cy="262" r="10"/>
+      <text x="374" y="265.5" text-anchor="middle" class="fk-num">1</text>
+      <text x="374" y="284" text-anchor="middle" class="fk-cap">the back</text>
     </g>
   </svg>
-  <figcaption>Every check, and where on the card it happens. A schematic, not a real card: the numbers match the tests below.</figcaption>
+  <figcaption>Where on the card to look. A schematic, not a real card: the numbers match the tests below. Tests 2 and 7 take in the whole card, so they have no marker.</figcaption>
 </figure>
       <article class="fk" id="back">
         <div class="fk-head">
@@ -442,18 +436,18 @@
       <rect x="20" y="46" width="120" height="9" fill="#22384F"/>
       <rect x="20" y="55" width="120" height="12" fill="#F1EDD2" stroke="#22384F" stroke-width="2"/>
       <text x="150" y="43" class="fk-note">front</text>
-      <text x="150" y="53" class="fk-note">black core</text>
+      <text x="150" y="53" class="fk-note">core</text>
       <text x="150" y="65" class="fk-note">back</text>
     </g>
     <g>
       <rect x="180" y="40" width="110" height="20" fill="#F1EDD2" stroke="#22384F" stroke-width="2"/>
-      <text x="235" y="75" class="fk-note" text-anchor="middle">one layer, no core</text>
+      <text x="235" y="32" class="fk-note" text-anchor="middle">one layer, no core</text>
     </g>
     <g stroke="#F5A62B" stroke-width="3" stroke-linecap="round">
       <path d="M40 118 L40 80"/><path d="M70 118 L70 80"/><path d="M110 118 L110 80"/>
     </g>
     <g stroke="#F5A62B" stroke-width="3" stroke-linecap="round" opacity=".95">
-      <path d="M200 118 L200 34"/><path d="M235 118 L235 34"/><path d="M270 118 L270 34"/>
+      <path d="M200 118 L200 40"/><path d="M235 118 L235 40"/><path d="M270 118 L270 40"/>
     </g>
     <text x="80" y="138" class="fk-cap" text-anchor="middle">light stops</text>
     <text x="240" y="138" class="fk-cap" text-anchor="middle">light passes through</text>
@@ -620,7 +614,7 @@
     <h2>Sealed product, before you open it</h2>
     <p class="lede" style="max-width:46em">Fake and resealed sealed product is common, and by the time you have opened it you have usually lost. These are the checks worth doing at the table.</p>
     <figure class="fk-fig fk-fig-wide">
-  <svg viewBox="0 0 560 170" role="img" aria-label="A real booster pack seal, flat and tight, against a fake one with a wavy seal and loose cards">
+  <svg class="fk-pack" viewBox="0 0 560 170" role="img" aria-label="A real booster pack seal, flat and tight, against a fake one with a wavy seal and loose cards">
     <text x="140" y="18" text-anchor="middle" class="fk-lbl">REAL</text>
     <rect x="24" y="30" width="232" height="110" rx="4" fill="#F1EDD2" stroke="#22384F" stroke-width="3"/>
     <line x1="24" y1="46" x2="256" y2="46" stroke="#22384F" stroke-width="2"/>
@@ -633,7 +627,7 @@
     <rect x="304" y="30" width="232" height="110" rx="4" fill="#F1EDD2" stroke="#22384F" stroke-width="3"/>
     <g transform="translate(280,0)"><path d="M24 46 L28 43 L32 46 L36 43 L40 46 L44 43 L48 46 L52 43 L56 46 L60 43 L64 46 L68 43 L72 46 L76 43 L80 46 L84 43 L88 46 L92 43 L96 46 L100 43 L104 46 L108 43 L112 46 L116 43 L120 46 L124 43 L128 46 L132 43 L136 46 L140 43 L144 46 L148 43 L152 46 L156 43 L160 46 L164 43 L168 46 L172 43 L176 46 L180 43 L184 46 L188 43 L192 46 L196 43 L200 46 L204 43 L208 46 L212 43 L216 46 L220 43 L224 46 L228 43 L232 46 L236 43 L240 46 L244 43 L248 46 L252 43 L256 46" fill="none" stroke="#22384F" stroke-width="2"/></g>
     <g transform="translate(280,0)"><path d="M24 124 L28 121 L32 124 L36 121 L40 124 L44 121 L48 124 L52 121 L56 124 L60 121 L64 124 L68 121 L72 124 L76 121 L80 124 L84 121 L88 124 L92 121 L96 124 L100 121 L104 124 L108 121 L112 124 L116 121 L120 124 L124 121 L128 124 L132 121 L136 124 L140 121 L144 124 L148 121 L152 124 L156 121 L160 124 L164 121 L168 124 L172 121 L176 124 L180 121 L184 124 L188 121 L192 124 L196 121 L200 124 L204 121 L208 124 L212 121 L216 124 L220 121 L224 124 L228 121 L232 124 L236 121 L240 124 L244 121 L248 124 L252 121 L256 124" fill="none" stroke="#22384F" stroke-width="2"/></g>
-    <rect x="336" y="66" width="150" height="40" rx="3" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
+    <rect x="332" y="66" width="176" height="40" rx="3" fill="#BFD9E8" stroke="#22384F" stroke-width="2"/>
     <text x="420" y="90" text-anchor="middle" class="fk-cap fk-cap-in">loose, room to move</text>
     <text x="420" y="158" text-anchor="middle" class="fk-cap">seal ribbed or wavy</text>
   </svg>

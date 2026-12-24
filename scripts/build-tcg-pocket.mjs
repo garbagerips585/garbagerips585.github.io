@@ -320,30 +320,30 @@ const box = (x, y, w, h, label, cls = "") =>
   `<g class="tb-s ${cls}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>` +
   `<text x="${x + w / 2}" y="${y + h / 2 + 2.2}" text-anchor="middle">${label}</text></g>`;
 
-const BOARDS = `<svg class="tb" viewBox="0 0 300 148" role="img"
-  aria-label="The two games side by side. With physical cards you have one Active Pokemon, a Bench of up to ${esc(BENCH)}, ${esc(PRIZES)} Prize cards set aside and Energy cards in your ${esc(DECK)} card deck. In Pokemon TCG Pocket you have one Active Pokemon, a smaller Bench, three points to win instead of Prize cards, and an Energy Zone that hands you one Energy a turn instead of Energy cards.">
+// TWO DRAWINGS, NOT ONE, so a phone can stack them: side by side in one 300 unit
+// box the labels came out under 6px at 390.
+const BOARDS = `<div class="tb-2"><div><svg class="tb" viewBox="0 0 148 96" role="img"
+  aria-label="With physical cards you have one Active Pokemon, a Bench of up to ${esc(BENCH)}, ${esc(PRIZES)} Prize cards set aside and Energy cards in your ${esc(DECK)} card deck.">
   <text class="tb-h" x="74" y="9" text-anchor="middle">WITH YOUR CARDS</text>
   ${[0, 1, 2, 3, 4].map((i) => box(8 + i * 27, 14, 24, 16, "Bench")).join("")}
   ${box(52, 36, 44, 20, "ACTIVE", "tb-a")}
   ${box(8, 62, 60, 16, `Prizes x${PRIZES}`, "tb-p")}
   ${box(76, 62, 64, 16, "Deck + Energy", "tb-d")}
-  <text class="tb-k" x="74" y="94" text-anchor="middle">${esc(DECK)} cards. Energy cards live in the deck.</text>
-  <text class="tb-k" x="74" y="105" text-anchor="middle">Take all ${esc(PRIZES)} of your Prizes to win.</text>
-  <text class="tb-k" x="74" y="116" text-anchor="middle">Up to ${esc(BENCH)} on the Bench.</text>
-  <line class="tb-div" x1="150" y1="4" x2="150" y2="126"/>
+  <text class="tb-k" x="74" y="91" text-anchor="middle">${esc(DECK)} card deck</text>
+</svg></div>
+  <div><svg class="tb" viewBox="152 0 148 96" role="img"
+  aria-label="In Pokemon TCG Pocket you have one Active Pokemon, a smaller Bench, three points to win instead of Prize cards, and an Energy Zone that hands you one Energy a turn instead of Energy cards.">
   <text class="tb-h" x="226" y="9" text-anchor="middle">IN POCKET</text>
   ${box(160, 14, 132, 16, "Bench, smaller")}
   ${box(204, 36, 44, 20, "ACTIVE", "tb-a")}
   ${box(160, 62, 60, 16, "3 points", "tb-p")}
   ${box(228, 62, 64, 16, "Energy Zone", "tb-d")}
-  <text class="tb-k" x="226" y="94" text-anchor="middle">${esc(POCKET_DECK)} cards. No Energy cards at all.</text>
-  <text class="tb-k" x="226" y="105" text-anchor="middle">Three points to win. No Prize cards.</text>
-  <text class="tb-k" x="226" y="116" text-anchor="middle">The Bench holds fewer.</text>
-</svg>`;
+  <text class="tb-k" x="226" y="91" text-anchor="middle">${esc(POCKET_DECK)} card deck</text>
+</svg></div></div>`;
 // The diagram used to caption itself here, one line above the <figcaption> that
 // says the same thing again in different words ("Same shape, different numbers.
 // The left one is the game your cards play." over "The same game shape with
-// different furniture. The left half is the one your cards play."). A reader
+// different furniture."). A reader
 // gets the sentence twice. The sibling diagram on /tcg-live.html carries a
 // figcaption and no in-image footer, so that is the shape both pages now use.
 // Nothing is lost for a screen reader either: the <svg> is role="img" with its
@@ -408,6 +408,7 @@ const style = `
 .tp-s{margin-top:var(--s6);scroll-margin-top:calc(var(--bar-h,60px) + var(--s5))}
 .tp-s > p{max-width:44em;line-height:1.6}
 .tp-s > p + p{margin-top:var(--s3)}
+.tp-s > figure + p{margin-top:var(--s4)}
 .tp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:var(--s5) 0 0}
 /* min-height 44, not 40. WCAG 2.5.5 asks for 44x44 and these chips are the
    page's primary navigation on a phone: they are the only way to reach a
@@ -477,8 +478,9 @@ const style = `
 .tb-p text{fill:var(--on-accent)}
 .tb-d rect{stroke-dasharray:3 2}
 .tb-h{font:700 6px var(--mono);fill:var(--ink);letter-spacing:.1em}
-.tb-div{stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3;opacity:.5}
-.tb-k{font:400 5px var(--mono);fill:var(--ink-2)}
+.tb-2{display:grid;gap:var(--s4)}
+@media(min-width:640px){.tb-2{grid-template-columns:1fr 1fr}}
+.tb-k{font:400 6px var(--mono);fill:var(--ink-2)}
 /* THE FIRST FORTNIGHT. Type is 9 viewBox units in a 300 unit box, which the
    figure renders at about 366px on a 390px phone, so those land near 11 real
    pixels. The board diagram above runs 5 and 6 units, which is 6 and 7, and
@@ -645,7 +647,7 @@ const body = `
           cards have never been printed on cardboard, and none of them are in our set guides.</p>
         <figure class="tp-fig">
           ${BOARDS}
-          <figcaption>The same game shape with different furniture. The left half is the one your cards play.</figcaption>
+          <figcaption>The same game shape with different furniture.</figcaption>
         </figure>
         <p>So it teaches you the shape and not the numbers, and the numbers are what somebody corrects you on.
           When you want the real ones, <a href="/how-to-play.html">the rules of the game you play with actual

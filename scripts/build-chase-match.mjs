@@ -430,7 +430,7 @@ import { strip as miniCSS } from "./build-css.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 const desc =
-  "A memory game played with the 100 most valuable ungraded Pokemon cards. Flip two, match the card, and find out what you just paired up.";
+  "A memory game played with the most valuable ungraded Pokemon cards. Flip two, match the card, and find out what you just paired up.";
 
 // ---------------------------------------------------------------------------
 // THE POOL
