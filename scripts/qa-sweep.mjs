@@ -70,6 +70,14 @@ const BASE = arg("--base", "").replace(/\/$/, "");
 // 4,600 renders and outlasts a one hour job, so it is run as parallel batches
 // (--only), and two batches on one port kill each other's browser.
 const CDP = Number(arg("--cdp", "9333"));
+// A --base on this machine is a local copy, not somebody else's CDN, so it gets
+// the local settle times.
+const REMOTE = !!BASE && !/^https?:\/\/(127\.0\.0\.1|localhost)(:|$)/.test(BASE);
+// --tabs <n>: pages open at once in the one Chrome. The waits are mostly idle, so
+// four tabs finish in about a quarter of the time. Keep it at 1 for a live site.
+const TABS = Math.max(1, Number(arg("--tabs", "1")));
+// --out <file>: where the full JSON goes, so parallel batches keep their own.
+const OUT = arg("--out", join(ROOT, ".cache/qa-sweep.json"));
 const ORIGIN = BASE || `http://127.0.0.1:${PORT}`;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -194,6 +202,10 @@ function pageError(m) {
     const d = m.params.exceptionDetails;
     return String(d.exception?.description || d.text).split("\n").slice(0, 2).join(" ").slice(0, 220);
   }
+  // A failed request to our own host is a broken file. Other hosts are left to the
+  // image check, since a card scan host answering 404 is handled by a fallback.
+  if (m.method === "Network.responseReceived" && m.params.response.status >= 400 && m.params.response.url.startsWith(ORIGIN))
+    return `HTTP ${m.params.response.status} ${m.params.response.url.slice(ORIGIN.length)}`;
   if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error")
     return "console.error: " + m.params.args.map((a) => a.value ?? a.description).join(" ").slice(0, 200);
   return null;
@@ -444,43 +456,60 @@ async function main() {
     try { if ((await fetch(`${ORIGIN}/index.html`)).ok) break; } catch {}
     await sleep(100);
   }
-  if (BASE) console.log(`sweeping the DEPLOYED site at ${BASE}, not public/`);
+  if (REMOTE) console.log(`sweeping the DEPLOYED site at ${BASE}, not public/`);
   const wsUrl = await startChrome();
   const browser = cdp(wsUrl);
   await browser.ready;
 
+  const list = await pages();
+  const results = [];
+  let n = 0;
+  // Events carry the tab they came from, so an error is charged to its own page.
+  const handlers = new Map();
+  browser.onEvent = (m) => handlers.get(m.sessionId)?.(m);
+  const queue = list.flatMap((path) => WIDTHS.map((width) => ({ path, width })));
+
+  const worker = async () => {
   const { targetId } = await browser.send("Target.createTarget", { url: "about:blank" });
   const { sessionId } = await browser.send("Target.attachToTarget", { targetId, flatten: true });
   const send = (m, p) => browser.send(m, p, sessionId);
   await send("Page.enable");
   await send("Runtime.enable");
-  await send("Log.enable");
+  await send("Network.enable");
 
-  const list = await pages();
-  const results = [];
-  let n = 0;
+  // Polls the page instead of sleeping a fixed time: quick pages finish quickly
+  // and a slow one is not read half loaded.
+  const until = async (expression, max) => {
+    for (const end = Date.now() + max; Date.now() < end; await sleep(60)) {
+      const v = await send("Runtime.evaluate", { expression, returnByValue: true }).catch(() => null);
+      if (v?.result?.value === true) return;
+    }
+  };
 
-  for (const path of list) {
-    for (const width of WIDTHS) {
+  for (let job; (job = queue.shift()); ) {
+      try {
+      const { path, width } = job;
       await send("Emulation.setDeviceMetricsOverride", {
         width, height: 900, deviceScaleFactor: 1, mobile: width <= 500,
       });
       const errors = [];
       // Console and network failures are collected per page load.
-      browser.onEvent = (m) => {
+      handlers.set(sessionId, (m) => {
         const e = pageError(m);
         if (e) errors.push(e);
-      };
+      });
       await send("Page.navigate", { url: `${ORIGIN}${path}` });
       // Settle: load event, then lazy images near the top, then a paint.
       // A remote origin needs longer: these are real round trips to a CDN, and
       // a short settle reports a half-loaded page as a broken one.
-      await sleep((width === WIDTHS[0] ? 700 : 450) + (BASE ? 900 : 0));
+      await until(`document.readyState === "complete" && location.href !== "about:blank"`, 6000);
+      await sleep(REMOTE ? 900 : 200);
       // Force every lazy image to commit so a 404 cannot hide below the fold.
       await send("Runtime.evaluate", {
         expression: `document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager');`,
       });
-      await sleep(500);
+      await until(`[...document.images].every((i) => i.complete)`, REMOTE ? 6000 : 3000);
+      await sleep(150);
       let { result } = await send("Runtime.evaluate", {
         expression: AUDIT, returnByValue: true, awaitPromise: false,
       });
@@ -504,7 +533,7 @@ async function main() {
       if (loaded?.result?.value === false) {
         process.stderr.write(`  retrying ${path}@${width}: no stylesheet, the page did not load\n`);
         await send("Page.navigate", { url: `${ORIGIN}${path}` });
-        await sleep(2500 + (BASE ? 1500 : 0));
+        await sleep(2500 + (REMOTE ? 1500 : 0));
         await send("Runtime.evaluate", {
           expression: `document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager');`,
         });
@@ -516,10 +545,21 @@ async function main() {
       if (result?.value) results.push({ path, width, ...result.value, errors: [...new Set(errors)].map((text) => ({ text })) });
       n++;
       if (n % 25 === 0) process.stderr.write(`  ${n}/${list.length * WIDTHS.length}\n`);
-    }
+      } catch (e) {
+        // A busy machine makes a render time out. Two more tries, then it stops the
+        // run: a page that was never measured must not be reported as clean.
+        job.tries = (job.tries || 0) + 1;
+        if (job.tries > 2) throw new Error(`${job.path}@${job.width}: ${e.message}`);
+        process.stderr.write(`  retrying ${job.path}@${job.width}: ${e.message}\n`);
+        queue.push(job);
+      }
   }
+  };
+  await Promise.all(Array.from({ length: TABS }, worker));
+  // Tabs finish out of order; the report reads in page order.
+  results.sort((x, y) => (x.path < y.path ? -1 : x.path > y.path ? 1 : x.width - y.width));
 
-  await writeFile(join(ROOT, ".cache/qa-sweep.json"), JSON.stringify(results, null, 1));
+  await writeFile(OUT, JSON.stringify(results, null, 1));
   report(results, list.length);
   browser.close();
   server?.kill();

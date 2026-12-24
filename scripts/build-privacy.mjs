@@ -23,9 +23,13 @@
 // out above rather than left implicit. `grep youtube.com/embed` matches 1,100
 // rip pages, which reads exactly like a site full of YouTube iframes reporting
 // every reader to Google. It is the `embedUrl` field of the VideoObject in each
-// page's structured data. There is not one <iframe> on this site. A privacy
-// page that claimed YouTube embeds would have been false in the direction that
-// makes the site look worse, which is still false.
+// page's structured data, and no page ships an <iframe> in its HTML.
+//
+// BUT THE PLAYER MAKES ONE ON A TAP. assets-source/js/packplayer.js builds a
+// youtube-nocookie.com iframe when a pack is opened, which no search of the HTML
+// can see, so this page said "no video embeds anywhere" until 24 December 2026.
+// The same search missed localStorage, which the games keep scores in. Read
+// assets-source/js/ as well as public/ before changing a claim here.
 //
 // IF THE SITE CHANGES, THIS PAGE IS PART OF THE CHANGE. Adding an embed, an ad,
 // a newsletter, a comment box or a third-party font makes a sentence here
@@ -47,7 +51,7 @@ import { GA4_ID } from "../shared/analytics.mjs";
 import { strip as miniCSS } from "./build-css.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const UPDATED = "2026-08-27";
+const UPDATED = "2026-12-24";
 
 /* THE COOKIE NAMES ARE DERIVED FROM THE MEASUREMENT ID, not typed. GA4 names
    its session cookie _ga_<id minus the G- prefix>, so pasting a new id into
@@ -62,7 +66,7 @@ const GA_COOKIES = GA4_ID ? ["_ga", `_ga_${GA4_ID.replace(/^G-/, "")}`] : [];
 const HOSTS = [
   ["assets.tcgdex.net", "Card pictures. TCGdex is the open card database this site reads."],
   ["tcgplayer-cdn.tcgplayer.com", "Card scans for the few cards TCGdex holds no picture of."],
-  ["storage.googleapis.com", "Topps card pictures, on the Topps pages."],
+  ["images.pokemontcg.io", "Card pictures for a few cards from older sets."],
   ["i.ytimg.com", "Thumbnails for the videos, served by YouTube."],
   ["www.googletagmanager.com", "The analytics script itself."],
   ["www.google-analytics.com", "Where that script sends what it counts."],
@@ -126,9 +130,11 @@ const body = `<main id="main" tabindex="-1">
     </div>
 
     <h2>What this site asks you for</h2>
-    <p>Nothing. There are no accounts, no logins, no comment boxes, no newsletter and no forms
-      of any kind. Nothing on this site collects a name, an address or a payment.</p>
-    <p>The one way to send anything is to email the channel, and that only happens if you decide
+    <p>Nothing. There are no accounts, no logins, no comment boxes and no newsletter. None of the
+      guides, videos or games asks for a name, an address or a payment. A few pages link to a
+      Google Form for sending in a show, a vendor or a creator. Google hosts those forms, and
+      they open on Google's site.</p>
+    <p>You can also email the channel, and that only happens if you decide
       to write. Those emails arrive at
       <a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>, which is a Gmail
       account, and they sit there like any other email. If you send a show listing or a shop
@@ -143,11 +149,12 @@ const body = `<main id="main" tabindex="-1">
     <p>They last two years and they are how Analytics tells a returning visit from a new one.
       They hold a random id, not a name. Nothing on this site reads them.</p>` :
     `<p>None. Analytics is switched off, so nothing on this site sets a cookie.</p>`}
-    <p>The site stores nothing in your browser beyond that: no local storage, no session
-      storage, and nothing kept between visits.</p>
+    <p>The games also keep your best scores and settings in your own browser, so they are still
+      there next time. That stays on your device and is never sent to us. Clearing this site's
+      data in your browser settings erases it.</p>
 
     <h2>What the counting is for</h2>
-    <p>This site is a few hundred guides and around a thousand video pages, and the only way to
+    <p>This site is several hundred video pages, a page for every Pokemon and a shelf of guides, and the only way to
       tell which of them are worth the work is to know which ones people actually open. That is
       the entire reason Analytics is here. What it reports back is pages, referrers, countries
       and rough device types, in aggregate. It is not used to build a profile of anybody and it
@@ -158,8 +165,8 @@ const body = `<main id="main" tabindex="-1">
     <ul>
       <li><strong>Send the signal and this site listens.</strong> If your browser sends Global
         Privacy Control or Do Not Track, the analytics script is never loaded at all. It is not
-        blocked after the fact, it is not requested. Firefox, Brave and DuckDuckGo send one of
-        these by default, and Chrome and Safari can be set to.</li>
+        blocked after the fact, it is not requested. Some browsers send
+        one of these by default, and others let you turn it on or add it.</li>
       <li><strong>Block cookies for this site</strong> in your browser settings, which every
         browser can do per site.</li>
       <li><strong>Google's own opt-out add-on</strong>, at
@@ -179,7 +186,7 @@ const body = `<main id="main" tabindex="-1">
          from the same array, and adding a seventh host grows both. */
       const ROW = 34, GAP = 6, X = 4, W = 392;
       const auto = HOSTS.map(([h]) => h);
-      const click = ["youtube.com, when you open a video",
+      const click = ["YouTube's player, when you open a video",
                      "a shop, vendor or show organizer's site",
                      "a price guide you followed a link to"];
       const yAuto = 74;
@@ -202,15 +209,18 @@ const body = `<main id="main" tabindex="-1">
       </svg>
       <figcaption>Solid boxes are contacted the moment a page loads, because the page shows a
         picture they host. Dashed ones hear nothing from you at all until you follow a link to
-        them. There are no video embeds on this site, so YouTube is in the second group.</figcaption>
+        them or press play. YouTube's video player is in the second group.</figcaption>
     </figure>`;
     })()}
     <dl class="pv-hosts">
       ${HOSTS.map(([h, why]) => `<dt>${esc(h)}</dt>\n      <dd>${esc(why)}</dd>`).join("\n      ")}
     </dl>
-    <p><strong>There are no video embeds anywhere on this site.</strong> Links to the videos go
-      to YouTube, and YouTube only hears from you once you click one. The same is true of every
-      shop, vendor, show organizer and price guide linked from here: a link is not a request.</p>
+    <p><strong>No video loads until you open one.</strong> Opening a pack loads YouTube's player
+      from youtube-nocookie.com, the version YouTube offers for privacy, and from then on YouTube
+      and Google can see your visit the same as on any site with a YouTube video. Moving a mouse
+      over a video can open the connection a moment early, so it starts faster.</p>
+    <p>Every shop, vendor, show organizer and price guide linked from here hears nothing until
+      you click: a link is not a request.</p>
 
     <h2>What this site does not do</h2>
     <ul>

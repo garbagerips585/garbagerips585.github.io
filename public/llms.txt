@@ -37,7 +37,7 @@
 - [Syracuse Collectors Con, Syracuse, NY](https://garbagerips.com/shows/syracuse-collectors-con.html): 1 upcoming date of this one show, each with venue, address, hours and admission
 - [Card show 101](https://garbagerips.com/card-show-101.html): what happens at a card show, what to bring, how vendors pay, and what percentage of market value they actually offer. The buy rates are other people's published figures, each one named and dated
 - [Card shops in Rochester, NY](https://garbagerips.com/shops.html): 7 shops with hours taken only from each shop's own site, plus where you can sit down and play
-- [Rochester Pokemon scene](https://garbagerips.com/rochester.html): the hub tying the shows, the shops and the local pages together
+- [Rochester, NY Pokemon scene](https://garbagerips.com/rochester.html): the hub tying the shows, the shops and the local pages together
 - [What is a Garbage Plate](https://garbagerips.com/garbage-plate.html): the Rochester, NY dish the channel is named after, sourced to the USPTO trademark record and the originating restaurant's own menu, with the things that could not be sourced listed as such
 - [Where to get a Garbage Plate](https://garbagerips.com/where-to-get-a-garbage-plate.html): every place around Rochester, NY whose own menu says it serves a plate, by area, with prices, the hours each business posts, and the places checked and left off
 
@@ -59,6 +59,39 @@
 - [How to play](https://garbagerips.com/how-to-play.html): the rules, for a complete beginner
 - [Pack luck, measured](https://garbagerips.com/luck.html): what came out of 443 judged rips. Observed results, explicitly not odds
 
+## Guides
+
+- [Start Here: A Beginner's Guide to Pokemon Cards](https://garbagerips.com/start.html): New to Pokemon cards? Is it real, what is it, what is it worth, should you grade it, where to buy. Six questions in the order they actually come up.
+- [What Set Is My Pokemon Card From? Look Up the Number](https://garbagerips.com/what-set.html): Look up which Pokemon set a card is from by the number after the slash. All 143 main English expansions indexed by size, with set symbols and release years.
+- [Pokemon Card Rarity Symbols Explained, With Real Cards](https://garbagerips.com/rarity.html): How to tell what a Pokemon card is by the symbol in its corner, shown magnified on real cards. Every rarity from Common to Mega Hyper Rare, and what changed.
+- [1st Edition, Shadowless or Unlimited? Base Set, Told Apart](https://garbagerips.com/base-set.html): 1st Edition, Shadowless or Unlimited? The stamp and the drop shadow that tell 1999 Base Set cards apart, drawn and magnified on a real card...
+- [Every Pokemon TCG Set in Order: 177 Sets, 1999 to 2026](https://garbagerips.com/expansions.html): The complete list of Pokemon TCG sets in release order, 1999 to 2026. All 177 English expansions with release dates and card counts, grouped by era.
+- [How to Spot a Fake Pokemon Card: 8 Tests That Work](https://garbagerips.com/fake-cards.html): How to tell a real Pokemon card from a fake: 8 physical checks that work, what each one proves, and what to do if you have been sold one.
+- [Is It Worth Grading Pokemon Cards? PSA Costs and Break Even](https://garbagerips.com/grading.html): What Pokemon card grading actually costs in 2026, PSA against CGC, BGS, TAG and SGC, and the break even math on 186 real cards.
+- [Will It Grade? How to Tell a PSA 10 From a 9 Before You Pay](https://garbagerips.com/will-it-grade.html): Will your Pokemon card grade a 10? Centering tolerances from PSA, CGC, Beckett, SGC and TAG, the flaws that cost grades, and how to check a card at home.
+- [How Many Packs Are in Each Pokemon Box?](https://garbagerips.com/how-many-packs.html): How many packs are in a Pokemon booster box, ETB, bundle, tin or blister. 23 current products, biggest to smallest, with a source on every number.
+- [Pokemon Pack Prices by Set: What One Pack Costs](https://garbagerips.com/pack-prices.html): What one Pokemon booster pack costs across 30 sets, priced nightly. Cheapest is Delta Reign at $4.62, priciest 151 at $28.04.
+- [The 100 Most Expensive Sealed Pokemon Products on TCGplayer](https://garbagerips.com/most-expensive-sealed.html): The 100 most expensive sealed Pokemon products by TCGplayer market price, read December 22, 2026. Booster boxes, cases, ETBs and vintage packs...
+- [What Pokemon Cards Should I Buy? A Guide for Parents](https://garbagerips.com/what-to-buy.html): What to actually buy your kid, what it should cost, and what not to buy. Plain English, no jargon, every price sourced from Pokemon's own shop...
+- [What Does It Cost to Complete a Pokemon Set? Priced Nightly](https://garbagerips.com/complete-a-set.html): What it costs to complete every Pokemon set we cover, priced nightly. Black Bolt is the cheapest base set at $15, Chilling Reign the priciest at $1,044.
+- [Most Wanted: The Cards We Are Hunting | Garbage Rips 585](https://garbagerips.com/wanted.html): The 29 Pokemon cards Garbage Rips 585 is chasing right now, led by Mega Darkrai ex. Raw market prices, updated as the market moves.
+- [First Partner Illustration Collection: 27 Cards, Prices](https://garbagerips.com/first-partner-illustration-collection.html): Every card in the 2026 Pokemon First Partner Illustration Collection: all 27 promos with raw prices, what is in each box...
+- [All 8 Eevee Evolutions and How to Get Each One](https://garbagerips.com/eevee-evolutions.html): All eight Eevee evolutions, pictured, and exactly what each takes: which stone, which friendship level, which time of day...
+- [Pokemon Evolution Chart: Every Line, and What Each One Takes](https://garbagerips.com/evolution.html): Every Pokemon evolution line drawn as a chain, with what each step takes: the level, the stone, the trade, the friendship, the time of day.
+- [What Are the Pokemon Card Types? All 11, Explained](https://garbagerips.com/types.html): The Pokemon card game has 11 types, not the 18 from the video games. What each one is, and why Weakness is printed on the card rather than on a chart.
+- [Pokemon Deck Builds You Can Download and Paste Into TCG Live](https://garbagerips.com/decks.html): The 18 most played Pokemon decks in Standard in the Delta Reign era (November 7 to December 22, 2026), each with a free decklist to paste into Pokemon TCG...
+- [The 100 Most Played Pokemon Cards in Standard](https://garbagerips.com/top-100-playable.html): The 100 Pokemon cards played most in Standard in the Delta Reign era, counted across 360 tournament decklists from November 7 to December 22, 2026.
+- [What Is the Code Card in a Pokemon Pack? Pokemon TCG Live](https://garbagerips.com/tcg-live.html): What the code card in every Pokemon booster pack is for, what a code actually gives you, and how to redeem it in the free official app.
+- [Pokemon TCG Pocket: Can You Learn the Real Card Game?](https://garbagerips.com/tcg-pocket.html): Pokemon TCG Pocket is free, and its rules are not the card game's rules. What it teaches you, what it does not, and why your pack codes are for Live.
+- [Every Pokemon Video Game, In Order | Garbage Rips 585](https://garbagerips.com/video-games.html): Every official Pokemon video game in one timeline: 160 titles from 1996, with cover art, release dates, platforms and Metascores.
+- [Pokemon Lore and Pokedex Facts: Did You Know?](https://garbagerips.com/lore.html): Pokemon facts computed from the National Pokedex, not repeated: the rarest type combinations, the heaviest, the hardest to catch, and why Trubbish is ours.
+- [Topps Pokemon Cards: Every Set, and How to Spot One](https://garbagerips.com/topps.html): Topps printed Pokemon trading cards from August 1999 to June 2004: 12 sets, the two movie sets, and the Chrome cards that now sell for thousands.
+- [Topps Pokemon Cards: The Standouts, Set by Set](https://garbagerips.com/topps-card-values.html): 156 standout Topps Pokemon trading cards from 12 sets, listed set by set and in card number order, each linked to its prices on PriceCharting.
+- [Pokemon Creators in Rochester, NY, Buffalo and Syracuse](https://garbagerips.com/creators.html): Pokemon creators worth following in Rochester, NY and around Upstate New York, with a link to each. No paid placements.
+- [Pokemon Card Vendors in Rochester, NY | Garbage Rips 585](https://garbagerips.com/vendors.html): Pokemon card sellers around Rochester, NY worth knowing, what each one carries, and a link to find them. No paid placements.
+- [Every Kind of Pokemon Sealed Product, Opened](https://garbagerips.com/openings/): Elite Trainer Boxes, Booster Bundles, blisters, tins and more: what each one holds, what it costs, and 444 of them opened on camera.
+- [Pokemon Games to Play in Line | Garbage Rips 585](https://garbagerips.com/games/): Quick Pokemon games for your phone: a Trubbish arcade run, a memory board dealt from the 100 most valuable cards, silhouettes, card scans...
+
 ## What is coming
 
 - [Upcoming releases](https://garbagerips.com/upcoming.html): every announced English Pokemon TCG set and product with its release date, confirmed dates marked apart from shop guesses, last checked November 27, 2026
@@ -72,4 +105,5 @@
 
 ## Optional
 
+- [The guides as plain text](https://garbagerips.com/llms-full.txt): the full text of the guides listed above, in one file
 - [Sitemap](https://garbagerips.com/sitemap.xml): all indexable pages

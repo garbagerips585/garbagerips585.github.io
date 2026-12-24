@@ -737,7 +737,7 @@ ${faq
           <span class="fp-kind">Manufacturer's suggested price</span>
           <span class="fp-big">${usd(MSRP)}</span>
           <p>From Pokemon's own shop, Pokemon Center. We have bought this product at retail at this
-            price and has seen it listed at Pokemon Center at it, read ${esc(longDate(PRICE_READ))}.</p>
+            price and have seen it listed at Pokemon Center for the same, read ${esc(longDate(PRICE_READ))}.</p>
         </div>
         <div class="fp-mult" aria-hidden="true">${MULT.toFixed(1)}x</div>
         <div class="fp-p">
@@ -858,7 +858,7 @@ ${cards.map(cardRow).join("\n")}
     <div class="wrap">
       <h2>What it costs to <span class="hl">finish it</span></h2>
       <p class="fp-note">Three questions worth asking before you buy anything, answered with the raw
-        singles prices above. All 27 have a price that passed the double read, so every total here is
+        singles prices above. All 27 have a price, so every total here is
         complete rather than a partial sum with the gaps quietly dropped.</p>
       <ul class="fp-totals">
 ${regionCost

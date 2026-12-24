@@ -241,9 +241,9 @@ const SECTIONS = [
     "early. That premium is buying you two things. The room is quieter, so you can actually get to a table and talk " +
     "to the person behind it. And you get first pick: the good sealed product and the standout singles are bought in " +
     "the first hour, and by general admission a lot of the best of it has gone.",
-    "It is a real gap, not fifteen minutes. Collectorfest at the Syracuse Fairgrounds on September 13 runs $5 general from 9:30am " +
-    "with a $20 early bird at 9am. RocPokeCon on Halloween runs $5 general from 10am, $15 early entry from 9am, and " +
-    "a $95 VIP that is on the vendor floor at 8:30am. Whether that is worth it depends entirely on whether you are " +
+    "It is a real gap, not fifteen minutes. Collectorfest at the Syracuse Fairgrounds on September 13, 2026 was $5 general from 9:30am " +
+    "with a $20 early bird at 9am. RocPokeCon on Halloween 2026 was $5 general from 10am, $15 early entry from 9am, and " +
+    "a $95 VIP that got onto the vendor floor at 8:30am. Whether that is worth it depends entirely on whether you are " +
     "hunting something specific.",
     "Where a show has not published an admission price anywhere we could find it, the calendar says so rather than " +
     "guessing. Showing up expecting free entry and finding a cover charge is exactly the sort of wrong a calendar " +

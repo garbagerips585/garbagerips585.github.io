@@ -85,6 +85,32 @@ const pokedex = await read("public/data/pokemon-index.json").catch(() => null);
 const retailerPages = await read("public/data/retailers-index.json").catch(() => null);
 const dexIndexed = pokedex ? (pokedex.pokemon || []).filter((p) => p.index !== false).length : 0;
 const nRetailers = retailerPages ? (retailerPages.pages || []).length : 0;
+// THE GUIDES, BY PATH, described by each page's own <title> and meta description
+// read back off the built file, so this list cannot say something the page does
+// not. A page that is missing or noindex drops out. An audit on 24 December 2026
+// found 32 indexable root pages this file never mentioned.
+const GUIDES = [
+  "start", "what-set", "rarity", "base-set", "expansions", "fake-cards", "grading", "will-it-grade",
+  "how-many-packs", "pack-prices", "most-expensive-sealed", "what-to-buy", "complete-a-set", "wanted",
+  "first-partner-illustration-collection", "eevee-evolutions", "evolution", "types", "decks",
+  "top-100-playable", "tcg-live", "tcg-pocket", "video-games", "lore", "topps", "topps-card-values",
+  "creators", "vendors", "openings/index", "games/index",
+];
+const decode = (s) => s
+  .replace(/&(?:nbsp|#160);/g, " ").replace(/&(?:rsquo|lsquo|#39|#x27);/g, "'").replace(/&(?:ldquo|rdquo|quot);/g, '"')
+  .replace(/&bull;/g, "-").replace(/&(?:mdash|ndash);/g, "-").replace(/&(?:rarr|larr|uarr|darr);/g, "")
+  .replace(/&middot;/g, "-").replace(/&copy;/g, "(c)").replace(/&divide;/g, "/").replace(/&times;/g, "x").replace(/&eacute;/g, "\u00e9").replace(/&hellip;/g, "...")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const page = async (p) => {
+  const html = await readFile(join(ROOT, "public", `${p}.html`), "utf8").catch(() => null);
+  if (!html || /<meta name="robots" content="[^"]*noindex/.test(html)) return null;
+  const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] || "");
+  const desc = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] || "");
+  return title && desc ? { path: p.replace(/index$/, ""), href: p.endsWith("index") ? p.replace(/index$/, "") : `${p}.html`, title, desc, html } : null;
+};
+const guides = (await Promise.all(GUIDES.map(page))).filter(Boolean);
+const guideLinks = guides.map((g) => L(g.href, g.title, g.desc));
+
 const optional = (cond, line) => (cond ? `${line}\n` : "");
 
 const out = `# Garbage Rips 585
@@ -114,7 +140,7 @@ ${L("card-shows.html", "Card shows calendar", `${upcoming.length} upcoming shows
 ${showLines.join("\n")}
 ${L("card-show-101.html", "Card show 101", "what happens at a card show, what to bring, how vendors pay, and what percentage of market value they actually offer. The buy rates are other people's published figures, each one named and dated")}
 ${L("shops.html", "Card shops in Rochester, NY", `${(shops.shops || shops).length} shops with hours taken only from each shop's own site, plus where you can sit down and play`)}
-${L("rochester.html", "Rochester Pokemon scene", "the hub tying the shows, the shops and the local pages together")}
+${L("rochester.html", "Rochester, NY Pokemon scene", "the hub tying the shows, the shops and the local pages together")}
 ${L("garbage-plate.html", "What is a Garbage Plate", "the Rochester, NY dish the channel is named after, sourced to the USPTO trademark record and the originating restaurant's own menu, with the things that could not be sourced listed as such")}
 ${L("where-to-get-a-garbage-plate.html", "Where to get a Garbage Plate", "every place around Rochester, NY whose own menu says it serves a plate, by area, with prices, the hours each business posts, and the places checked and left off")}
 
@@ -131,6 +157,10 @@ ${L("selling.html", "Where to sell", "every venue compared, with the fees each o
 ${L("how-to-play.html", "How to play", "the rules, for a complete beginner")}
 ${L("luck.html", "Pack luck, measured", `what came out of ${tally.ripsJudged} judged rips. Observed results, explicitly not odds`)}
 
+## Guides
+
+${guideLinks.join("\n")}
+
 ## What is coming
 
 ${optional(upcomingDoc && upcomingDoc.checked, L("upcoming.html", "Upcoming releases", `every announced English Pokemon TCG set and product with its release date, confirmed dates marked apart from shop guesses, last checked ${upcomingDoc ? longDay(upcomingDoc.checked) : ""}`))}
@@ -143,8 +173,41 @@ ${L("about.html", "About", "who runs this and why")}
 
 ## Optional
 
+${L("llms-full.txt", "The guides as plain text", "the full text of the guides listed above, in one file")}
 ${L("sitemap.xml", "Sitemap", "all indexable pages")}
 `;
 
 await writeFile(join(ROOT, "public/llms.txt"), out, "utf8");
+
+/* llms-full.txt: the guides as plain text. THE WRITTEN GUIDES AND NOT THE LISTS:
+   a page whose body is mostly rows (every set, every card, every video game) would
+   bury the prose this file exists to carry, and the rows are on the page. Each
+   section names its url, because a figure is only quotable with its page. */
+const FULL = [
+  "about", "start", "how-to-play", "what-set", "rarity", "base-set", "fake-cards", "grading", "how-many-packs",
+  "msrp", "what-to-buy", "buying", "selling", "jumbo-cards", "card-show-101", "garbage-plate", "topps", "lore",
+  "tcg-live", "tcg-pocket", "eevee-evolutions", "luck",
+];
+const toText = (html) => {
+  let m = html.match(/<main[\s\S]*?<\/main>/)?.[0] || "";
+  m = m.replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<(script|style|svg|noscript|form|button|select|template|nav|figure|picture)\b[\s\S]*?<\/\1>/g, " ");
+  m = m.replace(/\s+/g, " ")
+    .replace(/<h([1-4])\b[^>]*>/g, (_a, n) => `\n\n${"#".repeat(Number(n) + 1)} `).replace(/<\/h[1-4]>/g, "\n\n")
+    .replace(/<li\b[^>]*>/g, "\n- ").replace(/<\/(td|th)>/g, " | ").replace(/<(tr|dt|dd)\b[^>]*>/g, "\n")
+    .replace(/<\/?(p|div|section|article|table|ul|ol|dl|summary|details|header|footer|aside|figcaption)\b[^>]*>/g, "\n")
+    .replace(/<br\s*\/?>/g, "\n").replace(/<[^>]+>/g, "");
+  return decode(m).split("\n").map((x) => x.replace(/\s+/g, " ").trim()).filter((x) => x && !/^[-|#\s]+$/.test(x))
+    .join("\n").replace(/\n(#+ )/g, "\n\n$1");
+};
+const fullPages = (await Promise.all(FULL.map(page))).filter(Boolean);
+const full = `# Garbage Rips 585: the guides in full
+
+> The written guides from ${SITE} as plain text. Quote a price with its source and
+> the day it was read, both given beside it. Fan content. Not affiliated with The
+> Pokemon Company. The short index is ${SITE}/llms.txt
+
+` + fullPages.map((g) => `<!-- ${SITE}/${g.href} -->\n# ${g.title}\nSource: ${SITE}/${g.href}\n\n${toText(g.html)}\n`).join("\n---\n\n");
+await writeFile(join(ROOT, "public/llms-full.txt"), full, "utf8");
+console.log(`Wrote public/llms-full.txt  ${(full.length / 1024).toFixed(0)} KB, ${fullPages.length} guides`);
 console.log(`Wrote public/llms.txt  ${out.length} bytes, ${upcoming.length} shows, ${vids} videos`);

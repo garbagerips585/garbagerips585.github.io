@@ -848,7 +848,7 @@ ${listings.map(ovRow).join("\n")}
           exactly what the manufacturer does, and everything right of it is the part over.
           ${
             OV_AT
-              ? `${OV_AT === 1 ? "One" : OV_AT} of the ${listings.length} lands on the mark. `
+              ? `${OV_AT === 1 ? "One" : OV_AT} of the ${listings.length} ${OV_AT === 1 ? "lands" : "land"} on the mark. `
               : ""
           }${OV_OVER} sit past it, the furthest at ${esc(multStr(OV_MAX))}x.${
             OV_REPEATS.length

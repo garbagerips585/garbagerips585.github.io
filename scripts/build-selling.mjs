@@ -33,8 +33,8 @@
 // And the conclusion that mechanism reaches is the opposite of the expected
 // one, which is why it is worth printing: an in-person cash sale carries LESS
 // risk than a shipped online sale. Nothing ships, nothing can be charged back,
-// both people inspect before the value moves. The FTC says so in its own
-// guidance for sellers. What it costs you is the buyer pool and probably the
+// both people inspect before the value moves. The FTC's alert
+// for sellers notes that many sites recommend it. What it costs you is the buyer pool and probably the
 // price. That is a trade, not a safety ranking, and this site can say it with
 // a straight face because it already publishes six verified local shops and a
 // show calendar.

@@ -59,7 +59,7 @@
   },
   "boxToppers": {
     "headline": "A box topper is not a jumbo, and almost every expensive one is a box topper",
-    "body": "The marketplaces file them together, and it hides the most useful fact on this page. A modern jumbo is roughly 136 x 187 mm. A Wizards-era box topper, the oversized card that sat on top of a booster box in Legendary Collection, Aquapolis and Skyridge, is about 90 x 126 mm: oversized, but nowhere near jumbo size. Six of the nine most valuable cards ranked below are box toppers, and a seventh is a magazine insert. If you came here for the most valuable jumbo, it is Shadow Lugia, and both cards above it on the list are box toppers."
+    "body": "The marketplaces file them together, and it hides the most useful fact on this page. A modern jumbo is roughly 136 x 187 mm. A Wizards-era box topper, the oversized card that sat on top of a booster box in Legendary Collection, Aquapolis and Skyridge, is about 90 x 126 mm: oversized, but nowhere near jumbo size. Six of the nine most valuable cards ranked below are box toppers, and a seventh is a magazine insert. The highest modern jumbo in this list is Shadow Lugia, and both cards above it are box toppers. The full table below has the TCGplayer figure for every priced card, and a couple of other oversized promos sit higher there."
   },
   "legality": {
     "answer": "No. Jumbo cards cannot be used in sanctioned play.",
@@ -111,10 +111,10 @@
   "historyNote": "A retailer blog dates the first jumbo to a 2000 Base Set Pikachu. That is wrong, and it is wrong in an interesting way: it misses three years of Japanese CoroCoro inserts because it is only looking at English releases.",
   "counts": {
     "official": null,
-    "note": "Nobody publishes a total, not even The Pokemon Company. The three biggest public counts measure different things and none is official: Bulbapedia's list of international jumbos holds 395 entries and leaves out Japanese magazine jumbos; its jumbo category holds 409 pages including Japanese ones; and TCGplayer's jumbo group holds 345 products, filed its own way. About 89% of Bulbapedia's names appear in TCGplayer's group, and neither list contains the other."
+    "note": "Nobody publishes a total, not even The Pokemon Company. The three biggest public counts measure different things and none is official: Bulbapedia's list of international jumbos holds 395 entries and leaves out Japanese magazine jumbos; its jumbo category holds 409 pages including Japanese ones; and TCGplayer's jumbo group held 345 products in September 2026, filed its own way. About 89% of Bulbapedia's names appear in TCGplayer's group, and neither list contains the other."
   },
   "images": {
-    "note": "The card pictures on this page have OVERSIZE CARD stamped across them, and that is not our doing. TCGplayer watermarks its oversize scans, and it is the only site with jumbo pictures at any scale: 328 of the 345 products in its group have one, and roughly 96% of those carry the diagonal band. TCGdex, which supplies every other card picture on this site, has no jumbo pictures at all. So the choice was a stamped picture or none, and a stamped picture still shows you which card it is."
+    "note": "The card pictures on this page have OVERSIZE CARD stamped across them, and that is not our doing. TCGplayer watermarks its oversize scans, and it is the only site with jumbo pictures at any scale: 328 of the 345 products in its group had one in September 2026, and roughly 96% of those carry the diagonal band. TCGdex, which supplies every other card picture on this site, has no jumbo pictures at all. So the choice was a stamped picture or none, and a stamped picture still shows you which card it is."
   },
   "unsourced": [
     "Official dimensions for an oversize card, from The Pokemon Company or TPCi.",

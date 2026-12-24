@@ -79,7 +79,7 @@ PAGES = {
     "card-shows": ("585 AND NEARBY", "Card shows", "Rochester, Buffalo and Syracuse, dates and tickets"),
     "shops": ("585", "Shops & where to play", "Local counters, league nights and prereleases"),
     "luck": ("MEASURED, NOT GUESSED", "Luck, measured", "What actually came out of the packs, counted"),
-    "upcoming": ("WHAT IS NEXT", "Coming next", "The next sets, with live preorder prices"),
+    "upcoming": ("WHAT IS NEXT", "Coming next", "The next sets, with dates and products"),
     "expansions": ("THE WHOLE LIST", "Every set ever", "Oldest to newest, all in one place"),
     # The two ranked price lists. Both kickers carry the honesty the pages are
     # built around, because the share card is the only part of the page most

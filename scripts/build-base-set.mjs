@@ -992,7 +992,7 @@ const FAQ = faqBlock(
     ],
     [
       "What does the 1999-2000 copyright mean on a Pokemon card?",
-      "It is the fourth Base Set print run, sometimes called the 4th print. It looks like an Unlimited card in every other way. Every earlier run reads 1999 Wizards along the bottom edge; this one reads 1999-2000 Wizards. It is not rarer than Unlimited.",
+      "It is the fourth Base Set print run, sometimes called the 4th print. It looks like an Unlimited card in every other way. Every earlier run reads 1999 Wizards along the bottom edge; this one reads 1999-2000 Wizards.",
     ],
     [
       "Does Base Set have a set symbol?",

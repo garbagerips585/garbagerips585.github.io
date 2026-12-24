@@ -1174,10 +1174,8 @@ ${facts.printings.map((p) => defCard(p.tag, p.what, p.source)).join("\n")}
       facts.printings.find((p) => p.scarcityQuote)
         ? `<p class="price-note" style="margin-top:var(--s4)">On Tekno specifically, the collectibles press has
       written that it is <b>"${esc(facts.printings.find((p) => p.scarcityQuote).scarcityQuote)}"</b> That is hobby
-      press rather than a Topps statement, so treat it as somebody's reporting. What is not in doubt is the
-      arithmetic on this page: Tekno cards take ${esc(String(rawList.filter((c) => /\[Tekno\]/.test(c.name)).length))}
-      of the ${rawList.length} places on the raw hundred, over on
-      <a href="/topps-card-values.html">the values page</a>.</p>`
+      press rather than a Topps statement, so treat it as somebody's reporting. The Tekno cards collectors look for are on
+      <a href="/topps-card-values.html">the card list</a>.</p>`
         : ""
     }
   </div>
@@ -1187,9 +1185,9 @@ ${facts.printings.map((p) => defCard(p.tag, p.what, p.source)).join("\n")}
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>In your hand</p>
     <h2>How to tell a Topps card from a <span class="hl">real TCG card</span></h2>
-    <p class="lede" style="max-width:44em">Here they are next to each other. Same Pokemon, same year, and only
+    ${versus ? `<p class="lede" style="max-width:44em">Here they are next to each other. Same Pokemon, same year, and only
       one of them is a game card.</p>
-    ${versus}
+    ${versus}` : ""}
     <h3 style="margin-top:30px">Every check, in words</h3>
     <p style="max-width:44em">Any one of these settles it. The first one settles it fastest.</p>
     <div class="tp-defs">
@@ -1223,8 +1221,8 @@ ${facts.tells.map((t) => defCard(t.tell, t.detail, t.source)).join("\n")}
     <p style="max-width:44em"><b>Set names, dates, card counts and what each subset is:</b> Bulbapedia, read
       ${esc(longDate(facts.read) || facts.read)}. One page per set, and each set card above names the one it came
       from. Thanks to them for keeping it.</p>
-    <p style="max-width:44em"><b>No pictures of Topps cards or packaging:</b> the ones this page used to show were
-      PriceCharting's, and since 13 November 2026 this site no longer shows PriceCharting's prices or pictures.
+    <p style="max-width:44em"><b>No pictures of Topps cards or packaging:</b> this site does not show PriceCharting's prices or
+      pictures.
       Each card's PriceCharting page, linked from <a href="/topps-card-values.html">the card list</a>, has its
       picture.</p>
     <p style="max-width:44em"><b>Not sourced, and therefore not said here:</b> who Topps signed the Pokemon

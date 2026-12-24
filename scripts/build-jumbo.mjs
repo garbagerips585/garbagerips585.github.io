@@ -115,7 +115,7 @@ const catRows = priced.slice(0, SHOW).map((c) =>
 ).join("\n");
 
 const srcList = doc.sources.map((s) =>
-  `<li><a href="${esc(s.url)}" rel="noopener" target="_blank" aria-label="${esc(s.name)}, opens on ${esc(new URL(s.url).host)}">${esc(s.name)}</a>: ${esc(s.for)}, read ${dt(s.read)}</li>`
+  `<li><a href="${esc(s.url)}" rel="noopener" target="_blank" aria-label="${esc(s.name)}, opens on ${esc(new URL(s.url).host)}">${esc(s.name)}</a>: ${esc(s.for)}, read ${dt(/tcgcsv\.com/.test(s.url) && cat.checked > s.read ? cat.checked : s.read)}</li>`
 ).join("\n");
 
 /* UNDER 158 CHARACTERS SO IT RENDERS WHOLE, and only what is true of all of
@@ -229,7 +229,7 @@ ${catRows}
     <ul class="jb-src">
 ${srcList}
     </ul>
-    <p class="jb-note">Prices read ${dt(doc.checked)} and checked twice. Catalog read ${dt(cat.checked)}.</p>
+    <p class="jb-note">Prices and catalog read ${dt(cat.checked)}. The rest of the page checked ${dt(doc.checked)}.</p>
   </section>
 </main>`;
 
@@ -239,8 +239,9 @@ const LD = {
   "@id": `${SITE}/jumbo-cards.html#article`,
   headline: OG_TITLE,
   description: DESC,
-  datePublished: doc.checked,
-  dateModified: doc.checked,
+  image: `${SITE}/assets/og-jumbo-cards.jpg`,
+  datePublished: "2026-09-21", // the day the page first went up; fixed, unlike the read dates
+  dateModified: [doc.checked, cat.checked].sort().pop(),
   author: ORG_REF,
   publisher: {
     "@type": "Organization", "@id": SITE + "/#org", name: "Garbage Rips 585", url: SITE + "/",

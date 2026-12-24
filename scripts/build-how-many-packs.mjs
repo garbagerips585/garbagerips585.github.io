@@ -312,7 +312,7 @@ const NOTE = {
   "Elite Trainer Box":
     "Nine held on every Elite Trainer Box checked, from Destined Rivals in 2025 to 30th Celebration in 2026. What is in the box besides packs does move: the Energy card count runs 40, 45 or 16 foil depending on the set, and you get either a plastic coin or condition markers.",
   "Pokemon Center Elite Trainer Box":
-    "Two more packs and a second promo card than the standard box, held on Paldea Evolved, Prismatic Evolutions, Pitch Black and 30th Celebration. Pokemon Center lists every current-era one at the same price as the standard box, which is worth knowing before you buy either.",
+    "Two more packs and a second promo card than the standard box, held on Paldea Evolved, Prismatic Evolutions, Pitch Black and 30th Celebration. The suggested price is $10 above the standard box, $59.99 against $49.99.",
   "Booster Bundle":
     "Six, on every bundle checked from the 2023 debut to now. Pokemon Center literally names the product with the count in it. The Booster Bundle is a Scarlet and Violet invention, so a sealed product older than 2023 will never be one.",
   "Ultra-Premium Collection":
@@ -341,7 +341,7 @@ const NOTE = {
   "Booster pack (loose or sleeved)":
     "One pack is one pack, and that part needs no source. The price does: it is one shop's shelf price for a sleeved pack, and it is more than twice what the same pack costs inside a bundle. Take it as that shop on that day, not a baseline.",
   "Knock Out Collection":
-    "Two packs on both the January 2024 and January 2025 editions. There is no 2026 edition, so this is what the product held as of its last release rather than a live line.",
+    "Two packs on the January 2024 and January 2025 editions, and two again in the 30th Celebration one from September 2026.",
   "Collection boxes (a family, not one product)":
     "The widest spread on the page, and the reason there is no single row for it. Everything from a tech sticker collection to a Collector Chest lands in this family, and the counts run from three to six. Buy these by name.",
   "Build & Battle Box":
@@ -420,7 +420,7 @@ const twoPack = (() => {
         id: "blister",
         raw: "Two-pack blister",
         name: DISPLAY["Two-pack blister"],
-        note: "The weakest sourcing on this page, and it is here because it is a real thing people buy. There is no official Pokemon page for a blister of any size, so the count comes from the product name on a shop listing. Bulbapedia's era pages document a two-pack blister through the Sun and Moon era and then stop naming one, so treat it as a configuration that still turns up rather than a current standard.",
+        note: "The weakest sourcing on this page, and it is here because it is a real thing people buy. We found no official Pokemon page for this one when it was read, so the count comes from the product name on a shop listing. Bulbapedia's era pages document a two-pack blister through the Sun and Moon era and then stop naming one, but the configuration still turns up: 30th Celebration has a two-pack blister.",
         openings: "/openings/blister.html",
         packs: 2,
         byProduct: null,

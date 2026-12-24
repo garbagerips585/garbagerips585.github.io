@@ -1092,12 +1092,11 @@ ${jump.map(([id, label]) => `          <li><a href="#${id}">${esc(label)}</a></l
         <h2 id="sources">How the numbers here are worked out</h2>
         <p>This is the boring part and it is the reason to trust the rest of it.</p>
         <ul>
-          <li>Every price says where it came from and the day it was read. A card value is a price
-            guide value, a suggested price is Pokemon's own shop, and a marketplace price names
+          <li>Every price says where it came from and the day it was read. A card value is
+            TCGplayer's market price, a suggested price is Pokemon's own shop, and a marketplace price names
             the marketplace. Those are three different things and the pages never blur them.</li>
-          <li>Nothing gets published off a single read. The ranked price lists are read twice, by
-            two different parsers, and a row where the two disagree is held back with the
-            disagreement recorded rather than quietly averaged.</li>
+          <li>The ranked price lists are read twice, from two different TCGplayer sources, and a
+            row where the two disagree is marked rather than quietly averaged.</li>
           <li>A pull rate is only printed when The Pokemon Company has confirmed it. We are not
             going to invent one, and a big opening somebody else did is labeled as a sample.</li>
           <li>Where something could not be sourced, the page says so and lists it. Saying what we

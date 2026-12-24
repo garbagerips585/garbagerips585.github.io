@@ -29,7 +29,7 @@
 // about it. The only sequence a JS block comment cannot contain is */.
 
 import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SITE, robots, LIVE, DOMAIN } from "../shared/site.mjs";
@@ -2174,6 +2174,9 @@ const noScanHits = showableHits.length && hits.some((h) => !h.img);
     url,
     ...(isoDuration(v.duration) ? { duration: isoDuration(v.duration) } : {}),
     ...(v.views ? { interactionStatistic: { "@type": "InteractionCounter", interactionType: { "@type": "WatchAction" }, userInteractionCount: v.views } } : {}),
+    // Google reads `creator` on a video since September 2026; `publisher` alone is
+    // not in its VideoObject docs.
+    creator: { "@type": "Organization", name: "Garbage Rips 585", url: SITE + "/" },
     publisher: {
       "@type": "Organization",
       name: "Garbage Rips 585",
@@ -2496,6 +2499,9 @@ ${MENU}
           ${v.affiliate ? `<a class="btn btn-sky btn-sm" href="${esc(v.affiliate)}" rel="nofollow sponsored noopener">Rip one yourself</a>` : ""}
           ${prev ? `<a class="btn btn-ghost btn-sm" href="/${pathFor(prev)}">&larr; Previous rip</a>` : ""}
           ${next ? `<a class="btn btn-ghost btn-sm" href="/${pathFor(next)}">Next rip &rarr;</a>` : ""}
+          ${/* The page about this product. The chip above filters the video list, so
+               no rip page led here; the file test keeps a new product from linking
+               to a page that does not exist yet. */ ""}${prodId && existsSync(join(ROOT, `public/openings/${prodId}.html`)) ? `<a class="btn btn-ghost btn-sm" href="/openings/${prodId}.html">All ${esc(prodLabel)} openings</a>` : ""}
         </div>` : ""}
         ${v.affiliate ? `<p class="aff-note">Affiliate link. If you buy through it we may earn a small commission at no extra cost to you.</p>` : ""}
       </div>
@@ -3349,7 +3355,7 @@ const urls = [
      nightly was going to re-run their syncs; it never has, and both are
      refreshed by hand (sync-top100, sync-raw-top, verify-raw-top). */
   { loc: `${SITE}/most-valuable-cards.html`, freq: "weekly", pri: "0.8",
-    mod: (() => { try { return JSON.parse(readFileSync(join(ROOT, "data/top-raw.json"), "utf8")).checked || null; } catch { return null; } })() },
+    mod: (() => { try { return JSON.parse(readFileSync(join(ROOT, "data/top100.json"), "utf8")).checked || null; } catch { return null; } })() },
   { loc: `${SITE}/most-expensive-sealed.html`, freq: "weekly", pri: "0.8",
     mod: (() => { try { return JSON.parse(readFileSync(join(ROOT, "data/top100.json"), "utf8")).checked || null; } catch { return null; } })() },
   // How many packs are in each sealed product. Monthly, not daily: unlike the
@@ -3447,6 +3453,12 @@ const KNOWN_READ = {
   "/what-to-buy.html": [["data/what-to-buy.json", "written"]], // build-what-to-buy.mjs
   "/retailers.html": [["data/retailers.json", "checked"]], // build-retailers.mjs
   "/about.html": [["public/data/videos.json", "syncedAt"]], // build-about.mjs, its "Last updated" line
+  "/pack-prices.html": [["public/data/products.json", "checked"]], // build-pack-prices.mjs
+  "/openings/": [["public/data/products.json", "checked"]], // build-openings.mjs
+  "/cards.html": [["public/data/card-index.json", "pricesChecked"]], // build-cards.mjs
+  "/shops.html": [["data/shops.json", "updated"]], // build-shops.mjs
+  "/games/chase-match.html": [["data/top100.json", "checked"]], // build-chase-match.mjs
+  "/rochester.html": [["data/shows.json", "checked"]], // build-rochester.mjs
 };
 const isDay = (d) => /^\d{4}-\d\d-\d\d$/.test(String(d || ""));
 const BUILD_DAY = localDay();
