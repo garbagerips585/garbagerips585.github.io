@@ -495,8 +495,11 @@ const scatterFig = () => {
       esc(String(SC_TOP_WIN.share)) + "% of the field.</li>\n" +
     "        </ul>\n" +
     "        <figcaption>Every deck below, its share of the recorded field across and its match win rate " +
-      "up. The rule is an even record. <b>The most played deck in the sample loses more than it " +
-      "wins, and the best record belongs to a deck that is not the most played.</b> " +
+      "up. The rule is an even record. <b>" +
+      (SC_TOP_SHARE.winPct < 50
+        ? "The most played deck in the sample loses more than it wins, and the best record belongs to a " +
+          "deck that is not the most played."
+        : "The best record belongs to a deck that is not the most played.") + "</b> " +
       SC_LOSING.length + " of the " + SC.length + " are under the rule. That is why the list is " +
       "ordered by share and says so: how many people bring a deck and how often it wins are two " +
       "measurements, and this is what they look like side by side. Neither axis is a ranking of how " +

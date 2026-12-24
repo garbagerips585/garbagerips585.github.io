@@ -23,7 +23,7 @@
 <meta name="theme-color" content="#192D22">
 <link rel="preload" href="/assets/fonts/titan-one--khykw.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css?v=5dc04632">
-<link rel="stylesheet" href="/assets/ui.css?v=67a252aa">
+<link rel="stylesheet" href="/assets/ui.css?v=11469a5c">
 <style>.bs-lede{font-size:var(--t-lede);color:var(--ink-2);max-width:42em}
 .bs-sec{padding:var(--s6) 0}
 .bs-sec h2{font:400 var(--t-l)/1.15 var(--display);margin-bottom:var(--s3)}
@@ -196,6 +196,7 @@
   .bs-p-nums{grid-area:prices;margin-top:0;align-self:center;flex-direction:column;
     align-items:flex-end;gap:2px;text-align:right}
 }
+.bs-p.is-noart{grid-template-columns:minmax(0,1fr)}
 .faq-sec{padding:var(--s6) 0}
 .faq-sec h2{font:400 var(--t-l)/1.15 var(--display);margin-bottom:var(--s2)}
 .faq-sec .faq-intro{color:var(--ink-2);max-width:44em;margin-bottom:var(--s3)}
@@ -725,8 +726,7 @@
     <p class="bs-p2">That is because it is not a reprint, it is the same run continuing. The 1st Edition plates lost the stamp and kept everything else, so for a while English Base Set was being printed with no stamp and still no shadow. The redesign that added the drop shadow, and the heavier HP and attack text with it, came after that. The shadow is the second change, not the first, and Shadowless is the gap between the two.</p>
     <p class="bs-p2">So the scarcity order is the order the runs were printed in, and the market prices it that way: 1st Edition above Shadowless above Unlimited. There is no published figure for how many of any of them were made, and this page does not guess.</p>
     <p class="bs-foot">PRINT RUN ORDER, THE LAYOUT CHANGE AND THE FACT THAT SHADOWLESS WAS ENGLISH ONLY:
-      BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ AUGUST 17, 2026. NAMED IN PLAIN TEXT
-      RATHER THAN LINKED, WHICH IS HOW THIS SITE CREDITS AN OUTSIDE SOURCE.</p>
+      BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ AUGUST 17, 2026.</p>
   </div>
 </section>
 
@@ -734,34 +734,34 @@
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>The money</p>
     <h2>What each one is worth</h2>
-    <p class="bs-p2">One card, three printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.</p>
+    <p class="bs-p2">One card, four printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.</p>
     <ul class="bs-prices">
-<li class="bs-p">
-      <span class="bs-p-art"><span class="bs-p-noscan">No scan<span class="sr-only"> available for this printing</span></span></span>
+<li class="bs-p is-noart">
+      
       <span class="bs-p-body">
         <span class="bs-p-name">1st Edition</span>
         <span class="bs-p-when">First run</span>
         <span class="bs-p-nums"><span class="bs-p-n"><a class="pc-link" href="https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4" target="_blank" rel="noopener" aria-label="Graded prices for 1st Edition, Charizard [1st Edition] #4 on PriceCharting, opens on pricecharting.com">Prices on PriceCharting</a></span></span>
       </span>
     </li>
-<li class="bs-p">
-      <span class="bs-p-art"><span class="bs-p-noscan">No scan<span class="sr-only"> available for this printing</span></span></span>
+<li class="bs-p is-noart">
+      
       <span class="bs-p-body">
         <span class="bs-p-name">Shadowless</span>
         <span class="bs-p-when">Second run</span>
         <span class="bs-p-nums"><span class="bs-p-n"><a class="pc-link" href="https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4" target="_blank" rel="noopener" aria-label="Graded prices for Shadowless, Charizard [Shadowless] #4 on PriceCharting, opens on pricecharting.com">Prices on PriceCharting</a></span></span>
       </span>
     </li>
-<li class="bs-p">
-      <span class="bs-p-art"><span class="bs-p-noscan">No scan<span class="sr-only"> available for this printing</span></span></span>
+<li class="bs-p is-noart">
+      
       <span class="bs-p-body">
         <span class="bs-p-name">Unlimited</span>
         <span class="bs-p-when">Third run</span>
         <span class="bs-p-none">No price is shown for this printing.</span>
       </span>
     </li>
-<li class="bs-p">
-      <span class="bs-p-art"><span class="bs-p-noscan">No scan<span class="sr-only"> available for this printing</span></span></span>
+<li class="bs-p is-noart">
+      
       <span class="bs-p-body">
         <span class="bs-p-name">The 1999-2000 reprint</span>
         <span class="bs-p-when">Fourth run</span>
@@ -774,7 +774,7 @@
     
     
     
-    <p class="bs-p2" style="margin-top:20px">When you compare them, the PSA 10 figures are where the three runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up.</p>
+    <p class="bs-p2" style="margin-top:20px">When you compare them, the PSA 10 figures are where the runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up.</p>
     
   </div>
 </section>
@@ -831,7 +831,7 @@
   <div class="wrap">
     <h2>Where all of this <span class="hl">came from</span></h2>
     <ul class="facts-list">
-      <li>Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026. Named in plain text rather than linked, which is how this site credits an outside source.</li>
+      <li>Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026.</li>
       <li>The EDITION 1 stamp, the missing expansion symbol and the copyright line: read off TCGdex's own scans of Base Set on August 17, 2026. All 16 Base Set Holofoil scans TCGdex serves carry the stamp, so its Base Set is scanned from a 1st Edition copy, which is where the magnified pictures on this page come from.</li>
       <li>The 1999-2000 copyright line: read off PriceCharting's photograph of that printing on August 17, 2026, where it is legible as 1995, 96, 98 Nintendo, Creatures, GAMEFREAK. 1999-2000 Wizards.</li>
       <li>Release dates and card counts: api.pokemontcg.io, through this site's own expansion list.</li>

@@ -519,8 +519,8 @@ ${rs
   )
   .join("\n")}
           </ul>
-          <figcaption>The pair, drawn against one scale. The dark bar is what was being asked on the day and
-            the light one is what Pokemon's own shop asks for the same kind of product. These are readings on
+          <figcaption>The pair, drawn against one scale. The light bar is what was being asked on the day and
+            the dark one is what Pokemon's own shop asks for the same kind of product. These are readings on
             one afternoon rather than what this shop charges, and the multiple beside each name is the sum
             done for you: check the price in front of you and do it again.</figcaption>
         </figure>`;

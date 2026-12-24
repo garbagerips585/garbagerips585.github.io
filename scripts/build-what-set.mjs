@@ -287,7 +287,7 @@ function secretChart(rows, noneCount) {
     <line x1="${X0}" y1="${AX.toFixed(1)}" x2="${X1}" y2="${AX.toFixed(1)}" class="ws-caxis" stroke-width="1.2"/>
   </svg>
   <figcaption>Every set on this page that prints cards past the end of its own checklist, longest tail first. The
-    dark part of each bar is the secret rares, so a card numbered inside it still reads out of the pale part: that is
+    pale part of each bar is the secret rares, so a card numbered inside it still reads out of the gray part: that is
     why ${esc(list[0].name)} cards all say ${list[0].printedTotal} on the right of the slash whatever the left says.
     ${noneCount === 1 ? "One set here does not do it at all." : `${noneCount} sets here do not do it at all.`}</figcaption>
 </figure>`;

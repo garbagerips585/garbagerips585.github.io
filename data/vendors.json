@@ -67,6 +67,7 @@
       "logoW": 1290,
       "logoH": 1064,
       "flyer": "legends-card-shop-shows.jpg",
+      "flyerThrough": "2026-11-15",
       "flyerW": 440,
       "flyerH": 583,
       "flyerNote": "Their upcoming show dates, sent 3 September 2026. The image they sent is cut off below the last row, mid-sentence at \"COME SEE US &\", so anything under that is not on this site."
@@ -141,6 +142,7 @@
       "logoH": 500,
       "sourceNote": "THE BLURB IS THEIR OWN WORDS, lightly cut. They sent: \"ROC_TCG is a local Rochester NY Pokemon card vendor that travels throughout the Western NY area. Come say hello, make some deals, and talk Pokemon with me!\" and the line \"Buy/Sell/Trade Slabs, Raw Cards, And Sealed\", which is what `sells` carries. NOT VOUCHED, and that is not a judgement: `vouched` on this site means the OWNER has said outright that he buys from them, and he has not said it about this vendor. It is a fact about him, not about them, and it is left false until he says otherwise.",
       "flyer": "roc-tcg-shows.jpg",
+      "flyerThrough": "2026-10-31",
       "flyerW": 440,
       "flyerH": 660,
       "flyerNote": "Their own upcoming-shows flyer, sent 22 September 2026. It is the source for all eight ROC_TCG rows in data/shows.json and for the two shows that flyer ADDED to the calendar: the Roc City Card Show on 4 October and the FRIDAY half of the 23-24 October Extreme Pokemon Show, which was on file as a Saturday only."
@@ -160,6 +162,7 @@
       "logoW": 1582,
       "logoH": 1690,
       "flyer": "roscoes-card-finder-shows.jpg",
+      "flyerThrough": "2026-10-31",
       "flyerW": 440,
       "flyerH": 491,
       "flyerNote": "Their own October upcoming-shows flyer, relayed by the owner 28 September 2026. It is the source for all eight Roscoe's rows in data/shows.json and ADDED one show the calendar did not have: the Roc City Card Show on Sunday 18 October."
@@ -190,6 +193,7 @@
       "logoW": 1213,
       "logoH": 445,
       "flyer": "pokemail-club-shows.jpg",
+      "flyerThrough": "2026-10-31",
       "flyerW": 440,
       "flyerH": 660,
       "flyerNote": "Their own upcoming card shows flyer, sent via the owner 7 October 2026. It lists six shows; their write-up names the three they are confirmed at (Buffalo Prime Time 10-11 October, the Batavia Extreme Pokemon Show 23-24 October, RocPokéCon 31 October), and only those five show days carry them in data/shows.json. The other three on the flyer are listings, not a claim they will be there."

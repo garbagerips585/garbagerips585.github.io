@@ -152,7 +152,7 @@ const body = `<main id="main">
     <h2>What counts as a jumbo</h2>
     <p>A standard Pokemon card is ${esc(doc.size.standard)}. ${esc(doc.size.standardNote)}</p>
     <p class="jb-warn">${esc(doc.size.officialNote)}</p>
-    <table class="jb-tbl"><thead><tr><th>Era</th><th>Measured</th><th>Who measured it</th></tr></thead><tbody>
+    <table class="jb-tbl"><thead><tr><th scope="col">Era</th><th scope="col">Measured</th><th scope="col">Who measured it</th></tr></thead><tbody>
       ${doc.size.measurements.map((m) => `<tr><td>${esc(m.era)}</td><td class="jb-n">${esc(m.mm)} mm</td><td>${esc(m.src)}: ${esc(m.note)}</td></tr>`).join("\n      ")}
     </tbody></table>
     <p>${esc(doc.size.eras)}</p>
@@ -217,7 +217,7 @@ ${valueRows}
       ${cat.counts.cards} in TCGplayer's jumbo group, read ${dt(cat.checked)}. This is
       <b>not every jumbo card</b>: it is how one marketplace files them. The 25th Anniversary First
       Partner jumbos sit in another set and Japanese jumbos are absent entirely.</p>
-    <div class="cc-scroll"><table class="jb-tbl jb-cat"><thead><tr><th>Card</th><th>Rarity</th><th>Market</th></tr></thead><tbody>
+    <div class="cc-scroll"><table class="jb-tbl jb-cat"><thead><tr><th scope="col">Card</th><th scope="col">Rarity</th><th scope="col">Market</th></tr></thead><tbody>
 ${catRows}
     </tbody></table></div>
   </section>

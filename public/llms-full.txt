@@ -1023,17 +1023,17 @@ The second half is ours: we read 1999-2000 Wizards off a photograph of that prin
 Shadowless is the odd one out because it is the only run defined by something it does not have. 1st Edition has a stamp. Unlimited has a shadow. Shadowless has neither, and there is nothing printed anywhere on the card that says so.
 That is because it is not a reprint, it is the same run continuing. The 1st Edition plates lost the stamp and kept everything else, so for a while English Base Set was being printed with no stamp and still no shadow. The redesign that added the drop shadow, and the heavier HP and attack text with it, came after that. The shadow is the second change, not the first, and Shadowless is the gap between the two.
 So the scarcity order is the order the runs were printed in, and the market prices it that way: 1st Edition above Shadowless above Unlimited. There is no published figure for how many of any of them were made, and this page does not guess.
-PRINT RUN ORDER, THE LAYOUT CHANGE AND THE FACT THAT SHADOWLESS WAS ENGLISH ONLY: BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ AUGUST 17, 2026. NAMED IN PLAIN TEXT RATHER THAN LINKED, WHICH IS HOW THIS SITE CREDITS AN OUTSIDE SOURCE.
+PRINT RUN ORDER, THE LAYOUT CHANGE AND THE FACT THAT SHADOWLESS WAS ENGLISH ONLY: BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ AUGUST 17, 2026.
 The money
 
 ### What each one is worth
-One card, three printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.
-- No scan available for this printing 1st Edition First run Prices on PriceCharting
-- No scan available for this printing Shadowless Second run Prices on PriceCharting
-- No scan available for this printing Unlimited Third run No price is shown for this printing.
-- No scan available for this printing The 1999-2000 reprint Fourth run Prices on PriceCharting
+One card, four printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.
+- 1st Edition First run Prices on PriceCharting
+- Shadowless Second run Prices on PriceCharting
+- Unlimited Third run No price is shown for this printing.
+- The 1999-2000 reprint Fourth run Prices on PriceCharting
 Each line above is one printing of Charizard 4/102, and its link opens that printing's ungraded and graded prices on PriceCharting. Prices move and this page does not.
-When you compare them, the PSA 10 figures are where the three runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up.
+When you compare them, the PSA 10 figures are where the runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up.
 Do not get caught
 
 ### Four ways this goes wrong
@@ -1073,7 +1073,7 @@ It is the fourth Base Set print run, sometimes called the 4th print. It looks li
 No. The bottom right of a Base Set card is the card number and a rarity mark with an empty space between them. Every set after it prints an expansion symbol in that gap, which is the quickest way to tell a Base Set card from a Base Set 2 reprint of the same artwork.
 
 ### Where all of this came from
-- Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026. Named in plain text rather than linked, which is how this site credits an outside source.
+- Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026.
 - The EDITION 1 stamp, the missing expansion symbol and the copyright line: read off TCGdex's own scans of Base Set on August 17, 2026. All 16 Base Set Holofoil scans TCGdex serves carry the stamp, so its Base Set is scanned from a 1st Edition copy, which is where the magnified pictures on this page come from.
 - The 1999-2000 copyright line: read off PriceCharting's photograph of that printing on August 17, 2026, where it is legible as 1995, 96, 98 Nintendo, Creatures, GAMEFREAK. 1999-2000 Wizards.
 - Release dates and card counts: api.pokemontcg.io, through this site's own expansion list.

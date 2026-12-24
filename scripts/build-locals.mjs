@@ -331,6 +331,9 @@ const logoFor = (o) => o.logo
    lightbox that opens onto nothing. */
 const flyerFor = (o) => {
   if (!o.flyer) return "";
+  // `flyerThrough` is the last date printed on the flyer. After it, a poster
+  // headed "upcoming shows" is a list of shows that already happened.
+  if (o.flyerThrough && o.flyerThrough < localDay()) return "";
   const stem = String(o.flyer).replace(/\.[a-z]+$/i, "");
   const full = `assets/shows/${stem}-full.jpg`;
   if (!existsSync(join(ROOT, "public", full))) return "";

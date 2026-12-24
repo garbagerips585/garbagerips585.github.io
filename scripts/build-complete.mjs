@@ -311,8 +311,8 @@ const costChart = `<figure class="cc-chart">
         <span><i class="base"></i>the base set</span>
         <span><i class="all"></i>what the secret rares add on top</span>
       </p>
-      <figcaption>Every set below, drawn, cheapest base set first. The solid bar is the base
-        set; the pale bar running past it is the whole master set, so the gap is what the
+      <figcaption>Every set below, drawn, cheapest base set first. The pale bar is the base
+        set; the gray bar running past it is the whole master set, so the gap is what the
         secret rares cost. ${esc(dearestMaster.name)} is the longest one:
         ${moneyRound(dearestMaster.base)} of cards you can find in the checklist and
         ${moneyRound(dearestMaster.master - dearestMaster.base)} of cards numbered past the

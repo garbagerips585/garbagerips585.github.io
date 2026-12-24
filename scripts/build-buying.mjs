@@ -619,8 +619,8 @@ ${CLOCKS.map((c) => `          <li>
             <span class="bch-r"><span class="bch-t" aria-hidden="true"><span class="bch-b ck-c" style="width:${pc(c.cards)}%"></span></span><b class="bch-v">${c.cards} days, a card</b></span>
           </li>`).join("\n")}
         </ul>
-        <figcaption>The delivery-side clock, in days, on the venues that publish one. The dark bar is what a trading
-          card gets and the light bar is what the same venue gives everything else.
+        <figcaption>The delivery-side clock, in days, on the venues that publish one. The light bar is what a trading
+          card gets and the dark bar is what the same venue gives everything else.
           ${esc(CLOCKS[0].name)}'s card window applies when the seller offers no returns, and it is
           ${esc(String(Math.round(CLOCKS[0].general / CLOCKS[0].cards)))} times shorter than the window on anything
           in any other category. ${esc(CLOCKS[2].name)} publishes no card carve-out at all, which is why its two bars

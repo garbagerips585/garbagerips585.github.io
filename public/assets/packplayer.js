@@ -71,7 +71,7 @@
       if(l) l.textContent=(kind==='play'?'Tap to play':'Tap for sound');
     }
   }
-  var endTimer=null, ended=false, endArmed=false;
+  var endTimer=null, ended=false, endLeft=null, endFrom=0;
   function fireEnd(){
     if(ended) return;
     ended=true;
@@ -80,20 +80,27 @@
     if(typeof root.__onEnd==='function') root.__onEnd();
   }
   function armEnd(){
-    if(endArmed) return;
-    endArmed=true;
+    if(ended||endTimer) return;
     var secs=Number(p.dataset.dur||0);
     if(!secs) return;
-    endTimer=setTimeout(fireEnd,secs*1000+1500);
+    if(endLeft===null) endLeft=secs*1000+1500;
+    endFrom=Date.now();
+    endTimer=setTimeout(fireEnd,endLeft);
+  }
+  function holdEnd(){
+    if(!endTimer) return;
+    clearTimeout(endTimer); endTimer=null;
+    endLeft=Math.max(1500,endLeft-(Date.now()-endFrom));
   }
   root.__replay=function(){ cmd('seekTo',[0,true]); cmd('playVideo'); };
   root.__endReset=function(){
-    ended=false; endArmed=false;
+    ended=false; endLeft=null;
     clearTimeout(endTimer); endTimer=null;
     armEnd();
   };
   function onState(st){
     if(st===1) armEnd();
+    else if(st===2||st===3) holdEnd();
     if(phase==='waiting'&&st===1){ clearTimeout(startWatch); askForSound(); return; }
     if(phase==='unmuting'&&st!==1&&st!==3){ retreat('sound'); return; }
     if(st===0){ fireEnd(); return; }
@@ -569,7 +576,7 @@
   }
   function tidyCase(v){
     if(!v||/[a-z]/.test(v)) return v;
-    return v.toLowerCase().replace(/\b[a-z]/g,function(c){ return c.toUpperCase(); });
+    return v.toLowerCase().replace(/(^|[\s\-(\/])([a-z])/g,function(m,a,c){ return a+c.toUpperCase(); });
   }
   function kindOf(a){
     var card=a.closest('article');

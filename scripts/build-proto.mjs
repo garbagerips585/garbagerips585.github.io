@@ -29,6 +29,7 @@ import { loadGradedPrices, psaCreditText } from "../shared/graded-price.mjs";
 // "Pokemon Price Tracker, Aug 16, 2026" for a stamp the tracker supplied, else "".
 const trackerCredit = (st) => (/pokemonpricetracker/i.test(st?.source || "") ? psaCreditText({ from: "tracker", asOf: st.asOf }) : "");
 import { daysSince } from "../shared/today.mjs";
+import { toRuns } from "../shared/show-pages.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 // The live home page and the prototype share one design and one generator, so
@@ -2608,7 +2609,11 @@ const rocPlateDoc = JSON.parse(await readFile(join(ROOT, "data/garbage-plate.jso
 // recorded above BUILT, and it would sweep a show off this count on the evening
 // BEFORE it happens.
 const rocToday = BUILT;
-const rocShows = (rocShowsDoc.shows || []).filter((s) => s.date >= rocToday).length;
+const rocShows = toRuns(
+  (rocShowsDoc.shows || [])
+    .filter((s) => s.date >= rocToday)
+    .sort((a, b) => a.date.localeCompare(b.date) || (a.start || "").localeCompare(b.start || "")),
+).length; // a two day show is one show, as on /card-shows.html
 const rocShops = (rocShopsDoc.shops || []).length;
 const rocPlates = (rocPlateDoc.places || []).length;
 

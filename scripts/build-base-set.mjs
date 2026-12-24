@@ -668,8 +668,11 @@ function priceCard(r) {
     p && p.imgOk && src
       ? `<img class="bs-p-scan" src="${esc(src)}" alt="${esc(p.name)}, ${esc(p.set)}"${imgDims(src)} loading="lazy" decoding="async">`
       : `<span class="bs-p-noscan">No scan<span class="sr-only"> available for this printing</span></span>`;
-  return `<li class="bs-p">
-      <span class="bs-p-art">${art}</span>
+  // With PriceCharting's pictures gone no row has one, and four empty boxes
+  // reading "No scan" said nothing. A row without a picture is just the words.
+  const hasArt = art.startsWith("<img");
+  return `<li class="bs-p${hasArt ? "" : " is-noart"}">
+      ${hasArt ? `<span class="bs-p-art">${art}</span>` : ""}
       <span class="bs-p-body">
         <span class="bs-p-name">${esc(r.name)}</span>
         <span class="bs-p-when">${esc(r.order)}</span>
@@ -1481,6 +1484,7 @@ const style = `
   .bs-p-nums{grid-area:prices;margin-top:0;align-self:center;flex-direction:column;
     align-items:flex-end;gap:2px;text-align:right}
 }
+.bs-p.is-noart{grid-template-columns:minmax(0,1fr)}
 ${FAQ_CSS}
 `;
 
@@ -1689,8 +1693,7 @@ ${d.tells.map(tellCard).join("\n")}
     <h2>${esc(d.why.title)}</h2>
     ${d.why.body.map((p) => `<p class="bs-p2">${esc(p)}</p>`).join("\n    ")}
     <p class="bs-foot">PRINT RUN ORDER, THE LAYOUT CHANGE AND THE FACT THAT SHADOWLESS WAS ENGLISH ONLY:
-      BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ ${esc(longDate(d.checked).toUpperCase())}. NAMED IN PLAIN TEXT
-      RATHER THAN LINKED, WHICH IS HOW THIS SITE CREDITS AN OUTSIDE SOURCE.</p>
+      BULBAPEDIA'S 1ST EDITION (TCG) ARTICLE, READ ${esc(longDate(d.checked).toUpperCase())}.</p>
   </div>
 </section>
 

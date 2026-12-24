@@ -168,7 +168,8 @@ const FLOORPLAN = `
           ${[
             // three walls of tables
             ...Array.from({ length: 7 }, (_, i) => [36 + i * 82, 24]),
-            ...Array.from({ length: 7 }, (_, i) => [36 + i * 82, 216]),
+            // the fourth table is left out: it stood across the door
+            ...Array.from({ length: 7 }, (_, i) => [36 + i * 82, 216]).filter(([x]) => x !== 282),
             ...Array.from({ length: 3 }, (_, i) => [16, 62 + i * 52]),
             ...Array.from({ length: 3 }, (_, i) => [596, 62 + i * 52]),
             // two rows down the middle

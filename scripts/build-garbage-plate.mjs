@@ -1568,7 +1568,8 @@ const bodyDir = `
       </fieldset>
     </form>
     <p class="gp-sub gpf-open-note">${nPlaces - withHoursN} places publish no hours of their own, so they are not
-      shown here. That includes Nick Tahou Hots. Call them.</p>
+      shown here. That includes Nick Tahou Hots. Call them. These are regular weekly hours: holidays are not
+      in them, so call first on one.</p>
 ${dirGroups}
 
     <h2 id="how-this-list-works">How this list <span class="hl">works</span></h2>

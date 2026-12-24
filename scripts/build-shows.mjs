@@ -385,7 +385,9 @@ const upcoming = (data.shows || [])
   .sort((a, b) => a.date.localeCompare(b.date) || (a.start || "").localeCompare(b.start || ""));
 
 // Free-to-enter count, from the same test the counter tile uses.
-const nFree = upcoming.filter((s) => String(s.admission || "").trim().toLowerCase() === "free").length;
+// Counted in RUNS, a two day show being one show, because that is what the page's
+// own script counts: "74 shows" used to become 71 as it loaded.
+const nFree = toRuns(upcoming).filter((s) => String(s.admission || "").trim().toLowerCase() === "free").length;
 
 /* ---------------------------------------------- runs, days and far out --
  *
@@ -957,7 +959,7 @@ const ld = [
 
 const desc =
   `Every upcoming Pokemon and trading card show near Rochester, NY, Buffalo and Syracuse. ` +
-  `${upcoming.length} shows with dates, venues and admission, checked ${longDate(data.checked) || data.checked}.`;
+  `${runs.length} shows with dates, venues and admission, checked ${longDate(data.checked) || data.checked}.`;
 
 // COMMENTS OUT OF THE SHIPPED PAGE, ARGUMENT KEPT IN THIS FILE. Same regex and
 // the same trade as build-css.mjs makes for ui.css and miniCSS makes in seven
@@ -1323,7 +1325,7 @@ ${tiles.map((r, i) => {
   const f = flyerSrc(r);
   const show = anyWk ? inWk(r) : i < 4;
   const p = priceOf(r);
-  return `      <a class="wk-tile" href="#s-${esc(r.id)}" data-date="${esc(r.date)}" data-last="${esc(r.last)}" data-region="${esc(chipRegions(r).join(" "))}"${townPt(r.city) ? ` data-lat="${townPt(r.city)[0]}" data-lon="${townPt(r.city)[1]}"` : ""}${show ? "" : " hidden"}>${f ? `<picture>${f.avif ? `<source type="image/avif" srcset="${f.avif280 ? `${esc(f.avif280)} 280w, ` : ""}${esc(f.avif)} 440w" sizes="(min-width:720px) 200px, 44vw">` : ""}<img src="${esc(f.t280 || f.thumb)}" srcset="${f.t280 ? `${esc(f.t280)} 280w, ` : ""}${esc(f.thumb)} 440w" sizes="(min-width:720px) 200px, 44vw" alt="" width="160" height="90" decoding="async"${i > 2 ? ' loading="lazy"' : ""}></picture>` : ""}<span class="wk-b"><span class="wk-d">${tileWhen(r)}</span><span class="wk-t">${esc(r.name)}</span><span class="wk-m">${esc(r.city)} &bull; ${p ? esc(p) : "Price not published"}</span></span></a>`;
+  return `      <a class="wk-tile" href="#s-${esc(r.id)}" data-date="${esc(r.date)}" data-last="${esc(r.last)}"${r.days[r.days.length - 1].end ? ` data-end="${esc(r.days[r.days.length - 1].end)}"` : ""} data-region="${esc(chipRegions(r).join(" "))}"${townPt(r.city) ? ` data-lat="${townPt(r.city)[0]}" data-lon="${townPt(r.city)[1]}"` : ""}${show ? "" : " hidden"}>${f ? `<picture>${f.avif ? `<source type="image/avif" srcset="${f.avif280 ? `${esc(f.avif280)} 280w, ` : ""}${esc(f.avif)} 440w" sizes="(min-width:720px) 200px, 44vw">` : ""}<img src="${esc(f.t280 || f.thumb)}" srcset="${f.t280 ? `${esc(f.t280)} 280w, ` : ""}${esc(f.thumb)} 440w" sizes="(min-width:720px) 200px, 44vw" alt="" width="160" height="90" decoding="async"${i > 2 ? ' loading="lazy"' : ""}></picture>` : ""}<span class="wk-b"><span class="wk-d">${tileWhen(r)}</span><span class="wk-t">${esc(r.name)}</span><span class="wk-m">${esc(r.city)} &bull; ${p ? esc(p) : "Price not published"}</span></span></a>`;
 }).join("\n")}
     </div>
   </div>
@@ -1399,7 +1401,7 @@ ${/* "ARE THESE SHOWS TO PURCHASE CARDS, SELL THEM OR BOTH?" -- asked on
         Which of the three a table carries varies table to table.</li>
       <li><b>Every vendor is different, so ask them.</b> Walk up and ask what they have and what they are after. That
         is the whole etiquette, and it is how you find the person holding the thing you want.</li>
-      <li><b><span data-all="free">${nFree}</span> of the <span data-all="shows">${upcoming.length}</span> coming up are free to walk into.</b> Where a show has not published a
+      <li><b><span data-all="free">${nFree}</span> of the <span data-all="shows">${runs.length}</span> coming up are free to walk into.</b> Where a show has not published a
         price we say so rather than guess, so check the listing before you head out.</li>
     </ul>
     ${/* BEFORE YOU GO, 8 October 2026, from the redesign the owner approved. The

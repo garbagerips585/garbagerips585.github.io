@@ -2313,6 +2313,9 @@ section.band-sky .sec-label{color:var(--sky)}section.band-navy .sec-label{color:
   background:var(--paper-2);border:2px solid var(--navy-deep);
   border-radius:999px;padding:9px 16px 9px 38px;
 }
+/* EVERY FIELD, 24 December 2026. The browser's own placeholder gray measured
+   1.98:1 on --card on eight pages, a hint nobody could read. */
+::placeholder{color:var(--ink-2);opacity:1}
 .search input::placeholder{color:var(--ink-soft)}
 /* NO PAGE IN public/ CARRIES .search. It is kept because this file does not
    delete rules for being unused (see CLAUDE.md), and it is fixed rather than
@@ -4542,7 +4545,11 @@ section.cs-wk{padding-block:var(--s2) var(--s2)}
 .cardsearch input:focus-visible,.cardsearch select:focus-visible{
   outline:3px solid var(--ketchup-deep);outline-offset:2px;
   box-shadow:var(--lift),0 0 0 5px rgba(255,255,255,.95)}
-.cardsearch select{background-image:none}
+/* The arrow, drawn with two gradients because a select takes no ::after.
+   Without it appearance:none left a dropdown that looked like a text box. */
+.cardsearch select,.gcalc select{padding-right:42px;
+  background-image:linear-gradient(45deg,transparent 50%,var(--sky-deep) 50%),linear-gradient(-45deg,transparent 50%,var(--sky-deep) 50%);
+  background-position:calc(100% - 23px) 55%,calc(100% - 17px) 55%;background-size:6px 6px;background-repeat:no-repeat}
 .cq-status{font:700 var(--t-micro)/1.6 var(--mono);letter-spacing:.04em;text-transform:uppercase;
   color:var(--ink-2);margin-top:var(--s3);min-height:1.4em}
 .cq-head{font-size:var(--t-sm);color:var(--ink-2);margin-top:var(--s3)}

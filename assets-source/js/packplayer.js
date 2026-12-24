@@ -196,7 +196,7 @@
    * `ended` is deliberately one-way. Watch again clears it through
    * root.__endReset, because that is a new play of the same video; nothing else
    * may. */
-  var endTimer=null, ended=false, endArmed=false;
+  var endTimer=null, ended=false, endLeft=null, endFrom=0;
 
   function fireEnd(){
     if(ended) return;
@@ -208,15 +208,27 @@
     if(typeof root.__onEnd==='function') root.__onEnd();
   }
 
+  /* THE CLOCK RUNS ONLY WHILE THE VIDEO DOES. It used to be one plain timer
+     from the first play, so pausing a 20 second rip to look at a card put "Rip
+     finished" over it about 18 seconds later (found 24 December 2026: YouTube
+     had sent state 2 and never 0). Pausing or buffering holds what is left and
+     playing again resumes it. */
   function armEnd(){
-    if(endArmed) return;
-    endArmed=true;
+    if(ended||endTimer) return;
     var secs=Number(p.dataset.dur||0);
     // No duration on this player: the state feed is all there is. That is the
     // honest fallback -- guessing a runtime would fire the card over a video
     // still playing, which is worse than a card that never comes.
     if(!secs) return;
-    endTimer=setTimeout(fireEnd,secs*1000+1500);
+    if(endLeft===null) endLeft=secs*1000+1500;
+    endFrom=Date.now();
+    endTimer=setTimeout(fireEnd,endLeft);
+  }
+
+  function holdEnd(){
+    if(!endTimer) return;
+    clearTimeout(endTimer); endTimer=null;
+    endLeft=Math.max(1500,endLeft-(Date.now()-endFrom));
   }
 
   // Watch again. seekTo before playVideo, because a player sitting on state 0
@@ -225,7 +237,7 @@
 
   // A replay is a fresh video as far as this is concerned.
   root.__endReset=function(){
-    ended=false; endArmed=false;
+    ended=false; endLeft=null;
     clearTimeout(endTimer); endTimer=null;
     armEnd();
   };
@@ -234,6 +246,7 @@
     // The runtime backup is armed the moment the video is really playing, not
     // at mount: a player that never starts must not get an end card.
     if(st===1) armEnd();
+    else if(st===2||st===3) holdEnd();
     // 1 playing, 3 buffering. Buffering mid-unmute is normal, not a refusal.
     if(phase==='waiting'&&st===1){ clearTimeout(startWatch); askForSound(); return; }
     if(phase==='unmuting'&&st!==1&&st!==3){ retreat('sound'); return; }
@@ -1209,7 +1222,9 @@
      reads as a bug in the row beneath "From the set: Silver Tempest". */
   function tidyCase(v){
     if(!v||/[a-z]/.test(v)) return v;
-    return v.toLowerCase().replace(/\b[a-z]/g,function(c){ return c.toUpperCase(); });
+    // A plain word boundary treats the accented letter in POKÉMON as the end of
+    // a word, and it printed "PokéMon".
+    return v.toLowerCase().replace(/(^|[\s\-(\/])([a-z])/g,function(m,a,c){ return a+c.toUpperCase(); });
   }
 
   function kindOf(a){

@@ -69,6 +69,7 @@ import {
 } from "../shared/chrome.mjs";
 import { esc, longDate, shortDate, plateRule, PLATE_CSS, clipMeta} from "../shared/format.mjs";
 import { localDay } from "../shared/today.mjs";
+import { toRuns } from "../shared/show-pages.mjs";
 import { strip as miniCSS } from "./build-css.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -100,7 +101,7 @@ const vendors = vendorsDoc.vendors || [];
 const creators = creatorsDoc.creators || [];
 const plates = plateDoc.places || [];
 
-const nShows = upcoming.length;
+const nShows = toRuns(upcoming).length; // a two day show is one show, as on /card-shows.html
 const showDays = new Set(upcoming.map((s) => s.date));
 const showTowns = new Set(upcoming.map((s) => s.city));
 const showRegions = new Set(upcoming.map((s) => s.region));

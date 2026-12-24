@@ -189,8 +189,8 @@
   },
   "worth": {
     "title": "What each one is worth",
-    "lede": "One card, three printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.",
-    "note": "When you compare them, the PSA 10 figures are where the three runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up."
+    "lede": "One card, four printings. Each link opens that printing's ungraded and graded prices, and comparing them is the clearest way to see the gap.",
+    "note": "When you compare them, the PSA 10 figures are where the runs look closest and where the evidence is thinnest, because a card that has not sold recently in that grade has no figure at all. The ungraded and Grade 9 figures are the ones with sales behind them, and that is where the print run actually shows up."
   },
   "stampPairs": {
     "title": "The same gap, on three cards",
@@ -234,7 +234,7 @@
     ]
   },
   "sources": [
-    "Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026. Named in plain text rather than linked, which is how this site credits an outside source.",
+    "Print run order, the layout changes, the Trainer card copyright tell and the fact that Shadowless was English only: Bulbapedia's 1st Edition (TCG) article, read August 17, 2026.",
     "The EDITION 1 stamp, the missing expansion symbol and the copyright line: read off TCGdex's own scans of Base Set on August 17, 2026. All 16 Base Set Holofoil scans TCGdex serves carry the stamp, so its Base Set is scanned from a 1st Edition copy, which is where the magnified pictures on this page come from.",
     "The 1999-2000 copyright line: read off PriceCharting's photograph of that printing on August 17, 2026, where it is legible as 1995, 96, 98 Nintendo, Creatures, GAMEFREAK. 1999-2000 Wizards.",
     "Release dates and card counts: api.pokemontcg.io, through this site's own expansion list.",

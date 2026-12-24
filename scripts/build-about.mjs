@@ -540,7 +540,7 @@ const style = `
    on this palette and where the same teal drops to 3.60:1 and fails. */
 .about-body ul.about-jump{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;
   margin:0 0 var(--s6);padding:0;list-style:none}
-.about-body ul.about-jump li{display:block}
+.about-body ul.about-jump li{display:block;padding:0}
 .about-jump li::before{display:none}
 .about-jump a{display:flex;align-items:center;min-height:44px;padding:0 var(--s4);
   border-radius:var(--r-pill);background:var(--paper);border:1px solid var(--hair);
