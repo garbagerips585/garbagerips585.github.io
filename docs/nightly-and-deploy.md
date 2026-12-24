@@ -154,3 +154,14 @@ threw when the cheapest variant of a kind was not the one named in the pin (a sl
 cheaper than the loose one, and TCGplayer respelled "3 Pack" as "3-Pack"). Pins now carry the TCGplayer product
 id and never read the feed, so this cannot recur there. The signals that were already right and went unread:
 the open issue "Nightly refresh is not healthy" and the red "Verify the committed tree" runs. Read those first.
+
+## Data that must not cost a night (24 December 2026)
+
+Four ordinary things used to stop the build, and a stopped build throws away the whole night's prices and videos:
+
+- **A rarity word TCGdex has not used before.** scripts/sync-cards.mjs keeps the card's old rarity (none for a new
+  card) and writes the word into the nightly notes, which reach the owner's issue. Give it a rung or an alias.
+- **A card with no rarity.** scripts/sync-sets.mjs leaves it out of the ladder instead of counting "Unlisted".
+- **Two playlists with one name.** The live page keeps its address; the other gets part of its YouTube id.
+- **"???", "NaN" or "undefined" in the owner's own titles.** scripts/check-build.py passes them only where the words
+  beside them are his too. The same marker in our copy still fails.

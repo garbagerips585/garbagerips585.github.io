@@ -1252,7 +1252,7 @@ main{padding-top:0}
 
   function daysSince(iso) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || "")) return null;
-    return Math.floor((todayLocal() - localDay(iso)) / day);
+    return Math.round((todayLocal() - localDay(iso)) / day);
   }
 
   // Kept in step with ago() in scripts/build-proto.mjs. Two copies of one rule

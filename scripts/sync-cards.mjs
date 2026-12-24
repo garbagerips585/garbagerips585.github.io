@@ -43,7 +43,9 @@ import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { appendFileSync } from "node:fs";
 import { localDay } from "../shared/today.mjs";
+import { rarityLabel, RARITY_ORDER } from "../shared/format.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = join(ROOT, ".cache", "tcgdex");
 const OUTDIR = join(ROOT, "public/data/cards");
@@ -58,6 +60,21 @@ const API = "https://api.tcgdex.net/v2/en";
    here, at the one place the word enters, to the tier every other file already
    maps it to. Giving it a rung of its own is a feature and the owner's call. */
 const RARITY_ALIAS = { "Mega Attack Rare": "Ultra Rare" };
+
+/* AND THE NEXT NEW WORD, WHICHEVER IT IS, 24 December 2026. The alias above fixed
+   one word after it had cost a night. A name with no rung in RARITY_ORDER stops
+   build-set-pages.mjs, so it is held back here: the card keeps the rarity it had
+   on disk, or none if it is new, and the owner's nightly issue names the word.
+   Nothing is guessed. A person still gives it a rung or an alias. */
+const unknownRarities = new Map();
+const knownRarity = (raw, slug, n, prevByNumber) => {
+  if (!raw || raw === "None") return null;
+  const r = RARITY_ALIAS[raw] || raw;
+  if (RARITY_ORDER.includes(rarityLabel(r))) return r;
+  if (!unknownRarities.has(r)) unknownRarities.set(r, []);
+  unknownRarities.get(r).push(`${slug} ${n}`);
+  return prevByNumber.get(n) ?? null;
+};
 
 const FORCE = process.argv.includes("--force");
 const PRICES = process.argv.includes("--prices");
@@ -269,6 +286,12 @@ for (const [slug, tcgdexId] of entries) {
     getJson(`${API}/cards/${c.id}`, `en-card-${c.id}`, { refresh: refreshNow })
   );
 
+  const prevRarity = new Map();
+  try {
+    const old = JSON.parse(await readFile(join(OUTDIR, `${slug}.json`), "utf8"));
+    for (const c of old.cards || []) if (c.rarity) prevRarity.set(c.n, c.rarity);
+  } catch { /* a set with no file yet */ }
+
   const cards = [];
   let missing = 0;
   for (let i = 0; i < list.length; i++) {
@@ -279,7 +302,7 @@ for (const [slug, tcgdexId] of entries) {
     cards.push({
       n: brief.localId || null,
       name: brief.name || full?.name || "",
-      rarity: full?.rarity && full.rarity !== "None" ? (RARITY_ALIAS[full.rarity] || full.rarity) : null,
+      rarity: knownRarity(full?.rarity, slug, brief.localId || null, prevRarity),
       cat: full?.category || null,
       img: full?.image || null, // append /low.webp or /high.webp at render time
       price,
@@ -663,6 +686,14 @@ if (failedSets.length) {
 if (warnings.length) {
   console.log(`\n${warnings.length} thing(s) to look at:`);
   for (const w of warnings) console.log("  " + w);
+}
+if (unknownRarities.size) {
+  const said = [...unknownRarities].map(([r, at]) => `"${r}" (${at.slice(0, 3).join(", ")}${at.length > 3 ? `, ${at.length} cards in all` : ""})`).join("; ");
+  const note = `The card database used a rarity name this site does not know: ${said}. Those cards kept their old rarity, or show none if they are new. The name needs a place in RARITY_ORDER or RARITY_ALIAS in shared/format.mjs.`;
+  console.warn(`\n${note}`);
+  if (process.env.NIGHTLY_NOTES || process.env.RUNNER_TEMP) {
+    appendFileSync(process.env.NIGHTLY_NOTES || join(process.env.RUNNER_TEMP, "nightly-notes.txt"), note + "\n");
+  }
 }
 // EXIT CODE, NOT JUST A LINE OF TEXT. Everything above is printed to stdout,
 // and the nightly workflow reads exit codes rather than prose. A checklist that

@@ -27,6 +27,7 @@ import { fileURLToPath } from "node:url";
 
 import { SITE } from "../shared/site.mjs";
 import { localDay } from "../shared/today.mjs";
+import { cardNumKey } from "../shared/format.mjs";
 import { selectTargets, RETRY_DAYS } from "../shared/price-targets.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const API = "https://www.pokemonpricetracker.com/api/v2";
@@ -165,6 +166,11 @@ try {
   wantedSrc = JSON.parse(await readFile(join(ROOT, "data/wanted.json"), "utf8"));
 } catch { /* optional */ }
 
+let pricedBefore = {};
+try {
+  pricedBefore = JSON.parse(await readFile(join(ROOT, "data/psa10.json"), "utf8")).auto || {};
+} catch { /* first run */ }
+
 const targets = [];
 const seen = new Set();
 for (const s of sets) {
@@ -173,6 +179,26 @@ for (const s of sets) {
     if (seen.has(key)) continue;
     seen.add(key);
     targets.push({ key, setId: s.id, setName: s.name, name: c.name, number: c.number });
+  }
+}
+/* AND THE EIGHT CARDS EACH GUIDE ACTUALLY SHOWS, 24 December 2026. A guide's top
+   eight is its checklist's eight most valuable cards at tonight's prices; `chase` above is
+   sets.json's list, which can differ. Ten cards had slipped between the two:
+   nine showed no PSA 10 and one still printed an August figure, because nothing
+   ever asked for them again. */
+for (const s of sets) {
+  let cards = [];
+  try {
+    cards = JSON.parse(await readFile(join(ROOT, `public/data/cards/${s.id}.json`), "utf8")).cards || [];
+  } catch { /* no checklist yet */ }
+  const have = new Set(targets.filter((t) => t.setId === s.id).map((t) => cardNumKey(t.number)));
+  for (const c of cards.filter((x) => x.price > 0).sort((a, b) => b.price - a.price).slice(0, 8)) {
+    if (have.has(cardNumKey(c.n))) continue;
+    have.add(cardNumKey(c.n));
+    const key = Object.keys(pricedBefore).find((k) => k.startsWith(`${s.id}-`) && cardNumKey(k.slice(s.id.length + 1)) === cardNumKey(c.n)) || `${s.id}-${c.n}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    targets.push({ key, setId: s.id, setName: s.name, name: c.name, number: key.slice(s.id.length + 1) });
   }
 }
 for (const w of wantedSrc.cards || []) {

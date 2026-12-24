@@ -1292,12 +1292,48 @@ fail = list(dict.fromkeys(fail))
 #
 # Scoped to VISIBLE TEXT, with script and style stripped, because "null" is
 # ordinary inside JSON-LD and inside the data blocks these pages carry.
+#
+# THE OWNER'S OWN WORDS ARE NOT OUR BUG. His titles and descriptions are printed
+# as he typed them, and one title ending "???" would have failed this check,
+# thrown away the whole night's data and done it again every night until he
+# renamed the video (found 24 December 2026 by trying it on one page). A match is
+# passed over only where the text on either side of it is also his, so the same
+# marker in our copy still fails.
+import html as _htmllib
+
+_owner_raw = []
+for _src in ("public/data/videos.json", "public/data/playlists.json", "data/descriptions.json"):
+    try:
+        _doc = json.load(open(_src, encoding="utf8"))
+    except (OSError, ValueError):
+        continue
+    if _src.endswith("descriptions.json"):
+        _owner_raw += [v for v in _doc.values() if isinstance(v, str)]
+    else:
+        for _v in (_doc.get("videos") or _doc.get("playlists") or []):
+            _owner_raw += [_v.get("title") or "", _v.get("description") or ""]
+_owner_raw = [t for t in _owner_raw if _re.search(r"\?\?\?|NaN|undefined", t)]
+_squash = lambda t: _re.sub(r"\s+", "", _htmllib.unescape(t))
+_owner_text = "\n".join(_squash(t) for t in _owner_raw)
+
+
+def _owners_words(text, start, end):
+    if not _owner_text:
+        return False
+    before = _squash(text[max(0, start - 60):start])[-12:]
+    after = _squash(text[end:end + 60])[:12]
+    mark = _squash(text[start:end])
+    return (len(before) >= 6 and before + mark in _owner_text) or (len(after) >= 6 and mark + after in _owner_text)
+
+
 _bad = []
 for _f in sorted(glob.glob("public/**/*.html", recursive=True)):
     _s = _read_page(_f)
     _t = _re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", _s)
     _t = _re.sub(r"(?s)<[^>]+>", " ", _t)
     for _m in _re.finditer(r"(?<![\w-])(NaN|undefined)(?![\w-])", _t):
+        if _owners_words(_t, _m.start(), _m.end()):
+            continue
         _ctx = _re.sub(r"\s+", " ", _t[max(0, _m.start() - 45):_m.end() + 30]).strip()
         _bad.append(f"{_f}: {_m.group(1)} in visible text ... {_ctx[:95]}")
 for _m in _bad[:6]:
@@ -1331,6 +1367,8 @@ for _f in sorted(glob.glob("public/**/*.html", recursive=True)):
     _t = _re.sub(r"(?s)<!--.*?-->", " ", _t)          # real HTML comments are fine
     _t = _re.sub(r"(?s)<[^>]+>", " ", _t)
     for _m in _re.finditer(r"&lt;!--|--&gt;|\?\?\?", _t):
+        if _owners_words(_t, _m.start(), _m.end()):
+            continue
         _ctx = _re.sub(r"\s+", " ", _t[max(0, _m.start() - 45):_m.end() + 30]).strip()
         _marker.append(f"{_f}: {_m.group(0)!r} in visible text ... {_ctx[:95]}")
 for _m in _marker[:6]:

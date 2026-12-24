@@ -507,7 +507,9 @@ function ago(iso) {
   if (!y || !m || !d) return "";
   const then = new Date(y, m - 1, d).getTime();
   const now = new Date();
-  const days = Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() - then) / 86400000);
+  // round, not floor: the day the clocks go forward has 23 hours, so floor would
+  // call yesterday's rip today's until midnight.
+  const days = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() - then) / 86400000);
   if (days <= 0) return "TODAY";
   if (days === 1) return "YESTERDAY";
   if (days < 7) return `${days} DAYS AGO`;

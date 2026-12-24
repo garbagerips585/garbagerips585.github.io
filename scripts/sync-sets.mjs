@@ -279,18 +279,26 @@ for (const [setId, apiId] of Object.entries(SET_MAP)) {
   } catch {
     /* no checklist for this set yet */
   }
+  // A card whose rarity has no rung is left out of the ladder and said aloud. It
+  // used to be counted under its own name, or as "Unlisted", and either one stops
+  // build-set-pages.mjs and with it the night. sync-cards.mjs tells the owner.
+  const noRung = new Map();
   if (checklist?.length) {
     raritiesFrom = "checklist";
     for (const c of checklist) {
-      const r = rarityLabel(c.rarity) || "Unlisted";
-      rarities[r] = (rarities[r] || 0) + 1;
+      const r = rarityLabel(c.rarity);
+      if (r && RARITY_ORDER.includes(r)) rarities[r] = (rarities[r] || 0) + 1;
+      else noRung.set(r || "no rarity", (noRung.get(r || "no rarity") || 0) + 1);
     }
   } else {
     for (const c of cards) {
-      const r = rarityLabel(c.rarity) || "Unlisted";
-      rarities[r] = (rarities[r] || 0) + 1;
+      const r = rarityLabel(c.rarity);
+      if (r && RARITY_ORDER.includes(r)) rarities[r] = (rarities[r] || 0) + 1;
+      else noRung.set(r || "no rarity", (noRung.get(r || "no rarity") || 0) + 1);
     }
   }
+
+  for (const [r, n] of noRung) console.warn(`  ${setId}: ${n} card(s) with ${r === "no rarity" ? r : `an unknown rarity "${r}"`}, left out of the ladder`);
 
   /**
    * One vocabulary per page, for a chase card too.
@@ -327,7 +335,8 @@ for (const [setId, apiId] of Object.entries(SET_MAP)) {
     const key = (r) => String(r).toLowerCase().split(/\s+/).sort().join(" ");
     const want = key(c.rarity);
     const match = (list || []).find((x) => x.rarity && key(x.rarity) === want);
-    return match ? match.rarity : c.rarity;
+    if (match) return match.rarity;
+    return RARITY_ORDER.includes(rarityLabel(c.rarity)) ? c.rarity : null;
   };
 
   const priced = cards.filter((c) => marketPrice(c) > 0);

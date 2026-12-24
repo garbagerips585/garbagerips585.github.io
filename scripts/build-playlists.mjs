@@ -217,7 +217,25 @@ function theProduct(setId, prodId) {
  * title is not one of hundreds that might collide. Collisions are still
  * checked below rather than assumed away.
  */
-const slugFor = (p) => slugify(p.title) || p.id.toLowerCase();
+const naturalSlug = (p) => slugify(p.title) || p.id.toLowerCase();
+/* TWO PLAYLISTS WITH ONE NAME USED TO STOP THE WHOLE BUILD, and a nightly that
+   stops loses every price and video it fetched. The page that is already live
+   keeps its address (`path` is carried over by sync-youtube.mjs); the other one
+   gets a piece of its YouTube id. Only playlists that have videos take part. */
+const takenSlugs = new Map();
+{
+  const filled = playlists.filter((p) => (p.videoIds || []).length > 0);
+  const atHome = (p) => p.path === `playlists/${naturalSlug(p)}.html`;
+  for (const p of [...filled.filter(atHome), ...filled.filter((p) => !atHome(p))]) {
+    const s = naturalSlug(p);
+    if (!takenSlugs.has(s)) { takenSlugs.set(s, p.id); continue; }
+    const own = `${s}-${slugify(p.id.slice(-6)) || takenSlugs.size}`;
+    takenSlugs.set(own, p.id);
+    console.warn(`  two playlists are named "${p.title}"; the newer page is /playlists/${own}.html. Rename one on YouTube.`);
+  }
+}
+const slugById = new Map([...takenSlugs].map(([s, id]) => [id, s]));
+const slugFor = (p) => slugById.get(p.id) || naturalSlug(p);
 
 // This playlist's own share card where build-og.py has written one, and the
 // site-wide one where it has not. ONE FUNCTION, SPENT TWICE in the head, so
@@ -914,7 +932,9 @@ for (const p of live) missing += (p.videoIds || []).length - p.videoIds.map((id)
   for (const { p, slug, vids } of runs) {
     const t = titleFor(p, vids.length);
     if (seenTitles.has(t)) {
-      throw new Error(`Two playlist pages would share the <title> "${t}": ${seenTitles.get(t)} and ${slug}. See titleFor.`);
+      // Named, not thrown: a repeated <title> is a small search fault on two
+      // pages, and stopping here cost the site a whole night's update.
+      console.warn(`  two playlist pages share the <title> "${t}": ${seenTitles.get(t)} and ${slug}. See titleFor.`);
     }
     seenTitles.set(t, slug);
   }
