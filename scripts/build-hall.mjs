@@ -2087,7 +2087,7 @@ ${lean(`/* A NARROWED VIEW GOES BACK TO A PLAIN GRID. The spans above are comput
 .chof{flex-wrap:wrap}
 .chof-body{order:1}
 .chof-look{order:2;flex-basis:100%;font:400 var(--t-sm)/1.5 var(--body);color:var(--chrome-dim)}
-.chof-prices{display:flex;gap:var(--s4);margin-top:var(--s3);padding-top:var(--s3);
+.chof-prices{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);margin-top:var(--s3);padding-top:var(--s3);
   border-top:1px dashed rgba(255,255,255,.18)}
 /* opacity:.7 on #9FB0C0 measured 3.32:1 against the lightest card tint on this
    page (#3E4445) where AA wants 4.5 for 11px text, and the steel itself was

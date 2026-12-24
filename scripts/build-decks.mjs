@@ -611,6 +611,7 @@ const style = `
 .dk-head{display:flex;gap:var(--s3);align-items:flex-start}
 .dk-rank{font-family:var(--display);font-size:1.5rem;line-height:1;color:var(--gold-deep);
   min-width:1.6em}
+.dk-title{min-width:0;overflow-wrap:anywhere}
 .dk-title h3{margin:0;font-size:var(--t-m);line-height:1.2}
 .dk-share{margin:var(--s1) 0 0;font-size:var(--t-sm);color:var(--ink-2)}
 .dk-share b{color:var(--ink)}
@@ -618,7 +619,7 @@ const style = `
    on the light palette too: this separator has never been legible. It is a
    character in a line of running text, not a border, so it takes an ink. */
 .dk-sep{color:var(--ink-2)}
-.dk-win{white-space:nowrap}
+.dk-win{display:inline-block}
 /* FOUR EQUAL COLUMNS, NOT A WRAPPING FLEX ROW. At a fixed 88px the four scans
    measured 376px against 354px of usable width inside the card at 390, so the
    fourth wrapped onto its own line and the deck's key cards read as "three

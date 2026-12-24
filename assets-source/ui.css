@@ -4475,7 +4475,7 @@ section.cs-top{padding-block:var(--s3) var(--s2)}
 .sp-more{margin-top:var(--s6)}
 .cs-rail .rail-in{flex-wrap:wrap;overflow:visible;min-height:0;padding-bottom:4px}
 .cs-rail .rail-in{gap:6px}
-.cs-rail .chip{height:36px;padding:0 12px;font-size:.8125rem}
+.cs-rail .chip{height:44px;padding:0 12px;font-size:.8125rem}
 .cs-status{max-width:1500px;margin:0 auto;padding:0 var(--gut) 8px;display:flex;justify-content:space-between;
   align-items:center;gap:var(--s3);font:700 var(--t-micro)/1.4 var(--mono);color:var(--ink-2)}
 .cs-clear{background:none;border:0;padding:6px 0;min-height:32px;font:700 var(--t-micro)/1 var(--mono);color:var(--sky-deep);
@@ -4685,11 +4685,14 @@ section.cs-wk{padding-block:var(--s2) var(--s2)}
 .gr-net.up{color:var(--sky-deep)}
 .gr-net.down{color:var(--ketchup-deep)}
 @media(max-width:560px){
-  .gr{grid-template-columns:1fr 1fr 1fr}
-  .gr-name,.gr-set{grid-column:1 / -1}
-  .gr-raw{grid-row:3;grid-column:1;text-align:left}
-  .gr-psa{grid-row:3;grid-column:2;text-align:center}
-  .gr-net{grid-row:3;grid-column:3}
+  /* FLEX, so a figure that no longer fits takes the next line. Three fixed grid
+     columns pushed "after fees" 200px off a 390px screen at doubled text size
+     (24 December 2026). At the normal size it is the same three columns. */
+  .gr{display:flex;flex-wrap:wrap}
+  .gr-name,.gr-set{flex:1 1 100%}
+  .gr-raw,.gr-psa,.gr-net{flex:1 1 28%}
+  .gr-raw{text-align:left}
+  .gr-psa{text-align:center}
 }
 @media(min-width:720px){
   .gc-grid{grid-template-columns:repeat(2,1fr)}
@@ -5275,10 +5278,9 @@ section.cs-wk{padding-block:var(--s2) var(--s2)}
    lets a longer figure than today's soft-wrap rather than overflow again. */
 @media(max-width:360px){
   .gr-raw,.gr-psa,.gr-net{white-space:normal}
-  .gr{grid-template-columns:1fr 1fr;gap:2px 8px}
-  .gr-raw{grid-row:3;grid-column:1;text-align:left}
-  .gr-psa{grid-row:3;grid-column:2;text-align:left}
-  .gr-net{grid-row:4;grid-column:1 / -1;text-align:left}
+  .gr{gap:2px 8px}
+  .gr-raw,.gr-psa{flex-basis:40%;text-align:left}
+  .gr-net{flex-basis:100%;text-align:left}
 }
 
 /* ---------- cost to complete a set (/complete-a-set.html) ----------
@@ -5771,7 +5773,7 @@ span.cq-name{color:var(--ink)}
    2026. On the logo row the heading shrinks and the pill does not, so at 360 to
    1024 "TOAK Pulls" was squeezed to 10-45px and the pill printed over it. A
    full row of its own, lined up under the name, past the logo. */
-.loc-h:has(.loc-logo) .loc-vouch{flex:0 0 100%;max-width:max-content;margin-left:calc(clamp(96px,24cqw,168px) + var(--s3))}
+.loc-h:has(.loc-logo) .loc-vouch{flex:0 1 100%;max-width:max-content;margin-left:calc(clamp(96px,24cqw,168px) + var(--s3))}
 /* h2, not h3. The card title is the only heading under the page h1, so an h3
 here skipped a heading level. The declaration is unchanged from the `.loc h3`
 this replaces, which is the point: the size was always set here rather than

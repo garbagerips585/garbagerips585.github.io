@@ -599,7 +599,7 @@ const getListed = ({ noun, one, fields, emailFields, sends, asset, subject }) =>
     <ul class="facts-list" style="max-width:44em">
       <li><b>Send it however you like.</b> The form asks you to sign in with Google, because that is what lets it
         take your ${esc(asset)} and flyers as uploads; skip it if you would rather not. ${esc(sends)} Email works without any account:
-        <a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>. It does not have to be you: if you buy from
+        <a style="overflow-wrap:anywhere" href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>. It does not have to be you: if you buy from
         somebody good, or you watch somebody local, send them instead.</li>
       <li><b>Tell us ${esc(fields.length === 4 ? "these four things" : "these five things")}.</b> ${fields
         .map((f) => esc(f))

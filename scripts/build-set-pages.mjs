@@ -4201,7 +4201,7 @@ const PAGE_CSS = `
    track, and under 141px the run may break where it has to. Wider cards keep
    the two-line meta exactly as before. */
 .chase-grid .chase-card{container-type:inline-size}
-@container (max-width:140px){.chase-card .nw{white-space:normal}}
+@container (max-width:8.75em){.chase-card .nw{white-space:normal}}
 /* The PSA 10 read date on a line of its own, so neither the figure nor the date
    breaks in the middle. */
 .chase-card .pr10 .pr10-d{display:block;font-weight:400;color:var(--ink-2)}
@@ -4388,7 +4388,7 @@ ul.prod-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){ul.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:639px){ul.prod-grid{grid-template-columns:minmax(0,1fr)}}
 ul.prod-grid .prod-body{flex:1 1 0;container-type:inline-size}
-@container (max-width:260px){.prod-pc .nw,.prod-shops .nw{white-space:normal}}
+@container (max-width:16.25em){.prod-pc .nw,.prod-shops .nw{white-space:normal}}
 .prod-shops{margin-top:6px;font-size:var(--t-sm);line-height:1.45;color:var(--ink-2)}
 .prod-shops .prod-k{display:block;font:700 var(--t-micro)/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em}
 .prod-shops .prod-shop{display:block}

@@ -1347,7 +1347,7 @@ section.cs-top{padding-block:var(--s3) var(--s2)}
   text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .sp-more{margin-top:var(--s6)}
 .cs-rail .rail-in{flex-wrap:wrap;overflow:visible;min-height:0;padding-bottom:4px}
-.cs-rail .chip{height:36px;padding:0 12px;font-size:.8125rem}
+.cs-rail .chip{height:44px;padding:0 12px;font-size:.8125rem}
 .cs-status{max-width:1500px;margin:0 auto;padding:0 var(--gut) 8px;display:flex;justify-content:space-between;
   align-items:center;gap:var(--s3);font:700 var(--t-micro)/1.4 var(--mono);color:var(--ink-2)}
 .cs-clear{background:none;border:0;padding:6px 0;min-height:32px;font:700 var(--t-micro)/1 var(--mono);color:var(--sky-deep);
@@ -1449,7 +1449,7 @@ section.cs-wk{padding-block:var(--s2) var(--s2)}
 .gr-psa{grid-row:1 / span 2;grid-column:3;color:var(--ink)}
 .gr-net.up{color:var(--sky-deep)}
 @media(max-width:560px){
-.gr{grid-template-columns:1fr 1fr 1fr}
+.gr{display:flex;flex-wrap:wrap}
 }
 .poke-rips{list-style:none;display:grid;gap:2px;margin-top:var(--s4)}
 .poke-rips li{background:var(--card);border:1px solid var(--hair);
@@ -1540,7 +1540,7 @@ main :is(p,dd,blockquote,figcaption){max-width:var(--measure)}
 .lb-close{background:var(--ketchup-deep)}
 .chase-card .pr10{color:var(--ketchup-deep)}
 @media(max-width:360px){
-.gr{grid-template-columns:1fr 1fr;gap:2px 8px}
+.gr{gap:2px 8px}
 }
 .cc-scroll{
   overflow-x:auto;margin-top:18px;border:3px solid var(--keyline);border-radius:12px;

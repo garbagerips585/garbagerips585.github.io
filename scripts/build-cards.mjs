@@ -1197,6 +1197,15 @@ ${footer(priceFooter("Fan made, not official."))}
       if(!SHARD[k]){ setStatus('Searching every set...'); loadShard(k, run); return; }
       hits=SHARD[k].filter(inShard).map(shaped);
     }
+    // A NAME AND ITS SET, "charizard obsidian flames". No card is NAMED that, so
+    // the pass above finds nothing. Every word must be in the name or the set
+    // name, and at least one in the name.
+    if(!hits.length && tk.length>1){
+      var nameAndSet=function(c){
+        return tk.some(function(w){ return w.length>2 && nameHit(c.n, w, [w]); }) && nameHit(c.n+' '+c.s, q, tk);
+      };
+      for(ki=0; ki<keys.length; ki++) hits=hits.concat(SHARD[keys[ki]].filter(nameAndSet).map(shaped));
+    }
     if(INDEX_ONLY.length) DATA.cards.forEach(function(r){
       if(INDEX_ONLY.indexOf(r[1])!==-1 && nameHit(r[0], q, tk)) hits.push(fromPriced(r));
     });
