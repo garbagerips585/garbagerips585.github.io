@@ -588,8 +588,11 @@ const norm = (x) =>
               same[0];
       // A 30th Classic Collection hit is in no cards file, so same[0] would be
       // the main-set card of that name (Pikachu 58/102, M8M6lA0pL9E, came out
-      // as Pikachu 023). Same rule as build-pages.mjs: leave it unresolved.
-      if (h.set === "30th-celebration" && want === norm("Classic Collection")) m = null;
+      // as Pikachu 023). The classic rows ARE joined into `cards` above, so only a
+      // match that is not one of them, by rarity and printed number, is refused.
+      // This refused every match until 24 December 2026 and dropped all eight.
+      if (h.set === "30th-celebration" && want === norm("Classic Collection") &&
+          !(m && norm(m.rarity) === want && norm(m.n) === norm(h.number))) m = null;
       // THE RARITY MATCH DOES NOT SURVIVE THE TRIP TO A JAPANESE SET, AND THE
       // FALLBACK IS WORSE THAN NO ANSWER THERE. `same[0]` is a safe last resort
       // on an English checklist because the sheet and TCGdex share a
