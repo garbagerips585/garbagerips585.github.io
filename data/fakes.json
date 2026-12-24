@@ -76,11 +76,11 @@
       "name": "Texture on modern rares",
       "tools": "Your fingertips",
       "confidence": "Strong on modern rares",
-      "how": "Run a fingernail across the artwork of any modern Illustration Rare, Special Illustration Rare, VMAX or GX.",
-      "real": "Etched ridges that follow the art, with a faint rasp you can hear. Like a fingernail across a vinyl record.",
-      "fake": "Flat, glossy and silent. The pattern may be printed to look textured but there is nothing to feel.",
+      "how": "Tilt the card under a light and look for ridges in the artwork, then brush it very lightly with a clean fingertip. Do not drag a nail across it, which can mark the card. Check a modern full art card, such as a Special Illustration Rare.",
+      "real": "Fine ridges that follow the art. You can see them in the light and just feel them.",
+      "fake": "Flat and glossy. The pattern may be printed to look textured but there is nothing to feel.",
       "why": "The texture is embossed into the card as a separate manufacturing pass. Reproducing it needs the same tooling, which is far beyond a print shop copying artwork.",
-      "caveat": "Only applies to cards that are supposed to be textured. A common with a smooth face is just a common."
+      "caveat": "Only applies to cards that are supposed to be textured, and not every rare card is. Compare it with a copy of the same card you trust. A common with a smooth face is just a common."
     },
     {
       "id": "edge",

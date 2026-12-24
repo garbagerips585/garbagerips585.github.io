@@ -404,9 +404,9 @@ function textureDiagram() {
     <g class="fk-surf">
       <line x1="20" y1="112" x2="272" y2="112" stroke-width="2.5"/>
     </g>
-    <text x="145" y="132" text-anchor="middle" class="fk-cap">nothing to catch a fingernail</text>
+    <text x="145" y="132" text-anchor="middle" class="fk-cap">nothing to feel</text>
   </svg>
-  <figcaption>The ridges are physically embossed, not printed, which is why you can hear them as well as feel them.</figcaption>
+  <figcaption>The ridges are physically embossed, not printed, which is why you can feel them.</figcaption>
 </figure>`;
 }
 

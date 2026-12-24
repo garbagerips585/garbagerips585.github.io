@@ -798,7 +798,7 @@ Sword and Shield sets and older
 ### Shiny, but not rare
 Reverse holo is the one that catches everybody. The foil is on everything except the artwork, so the card looks shiny everywhere the picture is not. It does not change the card's rarity at all: a reverse holo Common still prints a black circle and is still a Common. A regular holo is the opposite, foil on the artwork window only.
 "Alt art" is not a rarity. It is not printed on any card and it is not in Pokemon's rarity list. It is collector slang, and on a modern card it almost always means an Illustration Rare or a Special Illustration Rare. Check the star color.
-Texture is felt rather than printed. Tilt the card under a light and run a fingernail across the art: modern top tier full arts are usually embossed, with the texture following the artwork. It is a good signal, not a rule.
+Texture is felt rather than printed. Tilt the card under a light and brush the art very lightly with a clean fingertip: modern top tier full arts are usually embossed, with the texture following the artwork. It is a good signal, not a rule.
 
 ### Coming back after a few years
 If you collected once and stopped, the single most confusing thing is that "ex" has meant three different things. All three give up two prizes, and they are not the same card.
@@ -1140,13 +1140,13 @@ But. Plenty of real cards exist in more than one version, and no database is com
 ### Texture on modern rares
 Strong on modern rares
 Needs: Your fingertips
-Run a fingernail across the artwork of any modern Illustration Rare, Special Illustration Rare, VMAX or GX.
+Tilt the card under a light and look for ridges in the artwork, then brush it very lightly with a clean fingertip. Do not drag a nail across it, which can mark the card. Check a modern full art card, such as a Special Illustration Rare.
 Real
-Etched ridges that follow the art, with a faint rasp you can hear. Like a fingernail across a vinyl record.
+Fine ridges that follow the art. You can see them in the light and just feel them.
 Fake
-Flat, glossy and silent. The pattern may be printed to look textured but there is nothing to feel.
+Flat and glossy. The pattern may be printed to look textured but there is nothing to feel.
 Why it works. The texture is embossed into the card as a separate manufacturing pass. Reproducing it needs the same tooling, which is far beyond a print shop copying artwork.
-But. Only applies to cards that are supposed to be textured. A common with a smooth face is just a common.
+But. Only applies to cards that are supposed to be textured, and not every rare card is. Compare it with a copy of the same card you trust. A common with a smooth face is just a common.
 4
 
 ### The edges and the core

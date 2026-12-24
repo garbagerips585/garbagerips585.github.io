@@ -992,9 +992,9 @@ ${(d.offLadder || []).map(offLadderRow).join("\n")}
       <p class="rg-p"><b>"Alt art" is not a rarity.</b> It is not printed on any card and it is not in
         Pokemon's rarity list. It is collector slang, and on a modern card it almost always means an
         Illustration Rare or a Special Illustration Rare. Check the star color.</p>
-      <p class="rg-p"><b>Texture</b> is felt rather than printed. Tilt the card under a light and run a
-        fingernail across the art: modern top tier full arts are usually embossed, with the texture
-        following the artwork. It is a good signal, not a rule.</p>
+      <p class="rg-p"><b>Texture</b> is felt rather than printed. Tilt the card under a light and brush the
+        art very lightly with a clean fingertip: modern top tier full arts are usually embossed, with the
+        texture following the artwork. It is a good signal, not a rule.</p>
     </div>
   </section>
 
