@@ -1771,7 +1771,7 @@ const desc = (v.blurb || descriptions[v.id] || "")
           <span class="chaser-rar">${esc(rarityLabel(c.rarity) || "")}${c.number ? ` &bull; #${esc(printedNo(c.number))}` : ""}</span>
           <span class="chaser-pr">Raw ${moneyCompact(c.price)}${c.psa10 ? ` <i>PSA 10 ${moneyCompact(c.psa10)}</i>` : ""}</span>${c.psa10 && c.psa10Src ? `
           <span class="psa-src">PSA 10 from ${esc(c.psa10Src)}</span>` : ""}${c.pcUrl ? `
-          <span class="chaser-pc">${gradedLinkHtml(c.pcUrl, c.name)}</span>` : ""}
+          <span class="chaser-pc">${gradedLinkHtml(c.pcUrl, c.number ? `${c.name} #${printedNo(c.number)}` : c.name)}</span>` : ""}
           ${speciesMore(c.name)}
         </div>
       </li>`).join("\n      ")}

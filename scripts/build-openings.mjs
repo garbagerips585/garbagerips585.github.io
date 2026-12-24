@@ -1584,7 +1584,7 @@ const miniCSS = (css) =>
   css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/[ \t]*\n[ \t\n]*/g, "\n").trim();
 
 const STYLE = `
-.op-lede{max-width:46em}
+.op-lede{max-width:46em;margin-bottom:var(--s5)}
 /* The product shot is a HORIZONTAL strip under the lede, not a column beside it.
    Both alternatives were built and looked wrong. Beside the lede, the caption is
    stuck in an 88px column and sets as eleven lines of mono running far below a

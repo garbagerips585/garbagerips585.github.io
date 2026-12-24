@@ -650,7 +650,7 @@ const style = `
 .dk-set{font-family:var(--mono);font-size:var(--t-micro);color:var(--ink-2);white-space:nowrap}
 
 .dk-raw{margin:var(--s4) 0 0;border-top:1px solid var(--hair);padding-top:var(--s3)}
-.dk-raw summary{font-size:var(--t-sm);cursor:pointer;font-weight:600}
+.dk-raw summary{font-size:var(--t-sm);cursor:pointer;font-weight:600;padding:11px 0}
 .dk-pre{font-family:var(--mono);font-size:var(--t-micro);line-height:1.55;
   background:var(--paper-3);border-radius:var(--r-sm);padding:var(--s3);
   overflow-x:auto;margin:var(--s3) 0 0;white-space:pre}

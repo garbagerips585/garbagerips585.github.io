@@ -1356,6 +1356,8 @@ ${furtherOut(farRuns)}
     <div id="showFlat" hidden></div>
     <div class="show-empty" id="showEmpty" hidden>
       <p>No shows match these filters.</p>
+      ${/* A quiet weekend used to be a dead end (24 December 2026: nothing on
+            the 26th and 27th, and the next show was off the top of the screen). */ ""}<p id="csNextUp" hidden></p>
       <p><button type="button" class="btn btn-ghost btn-sm" id="csClear2">Clear filters</button> <a href="${esc(SHOW_FORM)}" rel="noopener" target="_blank" aria-label="Know one we missed? Submit it on our Google Form, opens on forms.gle">Know one we missed? Submit it</a></p>
     </div>
     ${/* THE AREA PAGES, as plain links that need no script. The chips at the
@@ -1577,6 +1579,25 @@ ${JS_SWEEP}
       var c = g.querySelector('.show-day-n'); if (c) c.textContent = n + (n === 1 ? ' show' : ' shows');
     });
     if (empty) empty.hidden = shown > 0;
+    var up = document.getElementById('csNextUp');
+    if (up) {
+      up.hidden = true;
+      up.previousElementSibling.hidden = false;
+      if (!shown && S.q.weekend) {
+        S.q.weekend = false;
+        var nx = units.filter(function(el){ return keep(el) && el.dataset.date > WK[1]; }).sort(function(a, b){ return a.dataset.date < b.dataset.date ? -1 : 1; })[0];
+        S.q.weekend = true;
+        var nm = nx && nx.querySelector('h3, .far-t');
+        if (nm) {
+          up.innerHTML = '<br><button type="button" class="btn btn-sky btn-sm" style="margin-top:12px">See what is next</button>';
+          up.insertBefore(document.createTextNode('Nothing this weekend. The next one is ' + nm.firstChild.textContent.trim() + ' on ' +
+            new Date(nx.dataset.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) + '. '), up.firstChild);
+          up.querySelector('button').addEventListener('click', function(){ S.q.weekend = false; apply(true); });
+          up.hidden = false;
+          up.previousElementSibling.hidden = true;
+        }
+      }
+    }
     var tiles = [].slice.call(document.querySelectorAll('.wk-tile'));
     function reach(t){ if (!inArea(t, S.area)) return false; if (S.from && S.within) { var m = distOf(t); return m !== null && m <= S.within; } return true; }
     var wkTiles = tiles.filter(function(t){ return overlaps(t, WK) && reach(t); });

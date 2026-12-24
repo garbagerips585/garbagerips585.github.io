@@ -618,7 +618,7 @@
     if(t.set&&(t.setHref||(t.skin&&!/^(default|multi)$/.test(t.skin))))
       rows.push({label:'From the set',value:t.set,href:t.setHref||('/videos.html?set='+t.skin)});
     if(t.kind)
-      rows.push({label:'Opening type',value:t.kind,href:'/videos.html'});
+      rows.push({label:'Opening type',value:t.kind,href:'/videos.html?q='+encodeURIComponent(t.kind)});
     return rows;
   }
   function visibleEl(n){ return !!(n&&n.offsetParent!==null); }

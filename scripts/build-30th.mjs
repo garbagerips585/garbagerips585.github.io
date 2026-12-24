@@ -2440,7 +2440,7 @@ ${clSections.map(([key, label]) => {
   /* TWO COUNTS, ONE SHOWN. Under "Still need" the heading counted every row
      while only the missing ones showed: 30 over five Pikachu. */
   const need = rows.filter((c) => !clOwned.has(clKey(c.section, c.n))).length;
-  return `      <li class="t30-clh" data-s="${key}" role="presentation"><h3>${esc(label)}</h3> <span class="t30-cnt t30-cnt-all">${rows.length}</span><span class="t30-cnt t30-cnt-need">${need} to find</span></li>
+  return `      <li class="t30-clh" data-s="${key}"><h3>${esc(label)}</h3> <span class="t30-cnt t30-cnt-all">${rows.length}</span><span class="t30-cnt t30-cnt-need">${need} to find</span></li>
 ${rows.map(clRow).join("\n")}`;
 }).join("\n")}
     </ol>

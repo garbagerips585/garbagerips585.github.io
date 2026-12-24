@@ -1718,7 +1718,7 @@ function plaque(c, i) {
               : c.pcUrl ? `<div class="psa"><dt>Graded</dt><dd>${gradedLinkHtml(c.pcUrl, c.name, { text: "On PriceCharting" })}</dd></div>` : ""}
           </dl>${c.psa10 && c.psa10Credit ? `
           <span class="psa-src">PSA 10 from ${esc(c.psa10Credit)}</span>` : ""}${c.psa10 && c.pcUrl ? `
-          ${gradedLinkHtml(c.pcUrl, c.name)}` : ""}
+          ${gradedLinkHtml(c.pcUrl, c.number ? `${c.name} #${c.number}` : c.name)}` : ""}
           ${c.pulledOn || c.pulledIn
             ? `<span class="chof-pulled">Pulled${c.pulledOn ? ` ${shortDate(c.pulledOn)}` : ""}${
                 c.pulledIn ? ` &bull; ${esc(c.pulledIn)}` : ""
