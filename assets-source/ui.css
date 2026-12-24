@@ -7779,3 +7779,8 @@ footer .soc:focus-visible{box-shadow:0 0 0 5px rgba(255,255,255,.95)}
 .psa-src{display:block;font:600 var(--t-micro)/1.35 var(--body);color:var(--ink-2);overflow-wrap:anywhere}
 /* Inside a nowrap price cell (/grading.html .gr-psa) the credit still wraps. */
 .gr-psa .psa-src{white-space:normal;font-weight:400;margin-top:2px}
+/* Windows high contrast drops background colors, and the chosen option on a
+   filter row was marked by nothing else. */
+@media (forced-colors:active){
+  [aria-pressed="true"]{forced-color-adjust:none;background:Highlight;color:HighlightText}
+}

@@ -766,6 +766,7 @@ const TREE_LABELS = [
   ["openings", "Sealed products"],
   ["retailers", "Retailers"],
   ["games", "Small games"],
+  ["shows", "Card show pages"],
 ];
 /* THE LABELS SAID "Pokemon, one page each" OVER A COUNT OF 1,026, AND THERE ARE
  * 1,025 POKEMON.

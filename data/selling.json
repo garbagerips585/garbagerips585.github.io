@@ -999,11 +999,11 @@
         {
           "url": "/shops.html",
           "read": "2026-12-22",
-          "what": "Six shops around Rochester, NY, each verified from the business's own site: Just Games, Millennium Games, LingSter Games, Legacy Games, Great Lakes Gaming, WeTheHobby. Rendered on the card shops page.",
+          "what": "Six shops around Rochester, NY, each verified from the business's own site: Just Games, Millennium Games, LingSter Games, Legacy Games, Great Lakes Gaming, WeTheHobby.",
           "from": "data/shops.json"
         }
       ],
-      "note": "This site already publishes the local list, which is why this venue belongs here rather than as an afterthought. No shop's buy rate is stated because none of them publish one, and inventing a 'shops pay 50-60%' figure would break the rule this whole file runs on.",
+      "note": "No shop's buy rate is stated because none of them publish one.",
       "group": "person"
     },
     {
@@ -1026,7 +1026,7 @@
           "what": "Admission",
           "rate": "Varies by show, and some do not state it",
           "appliesTo": "Getting in the door",
-          "note": "Our card show listings record admission per event where the organizer states it, and say 'Check the listing' where it does not, rather than guessing."
+          "note": "Our card show listings record admission per event where the organizer states it, and say 'Price not published' where it does not, rather than guessing."
         },
         {
           "what": "Table rental",
@@ -1041,11 +1041,11 @@
         {
           "url": "/card-shows.html",
           "read": "2026-12-22",
-          "what": "Every upcoming show across the Rochester, NY, Buffalo and Syracuse regions, each with the listing url it was read from. Rendered on the card shows page.",
+          "what": "Every upcoming show across the Rochester, NY, Buffalo and Syracuse regions, each with the listing url it was read from.",
           "from": "data/shows.json"
         }
       ],
-      "note": "The site's shows file already carries the organizer link for every event, which is the only reliable route to a current table price.",
+      "note": "Our calendar links the organizer for each event, and asking them is the only reliable route to a current table price.",
       "group": "person"
     }
   ]

@@ -667,7 +667,7 @@ ${MENU}
   <div class="wrap">
     <p class="sec-label"><svg class="flower" aria-hidden="true"><use href="#fc-flower"/></svg>The one card problem</p>
     <h2>When the set <span class="hl">is</span> one card</h2>
-    <p class="lede w40">In ${lopsided.length} of the ${fullMasters.length} sets we can price in full, a single card is at least
+    <p class="lede w40">In ${lopsided.length} of the ${fullMasters.length} sets with a full master-set total, a single card is at least
       a quarter of the entire master-set bill. Completing those sets is not really a grind, it is one purchase with a
       long tail attached, and it is worth seeing that number before you decide the set is out of reach.</p>
     <ul class="cs-ones">
@@ -693,10 +693,10 @@ ${MENU}
     </div>
 
     <p class="w40" style="margin-top:16px">The reason is that a three cent common's cheapest copy is a penny, while
-      a ${moneyRound(dearestMaster.top.price)} chase card's cheapest copy is close to what it sells for. So the money in
+      a chase card at ${moneyRound(dearestMaster.top.price)} has a cheapest copy close to what it sells for. So the money in
       a base set is not really in the cards, it is in getting ${meanBase} of them into one envelope.
       ${esc(widest.name)} is the extreme case: ${moneyRound(widest.base)} at market against
-      ${moneyRound(widest.floors.base)} in cheapest listings, a ${widest.baseSpread.toFixed(1)}x gap.</p>
+      ${moneyRound(widest.floors.base)} in cheapest listings, ${widest.baseSpread.toFixed(1)} times apart.</p>
     <p class="price-note">We do not publish the cheapest-listing total as a set price, because it is not one. Those are
       single listings from ${meanBase} different sellers in unstated condition, so nobody can actually buy a
       set at that number. It is here to show you where the real cost sits, which is postage and patience rather than

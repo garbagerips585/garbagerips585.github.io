@@ -237,7 +237,7 @@ Luck, measured Coming next
 - 6
 
 ### Where do I buy, and who do I buy from?
-Local shops around Rochester, NY with what each is good for and where you can sit down and play, plus 74 card shows coming up here, out to Buffalo and Syracuse. Online, the answer is a different one: what each venue costs once shipping and buyer fees are counted, and what recourse you have when a card arrives wrong.
+Local shops around Rochester, NY with what each is good for and where you can sit down and play, plus 71 card shows coming up here, out to Buffalo and Syracuse. Online, the answer is a different one: what each venue costs once shipping and buyer fees are counted, and what recourse you have when a card arrives wrong.
 Shops and where to play Where to buy online Card show calendar
 One question that is not about a card at all: how do you actually play? Two players, 60 cards each, and three ways to win. The short version, for somebody who has never seen a game. There are also two free official apps, and they are not the same thing: Pokemon TCG Live, which is where the code card in every pack goes, and Pokemon TCG Pocket, the quick one on your phone.
 The short version
@@ -1795,7 +1795,7 @@ Thirteen of them at the same figure on one day, from Paldea Evolved in 2023 thro
 A sleeve of booster packs and nothing else. No sleeves, no dice, no promo.
 $26.94 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, 3 more agree, read August 17, 2026 - 6 packs inside - pictured: Pitch Black Booster Bundle - read from: 30th Celebration Booster Bundle (6 Packs), and 17 more at the same price
-Seventeen bundles at $26.94, every Scarlet and Violet and Mega Evolution set Pokemon Center lists. The rise it used to describe is now visible on one page: the Silver Tempest and Crown Zenith bundles, both Sword and Shield era, were still $23.94 on the same day.
+Every Scarlet and Violet and Mega Evolution bundle Pokemon Center lists. The Silver Tempest and Crown Zenith bundles, both Sword and Shield era, were still $23.94 on the same day.
 
 #### Sleeved booster pack
 One pack inside a printed outer sleeve, the version that hangs on a peg. A different item from a loose pack out of a box.
@@ -1941,7 +1941,7 @@ The full display box a shop opens to fill its shelf. Thirty six packs.
 $161.64 MSRP, Pokemon's own shop
 Pokemon Center, the manufacturer's own shop, read August 17, 2026 - 36 packs inside - pictured: Pitch Black Booster Box - read from: Mega Evolution-Chaos Rising Booster Display Box (36 Packs), and 12 more at the same price
 Seen listed at $299.99, which is 1.86x. That is one listing, the Mega Evolution—Pitch Black Booster Box at GameStop, read August 15, 2026. It is an example of the sum, not a score for the shop. See the listing
-Twelve current boxes carry $161.64 to the cent, which is 36 packs at $4.49. One does not: the Temporal Forces box is $161.14, fifty cents under the rest, on the same day. Seventeen Sword and Shield and older boxes are $143.64, which is 36 packs at $3.99, the old pack price still on the shelf rather than a bargain on a current set.
+Current boxes carry $161.64 to the cent, which is 36 packs at $4.49. One does not: the Temporal Forces box is $161.14, fifty cents under the rest, on the same day. Sword and Shield and older boxes are $143.64, which is 36 packs at $3.99, the old pack price still on the shelf rather than a bargain on a current set.
 26 products with a price this site will stand behind, 25 of them straight from Pokemon's own shop. 7 more are below, 6 because the type genuinely sells at several prices at once and one because the evidence is too thin to print a figure.
 
 ### Work out your multiple
@@ -2600,7 +2600,7 @@ $299.99 asked, $161.64 suggested, which is 1.86x. That is one listing, the Mega 
 
 #### Do not grab one pack off the peg by the register
 Here is the surprise. The suggested price of one pack is exactly the same as the price of a pack inside a bundle or inside the giant box. On paper the single pack is not a rip off at all.
-What happens in real life is that the markup lands hardest on the smallest thing, because a few dollars on a peg item is the amount nobody argues about. The one shop listing this site has written down for a single pack, below, was more than double the suggested figure.
+What happens in real life is that the markup lands hardest on the smallest thing, because a few dollars on a peg item is the amount nobody argues about. The shop listings this site has written down for a single pack ran from about 1.2 to 2.2 times the suggested figure.
 So the rule is not that packs are bad. It is that the impulse buy at the counter, with a kid pulling on your sleeve, is where you are least likely to check and most likely to pay double. Walk ten feet to the peg with the three-pack blister on it and check both.
 $9.99 asked, $4.49 suggested, which is 2.22x. That is one listing, the Pitch Black Sleeved Booster Pack at GameStop, read August 15, 2026. It is an example of the sum, not a score for the shop. Read at https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-pitch-black-sleeved-booster-pack/20034824.html
 
@@ -3308,22 +3308,22 @@ Getting paid. Immediately, in the shop.
 To sell there. None. No account, no application, no subscription, no listing, no photographs.
 If it goes wrong. Not applicable in the usual sense: the sale completes in person, so there is no shipping, no buyer dispute window, no chargeback and no payout hold.
 1 source, read December 22, 2026
-This site already publishes the local list, which is why this venue belongs here rather than as an afterthought. No shop's buy rate is stated because none of them publish one, and inventing a 'shops pay 50-60%' figure would break the rule this whole file runs on.
-Six shops around Rochester, NY, each verified from the business's own site: Just Games, Millennium Games, LingSter Games, Legacy Games, Great Lakes Gaming, WeTheHobby. Rendered on the card shops page. read December 22, 2026
+No shop's buy rate is stated because none of them publish one.
+Six shops around Rochester, NY, each verified from the business's own site: Just Games, Millennium Games, LingSter Games, Legacy Games, Great Lakes Gaming, WeTheHobby. read December 22, 2026
 
 #### Card show
 No platform fee
 In person, outright sale or your own table. Two different things under one name: sell across the table to the dealers who set up, or rent a table and sell to the public yourself
 Best for. Selling to dealers works for volume and for anything you want turned into cash in an afternoon. Renting a table suits a large enough inventory to justify a day of standing behind it.
 - Commission on a sale to a dealer $0 Same structure as a shop: no commission, and the dealer's buy price below market is the real cost. Several dealers in one room means several offers on the same card in one afternoon, which is the thing a show has that a shop does not.
-- Admission Varies by show, and some do not state it Applies to. Getting in the door Our card show listings record admission per event where the organizer states it, and say 'Check the listing' where it does not, rather than guessing.
+- Admission Varies by show, and some do not state it Applies to. Getting in the door Our card show listings record admission per event where the organizer states it, and say 'Price not published' where it does not, rather than guessing.
 - Table rental Not recorded Applies to. Setting up as a vendor Table prices are set per show by the organizer and are not published on most listings. No figure is recorded. The organizer link on each event in our card show listings is where to ask.
 Getting paid. Immediately, at the show.
 To sell there. Selling to dealers needs nothing but admission. Renting a table means booking with the organizer in advance.
 If it goes wrong. Not applicable. The sale completes in person.
 1 source, read December 22, 2026
-The site's shows file already carries the organizer link for every event, which is the only reliable route to a current table price.
-Every upcoming show across the Rochester, NY, Buffalo and Syracuse regions, each with the listing url it was read from. Rendered on the card shows page. read December 22, 2026
+Our calendar links the organizer for each event, and asking them is the only reliable route to a current table price.
+Every upcoming show across the Rochester, NY, Buffalo and Syracuse regions, each with the listing url it was read from. read December 22, 2026
 
 ### Who protects a seller
 Seller protection and buyer protection are different products, and on every venue below the seller's version is the smaller one. This is the part people find out about afterwards.
@@ -3404,7 +3404,7 @@ Off platform. Encouraging payment outside Mercari, or completing a transaction i
 Source, Source 2, read December 22, 2026
 
 #### Facebook Marketplace
-Both Facebook pages block plain fetching. These two claims were re-read independently through a second tool before being recorded.
+Both Facebook pages block plain fetching.
 Covers.
 - Lost, stolen and transit-delayed packages, item-not-as-described claims under conditions, returns of used or damaged items, and unauthorized chargebacks.
 Only if all of these are true.
@@ -3443,7 +3443,7 @@ Where the line actually is. The risk in a local listing is not the venue, it is 
 - Shipping instead of meeting. A local listing that becomes a mailed parcel takes on every shipping attack while keeping none of the platform protections.
 - Remote payment instead of cash in hand. A payment app notification, a check, a promise of a transfer.
 - No recourse, which is the point rather than a flaw. It is fine when you inspect and complete on the spot, and unrecoverable once the card has gone.
-This site already publishes where the counter-and-table venues are: 7 shops around Rochester, NY and 74 upcoming shows. A shop or a show is a busy public room with a proprietor in it, which removes most of the reason people are nervous about meeting a stranger.
+This site already publishes where the counter-and-table venues are: 7 shops around Rochester, NY and 71 upcoming shows. A shop or a show is a busy public room with a proprietor in it, which removes most of the reason people are nervous about meeting a stranger.
 Fees read from each company's own pages on December 22, 2026. Seller protection and scam mechanics read on December 22, 2026 from the platforms' own policies and from the FTC. Nothing here came from a comparison site. This is not financial advice and fees change, so check before you sell.
 Company names and logos on this page are the trademarks of their owners and are used to identify the companies described. Nothing here is sponsored, affiliated or endorsed. Marks are mirrored from Wikimedia Commons, where each carries a public domain copyright tag; the venues with no mark have their name set in this site's own typeface instead.
 
@@ -4991,7 +4991,7 @@ Chase cards pulled Counts of cards, rarest tier first
 Ordered by hits, which is the question asked. That order is a count, not a verdict: the kind with the most hits is usually the kind we opened most of, so every card carries the rate and the rips it is over, at the same size, right underneath. Most hits is single pack. The best RATE over 12 or more answered rips is collection box at 86.4%.
 Rips are videos, packs are packs, and boxes are neither. An elite trainer box holds 9 packs and this channel films them one at a time, so 72 elite trainer box rips are nothing like 72 boxes: they came out of 8. Packs is packs ripped on camera. Boxes is every box opened on camera, counted one at a time: each one carries its own number in our log, so the videos out of one box count once. Across elite trainer boxes and booster bundles, which always hold the same number of packs, those boxes hold 132 packs between them and the rips of them count 132. They match: every one of those boxes was ripped all the way through on camera.
 
-#### Single Pack no photo we can publish MOST HITS
+#### Single Pack MOST HITS
 Rips
 139
 Packs ripped

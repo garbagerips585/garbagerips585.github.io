@@ -3056,7 +3056,7 @@ function productBand(s, cls) {
     const list = and(runs.map((r, i) => `${and(r.items.map((x) => `the ${name(x.p)}`))} at ${priceUSD(r.each)}${
       i === 0 && !(r.items.length === 1 && r.items[0].packs === 1) ? " a pack" : ""}`));
     const flat = said.length > 1 && runs.length === 1;
-    lede += ` At Pokemon Center's own prices, read ${pcReadSpan(said.map((x) => x.pc.readOn))}, ${list}.${
+    lede += ` Pokemon Center's own prices, read ${pcReadSpan(said.map((x) => x.pc.readOn))}, put ${list}.${
       flat ? " On that shelf the size of the box makes no difference to what a pack costs." : ""
     }`;
   }

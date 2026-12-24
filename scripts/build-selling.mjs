@@ -62,6 +62,7 @@ import {
 import { esc, longDate, plateRule, PLATE_CSS, sentenceStart, clipMeta} from "../shared/format.mjs";
 import { brandMark, PROT_MARK, BRAND_CREDIT, BRAND_STYLE } from "../shared/brands.mjs";
 import { localDay } from "../shared/today.mjs";
+import { toRuns } from "../shared/show-pages.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const money = JSON.parse(await readFile(join(ROOT, "data/selling.json"), "utf8"));
@@ -84,8 +85,8 @@ try {
   // build-shows.mjs uses it to build the list and build-start.mjs already used
   // it for the same sentence; this file was the one restating a length.
   const today = localDay();
-  shows = (JSON.parse(await readFile(join(ROOT, "data/shows.json"), "utf8")).shows || [])
-    .filter((s) => s.date >= today).length;
+  shows = toRuns((JSON.parse(await readFile(join(ROOT, "data/shows.json"), "utf8")).shows || [])
+    .filter((s) => s.date >= today)).length; // a two day show is one show
 } catch { /* same */ }
 
 const venues = money.venues || [];

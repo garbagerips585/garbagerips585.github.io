@@ -1447,7 +1447,7 @@ const scopeSentence = (() => {
      something beyond a name. Summing them into "carrying a name no catalog we
      hold can match" told a reader the 30th Celebration Greninja ex promo was an
      unrecognised card, when it is a recognised one that has not been priced. */
-  if (L.unmatched.length) parts.push(`${L.unmatched.length} carrying a name no catalog we hold can match`);
+  if (L.unmatched.length) parts.push(`${L.unmatched.length} that the card lists behind this page do not have yet`);
   if (L.unplaceable.length) parts.push(`${L.unplaceable.length} promo${L.unplaceable.length === 1 ? "" : "s"} with no price published yet, which get${L.unplaceable.length === 1 ? "s" : ""} a plaque once ${L.unplaceable.length === 1 ? "it has" : "they have"} one`);
   if (!parts.length) return ` Nothing here was hand picked: all ${L.rowsRead} cards the rip log records are below.`;
   return " Nothing here was hand picked, and it is one plaque per printing:" +

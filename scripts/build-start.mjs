@@ -41,6 +41,7 @@ import { loadSetLinks } from "../shared/set-link.mjs";
 import { RARITY_CSS, rarityChip } from "../shared/rarity.mjs";
 
 import { localDay } from "../shared/today.mjs";
+import { toRuns } from "../shared/show-pages.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Live counts, so the page never claims a number the site has outgrown.
@@ -107,7 +108,7 @@ let shows = 0;
 try {
   const s = JSON.parse(await readFile(join(ROOT, "data/shows.json"), "utf8"));
   const today = localDay();
-  shows = (s.shows || []).filter((x) => x.date >= today).length;
+  shows = toRuns((s.shows || []).filter((x) => x.date >= today)).length; // two days, one show
 } catch {
   /* optional */
 }

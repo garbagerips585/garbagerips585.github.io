@@ -1898,7 +1898,7 @@ const prodCard = (r, rank) => {
           <h3>${shot
             ? `<img src="${esc(shot.src)}" sizes="52px" alt="${esc(shot.name)}, sealed" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
             : `<span class="luck-noshot" aria-hidden="true"></span>`}<span class="pc-name"><a href="/videos.html?product=${esc(r.key)}">${esc(r.label)}</a>${
-    shot ? `<em>${esc(shot.set)} shown</em>` : `<em>no photo we can publish</em>`
+    shot ? `<em>${esc(shot.set)} shown</em>` : ""
   }</span>${rank === 0 && r.hits > 0 ? '<span class="pc-flag">MOST HITS</span>' : ""}</h3>
           ${/* THREE NUMBERS THAT ARE THREE DIFFERENT THINGS, so each one wears
                 its own word. Rips is videos. Packs is packs RIPPED ON CAMERA,

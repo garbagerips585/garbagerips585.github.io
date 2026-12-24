@@ -752,7 +752,7 @@ ${/* THE ONE ORNAMENT ON THIS PAGE, AND THIS IS THE PAGE THE PLATE WAS DRAWN
           The owner, 24 August 2026: "I want them to send their logos to get added to
           the shops pages as well." */ ""}
     <p class="shops-note">NOT SPONSORED AND NOT AFFILIATE LINKS. THESE ARE SHOPS I GO TO.
-      IF YOU RUN A CARD SHOP AROUND ROCHESTER AND YOU ARE NOT ON HERE, EMAIL ME.</p>
+      IF YOU RUN A CARD SHOP AROUND ROCHESTER, NY AND YOU ARE NOT ON HERE, EMAIL ME.</p>
     <p class="shops-lede">Send the shop name, address, opening hours and whether you run organized play, and attach
       your logo: <a href="${esc(mailtoHref("card shop listing", ["Shop name: ", "Address: ", "Opening hours: ",
       "Phone: ", "Website or socials: ", "Do you run organized play? ", "", "(attach your logo)"]))}">email the
