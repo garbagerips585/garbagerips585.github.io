@@ -481,6 +481,12 @@ const style = `
 @media (max-height: 500px) and (orientation: landscape) and (max-width: 999px) {
   .gr-layout{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto 1fr;
     grid-template-areas:"title board" "hud board" "lede lede" "how how" "other other"}
+  /* The game over panel is as short as the board is, and the full size title
+     ran off its top while Go again ran off its bottom. */
+  .gr-over:not(.gr-attract){gap:var(--s2);padding:var(--s2);justify-content:safe center;overflow-y:auto}
+  .gr-over:not(.gr-attract) h2{font-size:1.25rem;line-height:1.1}
+  .gr-over:not(.gr-attract) p{font-size:.8125rem;line-height:1.35}
+  .gr-over:not(.gr-attract) .gr-go{min-height:44px;flex:none}
 }
 
 /* DESKTOP HAD NEVER BEEN DESIGNED and the numbers said so. Measured before this

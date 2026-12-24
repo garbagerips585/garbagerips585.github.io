@@ -7786,3 +7786,18 @@ footer .soc:focus-visible{box-shadow:0 0 0 5px rgba(255,255,255,.95)}
 @media (forced-colors:active){
   [aria-pressed="true"]{forced-color-adjust:none;background:Highlight;color:HighlightText}
 }
+/* ON PAPER, 24 December 2026. With nothing here a set checklist or the show
+   calendar printed as full pages of dark green, with a gray box round every
+   card whose shadow is a filter. Black on white, no menus, no buttons. */
+@media print{
+  /* color-scheme too: a dark one paints the sheet itself black, under black text. */
+  :root{color-scheme:light!important;background:#fff!important}
+  *,*::before,*::after{background:transparent!important;color:#111!important;border-color:#999!important;
+    box-shadow:none!important;text-shadow:none!important;filter:none!important;animation:none!important}
+  svg text{fill:#111!important}
+  :empty[style*="width"]{background:#777!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .bar,.menu,.crumbs,footer,.cs-rail,.show-acts,main .btn,main button:not(:has(img)),main form{display:none!important}
+  main *{position:static!important}
+  li,tr,figure{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
