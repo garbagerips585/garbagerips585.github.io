@@ -92,3 +92,16 @@
    the built page: Arial Black fallback 9371.7px against 7789.2px real. */
 @font-face{font-family:'Titan One Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans'),local('Roboto');
   size-adjust:115.03%;ascent-override:84.33%;descent-override:15.65%;line-gap-override:0%}
+/* A SECOND STAND-IN FOR DEVICES WITH NO ARIAL, 24 December 2026. With every
+   local() above missing, the fallback was the bare system font, and on Linux
+   that is DejaVu Sans, far wider than Outfit: an extra line in the intro of
+   the Pokemon pages, CLS 0.24 in Google's phone test. DejaVu Sans and Verdana
+   share their widths, so one set of numbers covers both. Measured in Chrome by
+   canvas over 900 characters of a real page against Verdana, same method as
+   above. Never used where Arial exists. */
+@font-face{font-family:'Outfit Wide';src:local('DejaVu Sans'),local('Verdana');
+  size-adjust:85.96%;ascent-override:116.33%;descent-override:30.25%;line-gap-override:0%}
+@font-face{font-family:'Outfit Wide';font-weight:600 900;src:local('DejaVu Sans Bold'),local('Verdana Bold');
+  size-adjust:79.91%;ascent-override:125.14%;descent-override:32.54%;line-gap-override:0%}
+@font-face{font-family:'Titan One Wide';src:local('DejaVu Sans'),local('Verdana');
+  size-adjust:101.14%;ascent-override:95.91%;descent-override:17.8%;line-gap-override:0%}

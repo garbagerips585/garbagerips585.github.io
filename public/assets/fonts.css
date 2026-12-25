@@ -17,3 +17,9 @@
   size-adjust:95%;ascent-override:105.3%;descent-override:27.4%;line-gap-override:0%}
 @font-face{font-family:'Titan One Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans'),local('Roboto');
   size-adjust:115.03%;ascent-override:84.33%;descent-override:15.65%;line-gap-override:0%}
+@font-face{font-family:'Outfit Wide';src:local('DejaVu Sans'),local('Verdana');
+  size-adjust:85.96%;ascent-override:116.33%;descent-override:30.25%;line-gap-override:0%}
+@font-face{font-family:'Outfit Wide';font-weight:600 900;src:local('DejaVu Sans Bold'),local('Verdana Bold');
+  size-adjust:79.91%;ascent-override:125.14%;descent-override:32.54%;line-gap-override:0%}
+@font-face{font-family:'Titan One Wide';src:local('DejaVu Sans'),local('Verdana');
+  size-adjust:101.14%;ascent-override:95.91%;descent-override:17.8%;line-gap-override:0%}
