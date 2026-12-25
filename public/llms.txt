@@ -12,7 +12,7 @@
   The Pokemon Company, Pokemon Center, a press release, or the odds printed on
   the product. A leak, a tracker's estimate or one box somebody opened is not a
   rate. What came out of this channel's own packs is one person's observed
-  results over 445 judged rips, labeled as luck and not as odds.
+  results over 446 judged rips, labeled as luck and not as odds.
 - Every price carries the source it came from and the date it was read.
 - Shop and restaurant hours appear only where the business states them about
   itself. Directories are not treated as evidence.
@@ -57,7 +57,7 @@
 - [Where to buy](https://garbagerips.com/buying.html): every retailer compared, with what each one actually costs
 - [Where to sell](https://garbagerips.com/selling.html): every venue compared, with the fees each one takes
 - [How to play](https://garbagerips.com/how-to-play.html): the rules, for a complete beginner
-- [Pack luck, measured](https://garbagerips.com/luck.html): what came out of 445 judged rips. Observed results, explicitly not odds
+- [Pack luck, measured](https://garbagerips.com/luck.html): what came out of 446 judged rips. Observed results, explicitly not odds
 
 ## Guides
 
@@ -89,7 +89,7 @@
 - [Topps Pokemon Cards: The Standouts, Set by Set](https://garbagerips.com/topps-card-values.html): 156 standout Topps Pokemon trading cards from 12 sets, listed set by set and in card number order, each linked to its prices on PriceCharting.
 - [Pokemon Creators in Rochester, NY, Buffalo and Syracuse](https://garbagerips.com/creators.html): Pokemon creators worth following in Rochester, NY and around Upstate New York, with a link to each. No paid placements.
 - [Pokemon Card Vendors in Rochester, NY | Garbage Rips 585](https://garbagerips.com/vendors.html): Pokemon card sellers around Rochester, NY worth knowing, what each one carries, and a link to find them. No paid placements.
-- [Every Kind of Pokemon Sealed Product, Opened](https://garbagerips.com/openings/): Elite Trainer Boxes, Booster Bundles, blisters, tins and more: what each one holds, what it costs, and 445 of them opened on camera.
+- [Every Kind of Pokemon Sealed Product, Opened](https://garbagerips.com/openings/): Elite Trainer Boxes, Booster Bundles, blisters, tins and more: what each one holds, what it costs, and 446 of them opened on camera.
 - [Pokemon Games to Play in Line | Garbage Rips 585](https://garbagerips.com/games/): Quick Pokemon games for your phone: a Trubbish arcade run, a memory board dealt from the most valuable cards, silhouettes, card scans...
 
 ## What is coming
@@ -98,7 +98,7 @@
 
 ## The channel
 
-- [Every rip](https://garbagerips.com/videos.html): 445 videos, each with its own page on this site
+- [Every rip](https://garbagerips.com/videos.html): 446 videos, each with its own page on this site
 - [New rips feed](https://garbagerips.com/feed.xml): an Atom feed of the 30 newest rips, each linking to its page on this site
 - [Hall of Fame](https://garbagerips.com/hall.html): every card pulled on camera, with what it is worth and the rip it came from
 - [About](https://garbagerips.com/about.html): who runs this and why
