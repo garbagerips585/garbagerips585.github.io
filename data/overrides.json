@@ -4116,5 +4116,21 @@
     "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
     "boxNumber": 2,
     "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 2, the 3-Pack Blister whose packs 1 and 2 are 3vhTQj-bPGQ and 7QZlUMMHLfs."
+  },
+  "fRvnOGSbdns": {
+    "packNumber": 3,
+    "hasHit": false,
+    "sets": [
+      "30th-celebration"
+    ],
+    "products": [
+      "blister"
+    ],
+    "packNumberWhy": "The owner, 25 December 2026, asked whether to log this video as Tech Sticker Collection Pack #3 with no hit: \"yes log both of them\". The video description, 24 December 2026: \"Back in the bulk bin on pack three! 🗑️💀 Continuing through the Pokémon 30th Celebration Tech Sticker Collection on Pack #3 straight to Rochester, NY! No hits in this pack, so Trubbish gets fed today with a classic garbage rip—let's go! 🎸🤘\" Pack 3 of a 30th Celebration Tech Sticker Collection. Never read out of the title: riplabel.mjs refuses to.",
+    "hasHitWhy": "No hit, the owner's yes quoted under packNumberWhy. Without this flag a no-hit rip counts as not yet judged, and /luck.html carries it in the shortfall.",
+    "setsWhy": "30th Celebration, named in the description. Pinned so a series word in the title can never add a second set.",
+    "productsWhy": "Tech Sticker Collection, tagged blister to match the four 30th Celebration Tech Sticker Collections before it (the owner, 17 September 2026: \"yes it is the tech sticker collection, and yes its has 3 packs in it, and yes its a 3 pack blister\").",
+    "boxNumber": 5,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 5, the Tech Sticker Collection whose packs 1 and 2 are 98fEgsHscIQ and HHcYXGiIvwM."
   }
 }

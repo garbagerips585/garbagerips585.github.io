@@ -2,7 +2,7 @@
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
     "views": 373778,
-    "subscribers": 476,
+    "subscribers": 477,
     "videos": 445,
     "readAt": "2026-12-25"
   },
@@ -22,10 +22,14 @@
         "30th-celebration"
       ],
       "products": [
-        "collection-box"
+        "blister"
       ],
       "pulls": [],
-      "label": "30th Celebration Collection Box"
+      "hasHit": false,
+      "boxNumber": 5,
+      "packNumber": 3,
+      "packs": 1,
+      "label": "30th Celebration Blister 5 - Pack 3"
     },
     {
       "id": "aDchyLIK02Q",
@@ -59,7 +63,7 @@
       "published": "2026-12-22",
       "publishedAt": "2026-12-22T12:23:32Z",
       "duration": 22,
-      "views": 1108,
+      "views": 1110,
       "vertical": true,
       "short": true,
       "sets": [
