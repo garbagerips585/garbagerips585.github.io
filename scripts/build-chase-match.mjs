@@ -721,6 +721,10 @@ const style = `
 .cm-card.is-done{cursor:default}
 .cm-card.is-done .cm-front{background:var(--paper);box-shadow:inset 0 0 0 2px var(--keyline)}
 .cm-card.is-done .cm-front img{opacity:.6}
+/* The name, when the scan did not load. em rides the card width, as on the back. */
+.cm-name{display:flex;align-items:center;justify-content:center;height:100%;padding:8%;
+  font:700 max(9px,.13em)/1.15 var(--body);color:#fff;text-align:center;overflow-wrap:anywhere}
+.cm-card.is-done .cm-name{opacity:.8}
 
 /* The back on its own, in the prose figure. It sets its own --cm-cw so the
    drawing inside it scales exactly as it does on the board. */
@@ -1060,6 +1064,18 @@ const GAME_JS = `
     return [4, Math.ceil(n / 4)];
   }
 
+  function noScan(row) {
+    // Different cards can share a name, so one the deck holds twice takes its set.
+    var twin = POOL.some(function (r) { return r !== row && r[0] === row[0]; });
+    return function () {
+      var t = document.createElement("span");
+      t.className = "cm-name";
+      t.setAttribute("aria-hidden", "true");
+      t.textContent = twin ? row[0] + ", " + row[1] : row[0];
+      this.replaceWith(t);
+    };
+  }
+
   function build() {
     var n = pairs * 2;
     var picks = deal(pairs);
@@ -1093,6 +1109,9 @@ const GAME_JS = `
           '<span class="cm-face cm-back"><svg class="cm-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#cm-mark"></use></svg></span>' +
           '<span class="cm-face cm-front"><img src="" alt="" decoding="async"></span>' +
         "</span>";
+      // NO PICTURE, SO THE NAME. A failed scan left a blank face, and two blank
+      // faces cannot be compared, which is the whole game.
+      btn.querySelector("img").onerror = noScan(POOL[deck[i]]);
       btn.querySelector("img").src = IMG + POOL[deck[i]][3] + REND;
       li.appendChild(btn);
       gridEl.appendChild(li);
