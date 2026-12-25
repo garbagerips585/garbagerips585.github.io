@@ -92,3 +92,14 @@
    the built page: Arial Black fallback 9371.7px against 7789.2px real. */
 @font-face{font-family:'Titan One Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans'),local('Roboto');
   size-adjust:115.03%;ascent-override:84.33%;descent-override:15.65%;line-gap-override:0%}
+/* THE ZERO GETS ITS OWN SIZE, BECAUSE ch IS THE WIDTH OF A ZERO, 24 December
+   2026. Outfit's zero is 0.656em and Arial's, scaled as above, is 0.544em. So
+   every max-width:50ch block painted 17% too narrow until Outfit landed, then
+   widened and lost a line: 63 of 417 page and width checks moved by 17 to 96px,
+   most of them at 1440. These two faces cover only U+30 and win for it because
+   they come last. 65.6/55.62 and 66.55/55.62, measured by canvas at 100px; the
+   vertical overrides are Outfit's 1.00/0.26 over the same numbers. */
+@font-face{font-family:'Outfit Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans'),local('Roboto');unicode-range:U+30;
+  size-adjust:117.94%;ascent-override:84.79%;descent-override:22.05%;line-gap-override:0%}
+@font-face{font-family:'Outfit Fallback';font-weight:600 900;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold'),local('Roboto Bold');unicode-range:U+30;
+  size-adjust:119.65%;ascent-override:83.58%;descent-override:21.73%;line-gap-override:0%}
