@@ -10,6 +10,8 @@ CLAUDE.md at the repo root is the index and holds the one-line rules; this file 
   description by `shared/taxonomy.mjs`. Coverage is roughly 90% when the
   description is available, about 50% from titles alone. Hand corrections go
   in `data/overrides.json` and always win.
+- `published` is the day in Rochester, NY (`easternDay()` in sync-youtube.mjs), since 25 December 2026. It
+  used to be the UTC day, which dated evening uploads a day late. `publishedAt` keeps YouTube's own stamp.
 - No live feed layer. /api/latest was a Cloudflare Function proxying the
   YouTube RSS feed (the feed sends no CORS headers, so the browser cannot read
   it directly). GitHub Pages cannot execute a function, so that fetch was a

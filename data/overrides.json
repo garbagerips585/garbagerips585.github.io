@@ -4106,5 +4106,15 @@
     "productsWhy": "Tech Sticker Collection, tagged blister to match the four 30th Celebration Tech Sticker Collections before it (the owner, 17 September 2026: \"yes it is the tech sticker collection, and yes its has 3 packs in it, and yes its a 3 pack blister\").",
     "boxNumber": 5,
     "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 5, the Tech Sticker Collection whose pack 1 is 98fEgsHscIQ (20 December 2026)."
+  },
+  "aDchyLIK02Q": {
+    "packNumber": 3,
+    "sets": [
+      "delta-reign"
+    ],
+    "packNumberWhy": "The owner, 25 December 2026, asked whether to log the Enamorus Illustration Rare from this video as a hit: \"yes\". The video description, 23 December 2026: \"Last pack magic to close out the blister! 💘✨ Wrapping up the Pokémon Delta Reign 3-Pack Blister on Pack #3 straight to Rochester, NY! Trubbish stays hungry today because we pulled the epic Enamorus (Single Gold Star - Illustration Rare)!\" Pack 3 of a Delta Reign 3-Pack Blister. Never read out of the title: riplabel.mjs refuses to. NO hasHit HERE ON PURPOSE: this rip has a hit, answered by its data/hits.json row.",
+    "setsWhy": "Delta Reign, named in the description. Pinned so a series word in the title can never add a second set.",
+    "boxNumber": 2,
+    "boxNumberWhy": "The owner, 3 December 2026: \"make sure we number them accordingly, that way we know how many of each type of product we actually opened too in our overall stats page\". Boxes count per product and set in the order they were opened, from the run of pack numbers and the videos' own descriptions. Box 2, the 3-Pack Blister whose packs 1 and 2 are 3vhTQj-bPGQ and 7QZlUMMHLfs."
   }
 }

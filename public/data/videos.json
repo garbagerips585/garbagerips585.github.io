@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 373295,
-    "subscribers": 474,
-    "videos": 444,
-    "readAt": "2026-12-24"
+    "views": 373778,
+    "subscribers": 476,
+    "videos": 445,
+    "readAt": "2026-12-25"
   },
-  "syncedAt": "2026-12-24",
+  "syncedAt": "2026-12-25",
   "videos": [
+    {
+      "id": "fRvnOGSbdns",
+      "title": "Trubbish vs. 30th Celebration Pack #3!",
+      "path": "rip/trubbish-vs-30th-celebration-pack-3-fRvnOGSbdns.html",
+      "published": "2026-12-24",
+      "publishedAt": "2026-12-24T19:05:06Z",
+      "duration": 22,
+      "views": 807,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "collection-box"
+      ],
+      "pulls": [],
+      "label": "30th Celebration Collection Box"
+    },
     {
       "id": "aDchyLIK02Q",
       "title": "Is This Enamorus IR the Best Cupid Art in Pokémon?",
@@ -15,7 +34,7 @@
       "published": "2026-12-23",
       "publishedAt": "2026-12-23T12:22:15Z",
       "duration": 20,
-      "views": 980,
+      "views": 1009,
       "vertical": true,
       "short": true,
       "sets": [
@@ -24,8 +43,14 @@
       "products": [
         "blister"
       ],
-      "pulls": [],
-      "label": "Delta Reign Blister"
+      "pulls": [
+        "ir"
+      ],
+      "hit": true,
+      "boxNumber": 2,
+      "packNumber": 3,
+      "packs": 1,
+      "label": "Delta Reign Blister 2 - Pack 3"
     },
     {
       "id": "HHcYXGiIvwM",
@@ -34,7 +59,7 @@
       "published": "2026-12-22",
       "publishedAt": "2026-12-22T12:23:32Z",
       "duration": 22,
-      "views": 1090,
+      "views": 1108,
       "vertical": true,
       "short": true,
       "sets": [
@@ -59,7 +84,7 @@
       "published": "2026-12-21",
       "publishedAt": "2026-12-21T14:10:18Z",
       "duration": 22,
-      "views": 1042,
+      "views": 1050,
       "vertical": true,
       "short": true,
       "sets": [
@@ -153,7 +178,7 @@
       "published": "2026-12-17",
       "publishedAt": "2026-12-17T14:13:20Z",
       "duration": 23,
-      "views": 1038,
+      "views": 1039,
       "vertical": true,
       "short": true,
       "sets": [
@@ -779,7 +804,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1147,
+      "views": 1148,
       "vertical": true,
       "short": true,
       "sets": [
@@ -875,7 +900,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 1014,
+      "views": 1017,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1324,7 +1349,7 @@
       "published": "2026-10-29",
       "publishedAt": "2026-10-29T10:38:21Z",
       "duration": 22,
-      "views": 315,
+      "views": 316,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1775,7 +1800,7 @@
       "published": "2026-10-10",
       "publishedAt": "2026-10-10T11:06:39Z",
       "duration": 27,
-      "views": 1171,
+      "views": 1172,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1918,7 +1943,7 @@
       "published": "2026-10-04",
       "publishedAt": "2026-10-04T12:49:12Z",
       "duration": 20,
-      "views": 1028,
+      "views": 1030,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2923,7 +2948,7 @@
       "published": "2026-08-26",
       "publishedAt": "2026-08-26T12:28:00Z",
       "duration": 20,
-      "views": 1232,
+      "views": 1236,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3798,7 +3823,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1082,
+      "views": 1084,
       "vertical": true,
       "short": true,
       "sets": [
@@ -4296,7 +4321,7 @@
       "id": "SQ-_tTDutFA",
       "title": "Only Garbage Rips? 😬 | Pitch Black Pack #2",
       "path": "rip/only-garbage-rips-pitch-black-pack-2-SQ-_tTDutFA.html",
-      "published": "2026-07-21",
+      "published": "2026-07-20",
       "publishedAt": "2026-07-21T00:15:31Z",
       "duration": 19,
       "views": 659,
@@ -6748,7 +6773,7 @@
       "published": "2026-06-16",
       "publishedAt": "2026-06-16T23:15:08Z",
       "duration": 22,
-      "views": 996,
+      "views": 997,
       "vertical": true,
       "short": true,
       "sets": [
@@ -8813,7 +8838,7 @@
       "published": "2026-05-18",
       "publishedAt": "2026-05-18T23:02:00Z",
       "duration": 28,
-      "views": 934,
+      "views": 937,
       "vertical": true,
       "short": true,
       "sets": [
@@ -9379,7 +9404,7 @@
       "id": "uyiszkVXiUQ",
       "title": "Perfect Order ETB ⚡ | Pack #4 Is This The One?",
       "path": "rip/perfect-order-etb-pack-4-is-this-the-one-uyiszkVXiUQ.html",
-      "published": "2026-05-11",
+      "published": "2026-05-10",
       "publishedAt": "2026-05-11T00:52:00Z",
       "duration": 23,
       "views": 374,
@@ -9451,7 +9476,7 @@
       "id": "GK_IadR7G1g",
       "title": "WE HIT Team Rocket’s Mewtwo ex 🤯✨ | Destined Rivals Pack #6",
       "path": "rip/we-hit-team-rockets-mewtwo-ex-destined-rivals-pack-6-GK_IadR7G1g.html",
-      "published": "2026-05-10",
+      "published": "2026-05-09",
       "publishedAt": "2026-05-10T00:37:00Z",
       "duration": 29,
       "views": 934,
@@ -9661,7 +9686,7 @@
       "id": "d0ux4nsMixw",
       "title": "Only Garbage Rips? 😬 | Perfect Order Pack #6",
       "path": "rip/only-garbage-rips-perfect-order-pack-6-d0ux4nsMixw.html",
-      "published": "2026-05-07",
+      "published": "2026-05-06",
       "publishedAt": "2026-05-07T00:53:00Z",
       "duration": 22,
       "views": 750,
@@ -12097,7 +12122,7 @@
       "id": "N3bs0HjmrKY",
       "title": "Japanese Stellar Miracle Packs 🇯🇵✨ | Do These Hit?!",
       "path": "rip/japanese-stellar-miracle-packs-do-these-hit-N3bs0HjmrKY.html",
-      "published": "2026-04-04",
+      "published": "2026-04-03",
       "publishedAt": "2026-04-04T00:12:01Z",
       "duration": 30,
       "views": 491,
@@ -12167,7 +12192,7 @@
       "id": "LKSHOUDN-i4",
       "title": "Ascended Heroes Mini Tin #1 ⚡ | What’s Inside?",
       "path": "rip/ascended-heroes-mini-tin-1-whats-inside-LKSHOUDN-i4.html",
-      "published": "2026-04-03",
+      "published": "2026-04-02",
       "publishedAt": "2026-04-03T00:22:01Z",
       "duration": 46,
       "views": 309,
@@ -12236,7 +12261,7 @@
       "id": "5BnjVE-BN70",
       "title": "Pokémon GO Booster Pack #7 ⚡ | Running Out of Chances… 😬",
       "path": "rip/pok-mon-go-booster-pack-7-running-out-of-chances-5BnjVE-BN70.html",
-      "published": "2026-04-02",
+      "published": "2026-04-01",
       "publishedAt": "2026-04-02T00:20:01Z",
       "duration": 29,
       "views": 1056,
@@ -12306,7 +12331,7 @@
       "id": "gSygkzEehmU",
       "title": "Pokémon GO Booster Pack #6 ⚡ | Mewtwo or Ditto?!",
       "path": "rip/pok-mon-go-booster-pack-6-mewtwo-or-ditto-gSygkzEehmU.html",
-      "published": "2026-04-01",
+      "published": "2026-03-31",
       "publishedAt": "2026-04-01T00:13:00Z",
       "duration": 25,
       "views": 534,
@@ -12390,7 +12415,7 @@
       "id": "PnbibBm1E64",
       "title": "Korean Clay Burst Booster Packs 🇰🇷🔥 | 2 Pack Test",
       "path": "rip/korean-clay-burst-booster-packs-2-pack-test-PnbibBm1E64.html",
-      "published": "2026-03-31",
+      "published": "2026-03-30",
       "publishedAt": "2026-03-31T00:06:01Z",
       "duration": 22,
       "views": 239,
@@ -12459,7 +12484,7 @@
       "id": "qlu2os83uos",
       "title": "Pokémon 2-Pack Blister 🌸 | Vileplume Evolution Promos",
       "path": "rip/pok-mon-2-pack-blister-vileplume-evolution-promos-qlu2os83uos.html",
-      "published": "2026-03-30",
+      "published": "2026-03-29",
       "publishedAt": "2026-03-30T00:02:01Z",
       "duration": 41,
       "views": 408,
@@ -14584,7 +14609,7 @@
       "id": "kj7532tb0_I",
       "title": "Only Garbage Rips from the Latest Costco Charizard UPC Drop",
       "path": "rip/only-garbage-rips-from-the-latest-costco-charizard-upc-drop-kj7532tb0_I.html",
-      "published": "2026-02-01",
+      "published": "2026-01-31",
       "publishedAt": "2026-02-01T01:28:21Z",
       "duration": 416,
       "views": 96,

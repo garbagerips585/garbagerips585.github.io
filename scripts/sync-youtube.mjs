@@ -24,6 +24,10 @@ import { raritiesIn } from "../shared/rarity.mjs";
 import { ripPath } from "../shared/paths.mjs";
 
 import { localDay } from "../shared/today.mjs";
+
+// YYYY-MM-DD in Eastern time for a UTC stamp, "" when there is none.
+const EASTERN = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
+const easternDay = (stamp) => (stamp ? EASTERN.format(new Date(stamp)) : "");
 const CHANNEL_ID = "UCnpEGJ2G_0af1YRyW2euIZQ";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const API = "https://www.googleapis.com/youtube/v3";
@@ -358,7 +362,11 @@ const videos = uploads
       id,
       title,
       path: ripPath(base),
-      published: (item.contentDetails.videoPublishedAt || item.snippet.publishedAt || "").slice(0, 10),
+      /* THE DAY IN ROCHESTER, NY, NOT THE DAY IN LONDON. The stamp is UTC, and
+         slicing it put 11 evening uploads on the next day, the first rip among
+         them (8:28pm on 31 January 2026 read as 1 February). The owner, 25 December
+         2026, asked whether to fix those dates: "yes". */
+      published: easternDay(item.contentDetails.videoPublishedAt || item.snippet.publishedAt),
       /* THE FULL RFC 3339 STAMP, KEPT ALONGSIDE THE DATE. `published` is sliced to
          ten characters because every page on this site prints a date, and that is
          right for display -- but VideoObject.uploadDate is not display, it is a
