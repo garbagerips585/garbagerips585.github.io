@@ -3507,6 +3507,17 @@ footer .soc svg{fill:var(--chrome-ink)}
   .bar-find{display:none}
 }
 .bar-in{flex-wrap:wrap}
+/* THE NAME GIVES WAY, SUBSCRIBE DOES NOT DROP A ROW, 24 December 2026. Google's
+   phone test has no Arial, so the first paint used a wider face, the row no
+   longer fit and the bar opened at 112px, then snapped to 60 when Outfit landed
+   and moved the whole page: CLS 0.32 on home, Best Pulls and 151. Any phone
+   without Arial can do the same. The brand now asks for 6.25rem and grows to
+   its own text, so a wide face wraps the sentence inside the 44px instead.
+   REM, NOT PX: at 200% text the row still wraps, which that reader needs. */
+@media(max-width:700px){
+  .brand{flex:1 1 6.25rem;min-width:0;max-width:max-content}
+  .brand span{line-height:1.2}
+}
 
 /* Grouped panel. */
 .menu-h{font:700 var(--t-micro)/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;

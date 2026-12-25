@@ -1061,6 +1061,10 @@ section.band-gold .vid-title a:hover{color:var(--sky-deep)}
 .bar-find{display:none}
 }
 .bar-in{flex-wrap:wrap}
+@media(max-width:700px){
+.brand{flex:1 1 6.25rem;min-width:0;max-width:max-content}
+.brand span{line-height:1.2}
+}
 .menu-h{font:700 var(--t-micro)/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;
   color:var(--mustard);padding:var(--s4) var(--s3) 8px}
 .menu ul{padding:0 var(--s3)}

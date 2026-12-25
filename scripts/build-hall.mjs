@@ -2360,7 +2360,7 @@ const body = `
         <div><b>${num(TALLY.ripsWithHit)}</b><span>Rips that hit</span></div>
         <div><b>${num(TALLY.cards)}</b><span>Cards pulled</span></div>
       </div>
-      ${TALLY.hitRate ? `<p class="chof-rate">That is a <b>${esc(TALLY.hitRate)}</b> hit rate. <a href="/luck.html">See it broken down by set and product</a>.</p>` : ""}` : ""}
+      ${TALLY.hitRate ? `<p class="chof-rate">That is a <b>${esc(TALLY.hitRate)}</b> hit rate. <a href="/luck.html">See it by set and product</a>.</p>` : ""}` : ""}
       ${/* WHERE THE BIGGEST GRADED NUMBER WENT. Computed above, never typed;
             the full argument for a line of copy rather than a second sort
             order is beside `bestGraded`. It sits AFTER the tally because the
