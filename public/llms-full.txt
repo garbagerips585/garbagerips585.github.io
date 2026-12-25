@@ -1260,7 +1260,7 @@ Read this first
 ### PSA's cheap tiers are back, and cost more
 PSA paused its two cheapest tiers in June 2026, when they cost $24.99 and $32.99. Both are taking cards again at a higher price: Value is $39.99 a card for anyone, up to $500 declared value, and Bulk is $31.99 but only for paying Collectors Club members, with a 15 card minimum and a limit of 50 cards a month. The wait is the other half of the price: 75 to 85 business days on Value and 90 to 110 on Bulk.
 $39.99
-Cheapest PSA tier
+PSA, no membership
 $17.00
 Cheapest of these five (CGC)
 169/186

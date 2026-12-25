@@ -337,7 +337,7 @@ const rivals = g.companies
 const rivalList = rivals.length > 1 ? `${rivals.slice(0, -1).join(", ")} and ${rivals.at(-1)}` : rivals.join("");
 const desc =
   `What Pokemon card grading actually costs in ${new Date(g.checked).getFullYear()}, PSA against ${rivalList}, ` +
-  `${rows.length ? `and the break even math on ${rows.length} real cards` : "and the break even math for your own card"}. PSA's cheapest tier is now ${moneyRound(psaCo.cheapest)}.`;
+  `${rows.length ? `and the break even math on ${rows.length} real cards` : "and the break even math for your own card"}. PSA starts at ${moneyRound(psaCo.cheapest)} without a membership.`;
 
 const FAQ = faqBlock(
   [
@@ -459,7 +459,7 @@ ${MENU}
     </div>
 
     <div class="facts" style="margin-top:20px">
-      <div class="fact"><div class="n">${moneyCompact(psaCo.cheapest)}</div><div class="l">Cheapest PSA tier</div></div>
+      <div class="fact"><div class="n">${moneyCompact(psaCo.cheapest)}</div><div class="l">PSA, no membership</div></div>
       <!-- "Cheapest of these", not "cheapest anywhere": the table is five companies,
            not the industry. The name, price and count all come from the data. -->
       <div class="fact"><div class="n">${moneyCompact(cheapest.cheapest)}</div><div class="l">Cheapest of these ${coWord} (${esc(cheapest.name)})</div></div>
