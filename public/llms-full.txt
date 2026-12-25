@@ -1371,7 +1371,7 @@ Fees and turnarounds read on December 22, 2026 and they change often, sometimes 
 ### The two questions this page gets asked
 
 #### How much does it cost to grade a Pokemon card?
-PSA's cheapest active tier is $40 per card as of December 22, 2026. The cheapest of the five is CGC at about $17. Add roughly $15 a card for shipping and insurance.
+PSA's cheapest tier without a membership is $40 per card as of December 22, 2026. The cheapest of the five is CGC at about $17. Add roughly $15 a card for shipping and insurance.
 
 #### Is it worth grading my Pokemon card?
 Only if the gap between the raw price and the PSA 10 price is bigger than the fee, and only if the card is genuinely mint. Of 186 cards we hold both prices for, 169 would clear PSA's current fee and 17 would not. Those figures are all for a 10, and a 9 is worth far less, so treat them as the best case.

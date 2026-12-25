@@ -1799,6 +1799,7 @@ max-width:46em}
     // "1.2". "2.00x MSRP" is the kind of false precision that makes a rough
     // answer look like a measurement.
     var m=mult.toFixed(2).replace(/\.?0+$/,'');
+    if(m==='0') m='under 0.01'; // a cent against a $50 box read as "0x"
     var name=sel.options[sel.selectedIndex].textContent.split(' \u2022 ')[0];
     // "for THE Elite Trainer Box", never "for a". build-openings.mjs keeps a
     // hand-written list of which product labels take "an" (UPC takes "a",

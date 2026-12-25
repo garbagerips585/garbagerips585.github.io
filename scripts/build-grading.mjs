@@ -343,7 +343,7 @@ const FAQ = faqBlock(
   [
     [
       "How much does it cost to grade a Pokemon card?",
-      `PSA's cheapest active tier is ${moneyRound(psaCo.cheapest)} per card as of ${longDate(g.checked)}. The cheapest of the ${coWord} is ${cheapest.name} at about ${moneyRound(cheapest.cheapest)}. Add roughly ${moneyRound(SHIP)} a card for shipping and insurance.`,
+      `PSA's cheapest tier without a membership is ${moneyRound(psaCo.cheapest)} per card as of ${longDate(g.checked)}. The cheapest of the ${coWord} is ${cheapest.name} at about ${moneyRound(cheapest.cheapest)}. Add roughly ${moneyRound(SHIP)} a card for shipping and insurance.`,
     ],
     [
       "Is it worth grading my Pokemon card?",
