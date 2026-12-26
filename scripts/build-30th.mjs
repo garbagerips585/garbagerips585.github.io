@@ -2578,7 +2578,7 @@ ${setHits
     });
     return `        <li class="t30-ct${pic ? "" : " nopic"}">
           ${pic ? `<button type="button" class="t30-zm"${zoom} aria-label="Show ${esc(h.card)} ${esc(num)} larger">${pic}</button>` : ""}
-          <a href="/${esc(v.path)}" aria-label="Watch the rip: ${esc(h.card)}, pulled ${esc(shortDate(v.published))}">
+          <a href="/${esc(v.path)}">
             <p class="t30-ct-n">${esc(h.card)}</p>
             <p class="t30-ct-m">${esc(num)}${
               /* The checklist's spelling of the rarity when the card has a row:
