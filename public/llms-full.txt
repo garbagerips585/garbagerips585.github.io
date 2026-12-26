@@ -184,7 +184,7 @@ Grab a fork. Let's rip.
 41 sets opened
 45 set guides
 Jan 2026 first rip
-Last updated December 25, 2026.
+Last updated December 26, 2026.
 
 #### Start with these
 - The biggest pull I Just Pulled a $1,000 Card! 😱🐸
@@ -1263,7 +1263,7 @@ $39.99
 PSA, no membership
 $17.00
 Cheapest of these five (CGC)
-177/194
+176/195
 Cards that clear the PSA fee
 December 22, 2026
 Fees last checked
@@ -1317,45 +1317,45 @@ Put in what your card sells for raw and what it sells for in a PSA 10. The raw p
 Fill both boxes and the answer appears here.
 Real cards
 
-### 177 of 194 cards clear the fee
+### 176 of 195 cards clear the fee
 Every card from our sets where we hold both a raw price and a PSA 10 price, with $40 plus about $15 shipping subtracted. This is the upside, not the expectation: every figure below assumes the card comes back a 10, and nothing here says how likely that is.
 
 #### Worth it, best first
 - Umbreon ex Prismatic Evolutions - 161 $1,011.54 raw $3,999.50 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$2,932.97 after fees
 - Magikarp Paldea Evolved - 203 $294.91 raw $2,931.25 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$2,581.35 after fees
-- Mega Charizard X ex Phantasmal Flames - 130 $179.75 raw $1,792.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$1,557.76 after fees
+- Mega Charizard X ex Phantasmal Flames - 130 $178.58 raw $1,792.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$1,558.93 after fees
 - Mega Charizard Y ex Ascended Heroes - 294 $194.50 raw $1,712.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$1,463.01 after fees
-- Mew ex Paldean Fates - 232 $743.45 raw $2,205.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$1,406.56 after fees
+- Mew ex Paldean Fates - 232 $740.26 raw $2,205.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$1,409.75 after fees
 - Maushold Paldea Evolved - 226 $84.28 raw $1,462.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$1,322.73 after fees
-- Mega Darkrai ex Pitch Black - 120 $119.17 raw $1,375.50 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$1,201.34 after fees
+- Mega Darkrai ex Pitch Black - 120 $114.85 raw $1,375.50 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$1,205.66 after fees
 - Seismitoad Black Bolt - 105 $168.83 raw $1,325.00 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$1,101.18 after fees
-- Ralts Scarlet & Violet - 211 $39.97 raw $955.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$860.85 after fees
-- Slowpoke Scarlet & Violet - 204 $42.54 raw $829.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$731.97 after fees
+- Ralts Scarlet & Violet - 211 $40.87 raw $955.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$859.95 after fees
+- Slowpoke Scarlet & Violet - 204 $42.69 raw $829.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$731.82 after fees
+- Mega Greninja ex Chaos Rising - 122 $105.07 raw $860.00 PSA 10 Pokemon Price Tracker, Dec 26, 2026 +$699.94 after fees
 - Mega Dragonite ex Ascended Heroes - 295 $111.76 raw $865.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$698.25 after fees
-- Mega Greninja ex Chaos Rising - 122 $105.07 raw $844.58 PSA 10 Pokemon Price Tracker, Dec 22, 2026 +$684.52 after fees
 - Pikachu ex Ascended Heroes - 276 $547.50 raw $1,285.50 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$683.01 after fees
 - Charizard ex 151 - 199 $305.08 raw $1,027.51 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$667.44 after fees
 - Oshawott White Flare - 105 $67.63 raw $760.00 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$637.38 after fees
-- Drowzee Scarlet & Violet - 210 $41.97 raw $700.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$603.04 after fees
+- Drowzee Scarlet & Violet - 210 $43.15 raw $700.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$601.86 after fees
 - Tyranitar Paldea Evolved - 222 $64.08 raw $711.25 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$592.18 after fees
-- Mega Charizard X ex Phantasmal Flames - 125 $521.01 raw $1,149.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$573.50 after fees
+- Mega Charizard X ex Phantasmal Flames - 125 $509.57 raw $1,149.50 PSA 10 Pokemon Price Tracker, Dec 24, 2026 +$584.94 after fees
 - Mega Gengar ex Ascended Heroes - 284 $625.16 raw $1,250.00 PSA 10 Pokemon Price Tracker, Dec 23, 2026 +$569.85 after fees
 - Sylveon ex Prismatic Evolutions - 156 $343.24 raw $952.50 PSA 10 Pokemon Price Tracker, Dec 25, 2026 +$554.27 after fees
-Showing the top 20 of 177.
+Showing the top 20 of 176.
 
 #### Not worth it at PSA's current price
 - N's Plan Black Bolt - 170 $48.07 raw $75.00 PSA 10 Pokemon Price Tracker, Dec 25, 2026 -$28.06 after fees
-- Mega Lopunny ex Phantasmal Flames - 128 $11.42 raw $45.00 PSA 10 Pokemon Price Tracker, Dec 25, 2026 -$21.41 after fees
-- Dawn Phantasmal Flames - 129 $16.67 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$20.66 after fees
-- Mega Sharpedo ex Phantasmal Flames - 127 $15.95 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$19.94 after fees
+- AZ's Tranquility Chaos Rising - 120 $15.89 raw $43.00 PSA 10 Pokemon Price Tracker, Dec 26, 2026 -$27.88 after fees
+- Mega Lopunny ex Phantasmal Flames - 128 $11.66 raw $45.00 PSA 10 Pokemon Price Tracker, Dec 25, 2026 -$21.65 after fees
+- Mega Sharpedo ex Phantasmal Flames - 127 $15.74 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$19.73 after fees
+- Dawn Phantasmal Flames - 129 $15.19 raw $51.00 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$19.18 after fees
+- Galvantula ex Stellar Crown - 168 $17.99 raw $54.84 PSA 10 Pokemon Price Tracker, Dec 26, 2026 -$18.14 after fees
 - Mega Clefable ex Perfect Order - 119 $35.30 raw $72.50 PSA 10 Pokemon Price Tracker, Dec 23, 2026 -$17.79 after fees
-- Galvantula ex Stellar Crown - 168 $18.70 raw $56.92 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$16.77 after fees
-- Rotom ex Phantasmal Flames - 126 $10.35 raw $50.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$14.53 after fees
+- Mega Kangaskhan ex Mega Evolution - 182 $64.66 raw $102.00 PSA 10 Pokemon Price Tracker, Dec 26, 2026 -$17.65 after fees
+- Rotom ex Phantasmal Flames - 126 $10.23 raw $50.81 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$14.41 after fees
 - Lillie's Determination Mega Evolution - 184 $49.89 raw $91.28 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$13.60 after fees
 - Jacinthe Perfect Order - 122 $17.18 raw $59.99 PSA 10 Pokemon Price Tracker, Dec 23, 2026 -$12.18 after fees
 - Fezandipiti ex Shrouded Fable - 92 $26.37 raw $70.10 PSA 10 Pokemon Price Tracker, Dec 24, 2026 -$11.26 after fees
-- Mega Kangaskhan ex Mega Evolution - 182 $64.66 raw $109.75 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$9.90 after fees
-- Lana's Aid Twilight Masquerade - 219 $27.02 raw $74.44 PSA 10 Pokemon Price Tracker, Dec 22, 2026 -$7.57 after fees
 These are cards where the PSA 10 sells for less than the raw card plus the fee. At the old $25 Value tier several of them worked. That is what a fee change does.
 
 ### Five things worth knowing
@@ -1374,7 +1374,7 @@ Fees and turnarounds read on December 22, 2026 and they change often, sometimes 
 PSA's cheapest tier without a membership is $40 per card as of December 22, 2026. The cheapest of the five is CGC at about $17. Add roughly $15 a card for shipping and insurance.
 
 #### Is it worth grading my Pokemon card?
-Only if the gap between the raw price and the PSA 10 price is bigger than the fee, and only if the card is genuinely mint. Of 194 cards we hold both prices for, 177 would clear PSA's current fee and 17 would not. Those figures are all for a 10, and a 9 is worth far less, so treat them as the best case.
+Only if the gap between the raw price and the PSA 10 price is bigger than the fee, and only if the card is genuinely mint. Of 195 cards we hold both prices for, 176 would clear PSA's current fee and 19 would not. Those figures are all for a 10, and a 9 is worth far less, so treat them as the best case.
 
 ---
 
@@ -1595,7 +1595,7 @@ Cards in each pack. These are mini packs of 3 cards, not booster packs. Zero boo
 No sourced price for this one.
 How sure we are. Zero booster packs, despite the word Bundle in the name. The mini-pack count has moved too, from forty in 2022 to thirty-five in 2024, and no newer edition has appeared. If a listing calls this a bundle and quotes six packs, it is confusing it with the Booster Bundle.
 Trick or Trade BOOster Bundle (2024)pokemon.com Trick or Trade BOOster Bundle (2022)pokemon.com All read August 15, 2026
-Product photos are TCGplayer's, from the nightly price pull read December 25, 2026. We are not a shop and we do not sell any of this. There is no in-house photography, so a photo only exists here where TCGplayer lists the exact product the count on that row was read off, and the pictured box's own pack count is the number beside it. Most come out of the per-set price pull. The ones sold outside any expansion, like the tins and the calendar, and the ones whose set listing is a different box from the one the research read, are each pinned by hand instead. 1 of the 23 rows has a hatched box instead, Stacking Tin: TCGplayer lists it across several years and publishes no release date, so picking one would put a photograph of an unknown number beside a sourced one.
+Product photos are TCGplayer's, from the nightly price pull read December 26, 2026. We are not a shop and we do not sell any of this. There is no in-house photography, so a photo only exists here where TCGplayer lists the exact product the count on that row was read off, and the pictured box's own pack count is the number beside it. Most come out of the per-set price pull. The ones sold outside any expansion, like the tins and the calendar, and the ones whose set listing is a different box from the one the research read, are each pinned by hand instead. 1 of the 23 rows has a hatched box instead, Stacking Tin: TCGplayer lists it across several years and publishes no release date, so picking one would put a photograph of an unknown number beside a sourced one.
 All of it on one screen
 
 ### The whole list, no pictures
@@ -4999,7 +4999,7 @@ Packs ripped
 Hits
 62
 44.6%62 of 139 answered rips
-Best card Team Rocket's Mewtwo ex$43.81 Destined Rivals Best PSA 10 Radiant Charizard$149 Pokémon GO PSA 10 from Pokemon Price Tracker, Dec 24, 2026
+Best card Team Rocket's Mewtwo ex$44.18 Destined Rivals Best PSA 10 Radiant Charizard$149 Pokémon GO PSA 10 from Pokemon Price Tracker, Dec 24, 2026
 
 #### ex Premium Collection Mega Zygarde ex shown
 Rips
@@ -5011,7 +5011,7 @@ Boxes opened
 Hits
 39
 57.4%39 of 68 answered rips
-Best card Jirachi ex$22.22 30th Celebration Best PSA 10 Dawn$51.00 Phantasmal Flames PSA 10 from Pokemon Price Tracker, Dec 24, 2026
+Best card Jirachi ex$24.09 30th Celebration Best PSA 10 Dawn$51.00 Phantasmal Flames PSA 10 from Pokemon Price Tracker, Dec 24, 2026
 
 #### Elite Trainer Box Pitch Black shown
 Rips
@@ -5023,7 +5023,7 @@ Boxes opened
 Hits
 28
 38.9%28 of 72 answered rips
-Best card Mega Greninja ex$105 Chaos Rising Best PSA 10 Mega Greninja ex$845 Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 22, 2026
+Best card Mega Greninja ex$105 Chaos Rising Best PSA 10 Mega Greninja ex$860 Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 26, 2026
 
 #### Booster Bundle Pitch Black shown
 Rips
@@ -5047,7 +5047,7 @@ Boxes opened
 Hits
 21
 70%21 of 30 answered rips
-Best card Mewtwo ex$28.57 30th Celebration
+Best card Mewtwo ex$29.66 30th Celebration
 
 #### Collection Box Prismatic Evolutions shown
 Rips
@@ -5059,7 +5059,7 @@ Boxes opened
 Hits
 19
 86.4%19 of 22 answered rips
-Best card Gengar (Prime)$36.21 30th Celebration
+Best card Gengar (Prime)$37.75 30th Celebration
 
 #### Tin Prismatic Evolutions shown
 Rips
@@ -5093,7 +5093,7 @@ Boxes opened
 Hits
 4
 4 of 8 answered rips - too few for a rate
-Best card N$7.29 30th Celebration
+Best card N$7.75 30th Celebration
 
 #### Poke Ball Tin Poke Ball Tin shown
 Rips
@@ -5140,12 +5140,12 @@ Hits
 Best card nothing from this one carries a market price yet
 
 ### The best cards, three ways
-"Best" is not one thing. The first two land on the same card at the moment, which is not the usual case and will not stay true: they are two different measurements and the ungraded top and the graded top come apart as soon as a cheaper card with a strong graded price turns up. Ungraded figures are TCGplayer market prices for an ungraded copy, via TCGdex, read December 22, 2026. PSA 10 figures come from pokemonpricetracker.com, read between Dec 22, 2026 and Dec 25, 2026, and are a different measurement from the ungraded market price above.
+"Best" is not one thing. The first two land on the same card at the moment, which is not the usual case and will not stay true: they are two different measurements and the ungraded top and the graded top come apart as soon as a cheaper card with a strong graded price turns up. Ungraded figures are TCGplayer market prices for an ungraded copy, via TCGdex, read December 26, 2026. PSA 10 figures come from pokemonpricetracker.com, read between Dec 23, 2026 and Dec 26, 2026, and are a different measurement from the ungraded market price above.
 Best card, ungraded $105 Mega Greninja ex, Chaos Rising
 The highest market price among the 278 of 287 cards in the rip log that carry one. It came out of elite trainer box, at least 462 packs into the channel.
-Best card, PSA 10 $845 Mega Greninja ex, Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 22, 2026
+Best card, PSA 10 $860 Mega Greninja ex, Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 26, 2026
 A different question from the one beside it, and it rests on a much smaller set: 6 of the 287 cards in the rip log have a graded figure at all. Nothing here has been graded. This is what a 10 sells for.
-Best return a rip at least $10.35 Collection Box
+Best return a rip at least $10.43 Collection Box
 Market price of every priced card out of it, over its 22 answered rips. At least is load bearing: a card with no market price counts as nothing in that sum, so the figure is a floor and can only climb. Only kinds with 12 or more answered rips are eligible.
 
 ### Does it matter which pack
