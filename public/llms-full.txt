@@ -3465,6 +3465,7 @@ The Pokemon Company calls them oversize cards. The hobby calls them jumbo. Both 
 ### What counts as a jumbo
 A standard Pokemon card is 63 x 88 mm (2.5 x 3.5 in). Widely agreed and not officially published by TPC anywhere we could find.
 The Pokemon Company publishes no dimensions for oversize cards: not on pokemon.com, not on Pokemon Center, not in the tournament rules. Official Pokemon Center Japan listings give the package size only. Everything below is somebody measuring their own cards.
+Jumbo card sizes by era
 Era | Measured | Who measured it |
 pre-2020 international | 145 x 200 mm | wargamer.com: author's own ruler, photographed |
 2020 onward international | 136 x 187 mm | wargamer.com: author's own ruler, photographed |
@@ -3582,6 +3583,7 @@ Be careful with averages for this category. A handful of cards worth hundreds of
 
 ### The catalog
 The 120 most valuable of the 281 cards that carry a market price, out of the 346 in TCGplayer's jumbo group, read December 22, 2026. This is not every jumbo card: it is how one marketplace files them. The 25th Anniversary First Partner jumbos sit in another set and Japanese jumbos are absent entirely.
+Jumbo cards with rarity and market price
 Card | Rarity | Market |
 Charizard - 4/102 (CoroCoro Promo) | Promo | $350.00 |
 Palkia & Dialga Legends - 101/102 + 102/102 (Single Oversized Promo) | Promo | $299.99 |

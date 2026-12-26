@@ -2772,6 +2772,7 @@ ${(doc.promosToFind && doc.promosToFind.rows || []).length ? `    <h3>Every 30th
       are printed on the cards; which product carries which is from Bulbapedia's promo list.</p>
     <div class="t30-scroll" style="max-width:40em">
       <table class="t30-tbl t30-tbl--fit">
+        <caption class="sr-only">Every 30th Celebration promo, by number</caption>
         <thead><tr><th scope="col">No.</th><th scope="col">Card</th><th scope="col">Comes in</th></tr></thead>
         <tbody>
 ${doc.promosToFind.rows.map((r) => `          <tr><td>MEP ${esc(r.n)}</td><td>${esc(r.name)}${promos.some((o) => Number(o.n) === Number(r.n)) ? " <span class=\"t30-tag off\">In the binder</span>" : ""}</td><td>${esc(r.from)}</td></tr>`).join("\n")}
