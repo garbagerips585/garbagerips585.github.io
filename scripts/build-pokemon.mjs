@@ -2153,6 +2153,7 @@ function indexPage() {
          HIDES rows. NO PICTURES IN THIS LIST, deliberately: 1,025 portraits at
          9KB each is 9MB, and even lazy that is a scroll that never stops
          loading. The pictures live on the pages and in the band above. -->
+    <search>
     <label class="sr-only" for="dxq">Find a Pokemon by name or Pokedex number</label>
     <input class="dx-find" id="dxq" type="search" autocomplete="off"
       placeholder="Find a Pokemon: name or dex number">
@@ -2166,6 +2167,7 @@ function indexPage() {
         .join("\n      ")}
     </div>
     <p class="dx-count" id="dxCount" role="status">All ${n(DEX.length)} Pokemon</p>
+    </search>
     ${gens
       .map(
         (g) => {

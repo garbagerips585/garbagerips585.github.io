@@ -901,7 +901,7 @@ ${chips("gen", gens.map((g) => [String(g), `Gen ${g}`, genCounts[g]]))}
         </div>
       </div>
 
-      <div class="ev-find">
+      <search class="ev-find">
         <label class="sr-only" for="evq">Find a Pokemon</label>
         <input id="evq" type="search" placeholder="Gible, Eevee, Magikarp..." autocomplete="off" enterkeyhint="search">
         ${/* role="status" BECAUSE THIS PAGE HAD NO LIVE REGION AT ALL. This
@@ -914,7 +914,7 @@ ${chips("gen", gens.map((g) => [String(g), `Gen ${g}`, genCounts[g]]))}
               grading, msrp, pokemon/index -- so this was the odd one out
               rather than a new idea. */ ""}
         <p class="ev-count" id="evCount" role="status" aria-live="polite"></p>
-      </div>
+      </search>
 
 ${stepFig()}
 

@@ -762,14 +762,14 @@ ${MENU}
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / What set is my card from?</nav>
 
-    <div class="ws-tool">
+    <search class="ws-tool">
       <label for="wsq">The number after the slash</label>
       <input id="wsq" type="search" autocomplete="off" placeholder="102"
              aria-describedby="wshint wscount">
       <p class="ws-hint" id="wshint">Digits look up the set size. Letters search set and era names, so
         "neo" or "sword" works too. Leave it empty to see the whole index.</p>
       <p class="ws-count" id="wscount" role="status" aria-live="polite">${totals.length} set sizes, ${main.length} sets</p>
-    </div>
+    </search>
 
     <ol class="ws-list" id="wslist">
 ${indexRows}
