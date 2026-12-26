@@ -799,11 +799,14 @@ addEventListener('DOMContentLoaded',function(){
     document.body.style.overflow='hidden';
     document.getElementById('hitlbX').focus();
   }
-  function close(){ lb.close(); }
-  lb.addEventListener('close',function(){
+  // done() runs at once from close(), and from the native close event for
+  // Escape. That event waits for a frame, so the scroll lock must not rely on it.
+  function done(){ if(lb.open) return;
     document.body.style.overflow='';
-    if(lastFocus && lastFocus.focus) lastFocus.focus();
-  });
+    if(lastFocus && lastFocus.focus) lastFocus.focus(); lastFocus=null;
+  }
+  function close(){ lb.close(); done(); }
+  lb.addEventListener('close',done);
   list.addEventListener('click',function(e){
     var btn=e.target.closest ? e.target.closest('.hitcard-open') : null;
     if(!btn) return;

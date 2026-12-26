@@ -2434,11 +2434,14 @@ ${footer("Set data from TCGdex, card names via PokeAPI. Fan made, not official."
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){ lb.close(); }
-  lb.addEventListener('close',function(){
+  // done() runs at once from close(), and from the native close event for
+  // Escape. That event waits for a frame, so the scroll lock must not rely on it.
+  function done(){ if(lb.open) return;
     lb.classList.remove('on'); document.body.style.overflow='';
-    if(last) last.focus();
-  });
+    if(last) last.focus(); last=null;
+  }
+  function close(){ lb.close(); done(); }
+  lb.addEventListener('close',done);
   document.querySelectorAll('.chase-card,.sh-zm').forEach(function(b){
     b.addEventListener('click',function(){ if(b.dataset.img) open(b); });
   });

@@ -2294,11 +2294,14 @@ height:auto;min-height:44px;padding-block:6px}
     lb.querySelector('.lb-close').focus();
   }
   function step(n){ if(list.length>1) show(at+n); }
-  function close(){ lb.close(); }
-  lb.addEventListener('close',function(){
+  // done() runs at once from close(), and from the native close event for
+  // Escape. That event waits for a frame, so the scroll lock must not rely on it.
+  function done(){ if(lb.open) return;
     lb.classList.remove('on'); document.body.style.overflow='';
-    if(last) last.focus();      // return focus where it came from
-  });
+    if(last) last.focus(); last=null;      // return focus where it came from
+  }
+  function close(){ lb.close(); done(); }
+  lb.addEventListener('close',done);
   // ONE LISTENER FOR EVERY OPENER, 2 October 2026, because the card list's
   // buttons do not exist until the list is first opened. A tap anywhere on a
   // card list row opens its card, the 30th's whole-row target, except on a

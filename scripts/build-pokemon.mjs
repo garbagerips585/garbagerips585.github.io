@@ -1880,8 +1880,11 @@ ${footer(priceFooter("Pokedex data and artwork from PokeAPI. Fan made, not offic
     lb.classList.add('on'); lb.showModal(); document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){ lb.close(); }
-  lb.addEventListener('close',function(){ lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); });
+  // done() runs at once from close(), and from the native close event for
+  // Escape. That event waits for a frame, so the scroll lock must not rely on it.
+  function done(){ if(lb.open) return; lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); last=null; }
+  function close(){ lb.close(); done(); }
+  lb.addEventListener('close',done);
   document.querySelectorAll('.chase-card').forEach(function(b){
     b.addEventListener('click',function(){ if(b.dataset.img) open(b); });
   });

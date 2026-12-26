@@ -2567,12 +2567,15 @@ ${rest.map((c, i) => plaque(c, i + 1)).join("\n")}
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){ lb.close(); }
-  lb.addEventListener('close',function(){  // Escape lands here too, natively
+  // done() runs at once from close(), and from the native close event for
+  // Escape. That event waits for a frame, so the scroll lock must not rely on it.
+  function done(){ if(lb.open) return;
     lb.classList.remove('on');
     document.body.style.overflow='';
-    if(last) last.focus();                 // send focus back where it came from
-  });
+    if(last) last.focus(); last=null;                 // send focus back where it came from
+  }
+  function close(){ lb.close(); done(); }
+  lb.addEventListener('close',done);
   /* .mvc-art too: the Most valuable card carried the same data and zoom cursor
      and was never wired. */
   document.querySelectorAll('.chof-art,.mvc-art').forEach(function(b){
