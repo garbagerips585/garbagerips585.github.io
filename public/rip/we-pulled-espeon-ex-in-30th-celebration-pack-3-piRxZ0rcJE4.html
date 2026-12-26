@@ -683,8 +683,10 @@ addEventListener('DOMContentLoaded',function(){
   var lb=document.getElementById('hitlb'), lbImg=document.getElementById('hitlbImg');
   var lastFocus=null;
   function txt(id,v){ var e=document.getElementById(id); e.textContent=v||''; e.hidden=!v; }
-  function open(li){
-    lastFocus=document.activeElement;
+  // The button itself, not document.activeElement: Safari does not focus a
+  // button on click, so there it was <body> and closing lost your place.
+  function open(li,btn){
+    lastFocus=btn;
     var img=li.getAttribute('data-img');
     // The one place this page asks for high.webp, 600x825 and 100-135KB, and
     // AVIF is about 35% smaller for the same pixels. avifPicture() cannot reach
@@ -734,7 +736,7 @@ addEventListener('DOMContentLoaded',function(){
   list.addEventListener('click',function(e){
     var btn=e.target.closest ? e.target.closest('.hitcard-open') : null;
     if(!btn) return;
-    open(btn.parentNode);
+    open(btn.parentNode,btn);
   });
   document.getElementById('hitlbX').addEventListener('click',close);
   // Click the backdrop, but not the card itself.
