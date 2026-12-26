@@ -27,7 +27,7 @@
 <link rel="preload" as="image" href="/assets/packs/phantasmal-flames-garbage-rips-585-booster-pack.avif" type="image/avif" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/titan-one--khykw.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css?v=dcc5a3f5">
-<link rel="stylesheet" href="/assets/ui.css?v=44ea6a71">
+<link rel="stylesheet" href="/assets/ui.css?v=a5c8b7d0">
 <link rel="stylesheet" href="/assets/packs.css?v=35b3692c">
 <style>.rk{display:inline-flex;align-items:center;gap:1px;vertical-align:-1px;margin-right:5px}
 .rk svg{width:11px;height:11px;display:block}
@@ -596,7 +596,7 @@ addEventListener('DOMContentLoaded',function(){
   });
 });
 </script>
-<div class="hitlb" id="hitlb" role="dialog" aria-modal="true" aria-labelledby="hitlbName" hidden>
+<dialog class="hitlb" id="hitlb" aria-labelledby="hitlbName">
   <div class="hitlb-in">
     <button class="hitlb-x" type="button" id="hitlbX" aria-label="Close">&times;</button>
     <picture><source id="hitlbAvif" type="image/avif"><img id="hitlbImg" alt=""></picture>
@@ -608,7 +608,7 @@ addEventListener('DOMContentLoaded',function(){
       <p class="hitlb-src" id="hitlbSrc"></p>
     </div>
   </div>
-</div>
+</dialog>
 <script>
 (function(){
   var list=document.getElementById('hitcards');
@@ -705,14 +705,15 @@ addEventListener('DOMContentLoaded',function(){
     txt('hitlbPsa', psa ? psa+' in a PSA 10' : '');
     var src=li.getAttribute('data-src');
     txt('hitlbSrc', src ? 'Price from '+src : '');
-    lb.hidden=false;
+    lb.showModal();
     document.body.style.overflow='hidden';
     document.getElementById('hitlbX').focus();
   }
-  function close(){
-    lb.hidden=true; document.body.style.overflow='';
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){
+    document.body.style.overflow='';
     if(lastFocus && lastFocus.focus) lastFocus.focus();
-  }
+  });
   list.addEventListener('click',function(e){
     var btn=e.target.closest ? e.target.closest('.hitcard-open') : null;
     if(!btn) return;
@@ -721,11 +722,10 @@ addEventListener('DOMContentLoaded',function(){
   document.getElementById('hitlbX').addEventListener('click',close);
   // Click the backdrop, but not the card itself.
   lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !lb.hidden) close(); });
   }
 })();
 </script>
-<script src="/assets/app.js?v=30ab4b3c" defer></script>
+<script src="/assets/app.js?v=4d956921" defer></script>
 <script src="/assets/packplayer.js?v=f9bad9e0" defer></script>
 </body>
 </html>

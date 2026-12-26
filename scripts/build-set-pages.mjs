@@ -5491,7 +5491,7 @@ ${symbolFor(s) ? `
 
 ${body}
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <div class="lb-inner lbx">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
     <div class="lbx-fig" id="lbFig"><picture><source id="lbAvif" type="image/avif"><img id="lbImg" src="" alt=""></picture></div>
@@ -5508,7 +5508,7 @@ ${body}
       <div class="lb-actions"><a class="btn btn-sky btn-sm" id="lbUrl" href="#" rel="nofollow noopener" target="_blank" aria-label="Check the current price, opens on tcgplayer.com" hidden>Check current price</a><a class="btn btn-ghost btn-sm" id="lbPc" href="#" rel="noopener" target="_blank" aria-label="Graded prices on PriceCharting, opens on pricecharting.com" hidden>Graded prices on PriceCharting</a></div>
     </div>
   </div>
-</div>
+</dialog>
 
 </main>
 ${/* The stock credit names TCGdex for the card data and PriceCharting for the
@@ -5614,15 +5614,16 @@ ${footer(priceFooter(`${gradedRows(s).length ? `PSA 10 prices from ${gradedWho(s
   function open(b){
     last=b; list=groupOf(b); grp=b.closest('[data-zg]');
     var i=list.indexOf(b); show(i<0?0:i);
-    lb.classList.add('on');
+    lb.classList.add('on'); lb.showModal();
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
   function step(n){ if(list.length>1) show(at+n); }
-  function close(){
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){
     lb.classList.remove('on'); document.body.style.overflow='';
     if(last) last.focus();      // return focus where it came from
-  }
+  });
   // ONE LISTENER FOR EVERY OPENER, 2 October 2026, because the card list's
   // buttons do not exist until the list is first opened. A tap anywhere on a
   // card list row opens its card, the 30th's whole-row target, except on a
@@ -5638,8 +5639,7 @@ ${footer(priceFooter(`${gradedRows(s).length ? `PSA 10 prices from ${gradedWho(s
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
   document.addEventListener('keydown',function(e){
     if(!lb.classList.contains('on')) return;
-    if(e.key==='Escape') close();
-    else if(e.key==='ArrowLeft'){ e.preventDefault(); step(-1); }
+    if(e.key==='ArrowLeft'){ e.preventDefault(); step(-1); }
     else if(e.key==='ArrowRight'){ e.preventDefault(); step(1); }
   });
   // A SIDEWAYS SWIPE ON THE CARD STEPS, as on the 30th. touch-action:pan-y on

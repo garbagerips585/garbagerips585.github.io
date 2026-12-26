@@ -865,10 +865,6 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
   function openSurface() {
-    var lb = document.querySelector(".lb.on");
-    if (lb) return lb;
-    var hl = document.querySelector(".hitlb:not([hidden])");
-    if (hl) return hl;
     var mb = document.getElementById("menuBtn");
     if (mb && mb.getAttribute("aria-expanded") === "true") {
       var panel = document.getElementById("menu");

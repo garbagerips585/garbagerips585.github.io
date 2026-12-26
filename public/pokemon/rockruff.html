@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://assets.tcgdex.net">
 <link rel="preload" href="/assets/fonts/titan-one--khykw.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css?v=dcc5a3f5">
-<link rel="stylesheet" href="/assets/ui.css?v=44ea6a71">
+<link rel="stylesheet" href="/assets/ui.css?v=a5c8b7d0">
 <style>.is-over{display:none!important}
 .chase-card .rr a,.flat-item span a{color:var(--sky-deep);text-decoration:underline;text-underline-offset:2px;padding:6px 0}
 .poke-more{display:flex;flex-wrap:wrap;align-items:center;gap:8px var(--s3);margin:var(--s4) 0 0}
@@ -635,7 +635,7 @@ border-radius:var(--r-sm);padding:8px 10px;color:var(--ink);text-decoration:none
   </div>
 </section>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <div class="lb-inner">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
     <img id="lbImg" src="" alt="">
@@ -643,7 +643,7 @@ border-radius:var(--r-sm);padding:8px 10px;color:var(--ink);text-decoration:none
     <p class="lb-rr" id="lbRr"></p>
     <p class="lb-pr" id="lbPr"></p>
   </div>
-</div>
+</dialog>
 
 </main>
 <footer>
@@ -768,15 +768,15 @@ border-radius:var(--r-sm);padding:8px 10px;color:var(--ink);text-decoration:none
     document.getElementById('lbNm').textContent=b.dataset.name;
     document.getElementById('lbRr').textContent=[b.dataset.set,b.dataset.rarity,b.dataset.number].filter(Boolean).join(' • ');
     document.getElementById('lbPr').textContent=b.dataset.price||'';
-    lb.classList.add('on'); document.body.style.overflow='hidden';
+    lb.classList.add('on'); lb.showModal(); document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){ lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); }
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){ lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); });
   document.querySelectorAll('.chase-card').forEach(function(b){
     b.addEventListener('click',function(){ if(b.dataset.img) open(b); });
   });
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&lb.classList.contains('on')) close(); });
 })();
 </script>
 <script>
@@ -825,6 +825,6 @@ border-radius:var(--r-sm);padding:8px 10px;color:var(--ink);text-decoration:none
   document.querySelectorAll('.flat-list').forEach(function(l){ clamp(l,20,40,'printings'); });
 })();
 </script>
-<script src="/assets/app.js?v=30ab4b3c" defer></script>
+<script src="/assets/app.js?v=4d956921" defer></script>
 </body>
 </html>

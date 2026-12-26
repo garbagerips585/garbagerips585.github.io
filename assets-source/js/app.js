@@ -1808,6 +1808,8 @@
   /**
    * Keep Tab inside whatever modal surface is open.
    *
+   * (Since 26 December 2026 the two lightboxes are native dialogs and only the
+   * menu needs this; the history below is why the menu half is shaped as it is.)
    * Three of them exist: the card lightbox (.lb.on, on 10 set and Pokemon
    * pages), the rip pages' hit lightbox (.hitlb) and the mobile menu
    * (.menu.on, everywhere). All three cover the screen and all three left every
@@ -1820,22 +1822,8 @@
    * fifth copy of a focus trap is how they drift.
    */
   function openSurface() {
-    var lb = document.querySelector(".lb.on");
-    if (lb) return lb;
-    /* MATCHED ON `hidden`, NOT ON A CLASS, and that is the whole bug. The hit
-       lightbox is the same dialog as .lb -- moves focus to Close, Escape
-       closes, focus returns to the .hitcard-open it came from -- but it opens
-       by dropping the `hidden` attribute instead of adding .on, so `.lb.on`
-       above never saw it. One Tab off Close landed on a.skip BEHIND the
-       backdrop, then the brand, then the nav: six invisible stops with the
-       modal still on screen.
-       COUNT IT ON THE OPENERS, NOT ON THE DIALOG. The dialog markup ships on
-       all 319 rip pages, but the script bails when there is no #hitcards, so it
-       can only be opened on the 129 pages that carry real hit cards -- 171
-       <button class="hitcard-open"> in the built tree. 319 is the markup count
-       and overstates who was reachable. */
-    var hl = document.querySelector(".hitlb:not([hidden])");
-    if (hl) return hl;
+    /* THE TWO CARD LIGHTBOXES ARE NATIVE <dialog>s since 26 December 2026.
+       showModal() makes everything behind them inert, so they need no trap. */
     var mb = document.getElementById("menuBtn");
     if (mb && mb.getAttribute("aria-expanded") === "true") {
       var panel = document.getElementById("menu");

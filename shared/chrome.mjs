@@ -1066,7 +1066,7 @@ export function dropUnusedPacksCSS(html) {
  * whole class of bug this repo keeps hitting is a rule that silently stopped
  * firing and nobody could tell.
  */
-const HIT_LIGHTBOX = /<div class="hitlb" id="hitlb"[\s\S]*?getElementById\('hitcards'\)[\s\S]*?<\/script>\n/;
+const HIT_LIGHTBOX = /<dialog class="hitlb" id="hitlb"[\s\S]*?getElementById\('hitcards'\)[\s\S]*?<\/script>\n/;
 
 export function dropUnusedHitLightbox(html) {
   // The list is what the script looks for, so it is what decides. Matched on
@@ -1074,7 +1074,7 @@ export function dropUnusedHitLightbox(html) {
   // rule could select it somewhere the script never reaches.
   if (/\bid="hitcards"/.test(html)) return html;
   // A page that never carried the dialog is not an error, same as above.
-  if (!html.includes('<div class="hitlb"')) return html;
+  if (!html.includes('<dialog class="hitlb"')) return html;
   const out = html.replace(HIT_LIGHTBOX, "");
   if (out === html) {
     throw new Error(

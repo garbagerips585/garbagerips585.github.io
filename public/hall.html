@@ -69,7 +69,7 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/assets/ui.css?v=44ea6a71"><style data-pcss>@media(max-width:700px){.chofpage .chof-rank{left:0}}</style>
+<link rel="stylesheet" href="/assets/ui.css?v=a5c8b7d0"><style data-pcss>@media(max-width:700px){.chofpage .chof-rank{left:0}}</style>
 <!-- HOMECSS:START -->
 <style>.hofx-art .play{opacity:.95}
 .mwband .price-note,.pokedex .price-note{font-family:var(--body)}
@@ -6431,7 +6431,7 @@ if(d.readyState==='loading') d.addEventListener('DOMContentLoaded',count);
   </div>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <button class="lb-close" type="button" aria-label="Close">&times;</button>
   <div class="lb-in">
     <picture><source id="lbAvif" type="image/avif"><img id="lbImg" src="" alt=""></picture>
@@ -6439,7 +6439,7 @@ if(d.readyState==='loading') d.addEventListener('DOMContentLoaded',count);
     <p id="lbRr"></p>
     <p class="lb-pr" id="lbPr"></p>
   </div>
-</div>
+</dialog>
 
 <script>
 (function(){
@@ -6473,22 +6473,22 @@ if(d.readyState==='loading') d.addEventListener('DOMContentLoaded',count);
       b.dataset.raw?'Raw NM '+b.dataset.raw:'',
       b.dataset.psa?'PSA 10 '+b.dataset.psa:''
     ].filter(Boolean).join('   \u2022   ');
-    lb.classList.add('on');
+    lb.classList.add('on'); lb.showModal();
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){  // Escape lands here too, natively
     lb.classList.remove('on');
     document.body.style.overflow='';
     if(last) last.focus();                 // send focus back where it came from
-  }
+  });
   /* .mvc-art too: the Most valuable card carried the same data and zoom cursor
      and was never wired. */
   document.querySelectorAll('.chof-art,.mvc-art').forEach(function(b){
     b.addEventListener('click',function(){open(b)});
   });
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&lb.classList.contains('on')) close(); });
 })();
 </script>
 <footer>
@@ -6603,6 +6603,6 @@ if(d.readyState==='loading') d.addEventListener('DOMContentLoaded',count);
   </div>
 </footer>
 
-<script src="/assets/app.js?v=30ab4b3c" defer></script>
+<script src="/assets/app.js?v=4d956921" defer></script>
 </body>
 </html>

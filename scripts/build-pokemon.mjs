@@ -1856,7 +1856,7 @@ ${watchBand}
 ${elsewhereBand}
 ${effBand}
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <div class="lb-inner">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
     <img id="lbImg" src="" alt="">
@@ -1864,7 +1864,7 @@ ${effBand}
     <p class="lb-rr" id="lbRr"></p>
     <p class="lb-pr" id="lbPr"></p>
   </div>
-</div>
+</dialog>
 
 </main>
 ${footer(priceFooter("Pokedex data and artwork from PokeAPI. Fan made, not official."))}
@@ -1877,15 +1877,15 @@ ${footer(priceFooter("Pokedex data and artwork from PokeAPI. Fan made, not offic
     document.getElementById('lbNm').textContent=b.dataset.name;
     document.getElementById('lbRr').textContent=[b.dataset.set,b.dataset.rarity,b.dataset.number].filter(Boolean).join(' • ');
     document.getElementById('lbPr').textContent=b.dataset.price||'';
-    lb.classList.add('on'); document.body.style.overflow='hidden';
+    lb.classList.add('on'); lb.showModal(); document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){ lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); }
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){ lb.classList.remove('on'); document.body.style.overflow=''; if(last) last.focus(); });
   document.querySelectorAll('.chase-card').forEach(function(b){
     b.addEventListener('click',function(){ if(b.dataset.img) open(b); });
   });
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&lb.classList.contains('on')) close(); });
 })();
 </script>
 <script>

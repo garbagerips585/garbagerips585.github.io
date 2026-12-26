@@ -2521,7 +2521,7 @@ ${rest.map((c, i) => plaque(c, i + 1)).join("\n")}
      .hitlb already does this correctly with aria-labelledby, announcing
      "Salazzle ex, dialog", so this is the two matching rather than a new
      pattern. -->
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <button class="lb-close" type="button" aria-label="Close">&times;</button>
   <div class="lb-in">
     <picture><source id="lbAvif" type="image/avif"><img id="lbImg" src="" alt=""></picture>
@@ -2529,7 +2529,7 @@ ${rest.map((c, i) => plaque(c, i + 1)).join("\n")}
     <p id="lbRr"></p>
     <p class="lb-pr" id="lbPr"></p>
   </div>
-</div>
+</dialog>
 
 <script>
 (function(){
@@ -2563,22 +2563,22 @@ ${rest.map((c, i) => plaque(c, i + 1)).join("\n")}
       b.dataset.raw?'Raw NM '+b.dataset.raw:'',
       b.dataset.psa?'PSA 10 '+b.dataset.psa:''
     ].filter(Boolean).join('   \\u2022   ');
-    lb.classList.add('on');
+    lb.classList.add('on'); lb.showModal();
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){  // Escape lands here too, natively
     lb.classList.remove('on');
     document.body.style.overflow='';
     if(last) last.focus();                 // send focus back where it came from
-  }
+  });
   /* .mvc-art too: the Most valuable card carried the same data and zoom cursor
      and was never wired. */
   document.querySelectorAll('.chof-art,.mvc-art').forEach(function(b){
     b.addEventListener('click',function(){open(b)});
   });
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&lb.classList.contains('on')) close(); });
 })();
 </script>`;
 

@@ -2398,7 +2398,7 @@ ${introFan(g)}
 ${body}
 
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbNm">
+<dialog class="lb" id="lb" aria-labelledby="lbNm">
   <div class="lb-inner">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
     <picture><source id="lbAvif" type="image/avif"><img id="lbImg" src="" alt=""></picture>
@@ -2406,7 +2406,7 @@ ${body}
     <p class="lb-rr" id="lbRr"></p>
     <p class="lb-pr" id="lbPr"></p>
   </div>
-</div>
+</dialog>
 
 </main>
 ${footer("Set data from TCGdex, card names via PokeAPI. Fan made, not official.")}
@@ -2430,19 +2430,19 @@ ${footer("Set data from TCGdex, card names via PokeAPI. Fan made, not official."
     document.getElementById('lbNm').textContent=b.dataset.name;
     document.getElementById('lbRr').textContent=[b.dataset.rarity,b.dataset.number].filter(Boolean).join(' • ');
     document.getElementById('lbPr').textContent='';
-    lb.classList.add('on');
+    lb.classList.add('on'); lb.showModal();
     document.body.style.overflow='hidden';
     lb.querySelector('.lb-close').focus();
   }
-  function close(){
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){
     lb.classList.remove('on'); document.body.style.overflow='';
     if(last) last.focus();
-  }
+  });
   document.querySelectorAll('.chase-card,.sh-zm').forEach(function(b){
     b.addEventListener('click',function(){ if(b.dataset.img) open(b); });
   });
   lb.addEventListener('click',function(e){ if(e.target===lb||e.target.closest('.lb-close')) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&lb.classList.contains('on')) close(); });
 })();
 </script>
 ${APP_JS}

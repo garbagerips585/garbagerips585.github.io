@@ -2856,7 +2856,7 @@ addEventListener('DOMContentLoaded',function(){
   });
 });
 </script>
-<div class="hitlb" id="hitlb" role="dialog" aria-modal="true" aria-labelledby="hitlbName" hidden>
+<dialog class="hitlb" id="hitlb" aria-labelledby="hitlbName">
   <div class="hitlb-in">
     <button class="hitlb-x" type="button" id="hitlbX" aria-label="Close">&times;</button>
     <picture><source id="hitlbAvif" type="image/avif"><img id="hitlbImg" alt=""></picture>
@@ -2868,7 +2868,7 @@ addEventListener('DOMContentLoaded',function(){
       <p class="hitlb-src" id="hitlbSrc"></p>
     </div>
   </div>
-</div>
+</dialog>
 <script>
 (function(){
   var list=document.getElementById('hitcards');
@@ -2965,14 +2965,15 @@ addEventListener('DOMContentLoaded',function(){
     txt('hitlbPsa', psa ? psa+' in a PSA 10' : '');
     var src=li.getAttribute('data-src');
     txt('hitlbSrc', src ? 'Price from '+src : '');
-    lb.hidden=false;
+    lb.showModal();
     document.body.style.overflow='hidden';
     document.getElementById('hitlbX').focus();
   }
-  function close(){
-    lb.hidden=true; document.body.style.overflow='';
+  function close(){ lb.close(); }
+  lb.addEventListener('close',function(){
+    document.body.style.overflow='';
     if(lastFocus && lastFocus.focus) lastFocus.focus();
-  }
+  });
   list.addEventListener('click',function(e){
     var btn=e.target.closest ? e.target.closest('.hitcard-open') : null;
     if(!btn) return;
@@ -2981,7 +2982,6 @@ addEventListener('DOMContentLoaded',function(){
   document.getElementById('hitlbX').addEventListener('click',close);
   // Click the backdrop, but not the card itself.
   lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !lb.hidden) close(); });
   }
 })();
 </script>
