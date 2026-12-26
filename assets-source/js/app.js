@@ -1805,6 +1805,24 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 
+  /* THE NEXT PAGE STARTS LOADING BEFORE THE TAP LANDS (26 December 2026, the
+     owner's OK; Google's improve-next-page-load-performance guide). PREFETCH,
+     not prerender: it fetches the HTML and runs nothing, so no page view is
+     counted for a page nobody opened. "moderate" waits for a real signal, a
+     hover or a press. Safari and Firefox ignore it and lose nothing. Files and
+     new-tab links are left out. */
+  if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules")) {
+    var rules = document.createElement("script");
+    rules.type = "speculationrules";
+    rules.textContent = JSON.stringify({ prefetch: [{ where: { and: [
+      { href_matches: "/*" },
+      { not: { href_matches: "/assets/*" } },
+      { not: { href_matches: "/*.(xlsx|csv|pdf|txt|xml|ics)" } },
+      { not: { selector_matches: "[download],[target=_blank]" } }
+    ] }, eagerness: "moderate" }] });
+    document.head.appendChild(rules);
+  }
+
   /**
    * Keep Tab inside whatever modal surface is open.
    *

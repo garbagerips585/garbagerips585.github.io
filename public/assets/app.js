@@ -864,6 +864,17 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
+  if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules")) {
+    var rules = document.createElement("script");
+    rules.type = "speculationrules";
+    rules.textContent = JSON.stringify({ prefetch: [{ where: { and: [
+      { href_matches: "/*" },
+      { not: { href_matches: "/assets/*" } },
+      { not: { href_matches: "/*.(xlsx|csv|pdf|txt|xml|ics)" } },
+      { not: { selector_matches: "[download],[target=_blank]" } }
+    ] }, eagerness: "moderate" }] });
+    document.head.appendChild(rules);
+  }
   function openSurface() {
     var mb = document.getElementById("menuBtn");
     if (mb && mb.getAttribute("aria-expanded") === "true") {
