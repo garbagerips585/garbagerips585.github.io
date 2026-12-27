@@ -1,12 +1,12 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 374502,
+    "views": 375604,
     "subscribers": 476,
     "videos": 447,
-    "readAt": "2026-12-26"
+    "readAt": "2026-12-27"
   },
-  "syncedAt": "2026-12-26",
+  "syncedAt": "2026-12-27",
   "videos": [
     {
       "id": "e8oEqSLdT6Y",
@@ -15,7 +15,7 @@
       "published": "2026-12-26",
       "publishedAt": "2026-12-26T19:07:23Z",
       "duration": 26,
-      "views": 936,
+      "views": 1057,
       "vertical": true,
       "short": true,
       "sets": [
@@ -65,7 +65,7 @@
       "published": "2026-12-24",
       "publishedAt": "2026-12-24T19:05:06Z",
       "duration": 22,
-      "views": 982,
+      "views": 986,
       "vertical": true,
       "short": true,
       "sets": [
@@ -88,7 +88,7 @@
       "published": "2026-12-23",
       "publishedAt": "2026-12-23T12:22:15Z",
       "duration": 20,
-      "views": 1042,
+      "views": 1049,
       "vertical": true,
       "short": true,
       "sets": [
@@ -424,7 +424,7 @@
       "published": "2026-12-09",
       "publishedAt": "2026-12-09T14:42:19Z",
       "duration": 23,
-      "views": 1015,
+      "views": 1016,
       "vertical": true,
       "short": true,
       "sets": [
@@ -735,7 +735,7 @@
       "published": "2026-11-26",
       "publishedAt": "2026-11-26T14:02:40Z",
       "duration": 25,
-      "views": 15,
+      "views": 18,
       "vertical": true,
       "short": true,
       "sets": [
@@ -979,7 +979,7 @@
       "published": "2026-11-16",
       "publishedAt": "2026-11-16T12:40:10Z",
       "duration": 25,
-      "views": 64,
+      "views": 65,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2631,7 +2631,7 @@
       "published": "2026-09-08",
       "publishedAt": "2026-09-08T10:10:05Z",
       "duration": 21,
-      "views": 1598,
+      "views": 1599,
       "vertical": true,
       "short": true,
       "sets": [
@@ -2894,7 +2894,7 @@
       "published": "2026-08-29",
       "publishedAt": "2026-08-29T12:09:23Z",
       "duration": 22,
-      "views": 1158,
+      "views": 1159,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3248,7 +3248,7 @@
       "published": "2026-08-19",
       "publishedAt": "2026-08-19T13:34:36Z",
       "duration": 20,
-      "views": 1159,
+      "views": 1161,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3877,7 +3877,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1090,
+      "views": 1093,
       "vertical": true,
       "short": true,
       "sets": [
