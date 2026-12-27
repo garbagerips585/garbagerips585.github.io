@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-12-25T12:34:21Z</updated>
+  <updated>2026-12-26T19:07:23Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>Did the Sylveon ex Box Start With a Hit?</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/did-the-sylveon-ex-box-start-with-a-hit-e8oEqSLdT6Y.html"/>
+    <id>https://garbagerips.com/rip/did-the-sylveon-ex-box-start-with-a-hit-e8oEqSLdT6Y.html</id>
+    <published>2026-12-26T19:07:23Z</published>
+    <updated>2026-12-26T19:07:23Z</updated>
+    <summary>First pack magic right out of the gate! 🌙✨ Kicking off the Pokémon 30th Celebration Sylveon ex Box on Pack #1 straight to Rochester, NY!</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
+  </entry>
   <entry>
     <title>A Literal Microwave Pokémon in Pack #1?!</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/a-literal-microwave-pok-mon-in-pack-1-q_kljeCyoeY.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-11-27T11:06:37Z</updated>
     <summary>Back to feeding the bin on pack eight! 🗑️💀 Moving along with the brand-new Pokémon Delta Reign Elite Trainer Box on Pack #8 straight to Rochester, NY!</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>All 3 Legendary Birds Have IRs in 30th Celebration! ❄️👀</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/all-3-legendary-birds-have-irs-in-30th-celebration-piCIenk9Fvc.html"/>
-    <id>https://garbagerips.com/rip/all-3-legendary-birds-have-irs-in-30th-celebration-piCIenk9Fvc.html</id>
-    <published>2026-11-26T14:02:40Z</published>
-    <updated>2026-11-26T14:02:40Z</updated>
-    <summary>Another Legendary Bird secured on pack three! ❄️✨ Moving right along with the brand-new Pokémon 30th Celebration Poster Collection straight to Rochester, NY!</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
   </entry>
 </feed>

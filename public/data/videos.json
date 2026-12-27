@@ -1,13 +1,38 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 374354,
+    "views": 374502,
     "subscribers": 476,
-    "videos": 446,
+    "videos": 447,
     "readAt": "2026-12-26"
   },
   "syncedAt": "2026-12-26",
   "videos": [
+    {
+      "id": "e8oEqSLdT6Y",
+      "title": "Did the Sylveon ex Box Start With a Hit?",
+      "path": "rip/did-the-sylveon-ex-box-start-with-a-hit-e8oEqSLdT6Y.html",
+      "published": "2026-12-26",
+      "publishedAt": "2026-12-26T19:07:23Z",
+      "duration": 26,
+      "views": 936,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "30th-celebration"
+      ],
+      "products": [
+        "ex-premium"
+      ],
+      "pulls": [
+        "double-rare"
+      ],
+      "hit": true,
+      "boxNumber": 5,
+      "packNumber": 1,
+      "packs": 1,
+      "label": "30th Celebration ex Premium Collection 5 - Pack 1"
+    },
     {
       "id": "q_kljeCyoeY",
       "title": "A Literal Microwave Pokémon in Pack #1?!",
@@ -15,7 +40,7 @@
       "published": "2026-12-25",
       "publishedAt": "2026-12-25T12:34:21Z",
       "duration": 23,
-      "views": 8,
+      "views": 12,
       "vertical": true,
       "short": true,
       "sets": [
@@ -40,7 +65,7 @@
       "published": "2026-12-24",
       "publishedAt": "2026-12-24T19:05:06Z",
       "duration": 22,
-      "views": 975,
+      "views": 982,
       "vertical": true,
       "short": true,
       "sets": [
@@ -63,7 +88,7 @@
       "published": "2026-12-23",
       "publishedAt": "2026-12-23T12:22:15Z",
       "duration": 20,
-      "views": 1039,
+      "views": 1042,
       "vertical": true,
       "short": true,
       "sets": [
@@ -88,7 +113,7 @@
       "published": "2026-12-22",
       "publishedAt": "2026-12-22T12:23:32Z",
       "duration": 22,
-      "views": 1136,
+      "views": 1138,
       "vertical": true,
       "short": true,
       "sets": [
@@ -161,7 +186,7 @@
       "published": "2026-12-19",
       "publishedAt": "2026-12-19T18:25:04Z",
       "duration": 17,
-      "views": 793,
+      "views": 794,
       "vertical": true,
       "short": true,
       "sets": [
@@ -207,7 +232,7 @@
       "published": "2026-12-17",
       "publishedAt": "2026-12-17T14:13:20Z",
       "duration": 23,
-      "views": 1043,
+      "views": 1045,
       "vertical": true,
       "short": true,
       "sets": [
@@ -399,7 +424,7 @@
       "published": "2026-12-09",
       "publishedAt": "2026-12-09T14:42:19Z",
       "duration": 23,
-      "views": 1014,
+      "views": 1015,
       "vertical": true,
       "short": true,
       "sets": [
@@ -929,7 +954,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 1019,
+      "views": 1023,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1265,7 +1290,7 @@
       "published": "2026-11-03",
       "publishedAt": "2026-11-03T11:11:19Z",
       "duration": 28,
-      "views": 33,
+      "views": 34,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3223,7 +3248,7 @@
       "published": "2026-08-19",
       "publishedAt": "2026-08-19T13:34:36Z",
       "duration": 20,
-      "views": 1156,
+      "views": 1159,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3852,7 +3877,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1088,
+      "views": 1090,
       "vertical": true,
       "short": true,
       "sets": [
@@ -8510,7 +8535,7 @@
       "published": "2026-05-23",
       "publishedAt": "2026-05-23T23:34:17Z",
       "duration": 15,
-      "views": 1215,
+      "views": 1216,
       "vertical": true,
       "short": true,
       "sets": [
