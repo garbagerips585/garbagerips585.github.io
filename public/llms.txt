@@ -70,7 +70,7 @@
 - [Is It Worth Grading Pokemon Cards? PSA Costs and Break Even](https://garbagerips.com/grading.html): What Pokemon card grading actually costs in 2026, PSA against CGC, BGS, TAG and SGC, and the break even math on 196 real cards.
 - [Will It Grade? How to Tell a PSA 10 From a 9 Before You Pay](https://garbagerips.com/will-it-grade.html): Will your Pokemon card grade a 10? Centering tolerances from PSA, CGC, Beckett, SGC and TAG, the flaws that cost grades, and how to check a card at home.
 - [How Many Packs Are in Each Pokemon Box?](https://garbagerips.com/how-many-packs.html): How many packs are in a Pokemon booster box, ETB, bundle, tin or blister. 23 current products, biggest to smallest, with a source on every number.
-- [Pokemon Pack Prices by Set: What One Pack Costs](https://garbagerips.com/pack-prices.html): What one Pokemon booster pack costs across 30 sets, priced nightly. Cheapest is Perfect Order at $4.86, priciest 151 at $28.35.
+- [Pokemon Pack Prices by Set: What One Pack Costs](https://garbagerips.com/pack-prices.html): What one Pokemon booster pack costs across 30 sets, priced nightly. Cheapest is Perfect Order at $4.83, priciest 151 at $28.21.
 - [The 100 Most Expensive Sealed Pokemon Products on TCGplayer](https://garbagerips.com/most-expensive-sealed.html): The 100 most expensive sealed Pokemon products by TCGplayer market price, read December 22, 2026. Booster boxes, cases, ETBs and vintage packs...
 - [What Pokemon Cards Should I Buy? A Guide for Parents](https://garbagerips.com/what-to-buy.html): What to actually buy your kid, what it should cost, and what not to buy. Plain English, no jargon, every price sourced from Pokemon's own shop...
 - [What Does It Cost to Complete a Pokemon Set? Priced Nightly](https://garbagerips.com/complete-a-set.html): What it costs to complete every Pokemon set we cover, priced nightly. Black Bolt is the cheapest base set at $14, Chilling Reign the priciest at $1,047.
@@ -89,7 +89,7 @@
 - [Topps Pokemon Cards: The Standouts, Set by Set](https://garbagerips.com/topps-card-values.html): 156 standout Topps Pokemon trading cards from 12 sets, listed set by set and in card number order, each linked to its prices on PriceCharting.
 - [Pokemon Creators in Rochester, NY, Buffalo and Syracuse](https://garbagerips.com/creators.html): Pokemon creators worth following in Rochester, NY and around Upstate New York, with a link to each. No paid placements.
 - [Pokemon Card Vendors in Rochester, NY | Garbage Rips 585](https://garbagerips.com/vendors.html): Pokemon card sellers around Rochester, NY worth knowing, what each one carries, and a link to find them. No paid placements.
-- [Every Kind of Pokemon Sealed Product, Opened](https://garbagerips.com/openings/): Elite Trainer Boxes, Booster Bundles, blisters, tins and more: what each one holds, what it costs, and 447 of them opened on camera.
+- [Every Kind of Pokemon Sealed Product, Opened](https://garbagerips.com/openings/): Elite Trainer Boxes, Booster Bundles, blisters, tins and more: what each one holds, what it costs, and 449 of them opened on camera.
 - [Pokemon Games to Play in Line | Garbage Rips 585](https://garbagerips.com/games/): Quick Pokemon games for your phone: a Trubbish arcade run, a memory board dealt from the most valuable cards, silhouettes, card scans...
 
 ## What is coming
@@ -98,7 +98,7 @@
 
 ## The channel
 
-- [Every rip](https://garbagerips.com/videos.html): 447 videos, each with its own page on this site
+- [Every rip](https://garbagerips.com/videos.html): 449 videos, each with its own page on this site
 - [New rips feed](https://garbagerips.com/feed.xml): an Atom feed of the 30 newest rips, each linking to its page on this site
 - [Hall of Fame](https://garbagerips.com/hall.html): every card pulled on camera, with what it is worth and the rip it came from
 - [About](https://garbagerips.com/about.html): who runs this and why
