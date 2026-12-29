@@ -85,6 +85,7 @@
       '<p class="cs-price"><b>' + fm(it.total) + "</b> " + badge + "</p>" +
       (it.qty > 1 ? '<p class="cs-dim">' + fm(it.unit) + " each</p>" : "") +
       '<p class="cs-basis">' + basis + "</p>" +
+      (it.tcgNow && it.srcName !== "TCGplayer" ? '<p class="cs-basis">TCGplayer now: <b>' + fm(it.tcgNow) + "</b> on " + esc(fd(it.tcgNowD).replace(/, \d{4}$/, "")) + "</p>" : "") +
       sold +
       '<p class="cs-links">' + links.join("") + "</p>" +
       (it.note ? '<details class="cs-comps cs-notes"><summary>Pricing note</summary><p>' + esc(it.note) + "</p></details>" : "") +

@@ -1,0 +1,6986 @@
+{
+ "_readme": "TCGplayer market prices for the collection, read 28 December 2026 from the tcgcsv.com daily feed (snapshots of 12 and 28 December). use=true: today's price replaces the 12 December one. Sealed product always, unless it sits outside 0.65x to 1.55x of the item's own recent sales; raw cards only when TCGplayer agreed with the 12 December value within 15% or $1 that day, so a change is a price move and not a change of source. Everything else keeps its 12 December value and shows today's TCGplayer price beside it. PriceCharting and eBay refused automated reads on 28 December, so nothing was re-read there. Slabs, Topps and other non-TCG cards are not on TCGplayer's feed.",
+ "date": "2026-12-28",
+ "rows": [
+  {
+   "id": "RAW-0017",
+   "use": false,
+   "tcgToday": 704.66,
+   "tcgDec12": 704.66,
+   "url": "https://www.tcgplayer.com/product/575343",
+   "product": "Sabrina's Gengar",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0040",
+   "use": false,
+   "tcgToday": 1047.87,
+   "tcgDec12": 991.32,
+   "url": "https://www.tcgplayer.com/product/42382",
+   "product": "Charizard",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0052",
+   "use": false,
+   "tcgToday": 140.0,
+   "tcgDec12": 225.0,
+   "url": "https://www.tcgplayer.com/product/107002",
+   "product": "Hitmonchan",
+   "finish": "1st Edition Holofoil",
+   "why": "outside sales range 235.50"
+  },
+  {
+   "id": "SEALED-0034",
+   "use": false,
+   "tcgToday": 314.19,
+   "tcgDec12": 264.06,
+   "url": "https://www.tcgplayer.com/product/704144",
+   "product": "30th Celebration Pokemon Center Elite Trainer Box",
+   "finish": "Normal",
+   "why": "outside sales range 174.03"
+  },
+  {
+   "id": "SEALED-0035",
+   "use": false,
+   "tcgToday": 314.19,
+   "tcgDec12": 264.06,
+   "url": "https://www.tcgplayer.com/product/704144",
+   "product": "30th Celebration Pokemon Center Elite Trainer Box",
+   "finish": "Normal",
+   "why": "outside sales range 174.03"
+  },
+  {
+   "id": "SEALED-0033",
+   "use": true,
+   "tcgToday": 246.17,
+   "tcgDec12": 234.5,
+   "url": "https://www.tcgplayer.com/product/622770",
+   "product": "Prismatic Evolutions Super-Premium Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0053",
+   "use": true,
+   "tcgToday": 223.55,
+   "tcgDec12": 224.17,
+   "url": "https://www.tcgplayer.com/product/654213",
+   "product": "Mega Charizard X ex Ultra Premium Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0005",
+   "use": true,
+   "tcgToday": 183.78,
+   "tcgDec12": 167.43,
+   "url": "https://www.tcgplayer.com/product/712094",
+   "product": "Delta Reign Booster Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0024",
+   "use": false,
+   "tcgToday": 277.44,
+   "tcgDec12": 277.44,
+   "url": "https://www.tcgplayer.com/product/607942",
+   "product": "Mew",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0003",
+   "use": true,
+   "tcgToday": 185.89,
+   "tcgDec12": 169.6,
+   "url": "https://www.tcgplayer.com/product/692939",
+   "product": "Pitch Black Booster Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0004",
+   "use": true,
+   "tcgToday": 185.89,
+   "tcgDec12": 169.6,
+   "url": "https://www.tcgplayer.com/product/692939",
+   "product": "Pitch Black Booster Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0027",
+   "use": false,
+   "tcgToday": 282.23,
+   "tcgDec12": 285.45,
+   "url": "https://www.tcgplayer.com/product/575819",
+   "product": "Lugia",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0091",
+   "use": false,
+   "tcgToday": 291.47,
+   "tcgDec12": 287.57,
+   "url": "https://www.tcgplayer.com/product/107041",
+   "product": "Bulbasaur",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0001",
+   "use": true,
+   "tcgToday": 174.34,
+   "tcgDec12": 173.92,
+   "url": "https://www.tcgplayer.com/product/672394",
+   "product": "Perfect Order Booster Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0002",
+   "use": true,
+   "tcgToday": 174.28,
+   "tcgDec12": 172.17,
+   "url": "https://www.tcgplayer.com/product/684444",
+   "product": "Chaos Rising Booster Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0005",
+   "use": false,
+   "tcgToday": 217.57,
+   "tcgDec12": 215.15,
+   "url": "https://www.tcgplayer.com/product/575330",
+   "product": "Blaine's Charizard",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0026",
+   "use": true,
+   "tcgToday": 165.84,
+   "tcgDec12": 154.76,
+   "url": "https://www.tcgplayer.com/product/654136",
+   "product": "Phantasmal Flames Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0056",
+   "use": false,
+   "tcgToday": 164.99,
+   "tcgDec12": 164.99,
+   "url": "https://www.tcgplayer.com/product/107032",
+   "product": "Magikarp",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0043",
+   "use": true,
+   "tcgToday": 123.97,
+   "tcgDec12": 118.43,
+   "url": "https://www.tcgplayer.com/product/655747",
+   "product": "Mimikyu ex & Alcremie ex Premium Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0051",
+   "use": true,
+   "tcgToday": 123.97,
+   "tcgDec12": 118.43,
+   "url": "https://www.tcgplayer.com/product/655747",
+   "product": "Mimikyu ex & Alcremie ex Premium Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0471",
+   "use": true,
+   "tcgToday": 123.75,
+   "tcgDec12": 124.13,
+   "url": "https://www.tcgplayer.com/product/550264",
+   "product": "Perrin - 220/167",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "SEALED-0055",
+   "use": true,
+   "tcgToday": 138.13,
+   "tcgDec12": 134.25,
+   "url": "https://www.tcgplayer.com/product/668496",
+   "product": "Ascended Heroes Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0022",
+   "use": true,
+   "tcgToday": 149.25,
+   "tcgDec12": 121.16,
+   "url": "https://www.tcgplayer.com/product/593355",
+   "product": "Prismatic Evolutions Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0024",
+   "use": true,
+   "tcgToday": 115.82,
+   "tcgDec12": 126.74,
+   "url": "https://www.tcgplayer.com/product/648394",
+   "product": "Mega Evolution Elite Trainer Box [Mega Lucario]",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0041",
+   "use": false,
+   "tcgToday": 201.42,
+   "tcgDec12": 201.54,
+   "url": "https://www.tcgplayer.com/product/107043",
+   "product": "Charmander",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0025",
+   "use": true,
+   "tcgToday": 113.47,
+   "tcgDec12": 120.34,
+   "url": "https://www.tcgplayer.com/product/644279",
+   "product": "Mega Evolution Elite Trainer Box [Mega Gardevoir]",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0453",
+   "use": true,
+   "tcgToday": 106.09,
+   "tcgDec12": 106.79,
+   "url": "https://www.tcgplayer.com/product/693518",
+   "product": "Mega Greninja ex - 122/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-065-25",
+   "use": false,
+   "tcgToday": 250.75,
+   "tcgDec12": 251.5,
+   "url": "https://www.tcgplayer.com/product/107071",
+   "product": "Lass",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0038",
+   "use": true,
+   "tcgToday": 113.9,
+   "tcgDec12": 115.12,
+   "url": "https://www.tcgplayer.com/product/684452",
+   "product": "Chaos Rising Pokemon Center Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0023",
+   "use": true,
+   "tcgToday": 119.86,
+   "tcgDec12": 111.56,
+   "url": "https://www.tcgplayer.com/product/624676",
+   "product": "Destined Rivals Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "VINT-045-08",
+   "use": false,
+   "tcgToday": 176.42,
+   "tcgDec12": 173.97,
+   "url": "https://www.tcgplayer.com/product/607955",
+   "product": "Slowking",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0036",
+   "use": true,
+   "tcgToday": 109.29,
+   "tcgDec12": 112.42,
+   "url": "https://www.tcgplayer.com/product/692949",
+   "product": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0037",
+   "use": true,
+   "tcgToday": 109.29,
+   "tcgDec12": 112.42,
+   "url": "https://www.tcgplayer.com/product/692949",
+   "product": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0349",
+   "use": true,
+   "tcgToday": 93.82,
+   "tcgDec12": 96.59,
+   "url": "https://www.tcgplayer.com/product/726574",
+   "product": "Raikou ex",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0092",
+   "use": true,
+   "tcgToday": 87.43,
+   "tcgDec12": 87.31,
+   "url": "https://www.tcgplayer.com/product/107027",
+   "product": "Ivysaur",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "SEALED-0046",
+   "use": true,
+   "tcgToday": 87.89,
+   "tcgDec12": 87.01,
+   "url": "https://www.tcgplayer.com/product/662770",
+   "product": "Snorlax ex & Blissey ex Special Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0057",
+   "use": false,
+   "tcgToday": 253.87,
+   "tcgDec12": 233.44,
+   "url": "https://www.tcgplayer.com/product/42360",
+   "product": "Blastoise",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0058",
+   "use": false,
+   "tcgToday": 253.87,
+   "tcgDec12": 233.44,
+   "url": "https://www.tcgplayer.com/product/42360",
+   "product": "Blastoise",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0029",
+   "use": true,
+   "tcgToday": 85.04,
+   "tcgDec12": 69.21,
+   "url": "https://www.tcgplayer.com/product/712102",
+   "product": "Delta Reign Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0063",
+   "use": false,
+   "tcgToday": 188.66,
+   "tcgDec12": 192.88,
+   "url": "https://www.tcgplayer.com/product/106520",
+   "product": "Dragonite (4)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0030",
+   "use": true,
+   "tcgToday": 81.9,
+   "tcgDec12": 83.27,
+   "url": "https://www.tcgplayer.com/product/735151",
+   "product": "Costco Pokemon Perfect Order 2-Pack Elite Trainer Box and Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0031",
+   "use": true,
+   "tcgToday": 81.9,
+   "tcgDec12": 83.27,
+   "url": "https://www.tcgplayer.com/product/735151",
+   "product": "Costco Pokemon Perfect Order 2-Pack Elite Trainer Box and Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0004",
+   "use": false,
+   "tcgToday": 130.87,
+   "tcgDec12": 131.86,
+   "url": "https://www.tcgplayer.com/product/575745",
+   "product": "Dark Dragonite",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0012",
+   "use": true,
+   "tcgToday": 105.04,
+   "tcgDec12": 85.6,
+   "url": "https://www.tcgplayer.com/product/654160",
+   "product": "Phantasmal Flames Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0013",
+   "use": true,
+   "tcgToday": 97.26,
+   "tcgDec12": 74.05,
+   "url": "https://www.tcgplayer.com/product/668541",
+   "product": "Ascended Heroes Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0014",
+   "use": true,
+   "tcgToday": 97.26,
+   "tcgDec12": 74.05,
+   "url": "https://www.tcgplayer.com/product/668541",
+   "product": "Ascended Heroes Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0094",
+   "use": false,
+   "tcgToday": 143.96,
+   "tcgDec12": 136.53,
+   "url": "https://www.tcgplayer.com/product/42355",
+   "product": "Venusaur",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0027",
+   "use": true,
+   "tcgToday": 74.57,
+   "tcgDec12": 67.99,
+   "url": "https://www.tcgplayer.com/product/684450",
+   "product": "Chaos Rising Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0045",
+   "use": true,
+   "tcgToday": 66.23,
+   "tcgDec12": 64.99,
+   "url": "https://www.tcgplayer.com/product/656950",
+   "product": "Greninja EX & Kingdra EX Special Collection Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0007",
+   "use": false,
+   "tcgToday": 99.16,
+   "tcgDec12": 75.07,
+   "url": "https://www.tcgplayer.com/product/600518",
+   "product": "Prismatic Evolutions Booster Bundle",
+   "finish": "Normal",
+   "why": "outside sales range 62.00"
+  },
+  {
+   "id": "SEALED-0028",
+   "use": true,
+   "tcgToday": 81.53,
+   "tcgDec12": 71.92,
+   "url": "https://www.tcgplayer.com/product/692947",
+   "product": "Pitch Black Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0011",
+   "use": true,
+   "tcgToday": 68.59,
+   "tcgDec12": 62.22,
+   "url": "https://www.tcgplayer.com/product/644362",
+   "product": "Mega Evolution Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0044",
+   "use": true,
+   "tcgToday": 66.36,
+   "tcgDec12": 66.63,
+   "url": "https://www.tcgplayer.com/product/654212",
+   "product": "Mega Venusaur ex Premium Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0054",
+   "use": true,
+   "tcgToday": 62.28,
+   "tcgDec12": 58.27,
+   "url": "https://www.tcgplayer.com/product/672401",
+   "product": "Perfect Order Elite Trainer Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0032",
+   "use": false,
+   "tcgToday": 90.82,
+   "tcgDec12": 90.82,
+   "url": "https://www.tcgplayer.com/product/107029",
+   "product": "Kadabra",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0052",
+   "use": true,
+   "tcgToday": 61.31,
+   "tcgDec12": 59.33,
+   "url": "https://www.tcgplayer.com/product/656487",
+   "product": "Mega Lucario ex Premium Figure Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0010",
+   "use": true,
+   "tcgToday": 73.52,
+   "tcgDec12": 66.21,
+   "url": "https://www.tcgplayer.com/product/625670",
+   "product": "Destined Rivals Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "VINT-064-13",
+   "use": true,
+   "tcgToday": 65.04,
+   "tcgDec12": 64.96,
+   "url": "https://www.tcgplayer.com/product/107072",
+   "product": "Item Finder",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0068",
+   "use": false,
+   "tcgToday": 194.01,
+   "tcgDec12": 192.24,
+   "url": "https://www.tcgplayer.com/product/45122",
+   "product": "Snorlax (11)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0023",
+   "use": false,
+   "tcgToday": 77.8,
+   "tcgDec12": 77.8,
+   "url": "https://www.tcgplayer.com/product/607945",
+   "product": "Togepi",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0040",
+   "use": true,
+   "tcgToday": 48.61,
+   "tcgDec12": 48.02,
+   "url": "https://www.tcgplayer.com/product/625695",
+   "product": "Team Rocket's Mewtwo ex Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0013",
+   "use": true,
+   "tcgToday": 55.71,
+   "tcgDec12": 53.24,
+   "url": "https://www.tcgplayer.com/product/575331",
+   "product": "Blaine's Moltres",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0014",
+   "use": true,
+   "tcgToday": 55.71,
+   "tcgDec12": 53.24,
+   "url": "https://www.tcgplayer.com/product/575331",
+   "product": "Blaine's Moltres",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "SEALED-0049",
+   "use": true,
+   "tcgToday": 44.58,
+   "tcgDec12": 45.06,
+   "url": "https://www.tcgplayer.com/product/654188",
+   "product": "Mega Latias ex Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0047",
+   "use": true,
+   "tcgToday": 43.62,
+   "tcgDec12": 43.55,
+   "url": "https://www.tcgplayer.com/product/666512",
+   "product": "Reshiram ex Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0039",
+   "use": true,
+   "tcgToday": 41.87,
+   "tcgDec12": 39.62,
+   "url": "https://www.tcgplayer.com/product/616305",
+   "product": "Charizard ex Special Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0050",
+   "use": true,
+   "tcgToday": 41.87,
+   "tcgDec12": 39.62,
+   "url": "https://www.tcgplayer.com/product/616305",
+   "product": "Charizard ex Special Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0450",
+   "use": true,
+   "tcgToday": 44.07,
+   "tcgDec12": 44.13,
+   "url": "https://www.tcgplayer.com/product/633040",
+   "product": "Team Rocket's Mewtwo ex - 240/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0072",
+   "use": false,
+   "tcgToday": 74.34,
+   "tcgDec12": 72.55,
+   "url": "https://www.tcgplayer.com/product/107024",
+   "product": "Farfetch'd",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0087",
+   "use": false,
+   "tcgToday": 53.67,
+   "tcgDec12": 53.82,
+   "url": "https://www.tcgplayer.com/product/107042",
+   "product": "Caterpie",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0434",
+   "use": true,
+   "tcgToday": 42.08,
+   "tcgDec12": 42.8,
+   "url": "https://www.tcgplayer.com/product/632993",
+   "product": "Misty's Psyduck - 193/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-064-11",
+   "use": false,
+   "tcgToday": 60.08,
+   "tcgDec12": 60.08,
+   "url": "https://www.tcgplayer.com/product/107085",
+   "product": "Professor Oak",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0021",
+   "use": true,
+   "tcgToday": 43.04,
+   "tcgDec12": 33.71,
+   "url": "https://www.tcgplayer.com/product/712097",
+   "product": "Delta Reign Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0041",
+   "use": true,
+   "tcgToday": 36.82,
+   "tcgDec12": 36.5,
+   "url": "https://www.tcgplayer.com/product/654211",
+   "product": "Mega Kangaskhan ex Box",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0019",
+   "use": true,
+   "tcgToday": 39.91,
+   "tcgDec12": 38.99,
+   "url": "https://www.tcgplayer.com/product/692942",
+   "product": "Pitch Black Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0020",
+   "use": true,
+   "tcgToday": 39.91,
+   "tcgDec12": 38.99,
+   "url": "https://www.tcgplayer.com/product/692942",
+   "product": "Pitch Black Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0008",
+   "use": true,
+   "tcgToday": 47.45,
+   "tcgDec12": 46.6,
+   "url": "https://www.tcgplayer.com/product/610953",
+   "product": "Journey Together Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0009",
+   "use": true,
+   "tcgToday": 47.45,
+   "tcgDec12": 46.6,
+   "url": "https://www.tcgplayer.com/product/610953",
+   "product": "Journey Together Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0015",
+   "use": true,
+   "tcgToday": 37.78,
+   "tcgDec12": 37.18,
+   "url": "https://www.tcgplayer.com/product/672396",
+   "product": "Perfect Order Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0016",
+   "use": true,
+   "tcgToday": 37.78,
+   "tcgDec12": 37.18,
+   "url": "https://www.tcgplayer.com/product/672396",
+   "product": "Perfect Order Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0033",
+   "use": false,
+   "tcgToday": 45.02,
+   "tcgDec12": 45.02,
+   "url": "https://www.tcgplayer.com/product/107028",
+   "product": "Jynx",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0031",
+   "use": false,
+   "tcgToday": 46.12,
+   "tcgDec12": 47.16,
+   "url": "https://www.tcgplayer.com/product/107047",
+   "product": "Gastly",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0037",
+   "use": false,
+   "tcgToday": 57.28,
+   "tcgDec12": 57.25,
+   "url": "https://www.tcgplayer.com/product/84909",
+   "product": "Dragonite (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0017",
+   "use": true,
+   "tcgToday": 39.74,
+   "tcgDec12": 40.29,
+   "url": "https://www.tcgplayer.com/product/684456",
+   "product": "Chaos Rising Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "SEALED-0018",
+   "use": true,
+   "tcgToday": 39.74,
+   "tcgDec12": 40.29,
+   "url": "https://www.tcgplayer.com/product/684456",
+   "product": "Chaos Rising Booster Bundle",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "VINT-047-15",
+   "use": false,
+   "tcgToday": 52.31,
+   "tcgDec12": 55.08,
+   "url": "https://www.tcgplayer.com/product/575362",
+   "product": "_____'s Chansey",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0049",
+   "use": false,
+   "tcgToday": 34.67,
+   "tcgDec12": 35.82,
+   "url": "https://www.tcgplayer.com/product/107059",
+   "product": "Sandshrew",
+   "finish": "1st Edition",
+   "why": "outside sales range 19.99"
+  },
+  {
+   "id": "RAW-0050",
+   "use": false,
+   "tcgToday": 34.67,
+   "tcgDec12": 35.82,
+   "url": "https://www.tcgplayer.com/product/107059",
+   "product": "Sandshrew",
+   "finish": "1st Edition",
+   "why": "outside sales range 19.99"
+  },
+  {
+   "id": "SEALED-0042",
+   "use": true,
+   "tcgToday": 35.99,
+   "tcgDec12": 36.27,
+   "url": "https://www.tcgplayer.com/product/668590",
+   "product": "Pokemon Day 2026 Collection",
+   "finish": "Normal",
+   "why": "sealed"
+  },
+  {
+   "id": "RAW-0060",
+   "use": false,
+   "tcgToday": 78.54,
+   "tcgDec12": 79.62,
+   "url": "https://www.tcgplayer.com/product/106518",
+   "product": "Articuno (2)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0029",
+   "use": false,
+   "tcgToday": 44.2,
+   "tcgDec12": 44.71,
+   "url": "https://www.tcgplayer.com/product/107065",
+   "product": "Vulpix",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0030",
+   "use": false,
+   "tcgToday": 44.2,
+   "tcgDec12": 44.71,
+   "url": "https://www.tcgplayer.com/product/107065",
+   "product": "Vulpix",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0042",
+   "use": true,
+   "tcgToday": 33.48,
+   "tcgDec12": 33.58,
+   "url": "https://www.tcgplayer.com/product/107033",
+   "product": "Magmar",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0043",
+   "use": false,
+   "tcgToday": 44.2,
+   "tcgDec12": 44.71,
+   "url": "https://www.tcgplayer.com/product/107065",
+   "product": "Vulpix",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0019",
+   "use": false,
+   "tcgToday": 63.96,
+   "tcgDec12": 56.83,
+   "url": "https://www.tcgplayer.com/product/576650",
+   "product": "Vaporeon",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-065-23",
+   "use": false,
+   "tcgToday": 58.93,
+   "tcgDec12": 58.93,
+   "url": "https://www.tcgplayer.com/product/107069",
+   "product": "Devolution Spray",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "SEALED-0048",
+   "use": false,
+   "tcgToday": 47.69,
+   "tcgDec12": 47.37,
+   "url": "https://www.tcgplayer.com/product/516578",
+   "product": "Iron Valiant ex Box",
+   "finish": "Normal",
+   "why": "outside sales range 28.00"
+  },
+  {
+   "id": "RAW-0071",
+   "use": false,
+   "tcgToday": 42.17,
+   "tcgDec12": 41.09,
+   "url": "https://www.tcgplayer.com/product/107054",
+   "product": "Pidgey",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0085",
+   "use": false,
+   "tcgToday": 59.03,
+   "tcgDec12": 56.65,
+   "url": "https://www.tcgplayer.com/product/44423",
+   "product": "Raichu (14)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0088",
+   "use": false,
+   "tcgToday": 59.03,
+   "tcgDec12": 56.65,
+   "url": "https://www.tcgplayer.com/product/44423",
+   "product": "Raichu (14)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0080",
+   "use": false,
+   "tcgToday": 57.42,
+   "tcgDec12": 56.0,
+   "url": "https://www.tcgplayer.com/product/42356",
+   "product": "Zapdos",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0081",
+   "use": false,
+   "tcgToday": 57.42,
+   "tcgDec12": 56.0,
+   "url": "https://www.tcgplayer.com/product/42356",
+   "product": "Zapdos",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0053",
+   "use": false,
+   "tcgToday": 33.34,
+   "tcgDec12": 33.7,
+   "url": "https://www.tcgplayer.com/product/107053",
+   "product": "Onix",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0054",
+   "use": false,
+   "tcgToday": 33.34,
+   "tcgDec12": 33.7,
+   "url": "https://www.tcgplayer.com/product/107053",
+   "product": "Onix",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0084",
+   "use": true,
+   "tcgToday": 26.26,
+   "tcgDec12": 26.33,
+   "url": "https://www.tcgplayer.com/product/107051",
+   "product": "Metapod",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-12",
+   "use": true,
+   "tcgToday": 25.16,
+   "tcgDec12": 25.14,
+   "url": "https://www.tcgplayer.com/product/576759",
+   "product": "Brock's Ninetales",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0062",
+   "use": false,
+   "tcgToday": 52.74,
+   "tcgDec12": 50.35,
+   "url": "https://www.tcgplayer.com/product/45134",
+   "product": "Pidgeot (8)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-065-21",
+   "use": false,
+   "tcgToday": 36.47,
+   "tcgDec12": 36.47,
+   "url": "https://www.tcgplayer.com/product/107086",
+   "product": "Revive",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0048",
+   "use": false,
+   "tcgToday": 38.14,
+   "tcgDec12": 38.42,
+   "url": "https://www.tcgplayer.com/product/106523",
+   "product": "Hitmonlee (7)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-064-19",
+   "use": false,
+   "tcgToday": 37.97,
+   "tcgDec12": 38.21,
+   "url": "https://www.tcgplayer.com/product/107083",
+   "product": "Pokemon Flute",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0020",
+   "use": false,
+   "tcgToday": 42.71,
+   "tcgDec12": 44.88,
+   "url": "https://www.tcgplayer.com/product/575748",
+   "product": "Dark Gyarados",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0018",
+   "use": false,
+   "tcgToday": 38.26,
+   "tcgDec12": 38.45,
+   "url": "https://www.tcgplayer.com/product/575612",
+   "product": "Ninetales",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0103",
+   "use": true,
+   "tcgToday": 26.1,
+   "tcgDec12": 27.07,
+   "url": "https://www.tcgplayer.com/product/107044",
+   "product": "Diglett",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0415",
+   "use": true,
+   "tcgToday": 22.56,
+   "tcgDec12": 21.42,
+   "url": "https://www.tcgplayer.com/product/659612",
+   "product": "Mega Charizard X ex - 023",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0099",
+   "use": false,
+   "tcgToday": 27.94,
+   "tcgDec12": 27.93,
+   "url": "https://www.tcgplayer.com/product/107063",
+   "product": "Tangela",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0100",
+   "use": false,
+   "tcgToday": 27.94,
+   "tcgDec12": 27.93,
+   "url": "https://www.tcgplayer.com/product/107063",
+   "product": "Tangela",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0102",
+   "use": false,
+   "tcgToday": 27.94,
+   "tcgDec12": 27.93,
+   "url": "https://www.tcgplayer.com/product/107063",
+   "product": "Tangela",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0069",
+   "use": false,
+   "tcgToday": 46.22,
+   "tcgDec12": 48.53,
+   "url": "https://www.tcgplayer.com/product/106519",
+   "product": "Ditto (3)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0093",
+   "use": false,
+   "tcgToday": 34.63,
+   "tcgDec12": 34.4,
+   "url": "https://www.tcgplayer.com/product/107034",
+   "product": "Nidorino",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0096",
+   "use": false,
+   "tcgToday": 34.63,
+   "tcgDec12": 34.4,
+   "url": "https://www.tcgplayer.com/product/107034",
+   "product": "Nidorino",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0261",
+   "use": false,
+   "tcgToday": 34.63,
+   "tcgDec12": 33.49,
+   "url": "https://www.tcgplayer.com/product/607835",
+   "product": "Typhlosion",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-056-03",
+   "use": false,
+   "tcgToday": 57.15,
+   "tcgDec12": 56.31,
+   "url": "https://www.tcgplayer.com/product/44428",
+   "product": "Gengar (20)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0441",
+   "use": true,
+   "tcgToday": 20.74,
+   "tcgDec12": 21.57,
+   "url": "https://www.tcgplayer.com/product/676083",
+   "product": "Mega Dragonite ex - 271/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0443",
+   "use": true,
+   "tcgToday": 22.42,
+   "tcgDec12": 22.18,
+   "url": "https://www.tcgplayer.com/product/623610",
+   "product": "Iono's Bellibolt ex - 183/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0073",
+   "use": false,
+   "tcgToday": 25.73,
+   "tcgDec12": 25.73,
+   "url": "https://www.tcgplayer.com/product/107046",
+   "product": "Drowzee",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0078",
+   "use": false,
+   "tcgToday": 25.73,
+   "tcgDec12": 25.73,
+   "url": "https://www.tcgplayer.com/product/107046",
+   "product": "Drowzee",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0348",
+   "use": true,
+   "tcgToday": 18.28,
+   "tcgDec12": 20.07,
+   "url": "https://www.tcgplayer.com/product/726565",
+   "product": "Eevee - 114/103",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0038",
+   "use": false,
+   "tcgToday": 39.43,
+   "tcgDec12": 38.33,
+   "url": "https://www.tcgplayer.com/product/87414",
+   "product": "Mewtwo (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0089",
+   "use": false,
+   "tcgToday": 32.2,
+   "tcgDec12": 31.84,
+   "url": "https://www.tcgplayer.com/product/107048",
+   "product": "Koffing",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0083",
+   "use": true,
+   "tcgToday": 22.35,
+   "tcgDec12": 22.35,
+   "url": "https://www.tcgplayer.com/product/107030",
+   "product": "Kakuna",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0008",
+   "use": false,
+   "tcgToday": 28.09,
+   "tcgDec12": 27.73,
+   "url": "https://www.tcgplayer.com/product/575750",
+   "product": "Dark Machamp",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0098",
+   "use": false,
+   "tcgToday": 29.63,
+   "tcgDec12": 30.41,
+   "url": "https://www.tcgplayer.com/product/107052",
+   "product": "Nidoran M",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0264",
+   "use": false,
+   "tcgToday": 28.93,
+   "tcgDec12": 27.94,
+   "url": "https://www.tcgplayer.com/product/607838",
+   "product": "Feraligatr",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0012",
+   "use": false,
+   "tcgToday": 28.57,
+   "tcgDec12": 28.29,
+   "url": "https://www.tcgplayer.com/product/575815",
+   "product": "Feraligatr",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0055",
+   "use": false,
+   "tcgToday": 56.36,
+   "tcgDec12": 53.28,
+   "url": "https://www.tcgplayer.com/product/42404",
+   "product": "Gyarados",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0059",
+   "use": false,
+   "tcgToday": 56.36,
+   "tcgDec12": 53.28,
+   "url": "https://www.tcgplayer.com/product/42404",
+   "product": "Gyarados",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-045-09",
+   "use": true,
+   "tcgToday": 18.46,
+   "tcgDec12": 16.9,
+   "url": "https://www.tcgplayer.com/product/607957",
+   "product": "Lickitung",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0066",
+   "use": false,
+   "tcgToday": 27.29,
+   "tcgDec12": 26.27,
+   "url": "https://www.tcgplayer.com/product/107037",
+   "product": "Raticate",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0095",
+   "use": false,
+   "tcgToday": 51.7,
+   "tcgDec12": 42.8,
+   "url": "https://www.tcgplayer.com/product/42351",
+   "product": "Nidoking",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0070",
+   "use": true,
+   "tcgToday": 21.2,
+   "tcgDec12": 20.51,
+   "url": "https://www.tcgplayer.com/product/107062",
+   "product": "Staryu",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0086",
+   "use": false,
+   "tcgToday": 38.35,
+   "tcgDec12": 37.08,
+   "url": "https://www.tcgplayer.com/product/45135",
+   "product": "Pinsir (9)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0400",
+   "use": true,
+   "tcgToday": 18.8,
+   "tcgDec12": 18.84,
+   "url": "https://www.tcgplayer.com/product/567079",
+   "product": "Charizard ex - 125/108",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0051",
+   "use": false,
+   "tcgToday": 23.11,
+   "tcgDec12": 23.32,
+   "url": "https://www.tcgplayer.com/product/107049",
+   "product": "Machop",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-057-01",
+   "use": false,
+   "tcgToday": 34.89,
+   "tcgDec12": 24.64,
+   "url": "https://www.tcgplayer.com/product/106526",
+   "product": "Aerodactyl (16)",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-065-20",
+   "use": false,
+   "tcgToday": 29.33,
+   "tcgDec12": 29.33,
+   "url": "https://www.tcgplayer.com/product/107077",
+   "product": "Defender",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0047",
+   "use": false,
+   "tcgToday": 48.9,
+   "tcgDec12": 43.13,
+   "url": "https://www.tcgplayer.com/product/106525",
+   "product": "Kabutops (9)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0022",
+   "use": false,
+   "tcgToday": 28.35,
+   "tcgDec12": 28.61,
+   "url": "https://www.tcgplayer.com/product/607948",
+   "product": "Ledyba",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0227",
+   "use": false,
+   "tcgToday": 37.16,
+   "tcgDec12": 38.06,
+   "url": "https://www.tcgplayer.com/product/44427",
+   "product": "Dragonite (19)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-046-01",
+   "use": false,
+   "tcgToday": 24.58,
+   "tcgDec12": 24.58,
+   "url": "https://www.tcgplayer.com/product/607954",
+   "product": "Exeggutor",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0405",
+   "use": true,
+   "tcgToday": 16.73,
+   "tcgDec12": 17.47,
+   "url": "https://www.tcgplayer.com/product/633013",
+   "product": "Team Rocket's Mewtwo ex - 213/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0097",
+   "use": false,
+   "tcgToday": 40.45,
+   "tcgDec12": 40.9,
+   "url": "https://www.tcgplayer.com/product/45125",
+   "product": "Victreebel (14)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0061",
+   "use": false,
+   "tcgToday": 45.65,
+   "tcgDec12": 45.87,
+   "url": "https://www.tcgplayer.com/product/42371",
+   "product": "Chansey",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0369",
+   "use": true,
+   "tcgToday": 18.19,
+   "tcgDec12": 19.02,
+   "url": "https://www.tcgplayer.com/product/274467",
+   "product": "Radiant Charizard",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0473",
+   "use": true,
+   "tcgToday": 15.27,
+   "tcgDec12": 15.9,
+   "url": "https://www.tcgplayer.com/product/662150",
+   "product": "Dawn - 129/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0016",
+   "use": false,
+   "tcgToday": 23.72,
+   "tcgDec12": 23.97,
+   "url": "https://www.tcgplayer.com/product/575749",
+   "product": "Dark Hypno",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0387",
+   "use": true,
+   "tcgToday": 16.35,
+   "tcgDec12": 18.21,
+   "url": "https://www.tcgplayer.com/product/693451",
+   "product": "AZ's Tranquility - 120/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0258",
+   "use": true,
+   "tcgToday": 17.61,
+   "tcgDec12": 17.71,
+   "url": "https://www.tcgplayer.com/product/607832",
+   "product": "Meganium",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0472",
+   "use": true,
+   "tcgToday": 16.3,
+   "tcgDec12": 17.0,
+   "url": "https://www.tcgplayer.com/product/704875",
+   "product": "Gladion's Final Battle - 118/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0077",
+   "use": false,
+   "tcgToday": 39.83,
+   "tcgDec12": 39.47,
+   "url": "https://www.tcgplayer.com/product/45133",
+   "product": "Nidoqueen (7)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0001",
+   "use": false,
+   "tcgToday": 40.8,
+   "tcgDec12": 39.75,
+   "url": "https://www.tcgplayer.com/product/88066",
+   "product": "Pikachu (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0006",
+   "use": false,
+   "tcgToday": 40.8,
+   "tcgDec12": 39.75,
+   "url": "https://www.tcgplayer.com/product/88066",
+   "product": "Pikachu (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0483",
+   "use": true,
+   "tcgToday": 16.06,
+   "tcgDec12": 16.81,
+   "url": "https://www.tcgplayer.com/product/642206",
+   "product": "Deerling - 091/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-045-06",
+   "use": true,
+   "tcgToday": 17.41,
+   "tcgDec12": 17.37,
+   "url": "https://www.tcgplayer.com/product/575848",
+   "product": "Card-Flip Game",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0007",
+   "use": false,
+   "tcgToday": 19.11,
+   "tcgDec12": 19.14,
+   "url": "https://www.tcgplayer.com/product/575746",
+   "product": "Dark Dugtrio",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0035",
+   "use": false,
+   "tcgToday": 34.48,
+   "tcgDec12": 35.07,
+   "url": "https://www.tcgplayer.com/product/106524",
+   "product": "Hypno (8)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0435",
+   "use": false,
+   "tcgToday": 15.78,
+   "tcgDec12": 15.24,
+   "url": "https://www.tcgplayer.com/product/676050",
+   "product": "Team Rocket's Mimikyu - 238/217",
+   "finish": "Holofoil",
+   "why": "outside sales range 24.31"
+  },
+  {
+   "id": "RAW-0026",
+   "use": false,
+   "tcgToday": 20.64,
+   "tcgDec12": 20.66,
+   "url": "https://www.tcgplayer.com/product/575825",
+   "product": "Steelix",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0350",
+   "use": true,
+   "tcgToday": 12.58,
+   "tcgDec12": 15.01,
+   "url": "https://www.tcgplayer.com/product/726563",
+   "product": "Groudon - 111/103",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0090",
+   "use": false,
+   "tcgToday": 19.49,
+   "tcgDec12": 19.88,
+   "url": "https://www.tcgplayer.com/product/107045",
+   "product": "Doduo",
+   "finish": "1st Edition",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0076",
+   "use": false,
+   "tcgToday": 41.83,
+   "tcgDec12": 40.56,
+   "url": "https://www.tcgplayer.com/product/44424",
+   "product": "Zapdos (15)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0009",
+   "use": false,
+   "tcgToday": 20.39,
+   "tcgDec12": 21.04,
+   "url": "https://www.tcgplayer.com/product/575751",
+   "product": "Dark Magneton",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0028",
+   "use": false,
+   "tcgToday": 39.3,
+   "tcgDec12": 35.66,
+   "url": "https://www.tcgplayer.com/product/42352",
+   "product": "Ninetales",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0003",
+   "use": true,
+   "tcgToday": 13.07,
+   "tcgDec12": 13.19,
+   "url": "https://www.tcgplayer.com/product/576796",
+   "product": "Erika's Vileplume",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0445",
+   "use": true,
+   "tcgToday": 13.12,
+   "tcgDec12": 13.25,
+   "url": "https://www.tcgplayer.com/product/623609",
+   "product": "Volcanion ex - 182/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0464",
+   "use": true,
+   "tcgToday": 12.57,
+   "tcgDec12": 13.11,
+   "url": "https://www.tcgplayer.com/product/642537",
+   "product": "Servine - 088/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0074",
+   "use": false,
+   "tcgToday": 31.18,
+   "tcgDec12": 31.13,
+   "url": "https://www.tcgplayer.com/product/42433",
+   "product": "Magneton",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0021",
+   "use": false,
+   "tcgToday": 22.53,
+   "tcgDec12": 22.24,
+   "url": "https://www.tcgplayer.com/product/575609",
+   "product": "Magneton",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0458",
+   "use": false,
+   "tcgToday": 12.38,
+   "tcgDec12": 14.39,
+   "url": "https://www.tcgplayer.com/product/550229",
+   "product": "Applin - 185/167",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0002",
+   "use": false,
+   "tcgToday": 14.65,
+   "tcgDec12": 15.34,
+   "url": "https://www.tcgplayer.com/product/575747",
+   "product": "Dark Golbat",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0075",
+   "use": false,
+   "tcgToday": 32.77,
+   "tcgDec12": 32.52,
+   "url": "https://www.tcgplayer.com/product/44420",
+   "product": "Magneton (11)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0484",
+   "use": true,
+   "tcgToday": 11.26,
+   "tcgDec12": 12.93,
+   "url": "https://www.tcgplayer.com/product/642578",
+   "product": "Golurk - 123/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-055-12",
+   "use": false,
+   "tcgToday": 23.78,
+   "tcgDec12": 22.1,
+   "url": "https://www.tcgplayer.com/product/106981",
+   "product": "Flareon (19)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-064-15",
+   "use": true,
+   "tcgToday": 10.67,
+   "tcgDec12": 10.71,
+   "url": "https://www.tcgplayer.com/product/107082",
+   "product": "Pokemon Center",
+   "finish": "1st Edition",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0448",
+   "use": true,
+   "tcgToday": 10.47,
+   "tcgDec12": 10.56,
+   "url": "https://www.tcgplayer.com/product/590057",
+   "product": "Slakoth - 212/191",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0404",
+   "use": true,
+   "tcgToday": 8.83,
+   "tcgDec12": 8.76,
+   "url": "https://www.tcgplayer.com/product/247290",
+   "product": "Galarian Slowpoke - SWSH126",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0428",
+   "use": true,
+   "tcgToday": 9.11,
+   "tcgDec12": 8.86,
+   "url": "https://www.tcgplayer.com/product/623589",
+   "product": "Wailord - 162/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0449",
+   "use": true,
+   "tcgToday": 9.71,
+   "tcgDec12": 9.83,
+   "url": "https://www.tcgplayer.com/product/642554",
+   "product": "Panpour - 101/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0344",
+   "use": false,
+   "tcgToday": 7.39,
+   "tcgDec12": 7.76,
+   "url": "https://www.tcgplayer.com/product/726558",
+   "product": "Sprigatito - 105/103",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0444",
+   "use": true,
+   "tcgToday": 7.52,
+   "tcgDec12": 8.08,
+   "url": "https://www.tcgplayer.com/product/642243",
+   "product": "Sawk - 130/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0403",
+   "use": true,
+   "tcgToday": 8.42,
+   "tcgDec12": 8.9,
+   "url": "https://www.tcgplayer.com/product/646169",
+   "product": "Victini - 208",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-08",
+   "use": true,
+   "tcgToday": 8.21,
+   "tcgDec12": 8.02,
+   "url": "https://www.tcgplayer.com/product/576788",
+   "product": "Erika's Kindness",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-19",
+   "use": false,
+   "tcgToday": 13.7,
+   "tcgDec12": 14.26,
+   "url": "https://www.tcgplayer.com/product/186015",
+   "product": "Detective Pikachu",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-17",
+   "use": false,
+   "tcgToday": 21.44,
+   "tcgDec12": 18.21,
+   "url": "https://www.tcgplayer.com/product/106990",
+   "product": "Vaporeon (28)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0426",
+   "use": true,
+   "tcgToday": 7.99,
+   "tcgDec12": 7.73,
+   "url": "https://www.tcgplayer.com/product/610758",
+   "product": "Eevee - 173",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0505",
+   "use": true,
+   "tcgToday": 8.15,
+   "tcgDec12": 8.02,
+   "url": "https://www.tcgplayer.com/product/654485",
+   "product": "Marshadow - 146/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0532",
+   "use": true,
+   "tcgToday": 8.15,
+   "tcgDec12": 8.02,
+   "url": "https://www.tcgplayer.com/product/654485",
+   "product": "Marshadow - 146/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0433",
+   "use": false,
+   "tcgToday": 8.21,
+   "tcgDec12": 7.42,
+   "url": "https://www.tcgplayer.com/product/676044",
+   "product": "Marill - 232/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0370",
+   "use": true,
+   "tcgToday": 8.29,
+   "tcgDec12": 7.63,
+   "url": "https://www.tcgplayer.com/product/478061",
+   "product": "Paras",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-060-09",
+   "use": false,
+   "tcgToday": 14.93,
+   "tcgDec12": 15.74,
+   "url": "https://www.tcgplayer.com/product/106988",
+   "product": "Scyther (26)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0377",
+   "use": true,
+   "tcgToday": 8.94,
+   "tcgDec12": 8.79,
+   "url": "https://www.tcgplayer.com/product/241880",
+   "product": "Fighting Energy (Secret)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-062-30",
+   "use": false,
+   "tcgToday": 18.69,
+   "tcgDec12": 17.47,
+   "url": "https://www.tcgplayer.com/product/42358",
+   "product": "Dragonair",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0010",
+   "use": false,
+   "tcgToday": 12.56,
+   "tcgDec12": 13.43,
+   "url": "https://www.tcgplayer.com/product/85107",
+   "product": "Electabuzz (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0015",
+   "use": false,
+   "tcgToday": 12.56,
+   "tcgDec12": 13.43,
+   "url": "https://www.tcgplayer.com/product/85107",
+   "product": "Electabuzz (Movie Promo)",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0462",
+   "use": true,
+   "tcgToday": 8.11,
+   "tcgDec12": 8.25,
+   "url": "https://www.tcgplayer.com/product/642247",
+   "product": "Mienshao - 134/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0408",
+   "use": true,
+   "tcgToday": 7.64,
+   "tcgDec12": 7.9,
+   "url": "https://www.tcgplayer.com/product/693516",
+   "product": "Mega Greninja ex - 100/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0463",
+   "use": true,
+   "tcgToday": 7.74,
+   "tcgDec12": 7.39,
+   "url": "https://www.tcgplayer.com/product/642571",
+   "product": "Musharna - 117/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0429",
+   "use": true,
+   "tcgToday": 7.41,
+   "tcgDec12": 6.87,
+   "url": "https://www.tcgplayer.com/product/664010",
+   "product": "Oricorio ex - 024",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-062-24",
+   "use": false,
+   "tcgToday": 11.94,
+   "tcgDec12": 12.24,
+   "url": "https://www.tcgplayer.com/product/42363",
+   "product": "Pidgeotto",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0544",
+   "use": true,
+   "tcgToday": 7.7,
+   "tcgDec12": 7.04,
+   "url": "https://www.tcgplayer.com/product/589944",
+   "product": "Feebas - 198/191",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-06",
+   "use": true,
+   "tcgToday": 8.44,
+   "tcgDec12": 8.01,
+   "url": "https://www.tcgplayer.com/product/575323",
+   "product": "Sabrina's Psyduck",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-21",
+   "use": true,
+   "tcgToday": 7.17,
+   "tcgDec12": 6.67,
+   "url": "https://www.tcgplayer.com/product/575391",
+   "product": "Sabrina's Psychic Control",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-03",
+   "use": true,
+   "tcgToday": 7.83,
+   "tcgDec12": 7.36,
+   "url": "https://www.tcgplayer.com/product/575762",
+   "product": "Dark Flareon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-04",
+   "use": true,
+   "tcgToday": 7.83,
+   "tcgDec12": 7.36,
+   "url": "https://www.tcgplayer.com/product/575762",
+   "product": "Dark Flareon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-21",
+   "use": false,
+   "tcgToday": 7.19,
+   "tcgDec12": 8.04,
+   "url": "https://www.tcgplayer.com/product/186013",
+   "product": "Greninja",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-09",
+   "use": false,
+   "tcgToday": 8.09,
+   "tcgDec12": 8.22,
+   "url": "https://www.tcgplayer.com/product/575773",
+   "product": "Imposter Oak's Revenge",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0454",
+   "use": false,
+   "tcgToday": 6.8,
+   "tcgDec12": 8.04,
+   "url": "https://www.tcgplayer.com/product/610533",
+   "product": "Walking Wake ex",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0496",
+   "use": true,
+   "tcgToday": 6.0,
+   "tcgDec12": 6.7,
+   "url": "https://www.tcgplayer.com/product/676048",
+   "product": "Slurpuff - 236/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0413",
+   "use": true,
+   "tcgToday": 5.54,
+   "tcgDec12": 6.72,
+   "url": "https://www.tcgplayer.com/product/704858",
+   "product": "Mega Darkrai ex - 101/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0036",
+   "use": false,
+   "tcgToday": 7.76,
+   "tcgDec12": 7.66,
+   "url": "https://www.tcgplayer.com/product/106984",
+   "product": "Mr. Mime (22)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-046-05",
+   "use": true,
+   "tcgToday": 6.83,
+   "tcgDec12": 6.87,
+   "url": "https://www.tcgplayer.com/product/575770",
+   "product": "Dark Vaporeon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0375",
+   "use": false,
+   "tcgToday": 6.01,
+   "tcgDec12": 7.43,
+   "url": "https://www.tcgplayer.com/product/675834",
+   "product": "Mega Charizard Y ex - 022/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0381",
+   "use": false,
+   "tcgToday": 6.01,
+   "tcgDec12": 7.43,
+   "url": "https://www.tcgplayer.com/product/675834",
+   "product": "Mega Charizard Y ex - 022/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-058-09",
+   "use": false,
+   "tcgToday": 10.19,
+   "tcgDec12": 10.21,
+   "url": "https://www.tcgplayer.com/product/42359",
+   "product": "Dugtrio",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0371",
+   "use": true,
+   "tcgToday": 6.35,
+   "tcgDec12": 5.86,
+   "url": "https://www.tcgplayer.com/product/276960",
+   "product": "Mewtwo V",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0376",
+   "use": true,
+   "tcgToday": 6.35,
+   "tcgDec12": 5.86,
+   "url": "https://www.tcgplayer.com/product/276960",
+   "product": "Mewtwo V",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0451",
+   "use": true,
+   "tcgToday": 4.63,
+   "tcgDec12": 5.25,
+   "url": "https://www.tcgplayer.com/product/676037",
+   "product": "Scorbunny - 225/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0467",
+   "use": true,
+   "tcgToday": 4.81,
+   "tcgDec12": 5.47,
+   "url": "https://www.tcgplayer.com/product/676043",
+   "product": "Iono's Wattrel - 231/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0536",
+   "use": true,
+   "tcgToday": 4.81,
+   "tcgDec12": 5.47,
+   "url": "https://www.tcgplayer.com/product/676043",
+   "product": "Iono's Wattrel - 231/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-065-24",
+   "use": false,
+   "tcgToday": 7.91,
+   "tcgDec12": 10.28,
+   "url": "https://www.tcgplayer.com/product/42422",
+   "product": "Pokemon Breeder",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-061-19",
+   "use": false,
+   "tcgToday": 8.57,
+   "tcgDec12": 9.68,
+   "url": "https://www.tcgplayer.com/product/42362",
+   "product": "Electrode",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-02",
+   "use": false,
+   "tcgToday": 4.22,
+   "tcgDec12": 4.09,
+   "url": "https://www.tcgplayer.com/product/576814",
+   "product": "Misty",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0529",
+   "use": true,
+   "tcgToday": 6.53,
+   "tcgDec12": 5.61,
+   "url": "https://www.tcgplayer.com/product/633009",
+   "product": "Ethan's Ho-Oh ex - 209/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0390",
+   "use": true,
+   "tcgToday": 5.34,
+   "tcgDec12": 5.14,
+   "url": "https://www.tcgplayer.com/product/676077",
+   "product": "Mega Froslass ex - 265/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0446",
+   "use": true,
+   "tcgToday": 5.34,
+   "tcgDec12": 5.14,
+   "url": "https://www.tcgplayer.com/product/676077",
+   "product": "Mega Froslass ex - 265/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0402",
+   "use": false,
+   "tcgToday": 4.27,
+   "tcgDec12": 4.06,
+   "url": "https://www.tcgplayer.com/product/680480",
+   "product": "N's Zekrom - 031",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-050-05",
+   "use": true,
+   "tcgToday": 5.13,
+   "tcgDec12": 5.26,
+   "url": "https://www.tcgplayer.com/product/575759",
+   "product": "Dark Charmeleon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0067",
+   "use": false,
+   "tcgToday": 20.19,
+   "tcgDec12": 21.66,
+   "url": "https://www.tcgplayer.com/product/45131",
+   "product": "Kangaskhan (5)",
+   "finish": "Unlimited Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-07",
+   "use": true,
+   "tcgToday": 4.76,
+   "tcgDec12": 4.69,
+   "url": "https://www.tcgplayer.com/product/575347",
+   "product": "Giovanni's Last Resort",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0460",
+   "use": true,
+   "tcgToday": 4.69,
+   "tcgDec12": 4.66,
+   "url": "https://www.tcgplayer.com/product/662240",
+   "product": "Wigglytuff - 105/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0468",
+   "use": false,
+   "tcgToday": 4.59,
+   "tcgDec12": 4.33,
+   "url": "https://www.tcgplayer.com/product/662149",
+   "product": "Dawn - 118/094",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0481",
+   "use": false,
+   "tcgToday": 4.59,
+   "tcgDec12": 4.33,
+   "url": "https://www.tcgplayer.com/product/662149",
+   "product": "Dawn - 118/094",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0406",
+   "use": false,
+   "tcgToday": 3.95,
+   "tcgDec12": 4.03,
+   "url": "https://www.tcgplayer.com/product/684361",
+   "product": "Mega Starmie ex - 102/088",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0425",
+   "use": false,
+   "tcgToday": 7.07,
+   "tcgDec12": 7.0,
+   "url": "https://www.tcgplayer.com/product/654493",
+   "product": "Stufful - 154/132",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-051-11",
+   "use": false,
+   "tcgToday": 7.38,
+   "tcgDec12": 7.12,
+   "url": "https://www.tcgplayer.com/product/575386",
+   "product": "Sabrina's Gastly",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0420",
+   "use": true,
+   "tcgToday": 4.84,
+   "tcgDec12": 5.17,
+   "url": "https://www.tcgplayer.com/product/654498",
+   "product": "Mega Gardevoir ex - 159/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0416",
+   "use": true,
+   "tcgToday": 5.23,
+   "tcgDec12": 4.37,
+   "url": "https://www.tcgplayer.com/product/680639",
+   "product": "Mega Charizard X ex - 029",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0427",
+   "use": true,
+   "tcgToday": 4.5,
+   "tcgDec12": 4.3,
+   "url": "https://www.tcgplayer.com/product/623596",
+   "product": "Noibat - 169/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-06",
+   "use": false,
+   "tcgToday": 7.16,
+   "tcgDec12": 7.23,
+   "url": "https://www.tcgplayer.com/product/575348",
+   "product": "Giovanni's Nidoqueen",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0385",
+   "use": true,
+   "tcgToday": 4.49,
+   "tcgDec12": 4.37,
+   "url": "https://www.tcgplayer.com/product/276962",
+   "product": "Dragonite V",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-048-09",
+   "use": false,
+   "tcgToday": 6.87,
+   "tcgDec12": 6.63,
+   "url": "https://www.tcgplayer.com/product/575765",
+   "product": "Dark Jolteon",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-050-13",
+   "use": true,
+   "tcgToday": 4.62,
+   "tcgDec12": 4.61,
+   "url": "https://www.tcgplayer.com/product/575713",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0470",
+   "use": false,
+   "tcgToday": 5.7,
+   "tcgDec12": 6.79,
+   "url": "https://www.tcgplayer.com/product/589913",
+   "product": "Cyrano - 230/191",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0543",
+   "use": true,
+   "tcgToday": 3.63,
+   "tcgDec12": 4.08,
+   "url": "https://www.tcgplayer.com/product/654490",
+   "product": "Spearow - 151/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0457",
+   "use": false,
+   "tcgToday": 3.4,
+   "tcgDec12": 3.49,
+   "url": "https://www.tcgplayer.com/product/704844",
+   "product": "Goldeen - 087/084",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-21",
+   "use": false,
+   "tcgToday": 9.26,
+   "tcgDec12": 8.98,
+   "url": "https://www.tcgplayer.com/product/106527",
+   "product": "Lapras (25)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-22",
+   "use": false,
+   "tcgToday": 9.26,
+   "tcgDec12": 8.98,
+   "url": "https://www.tcgplayer.com/product/106527",
+   "product": "Lapras (25)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0257",
+   "use": false,
+   "tcgToday": 1.56,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/607831",
+   "product": "Bayleef",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0401",
+   "use": true,
+   "tcgToday": 3.52,
+   "tcgDec12": 4.24,
+   "url": "https://www.tcgplayer.com/product/675964",
+   "product": "Mega Dragonite ex - 152/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0121",
+   "use": false,
+   "tcgToday": 2.44,
+   "tcgDec12": 2.6,
+   "url": "https://www.tcgplayer.com/product/575307",
+   "product": "Giovanni's Magikarp",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-060-20",
+   "use": true,
+   "tcgToday": 4.54,
+   "tcgDec12": 4.84,
+   "url": "https://www.tcgplayer.com/product/106530",
+   "product": "Muk (28)",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0419",
+   "use": true,
+   "tcgToday": 3.77,
+   "tcgDec12": 3.95,
+   "url": "https://www.tcgplayer.com/product/684387",
+   "product": "Yveltal ex - 105/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-01",
+   "use": false,
+   "tcgToday": 3.53,
+   "tcgDec12": 3.36,
+   "url": "https://www.tcgplayer.com/product/575802",
+   "product": "Slowpoke",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-052-09",
+   "use": false,
+   "tcgToday": 3.37,
+   "tcgDec12": 3.36,
+   "url": "https://www.tcgplayer.com/product/575349",
+   "product": "Giovanni's Pinsir",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0459",
+   "use": false,
+   "tcgToday": 3.31,
+   "tcgDec12": 3.23,
+   "url": "https://www.tcgplayer.com/product/633002",
+   "product": "Team Rocket's Raticate - 202/182",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0474",
+   "use": false,
+   "tcgToday": 3.31,
+   "tcgDec12": 3.23,
+   "url": "https://www.tcgplayer.com/product/633002",
+   "product": "Team Rocket's Raticate - 202/182",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-046-12",
+   "use": false,
+   "tcgToday": 5.65,
+   "tcgDec12": 5.64,
+   "url": "https://www.tcgplayer.com/product/575734",
+   "product": "Psyduck",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0025",
+   "use": true,
+   "tcgToday": 3.78,
+   "tcgDec12": 3.76,
+   "url": "https://www.tcgplayer.com/product/575821",
+   "product": "Metal Energy",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0456",
+   "use": true,
+   "tcgToday": 4.1,
+   "tcgDec12": 3.61,
+   "url": "https://www.tcgplayer.com/product/623591",
+   "product": "Lillie's Ribombee - 164/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0372",
+   "use": true,
+   "tcgToday": 4.29,
+   "tcgDec12": 4.33,
+   "url": "https://www.tcgplayer.com/product/274439",
+   "product": "Charizard",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0465",
+   "use": true,
+   "tcgToday": 3.44,
+   "tcgDec12": 3.86,
+   "url": "https://www.tcgplayer.com/product/684413",
+   "product": "Dedenne - 093/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0531",
+   "use": true,
+   "tcgToday": 3.44,
+   "tcgDec12": 3.86,
+   "url": "https://www.tcgplayer.com/product/684413",
+   "product": "Dedenne - 093/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0497",
+   "use": true,
+   "tcgToday": 4.09,
+   "tcgDec12": 3.81,
+   "url": "https://www.tcgplayer.com/product/693564",
+   "product": "Xerneas - 091/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0507",
+   "use": true,
+   "tcgToday": 4.09,
+   "tcgDec12": 3.81,
+   "url": "https://www.tcgplayer.com/product/693564",
+   "product": "Xerneas - 091/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0424",
+   "use": false,
+   "tcgToday": 2.95,
+   "tcgDec12": 3.1,
+   "url": "https://www.tcgplayer.com/product/676040",
+   "product": "Weavile - 228/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-047-11",
+   "use": true,
+   "tcgToday": 4.18,
+   "tcgDec12": 4.22,
+   "url": "https://www.tcgplayer.com/product/575760",
+   "product": "Dark Dragonair",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0514",
+   "use": false,
+   "tcgToday": 1.97,
+   "tcgDec12": 1.99,
+   "url": "https://www.tcgplayer.com/product/695065",
+   "product": "Goldeen - 084/081",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0432",
+   "use": true,
+   "tcgToday": 3.92,
+   "tcgDec12": 4.17,
+   "url": "https://www.tcgplayer.com/product/676031",
+   "product": "Beautifly - 219/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0493",
+   "use": true,
+   "tcgToday": 2.82,
+   "tcgDec12": 3.71,
+   "url": "https://www.tcgplayer.com/product/704862",
+   "product": "Crushing Hammer",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0347",
+   "use": true,
+   "tcgToday": 3.46,
+   "tcgDec12": 3.54,
+   "url": "https://www.tcgplayer.com/product/728051",
+   "product": "Inkay - 113/103",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0262",
+   "use": false,
+   "tcgToday": 2.0,
+   "tcgDec12": 2.01,
+   "url": "https://www.tcgplayer.com/product/607836",
+   "product": "Totodile",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0440",
+   "use": true,
+   "tcgToday": 4.41,
+   "tcgDec12": 4.23,
+   "url": "https://www.tcgplayer.com/product/550220",
+   "product": "Cramorant - 176/167",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0391",
+   "use": true,
+   "tcgToday": 3.45,
+   "tcgDec12": 3.23,
+   "url": "https://www.tcgplayer.com/product/610361",
+   "product": "Leafeon ex - 006/131",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0520",
+   "use": true,
+   "tcgToday": 3.38,
+   "tcgDec12": 3.32,
+   "url": "https://www.tcgplayer.com/product/693446",
+   "product": "Ampharos - 090/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0545",
+   "use": true,
+   "tcgToday": 3.38,
+   "tcgDec12": 3.32,
+   "url": "https://www.tcgplayer.com/product/693446",
+   "product": "Ampharos - 090/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-14",
+   "use": true,
+   "tcgToday": 4.84,
+   "tcgDec12": 4.81,
+   "url": "https://www.tcgplayer.com/product/575720",
+   "product": "Eevee",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-046-02",
+   "use": true,
+   "tcgToday": 3.41,
+   "tcgDec12": 3.37,
+   "url": "https://www.tcgplayer.com/product/575738",
+   "product": "Squirtle",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0223",
+   "use": false,
+   "tcgToday": 6.69,
+   "tcgDec12": 5.94,
+   "url": "https://www.tcgplayer.com/product/42440",
+   "product": "Double Colorless Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0355",
+   "use": true,
+   "tcgToday": 2.76,
+   "tcgDec12": 3.2,
+   "url": "https://www.tcgplayer.com/product/610385",
+   "product": "Jolteon ex - 030/131",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0343",
+   "use": false,
+   "tcgToday": 2.15,
+   "tcgDec12": 2.89,
+   "url": "https://www.tcgplayer.com/product/726543",
+   "product": "Mega Rayquaza ex",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-31",
+   "use": true,
+   "tcgToday": 3.61,
+   "tcgDec12": 3.67,
+   "url": "https://www.tcgplayer.com/product/575384",
+   "product": "Rocket's Secret Experiment",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-32",
+   "use": true,
+   "tcgToday": 3.61,
+   "tcgDec12": 3.67,
+   "url": "https://www.tcgplayer.com/product/575384",
+   "product": "Rocket's Secret Experiment",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0392",
+   "use": true,
+   "tcgToday": 4.05,
+   "tcgDec12": 3.36,
+   "url": "https://www.tcgplayer.com/product/676039",
+   "product": "Snorunt - 227/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0170",
+   "use": true,
+   "tcgToday": 4.56,
+   "tcgDec12": 4.79,
+   "url": "https://www.tcgplayer.com/product/42372",
+   "product": "Ivysaur",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0171",
+   "use": true,
+   "tcgToday": 4.56,
+   "tcgDec12": 4.79,
+   "url": "https://www.tcgplayer.com/product/42372",
+   "product": "Ivysaur",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0178",
+   "use": true,
+   "tcgToday": 4.56,
+   "tcgDec12": 4.79,
+   "url": "https://www.tcgplayer.com/product/42372",
+   "product": "Ivysaur",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0423",
+   "use": true,
+   "tcgToday": 3.5,
+   "tcgDec12": 3.59,
+   "url": "https://www.tcgplayer.com/product/676060",
+   "product": "Drakloak - 248/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-18",
+   "use": false,
+   "tcgToday": 1.17,
+   "tcgDec12": 1.11,
+   "url": "https://www.tcgplayer.com/product/575322",
+   "product": "Sabrina's Porygon",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-060-16",
+   "use": false,
+   "tcgToday": 8.01,
+   "tcgDec12": 6.15,
+   "url": "https://www.tcgplayer.com/product/106991",
+   "product": "Venomoth (29)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0342",
+   "use": false,
+   "tcgToday": 1.92,
+   "tcgDec12": 2.36,
+   "url": "https://www.tcgplayer.com/product/726560",
+   "product": "Magmortar - 107/103",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0522",
+   "use": true,
+   "tcgToday": 3.56,
+   "tcgDec12": 2.8,
+   "url": "https://www.tcgplayer.com/product/590046",
+   "product": "Shiinotic - 194/191",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0438",
+   "use": true,
+   "tcgToday": 3.85,
+   "tcgDec12": 3.74,
+   "url": "https://www.tcgplayer.com/product/662152",
+   "product": "Dewgong - 097/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0393",
+   "use": true,
+   "tcgToday": 2.99,
+   "tcgDec12": 3.24,
+   "url": "https://www.tcgplayer.com/product/684352",
+   "product": "Mega Skarmory ex - 106/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0407",
+   "use": true,
+   "tcgToday": 2.99,
+   "tcgDec12": 3.24,
+   "url": "https://www.tcgplayer.com/product/684352",
+   "product": "Mega Skarmory ex - 106/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-13",
+   "use": true,
+   "tcgToday": 3.38,
+   "tcgDec12": 3.63,
+   "url": "https://www.tcgplayer.com/product/575360",
+   "product": "Viridian City Gym",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-059-09",
+   "use": false,
+   "tcgToday": 7.28,
+   "tcgDec12": 7.12,
+   "url": "https://www.tcgplayer.com/product/106993",
+   "product": "Vileplume (31)",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0540",
+   "use": true,
+   "tcgToday": 3.4,
+   "tcgDec12": 3.33,
+   "url": "https://www.tcgplayer.com/product/676047",
+   "product": "Togekiss - 235/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-12",
+   "use": false,
+   "tcgToday": 0.9,
+   "tcgDec12": 0.92,
+   "url": "https://www.tcgplayer.com/product/575374",
+   "product": "Giovanni's Nidorina",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0397",
+   "use": false,
+   "tcgToday": 2.02,
+   "tcgDec12": 2.0,
+   "url": "https://www.tcgplayer.com/product/683738",
+   "product": "Frogadier - 087/083",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-051-02",
+   "use": true,
+   "tcgToday": 3.37,
+   "tcgDec12": 3.37,
+   "url": "https://www.tcgplayer.com/product/575390",
+   "product": "Sabrina's Kadabra",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0410",
+   "use": true,
+   "tcgToday": 3.45,
+   "tcgDec12": 4.03,
+   "url": "https://www.tcgplayer.com/product/684384",
+   "product": "Mega Clefable ex - 103/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0421",
+   "use": true,
+   "tcgToday": 3.45,
+   "tcgDec12": 4.03,
+   "url": "https://www.tcgplayer.com/product/684384",
+   "product": "Mega Clefable ex - 103/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0386",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.86,
+   "url": "https://www.tcgplayer.com/product/213113",
+   "product": "Cinderace VMAX",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0259",
+   "use": true,
+   "tcgToday": 3.1,
+   "tcgDec12": 3.15,
+   "url": "https://www.tcgplayer.com/product/607833",
+   "product": "Cyndaquil",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0461",
+   "use": true,
+   "tcgToday": 2.93,
+   "tcgDec12": 2.67,
+   "url": "https://www.tcgplayer.com/product/632988",
+   "product": "Hydrapple - 188/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0466",
+   "use": true,
+   "tcgToday": 3.26,
+   "tcgDec12": 3.16,
+   "url": "https://www.tcgplayer.com/product/623590",
+   "product": "Iono's Kilowattrel - 163/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0534",
+   "use": true,
+   "tcgToday": 3.26,
+   "tcgDec12": 3.16,
+   "url": "https://www.tcgplayer.com/product/623590",
+   "product": "Iono's Kilowattrel - 163/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0442",
+   "use": false,
+   "tcgToday": 2.32,
+   "tcgDec12": 2.1,
+   "url": "https://www.tcgplayer.com/product/676082",
+   "product": "Mega Scrafty ex - 270/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-059-15",
+   "use": false,
+   "tcgToday": 4.82,
+   "tcgDec12": 5.32,
+   "url": "https://www.tcgplayer.com/product/42357",
+   "product": "Beedrill",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0530",
+   "use": true,
+   "tcgToday": 2.67,
+   "tcgDec12": 3.12,
+   "url": "https://www.tcgplayer.com/product/704854",
+   "product": "Wailord ex - 097/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0503",
+   "use": true,
+   "tcgToday": 2.52,
+   "tcgDec12": 2.49,
+   "url": "https://www.tcgplayer.com/product/654505",
+   "product": "Air Balloon",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0398",
+   "use": true,
+   "tcgToday": 2.33,
+   "tcgDec12": 2.46,
+   "url": "https://www.tcgplayer.com/product/567961",
+   "product": "Raboot - 106/102",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0114",
+   "use": false,
+   "tcgToday": 6.34,
+   "tcgDec12": 4.75,
+   "url": "https://www.tcgplayer.com/product/42408",
+   "product": "Squirtle",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-050-09",
+   "use": false,
+   "tcgToday": 1.7,
+   "tcgDec12": 1.7,
+   "url": "https://www.tcgplayer.com/product/575715",
+   "product": "Dark Rapidash",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0411",
+   "use": false,
+   "tcgToday": 2.12,
+   "tcgDec12": 2.19,
+   "url": "https://www.tcgplayer.com/product/567966",
+   "product": "Meditite - 111/102",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-046-03",
+   "use": true,
+   "tcgToday": 3.12,
+   "tcgDec12": 3.29,
+   "url": "https://www.tcgplayer.com/product/575771",
+   "product": "Dark Wartortle",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-044-05",
+   "use": true,
+   "tcgToday": 3.74,
+   "tcgDec12": 3.79,
+   "url": "https://www.tcgplayer.com/product/575854",
+   "product": "Gloom",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0374",
+   "use": true,
+   "tcgToday": 2.75,
+   "tcgDec12": 2.87,
+   "url": "https://www.tcgplayer.com/product/277025",
+   "product": "Egg Incubator (Secret)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0396",
+   "use": true,
+   "tcgToday": 2.09,
+   "tcgDec12": 2.13,
+   "url": "https://www.tcgplayer.com/product/567838",
+   "product": "Orthworm - 081/071",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0409",
+   "use": true,
+   "tcgToday": 2.23,
+   "tcgDec12": 2.43,
+   "url": "https://www.tcgplayer.com/product/693512",
+   "product": "Mega Floette ex - 101/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0345",
+   "use": true,
+   "tcgToday": 2.39,
+   "tcgDec12": 2.33,
+   "url": "https://www.tcgplayer.com/product/728054",
+   "product": "Mega Malamar ex",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-09",
+   "use": false,
+   "tcgToday": 1.68,
+   "tcgDec12": 1.69,
+   "url": "https://www.tcgplayer.com/product/575388",
+   "product": "Sabrina's Hypno",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0115",
+   "use": false,
+   "tcgToday": 5.28,
+   "tcgDec12": 5.88,
+   "url": "https://www.tcgplayer.com/product/42385",
+   "product": "Wartortle",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0135",
+   "use": false,
+   "tcgToday": 5.08,
+   "tcgDec12": 4.82,
+   "url": "https://www.tcgplayer.com/product/45163",
+   "product": "Pikachu",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0260",
+   "use": false,
+   "tcgToday": 1.61,
+   "tcgDec12": 1.61,
+   "url": "https://www.tcgplayer.com/product/607834",
+   "product": "Quilava",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0436",
+   "use": true,
+   "tcgToday": 3.65,
+   "tcgDec12": 2.66,
+   "url": "https://www.tcgplayer.com/product/623592",
+   "product": "Swinub - 165/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0439",
+   "use": false,
+   "tcgToday": 2.0,
+   "tcgDec12": 1.81,
+   "url": "https://www.tcgplayer.com/product/704845",
+   "product": "Primarina - 088/084",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0500",
+   "use": true,
+   "tcgToday": 2.64,
+   "tcgDec12": 2.65,
+   "url": "https://www.tcgplayer.com/product/704864",
+   "product": "Energy Switch",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0346",
+   "use": false,
+   "tcgToday": 1.89,
+   "tcgDec12": 1.68,
+   "url": "https://www.tcgplayer.com/product/726562",
+   "product": "Enamorus - 110/103",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0476",
+   "use": false,
+   "tcgToday": 1.89,
+   "tcgDec12": 1.68,
+   "url": "https://www.tcgplayer.com/product/726562",
+   "product": "Enamorus - 110/103",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-051-10",
+   "use": true,
+   "tcgToday": 2.8,
+   "tcgDec12": 2.79,
+   "url": "https://www.tcgplayer.com/product/575766",
+   "product": "Dark Kadabra",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-35",
+   "use": true,
+   "tcgToday": 2.74,
+   "tcgDec12": 2.73,
+   "url": "https://www.tcgplayer.com/product/575758",
+   "product": "Challenge!",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-049-02",
+   "use": true,
+   "tcgToday": 2.41,
+   "tcgDec12": 2.44,
+   "url": "https://www.tcgplayer.com/product/575372",
+   "product": "Giovanni's Machoke",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-20",
+   "use": false,
+   "tcgToday": 0.93,
+   "tcgDec12": 0.93,
+   "url": "https://www.tcgplayer.com/product/575312",
+   "product": "Koga's Grimer",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-044-07",
+   "use": false,
+   "tcgToday": 1.47,
+   "tcgDec12": 1.5,
+   "url": "https://www.tcgplayer.com/product/575783",
+   "product": "Double Gust",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0535",
+   "use": true,
+   "tcgToday": 2.42,
+   "tcgDec12": 2.73,
+   "url": "https://www.tcgplayer.com/product/632997",
+   "product": "Rotom - 197/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0508",
+   "use": true,
+   "tcgToday": 1.74,
+   "tcgDec12": 2.18,
+   "url": "https://www.tcgplayer.com/product/704857",
+   "product": "Rampardos ex - 100/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0509",
+   "use": true,
+   "tcgToday": 1.74,
+   "tcgDec12": 2.18,
+   "url": "https://www.tcgplayer.com/product/704857",
+   "product": "Rampardos ex - 100/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-10",
+   "use": false,
+   "tcgToday": 1.43,
+   "tcgDec12": 1.44,
+   "url": "https://www.tcgplayer.com/product/575599",
+   "product": "Vulpix",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0256",
+   "use": true,
+   "tcgToday": 2.11,
+   "tcgDec12": 2.13,
+   "url": "https://www.tcgplayer.com/product/607830",
+   "product": "Chikorita",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0399",
+   "use": false,
+   "tcgToday": 1.4,
+   "tcgDec12": 1.47,
+   "url": "https://www.tcgplayer.com/product/694694",
+   "product": "Fennekin - 080",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-17",
+   "use": false,
+   "tcgToday": 0.5,
+   "tcgDec12": 0.51,
+   "url": "https://www.tcgplayer.com/product/575299",
+   "product": "Blaine's Gamble",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-052-02",
+   "use": true,
+   "tcgToday": 2.29,
+   "tcgDec12": 2.29,
+   "url": "https://www.tcgplayer.com/product/575725",
+   "product": "Koffing",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0389",
+   "use": true,
+   "tcgToday": 3.94,
+   "tcgDec12": 2.97,
+   "url": "https://www.tcgplayer.com/product/589934",
+   "product": "Enriching Energy",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0485",
+   "use": true,
+   "tcgToday": 1.41,
+   "tcgDec12": 2.36,
+   "url": "https://www.tcgplayer.com/product/727589",
+   "product": "Heat Rotom ex",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-01",
+   "use": true,
+   "tcgToday": 2.18,
+   "tcgDec12": 2.18,
+   "url": "https://www.tcgplayer.com/product/575712",
+   "product": "Abra",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-09",
+   "use": true,
+   "tcgToday": 2.1,
+   "tcgDec12": 2.09,
+   "url": "https://www.tcgplayer.com/product/575860",
+   "product": "Miltank",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0547",
+   "use": true,
+   "tcgToday": 2.24,
+   "tcgDec12": 2.17,
+   "url": "https://www.tcgplayer.com/product/632986",
+   "product": "Crustle - 186/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0447",
+   "use": true,
+   "tcgToday": 2.84,
+   "tcgDec12": 2.16,
+   "url": "https://www.tcgplayer.com/product/693462",
+   "product": "Chespin - 087/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0518",
+   "use": false,
+   "tcgToday": 1.59,
+   "tcgDec12": 1.66,
+   "url": "https://www.tcgplayer.com/product/647183",
+   "product": "Spearow - 074/063",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-052-10",
+   "use": false,
+   "tcgToday": 0.81,
+   "tcgDec12": 0.81,
+   "url": "https://www.tcgplayer.com/product/575740",
+   "product": "Zubat",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0506",
+   "use": true,
+   "tcgToday": 2.3,
+   "tcgDec12": 1.83,
+   "url": "https://www.tcgplayer.com/product/451665",
+   "product": "Alolan Vulpix V",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-01",
+   "use": true,
+   "tcgToday": 2.6,
+   "tcgDec12": 2.73,
+   "url": "https://www.tcgplayer.com/product/576785",
+   "product": "Erika's Exeggutor",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-09",
+   "use": false,
+   "tcgToday": 1.0,
+   "tcgDec12": 1.0,
+   "url": "https://www.tcgplayer.com/product/575714",
+   "product": "Dark Persian",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0492",
+   "use": false,
+   "tcgToday": 1.44,
+   "tcgDec12": 1.63,
+   "url": "https://www.tcgplayer.com/product/704865",
+   "product": "Gladion's Final Battle - 108/084",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0494",
+   "use": false,
+   "tcgToday": 1.44,
+   "tcgDec12": 1.63,
+   "url": "https://www.tcgplayer.com/product/704865",
+   "product": "Gladion's Final Battle - 108/084",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-34",
+   "use": false,
+   "tcgToday": 1.54,
+   "tcgDec12": 1.53,
+   "url": "https://www.tcgplayer.com/product/575736",
+   "product": "Sleep!",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0169",
+   "use": true,
+   "tcgToday": 5.18,
+   "tcgDec12": 2.78,
+   "url": "https://www.tcgplayer.com/product/42387",
+   "product": "Bulbasaur",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-045-07",
+   "use": true,
+   "tcgToday": 2.03,
+   "tcgDec12": 2.02,
+   "url": "https://www.tcgplayer.com/product/575867",
+   "product": "Quagsire",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-19",
+   "use": false,
+   "tcgToday": 1.32,
+   "tcgDec12": 1.38,
+   "url": "https://www.tcgplayer.com/product/575383",
+   "product": "Rocket's Minefield Gym",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-20",
+   "use": false,
+   "tcgToday": 1.32,
+   "tcgDec12": 1.38,
+   "url": "https://www.tcgplayer.com/product/575383",
+   "product": "Rocket's Minefield Gym",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-048-03",
+   "use": false,
+   "tcgToday": 1.3,
+   "tcgDec12": 1.31,
+   "url": "https://www.tcgplayer.com/product/575761",
+   "product": "Dark Electrode",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-36",
+   "use": true,
+   "tcgToday": 2.24,
+   "tcgDec12": 2.24,
+   "url": "https://www.tcgplayer.com/product/575776",
+   "product": "The Boss's Way",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-18",
+   "use": true,
+   "tcgToday": 2.08,
+   "tcgDec12": 2.08,
+   "url": "https://www.tcgplayer.com/product/576797",
+   "product": "Erika's Weepinbell",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-02",
+   "use": false,
+   "tcgToday": 0.99,
+   "tcgDec12": 0.99,
+   "url": "https://www.tcgplayer.com/product/576764",
+   "product": "Brock's Rhyhorn",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-05",
+   "use": true,
+   "tcgToday": 1.72,
+   "tcgDec12": 1.77,
+   "url": "https://www.tcgplayer.com/product/576773",
+   "product": "Chaos Gym",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-065-03",
+   "use": false,
+   "tcgToday": 3.59,
+   "tcgDec12": 3.66,
+   "url": "https://www.tcgplayer.com/product/42424",
+   "product": "Super Energy Removal",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0263",
+   "use": true,
+   "tcgToday": 2.72,
+   "tcgDec12": 2.72,
+   "url": "https://www.tcgplayer.com/product/607837",
+   "product": "Croconaw",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-048-02",
+   "use": false,
+   "tcgToday": 1.07,
+   "tcgDec12": 1.17,
+   "url": "https://www.tcgplayer.com/product/576813",
+   "product": "Lt. Surge's Voltorb",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0499",
+   "use": true,
+   "tcgToday": 1.95,
+   "tcgDec12": 1.99,
+   "url": "https://www.tcgplayer.com/product/654504",
+   "product": "Acerola's Mischief - 165/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0538",
+   "use": true,
+   "tcgToday": 2.9,
+   "tcgDec12": 2.44,
+   "url": "https://www.tcgplayer.com/product/676061",
+   "product": "Larry's Staraptor - 249/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0475",
+   "use": true,
+   "tcgToday": 1.93,
+   "tcgDec12": 2.08,
+   "url": "https://www.tcgplayer.com/product/726561",
+   "product": "Pincurchin - 109/103",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-07",
+   "use": false,
+   "tcgToday": 0.83,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/575805",
+   "product": "Stantler",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0361",
+   "use": true,
+   "tcgToday": 1.98,
+   "tcgDec12": 2.11,
+   "url": "https://www.tcgplayer.com/product/610367",
+   "product": "Teal Mask Ogerpon ex - 012/131",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-049-04",
+   "use": false,
+   "tcgToday": 1.17,
+   "tcgDec12": 1.17,
+   "url": "https://www.tcgplayer.com/product/575726",
+   "product": "Machop",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0252",
+   "use": true,
+   "tcgToday": 2.39,
+   "tcgDec12": 2.82,
+   "url": "https://www.tcgplayer.com/product/42429",
+   "product": "Maintenance",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0352",
+   "use": true,
+   "tcgToday": 1.62,
+   "tcgDec12": 1.64,
+   "url": "https://www.tcgplayer.com/product/566236",
+   "product": "Incineroar ex - 085/071",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0431",
+   "use": false,
+   "tcgToday": 1.42,
+   "tcgDec12": 1.35,
+   "url": "https://www.tcgplayer.com/product/685562",
+   "product": "Tyrunt - 070",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0482",
+   "use": true,
+   "tcgToday": 1.77,
+   "tcgDec12": 1.71,
+   "url": "https://www.tcgplayer.com/product/684327",
+   "product": "Energy Recycler",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-12",
+   "use": true,
+   "tcgToday": 1.55,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/575768",
+   "product": "Dark Muk",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-17",
+   "use": false,
+   "tcgToday": 0.97,
+   "tcgDec12": 0.96,
+   "url": "https://www.tcgplayer.com/product/575302",
+   "product": "Blaine's Ponyta",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-044-08",
+   "use": true,
+   "tcgToday": 1.41,
+   "tcgDec12": 1.51,
+   "url": "https://www.tcgplayer.com/product/575843",
+   "product": "Time Capsule",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-045-05",
+   "use": true,
+   "tcgToday": 3.11,
+   "tcgDec12": 3.13,
+   "url": "https://www.tcgplayer.com/product/575840",
+   "product": "Recycle Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-062-26",
+   "use": true,
+   "tcgToday": 2.66,
+   "tcgDec12": 3.02,
+   "url": "https://www.tcgplayer.com/product/42381",
+   "product": "Porygon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0383",
+   "use": false,
+   "tcgToday": 1.46,
+   "tcgDec12": 1.29,
+   "url": "https://www.tcgplayer.com/product/623603",
+   "product": "Hop's Zacian ex - 176/159",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0510",
+   "use": false,
+   "tcgToday": 1.83,
+   "tcgDec12": 1.31,
+   "url": "https://www.tcgplayer.com/product/693471",
+   "product": "Crobat - 093/086",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-045-04",
+   "use": false,
+   "tcgToday": 1.23,
+   "tcgDec12": 1.23,
+   "url": "https://www.tcgplayer.com/product/575842",
+   "product": "Super Energy Retrieval",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0360",
+   "use": false,
+   "tcgToday": 1.55,
+   "tcgDec12": 1.47,
+   "url": "https://www.tcgplayer.com/product/660380",
+   "product": "Mega Gengar ex",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0477",
+   "use": true,
+   "tcgToday": 1.41,
+   "tcgDec12": 1.76,
+   "url": "https://www.tcgplayer.com/product/684326",
+   "product": "Sacred Ash",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0502",
+   "use": true,
+   "tcgToday": 1.41,
+   "tcgDec12": 1.76,
+   "url": "https://www.tcgplayer.com/product/684326",
+   "product": "Sacred Ash",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0513",
+   "use": false,
+   "tcgToday": 1.31,
+   "tcgDec12": 1.31,
+   "url": "https://www.tcgplayer.com/product/695075",
+   "product": "Manectric - 086/081",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0516",
+   "use": false,
+   "tcgToday": 1.16,
+   "tcgDec12": 1.15,
+   "url": "https://www.tcgplayer.com/product/674411",
+   "product": "Raticate - 092/080",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-047-08",
+   "use": false,
+   "tcgToday": 1.4,
+   "tcgDec12": 1.42,
+   "url": "https://www.tcgplayer.com/product/575716",
+   "product": "Dark Raticate",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-057-03",
+   "use": false,
+   "tcgToday": 1.06,
+   "tcgDec12": 1.25,
+   "url": "https://www.tcgplayer.com/product/45148",
+   "product": "Rhydon",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0515",
+   "use": true,
+   "tcgToday": 1.59,
+   "tcgDec12": 1.53,
+   "url": "https://www.tcgplayer.com/product/674403",
+   "product": "Aurorus - 084/080",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-17",
+   "use": true,
+   "tcgToday": 1.99,
+   "tcgDec12": 1.95,
+   "url": "https://www.tcgplayer.com/product/186021",
+   "product": "Machamp",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0212",
+   "use": true,
+   "tcgToday": 4.67,
+   "tcgDec12": 2.85,
+   "url": "https://www.tcgplayer.com/product/42365",
+   "product": "Charmeleon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0219",
+   "use": true,
+   "tcgToday": 4.67,
+   "tcgDec12": 2.85,
+   "url": "https://www.tcgplayer.com/product/42365",
+   "product": "Charmeleon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-044-01",
+   "use": false,
+   "tcgToday": 0.95,
+   "tcgDec12": 0.97,
+   "url": "https://www.tcgplayer.com/product/575864",
+   "product": "Phanpy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-14",
+   "use": false,
+   "tcgToday": 1.2,
+   "tcgDec12": 1.29,
+   "url": "https://www.tcgplayer.com/product/575369",
+   "product": "Cinnabar City Gym",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-051-13",
+   "use": false,
+   "tcgToday": 1.22,
+   "tcgDec12": 1.24,
+   "url": "https://www.tcgplayer.com/product/575318",
+   "product": "Sabrina's Abra",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-051-08",
+   "use": true,
+   "tcgToday": 1.5,
+   "tcgDec12": 1.7,
+   "url": "https://www.tcgplayer.com/product/575763",
+   "product": "Dark Gloom",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-045-01",
+   "use": false,
+   "tcgToday": 1.05,
+   "tcgDec12": 1.04,
+   "url": "https://www.tcgplayer.com/product/575861",
+   "product": "Miracle Berry",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0044",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0210",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0211",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0213",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0220",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0221",
+   "use": true,
+   "tcgToday": 3.08,
+   "tcgDec12": 2.54,
+   "url": "https://www.tcgplayer.com/product/42389",
+   "product": "Charmander",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-046-13",
+   "use": true,
+   "tcgToday": 1.82,
+   "tcgDec12": 1.88,
+   "url": "https://www.tcgplayer.com/product/575764",
+   "product": "Dark Golduck",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-06",
+   "use": true,
+   "tcgToday": 1.71,
+   "tcgDec12": 1.71,
+   "url": "https://www.tcgplayer.com/product/575851",
+   "product": "Electabuzz",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-15",
+   "use": false,
+   "tcgToday": 0.9,
+   "tcgDec12": 0.88,
+   "url": "https://www.tcgplayer.com/product/575325",
+   "product": "Sabrina's Venonat",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-049-03",
+   "use": false,
+   "tcgToday": 1.07,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/576760",
+   "product": "Brock's Onix",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0388",
+   "use": true,
+   "tcgToday": 1.23,
+   "tcgDec12": 1.72,
+   "url": "https://www.tcgplayer.com/product/684349",
+   "product": "Lumiose City - 111/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0511",
+   "use": true,
+   "tcgToday": 2.24,
+   "tcgDec12": 1.33,
+   "url": "https://www.tcgplayer.com/product/676042",
+   "product": "Vikavolt - 230/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0523",
+   "use": false,
+   "tcgToday": 1.07,
+   "tcgDec12": 1.06,
+   "url": "https://www.tcgplayer.com/product/704849",
+   "product": "Thievul - 092/084",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-30",
+   "use": false,
+   "tcgToday": 0.83,
+   "tcgDec12": 0.83,
+   "url": "https://www.tcgplayer.com/product/575722",
+   "product": "Full Heal Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-056-14",
+   "use": true,
+   "tcgToday": 1.68,
+   "tcgDec12": 1.99,
+   "url": "https://www.tcgplayer.com/product/42370",
+   "product": "Haunter",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-16",
+   "use": false,
+   "tcgToday": 1.09,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/575365",
+   "product": "Blaine's Last Resort",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-044-03",
+   "use": false,
+   "tcgToday": 1.16,
+   "tcgDec12": 1.16,
+   "url": "https://www.tcgplayer.com/product/575797",
+   "product": "Onix",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0512",
+   "use": true,
+   "tcgToday": 1.85,
+   "tcgDec12": 2.12,
+   "url": "https://www.tcgplayer.com/product/684357",
+   "product": "Aurorus - 092/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-048-04",
+   "use": false,
+   "tcgToday": 0.9,
+   "tcgDec12": 0.9,
+   "url": "https://www.tcgplayer.com/product/575728",
+   "product": "Magnemite",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-049-07",
+   "use": false,
+   "tcgToday": 0.95,
+   "tcgDec12": 0.91,
+   "url": "https://www.tcgplayer.com/product/575729",
+   "product": "Mankey",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-045-03",
+   "use": true,
+   "tcgToday": 1.75,
+   "tcgDec12": 1.75,
+   "url": "https://www.tcgplayer.com/product/575855",
+   "product": "Gold Berry",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0519",
+   "use": false,
+   "tcgToday": 0.62,
+   "tcgDec12": 0.7,
+   "url": "https://www.tcgplayer.com/product/647202",
+   "product": "Rare Candy",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-046-06",
+   "use": true,
+   "tcgToday": 1.42,
+   "tcgDec12": 1.42,
+   "url": "https://www.tcgplayer.com/product/575769",
+   "product": "Dark Primeape",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0488",
+   "use": false,
+   "tcgToday": 0.79,
+   "tcgDec12": 0.78,
+   "url": "https://www.tcgplayer.com/product/610492",
+   "product": "Friends in Paldea - 137/131",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-047-16",
+   "use": true,
+   "tcgToday": 2.74,
+   "tcgDec12": 2.77,
+   "url": "https://www.tcgplayer.com/product/576808",
+   "product": "Lt. Surge's Raticate",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0045",
+   "use": true,
+   "tcgToday": 2.64,
+   "tcgDec12": 2.61,
+   "url": "https://www.tcgplayer.com/product/42378",
+   "product": "Magmar",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-03",
+   "use": false,
+   "tcgToday": 0.85,
+   "tcgDec12": 1.0,
+   "url": "https://www.tcgplayer.com/product/575801",
+   "product": "Shuckle",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0365",
+   "use": true,
+   "tcgToday": 1.27,
+   "tcgDec12": 1.65,
+   "url": "https://www.tcgplayer.com/product/675859",
+   "product": "Mega Froslass ex - 047/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-051-07",
+   "use": false,
+   "tcgToday": 0.95,
+   "tcgDec12": 0.91,
+   "url": "https://www.tcgplayer.com/product/575719",
+   "product": "Drowzee",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0422",
+   "use": true,
+   "tcgToday": 1.66,
+   "tcgDec12": 1.82,
+   "url": "https://www.tcgplayer.com/product/662189",
+   "product": "Mega Lopunny ex - 115/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0111",
+   "use": true,
+   "tcgToday": 1.37,
+   "tcgDec12": 1.34,
+   "url": "https://www.tcgplayer.com/product/44434",
+   "product": "Cloyster",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0382",
+   "use": true,
+   "tcgToday": 1.39,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/623604",
+   "product": "Salamence ex - 177/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-046-11",
+   "use": true,
+   "tcgToday": 1.2,
+   "tcgDec12": 1.27,
+   "url": "https://www.tcgplayer.com/product/576828",
+   "product": "Misty's Staryu",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0133",
+   "use": true,
+   "tcgToday": 2.35,
+   "tcgDec12": 2.3,
+   "url": "https://www.tcgplayer.com/product/42412",
+   "product": "Voltorb",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0528",
+   "use": true,
+   "tcgToday": 1.2,
+   "tcgDec12": 1.22,
+   "url": "https://www.tcgplayer.com/product/567962",
+   "product": "Crabominable - 107/102",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0228",
+   "use": true,
+   "tcgToday": 2.06,
+   "tcgDec12": 1.9,
+   "url": "https://www.tcgplayer.com/product/45141",
+   "product": "Lickitung",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0112",
+   "use": true,
+   "tcgToday": 2.07,
+   "tcgDec12": 2.34,
+   "url": "https://www.tcgplayer.com/product/44455",
+   "product": "Psyduck",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0367",
+   "use": true,
+   "tcgToday": 1.52,
+   "tcgDec12": 1.55,
+   "url": "https://www.tcgplayer.com/product/590074",
+   "product": "Tatsugiri ex - 226/191",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-062-29",
+   "use": true,
+   "tcgToday": 2.03,
+   "tcgDec12": 2.22,
+   "url": "https://www.tcgplayer.com/product/42367",
+   "product": "Dratini",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-02",
+   "use": true,
+   "tcgToday": 1.01,
+   "tcgDec12": 1.05,
+   "url": "https://www.tcgplayer.com/product/575875",
+   "product": "Xatu",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-04",
+   "use": true,
+   "tcgToday": 1.25,
+   "tcgDec12": 1.29,
+   "url": "https://www.tcgplayer.com/product/575793",
+   "product": "Marill",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0195",
+   "use": true,
+   "tcgToday": 1.78,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/45153",
+   "product": "Cubone",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0199",
+   "use": true,
+   "tcgToday": 1.78,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/45153",
+   "product": "Cubone",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0229",
+   "use": true,
+   "tcgToday": 1.7,
+   "tcgDec12": 2.29,
+   "url": "https://www.tcgplayer.com/product/45154",
+   "product": "Eevee",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0230",
+   "use": true,
+   "tcgToday": 1.7,
+   "tcgDec12": 2.29,
+   "url": "https://www.tcgplayer.com/product/45154",
+   "product": "Eevee",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0127",
+   "use": true,
+   "tcgToday": 1.63,
+   "tcgDec12": 1.99,
+   "url": "https://www.tcgplayer.com/product/44435",
+   "product": "Gastly",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0418",
+   "use": true,
+   "tcgToday": 1.64,
+   "tcgDec12": 1.46,
+   "url": "https://www.tcgplayer.com/product/676063",
+   "product": "Sprigatito ex",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0524",
+   "use": true,
+   "tcgToday": 1.52,
+   "tcgDec12": 1.56,
+   "url": "https://www.tcgplayer.com/product/704851",
+   "product": "Toucannon - 094/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-15",
+   "use": false,
+   "tcgToday": 0.62,
+   "tcgDec12": 0.62,
+   "url": "https://www.tcgplayer.com/product/575723",
+   "product": "Goop Gas Attack",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-07",
+   "use": true,
+   "tcgToday": 1.08,
+   "tcgDec12": 1.41,
+   "url": "https://www.tcgplayer.com/product/44446",
+   "product": "Tentacruel",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-062-34",
+   "use": true,
+   "tcgToday": 0.78,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/45145",
+   "product": "Persian",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-26",
+   "use": false,
+   "tcgToday": 0.77,
+   "tcgDec12": 0.63,
+   "url": "https://www.tcgplayer.com/product/576775",
+   "product": "Energy Flow",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-048-05",
+   "use": true,
+   "tcgToday": 1.47,
+   "tcgDec12": 1.49,
+   "url": "https://www.tcgplayer.com/product/575767",
+   "product": "Dark Machoke",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-13",
+   "use": false,
+   "tcgToday": 0.84,
+   "tcgDec12": 0.84,
+   "url": "https://www.tcgplayer.com/product/575735",
+   "product": "Rattata",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-061-14",
+   "use": true,
+   "tcgToday": 1.14,
+   "tcgDec12": 1.32,
+   "url": "https://www.tcgplayer.com/product/45139",
+   "product": "Fearow",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0065",
+   "use": true,
+   "tcgToday": 2.04,
+   "tcgDec12": 2.51,
+   "url": "https://www.tcgplayer.com/product/42383",
+   "product": "Raticate",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0119",
+   "use": false,
+   "tcgToday": 3.12,
+   "tcgDec12": 3.12,
+   "url": "https://www.tcgplayer.com/product/42377",
+   "product": "Magikarp",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0469",
+   "use": true,
+   "tcgToday": 1.38,
+   "tcgDec12": 1.66,
+   "url": "https://www.tcgplayer.com/product/623606",
+   "product": "Brock's Scouting - 179/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0479",
+   "use": true,
+   "tcgToday": 1.38,
+   "tcgDec12": 1.66,
+   "url": "https://www.tcgplayer.com/product/623606",
+   "product": "Brock's Scouting - 179/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0498",
+   "use": true,
+   "tcgToday": 1.38,
+   "tcgDec12": 1.66,
+   "url": "https://www.tcgplayer.com/product/623606",
+   "product": "Brock's Scouting - 179/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0379",
+   "use": true,
+   "tcgToday": 0.94,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/642276",
+   "product": "Keldeo ex - 159/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0452",
+   "use": true,
+   "tcgToday": 1.22,
+   "tcgDec12": 1.33,
+   "url": "https://www.tcgplayer.com/product/662204",
+   "product": "Nymble - 096/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0539",
+   "use": true,
+   "tcgToday": 1.22,
+   "tcgDec12": 1.33,
+   "url": "https://www.tcgplayer.com/product/662204",
+   "product": "Nymble - 096/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0356",
+   "use": true,
+   "tcgToday": 1.43,
+   "tcgDec12": 1.7,
+   "url": "https://www.tcgplayer.com/product/684340",
+   "product": "Meowth ex - 062/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0380",
+   "use": true,
+   "tcgToday": 1.18,
+   "tcgDec12": 1.32,
+   "url": "https://www.tcgplayer.com/product/684371",
+   "product": "Decidueye ex - 100/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0412",
+   "use": true,
+   "tcgToday": 1.64,
+   "tcgDec12": 1.32,
+   "url": "https://www.tcgplayer.com/product/684380",
+   "product": "Doublade - 098/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0455",
+   "use": true,
+   "tcgToday": 1.64,
+   "tcgDec12": 1.59,
+   "url": "https://www.tcgplayer.com/product/684439",
+   "product": "Raticate - 099/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0537",
+   "use": true,
+   "tcgToday": 2.37,
+   "tcgDec12": 1.26,
+   "url": "https://www.tcgplayer.com/product/684406",
+   "product": "Talonflame - 091/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0363",
+   "use": false,
+   "tcgToday": 0.7,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/693515",
+   "product": "Mega Greninja ex - 022/086",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0366",
+   "use": false,
+   "tcgToday": 0.7,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/693515",
+   "product": "Mega Greninja ex - 022/086",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0533",
+   "use": true,
+   "tcgToday": 1.26,
+   "tcgDec12": 1.23,
+   "url": "https://www.tcgplayer.com/product/704850",
+   "product": "Bastiodon - 093/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0546",
+   "use": true,
+   "tcgToday": 1.26,
+   "tcgDec12": 1.23,
+   "url": "https://www.tcgplayer.com/product/704850",
+   "product": "Bastiodon - 093/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-11",
+   "use": true,
+   "tcgToday": 1.36,
+   "tcgDec12": 1.36,
+   "url": "https://www.tcgplayer.com/product/575376",
+   "product": "Koga's Golbat",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-10",
+   "use": true,
+   "tcgToday": 1.03,
+   "tcgDec12": 1.03,
+   "url": "https://www.tcgplayer.com/product/576834",
+   "product": "Narrow Gym",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-03",
+   "use": false,
+   "tcgToday": 1.0,
+   "tcgDec12": 0.96,
+   "url": "https://www.tcgplayer.com/product/575572",
+   "product": "Caterpie",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-27",
+   "use": true,
+   "tcgToday": 1.77,
+   "tcgDec12": 2.27,
+   "url": "https://www.tcgplayer.com/product/42380",
+   "product": "Poliwhirl",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-055-03",
+   "use": true,
+   "tcgToday": 1.01,
+   "tcgDec12": 1.27,
+   "url": "https://www.tcgplayer.com/product/44441",
+   "product": "Magmar",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-047-17",
+   "use": true,
+   "tcgToday": 1.26,
+   "tcgDec12": 1.22,
+   "url": "https://www.tcgplayer.com/product/575775",
+   "product": "Porygon",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-14",
+   "use": false,
+   "tcgToday": 0.8,
+   "tcgDec12": 0.79,
+   "url": "https://www.tcgplayer.com/product/575597",
+   "product": "Tangela",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0155",
+   "use": true,
+   "tcgToday": 1.27,
+   "tcgDec12": 1.91,
+   "url": "https://www.tcgplayer.com/product/44433",
+   "product": "Arbok",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-03",
+   "use": true,
+   "tcgToday": 1.42,
+   "tcgDec12": 1.4,
+   "url": "https://www.tcgplayer.com/product/575865",
+   "product": "Piloswine",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-08",
+   "use": true,
+   "tcgToday": 1.16,
+   "tcgDec12": 1.21,
+   "url": "https://www.tcgplayer.com/product/575807",
+   "product": "Sunkern",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-07",
+   "use": false,
+   "tcgToday": 0.68,
+   "tcgDec12": 0.69,
+   "url": "https://www.tcgplayer.com/product/575787",
+   "product": "Hoothoot",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-060-03",
+   "use": true,
+   "tcgToday": 1.6,
+   "tcgDec12": 1.62,
+   "url": "https://www.tcgplayer.com/product/45136",
+   "product": "Butterfree",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-063-25",
+   "use": false,
+   "tcgToday": 0.91,
+   "tcgDec12": 0.71,
+   "url": "https://www.tcgplayer.com/product/42403",
+   "product": "Poliwag",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-11",
+   "use": true,
+   "tcgToday": 1.2,
+   "tcgDec12": 1.21,
+   "url": "https://www.tcgplayer.com/product/44442",
+   "product": "Omastar",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-18",
+   "use": false,
+   "tcgToday": 0.73,
+   "tcgDec12": 0.75,
+   "url": "https://www.tcgplayer.com/product/575328",
+   "product": "Warp Point",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-28",
+   "use": true,
+   "tcgToday": 1.07,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/575772",
+   "product": "Digger",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-11",
+   "use": false,
+   "tcgToday": 0.75,
+   "tcgDec12": 0.79,
+   "url": "https://www.tcgplayer.com/product/575327",
+   "product": "Trash Exchange",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-12",
+   "use": false,
+   "tcgToday": 0.75,
+   "tcgDec12": 0.79,
+   "url": "https://www.tcgplayer.com/product/575327",
+   "product": "Trash Exchange",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0478",
+   "use": true,
+   "tcgToday": 1.58,
+   "tcgDec12": 1.45,
+   "url": "https://www.tcgplayer.com/product/633020",
+   "product": "Emcee's Hype - 220/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0437",
+   "use": true,
+   "tcgToday": 1.56,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/684434",
+   "product": "Drapion - 097/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-01",
+   "use": false,
+   "tcgToday": 0.64,
+   "tcgDec12": 0.66,
+   "url": "https://www.tcgplayer.com/product/575303",
+   "product": "Blaine's Rhyhorn",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-041-04",
+   "use": false,
+   "tcgToday": 0.88,
+   "tcgDec12": 0.88,
+   "url": "https://www.tcgplayer.com/product/575788",
+   "product": "Hoppip",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0108",
+   "use": true,
+   "tcgToday": 1.17,
+   "tcgDec12": 0.97,
+   "url": "https://www.tcgplayer.com/product/44444",
+   "product": "Seadra",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-22",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.47,
+   "url": "https://www.tcgplayer.com/product/575326",
+   "product": "Transparent Walls",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-053-23",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.47,
+   "url": "https://www.tcgplayer.com/product/575326",
+   "product": "Transparent Walls",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-043-01",
+   "use": true,
+   "tcgToday": 0.97,
+   "tcgDec12": 0.97,
+   "url": "https://www.tcgplayer.com/product/575795",
+   "product": "Natu",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-063-13",
+   "use": true,
+   "tcgToday": 1.33,
+   "tcgDec12": 1.33,
+   "url": "https://www.tcgplayer.com/product/44437",
+   "product": "Golduck",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-058-16",
+   "use": true,
+   "tcgToday": 1.26,
+   "tcgDec12": 1.65,
+   "url": "https://www.tcgplayer.com/product/45138",
+   "product": "Exeggutor",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0417",
+   "use": true,
+   "tcgToday": 1.42,
+   "tcgDec12": 1.33,
+   "url": "https://www.tcgplayer.com/product/662156",
+   "product": "Empoleon ex - 114/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-05",
+   "use": true,
+   "tcgToday": 1.34,
+   "tcgDec12": 1.34,
+   "url": "https://www.tcgplayer.com/product/575870",
+   "product": "Skiploom",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-058-21",
+   "use": false,
+   "tcgToday": 0.52,
+   "tcgDec12": 0.48,
+   "url": "https://www.tcgplayer.com/product/45143",
+   "product": "Nidorina",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-054-05",
+   "use": true,
+   "tcgToday": 0.88,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/186005",
+   "product": "Charmander (Holo Common)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0142",
+   "use": true,
+   "tcgToday": 1.23,
+   "tcgDec12": 1.38,
+   "url": "https://www.tcgplayer.com/product/42375",
+   "product": "Kakuna",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0149",
+   "use": true,
+   "tcgToday": 1.23,
+   "tcgDec12": 1.38,
+   "url": "https://www.tcgplayer.com/product/42375",
+   "product": "Kakuna",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0548",
+   "use": true,
+   "tcgToday": 1.38,
+   "tcgDec12": 0.88,
+   "url": "https://www.tcgplayer.com/product/684424",
+   "product": "Probopass - 096/088",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-057-09",
+   "use": true,
+   "tcgToday": 1.29,
+   "tcgDec12": 1.39,
+   "url": "https://www.tcgplayer.com/product/45146",
+   "product": "Primeape",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-041-09",
+   "use": false,
+   "tcgToday": 0.71,
+   "tcgDec12": 0.75,
+   "url": "https://www.tcgplayer.com/product/575806",
+   "product": "Sudowoodo",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-044-09",
+   "use": false,
+   "tcgToday": 0.55,
+   "tcgDec12": 0.58,
+   "url": "https://www.tcgplayer.com/product/575808",
+   "product": "Super Rod",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0216",
+   "use": true,
+   "tcgToday": 1.25,
+   "tcgDec12": 1.17,
+   "url": "https://www.tcgplayer.com/product/42369",
+   "product": "Growlithe",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0217",
+   "use": true,
+   "tcgToday": 1.25,
+   "tcgDec12": 1.17,
+   "url": "https://www.tcgplayer.com/product/42369",
+   "product": "Growlithe",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-20",
+   "use": true,
+   "tcgToday": 1.43,
+   "tcgDec12": 1.47,
+   "url": "https://www.tcgplayer.com/product/186026",
+   "product": "Slaking",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0160",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45166",
+   "product": "Venonat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0161",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45166",
+   "product": "Venonat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0166",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45166",
+   "product": "Venonat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0167",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45166",
+   "product": "Venonat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0237",
+   "use": true,
+   "tcgToday": 1.83,
+   "tcgDec12": 1.95,
+   "url": "https://www.tcgplayer.com/product/42428",
+   "product": "Full Heal",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0246",
+   "use": true,
+   "tcgToday": 1.83,
+   "tcgDec12": 1.95,
+   "url": "https://www.tcgplayer.com/product/42428",
+   "product": "Full Heal",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-053-13",
+   "use": true,
+   "tcgToday": 1.67,
+   "tcgDec12": 1.67,
+   "url": "https://www.tcgplayer.com/product/575635",
+   "product": "Defender",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0414",
+   "use": true,
+   "tcgToday": 0.77,
+   "tcgDec12": 0.94,
+   "url": "https://www.tcgplayer.com/product/642274",
+   "product": "Whimsicott ex - 157/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0486",
+   "use": false,
+   "tcgToday": 0.82,
+   "tcgDec12": 0.68,
+   "url": "https://www.tcgplayer.com/product/676066",
+   "product": "Anthea & Concordia - 254/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0491",
+   "use": false,
+   "tcgToday": 0.82,
+   "tcgDec12": 0.68,
+   "url": "https://www.tcgplayer.com/product/676066",
+   "product": "Anthea & Concordia - 254/217",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0147",
+   "use": false,
+   "tcgToday": 0.63,
+   "tcgDec12": 0.69,
+   "url": "https://www.tcgplayer.com/product/44436",
+   "product": "Golbat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-049-08",
+   "use": false,
+   "tcgToday": 0.58,
+   "tcgDec12": 0.56,
+   "url": "https://www.tcgplayer.com/product/575301",
+   "product": "Blaine's Mankey",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-063-18",
+   "use": true,
+   "tcgToday": 1.42,
+   "tcgDec12": 1.14,
+   "url": "https://www.tcgplayer.com/product/42384",
+   "product": "Seel",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-049-01",
+   "use": true,
+   "tcgToday": 0.79,
+   "tcgDec12": 0.81,
+   "url": "https://www.tcgplayer.com/product/575306",
+   "product": "Giovanni's Machop",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-058-05",
+   "use": true,
+   "tcgToday": 0.91,
+   "tcgDec12": 1.06,
+   "url": "https://www.tcgplayer.com/product/44439",
+   "product": "Graveler",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0190",
+   "use": true,
+   "tcgToday": 0.85,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/44443",
+   "product": "Sandslash",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0495",
+   "use": true,
+   "tcgToday": 1.55,
+   "tcgDec12": 1.14,
+   "url": "https://www.tcgplayer.com/product/693560",
+   "product": "Watchog - 097/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0504",
+   "use": true,
+   "tcgToday": 1.55,
+   "tcgDec12": 1.14,
+   "url": "https://www.tcgplayer.com/product/693560",
+   "product": "Watchog - 097/086",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-065-09",
+   "use": false,
+   "tcgToday": 0.64,
+   "tcgDec12": 0.62,
+   "url": "https://www.tcgplayer.com/product/42430",
+   "product": "PlusPower",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-055-04",
+   "use": true,
+   "tcgToday": 1.18,
+   "tcgDec12": 1.06,
+   "url": "https://www.tcgplayer.com/product/42386",
+   "product": "Abra",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0118",
+   "use": false,
+   "tcgToday": 0.68,
+   "tcgDec12": 0.68,
+   "url": "https://www.tcgplayer.com/product/42409",
+   "product": "Starmie",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0159",
+   "use": true,
+   "tcgToday": 1.04,
+   "tcgDec12": 1.18,
+   "url": "https://www.tcgplayer.com/product/42398",
+   "product": "Metapod",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0168",
+   "use": true,
+   "tcgToday": 1.04,
+   "tcgDec12": 1.18,
+   "url": "https://www.tcgplayer.com/product/42398",
+   "product": "Metapod",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0364",
+   "use": false,
+   "tcgToday": 0.49,
+   "tcgDec12": 0.58,
+   "url": "https://www.tcgplayer.com/product/704788",
+   "product": "Mega Slowbro ex",
+   "finish": "Holofoil",
+   "why": "levels differ"
+  },
+  {
+   "id": "VINT-060-22",
+   "use": true,
+   "tcgToday": 1.47,
+   "tcgDec12": 1.59,
+   "url": "https://www.tcgplayer.com/product/44447",
+   "product": "Weezing",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0226",
+   "use": true,
+   "tcgToday": 0.85,
+   "tcgDec12": 0.96,
+   "url": "https://www.tcgplayer.com/product/45157",
+   "product": "Jigglypuff",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0232",
+   "use": true,
+   "tcgToday": 0.85,
+   "tcgDec12": 0.96,
+   "url": "https://www.tcgplayer.com/product/45157",
+   "product": "Jigglypuff",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-057-14",
+   "use": false,
+   "tcgToday": 0.44,
+   "tcgDec12": 0.4,
+   "url": "https://www.tcgplayer.com/product/45164",
+   "product": "Rhyhorn",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0241",
+   "use": false,
+   "tcgToday": 0.54,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/108645",
+   "product": "Pokedex",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0158",
+   "use": true,
+   "tcgToday": 0.64,
+   "tcgDec12": 0.72,
+   "url": "https://www.tcgplayer.com/product/45151",
+   "product": "Weepinbell",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0165",
+   "use": true,
+   "tcgToday": 0.64,
+   "tcgDec12": 0.72,
+   "url": "https://www.tcgplayer.com/product/45151",
+   "product": "Weepinbell",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0196",
+   "use": true,
+   "tcgToday": 1.74,
+   "tcgDec12": 1.8,
+   "url": "https://www.tcgplayer.com/product/45142",
+   "product": "Marowak",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0517",
+   "use": true,
+   "tcgToday": 0.95,
+   "tcgDec12": 1.13,
+   "url": "https://www.tcgplayer.com/product/683746",
+   "product": "Watchog - 095/083",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0501",
+   "use": true,
+   "tcgToday": 1.06,
+   "tcgDec12": 0.95,
+   "url": "https://www.tcgplayer.com/product/676075",
+   "product": "Team Rocket's Transceiver - 263/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0239",
+   "use": false,
+   "tcgToday": 0.5,
+   "tcgDec12": 0.53,
+   "url": "https://www.tcgplayer.com/product/42436",
+   "product": "Energy Removal",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0249",
+   "use": false,
+   "tcgToday": 0.5,
+   "tcgDec12": 0.53,
+   "url": "https://www.tcgplayer.com/product/42436",
+   "product": "Energy Removal",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0109",
+   "use": true,
+   "tcgToday": 0.79,
+   "tcgDec12": 1.1,
+   "url": "https://www.tcgplayer.com/product/44454",
+   "product": "Omanyte",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-056-18",
+   "use": true,
+   "tcgToday": 0.93,
+   "tcgDec12": 1.15,
+   "url": "https://www.tcgplayer.com/product/42376",
+   "product": "Machoke",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-050-15",
+   "use": true,
+   "tcgToday": 1.06,
+   "tcgDec12": 1.06,
+   "url": "https://www.tcgplayer.com/product/575321",
+   "product": "Sabrina's Mr. Mime",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-059-18",
+   "use": true,
+   "tcgToday": 0.73,
+   "tcgDec12": 0.98,
+   "url": "https://www.tcgplayer.com/product/45144",
+   "product": "Parasect",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0110",
+   "use": false,
+   "tcgToday": 0.39,
+   "tcgDec12": 0.4,
+   "url": "https://www.tcgplayer.com/product/44456",
+   "product": "Shellder",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0101",
+   "use": true,
+   "tcgToday": 1.71,
+   "tcgDec12": 1.9,
+   "url": "https://www.tcgplayer.com/product/44452",
+   "product": "Kabuto",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0188",
+   "use": true,
+   "tcgToday": 1.71,
+   "tcgDec12": 1.9,
+   "url": "https://www.tcgplayer.com/product/44452",
+   "product": "Kabuto",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0197",
+   "use": true,
+   "tcgToday": 1.71,
+   "tcgDec12": 1.9,
+   "url": "https://www.tcgplayer.com/product/44452",
+   "product": "Kabuto",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-061-16",
+   "use": true,
+   "tcgToday": 1.26,
+   "tcgDec12": 1.25,
+   "url": "https://www.tcgplayer.com/product/45137",
+   "product": "Dodrio",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0143",
+   "use": true,
+   "tcgToday": 0.9,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/42399",
+   "product": "Nidoran M",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0144",
+   "use": true,
+   "tcgToday": 0.9,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/42399",
+   "product": "Nidoran M",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0151",
+   "use": true,
+   "tcgToday": 0.9,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/42399",
+   "product": "Nidoran M",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0152",
+   "use": true,
+   "tcgToday": 0.9,
+   "tcgDec12": 1.07,
+   "url": "https://www.tcgplayer.com/product/42399",
+   "product": "Nidoran M",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0368",
+   "use": true,
+   "tcgToday": 0.69,
+   "tcgDec12": 0.6,
+   "url": "https://www.tcgplayer.com/product/654416",
+   "product": "Mega Lucario ex - 077/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0201",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0202",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0203",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0204",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0205",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0206",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0207",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0208",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0209",
+   "use": false,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/42442",
+   "product": "Fire Energy",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0128",
+   "use": true,
+   "tcgToday": 0.93,
+   "tcgDec12": 0.89,
+   "url": "https://www.tcgplayer.com/product/42394",
+   "product": "Gastly",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0145",
+   "use": false,
+   "tcgToday": 0.42,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45162",
+   "product": "Paras",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0150",
+   "use": false,
+   "tcgToday": 0.42,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/45162",
+   "product": "Paras",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0146",
+   "use": false,
+   "tcgToday": 0.53,
+   "tcgDec12": 0.49,
+   "url": "https://www.tcgplayer.com/product/44459",
+   "product": "Zubat",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0148",
+   "use": true,
+   "tcgToday": 1.33,
+   "tcgDec12": 1.14,
+   "url": "https://www.tcgplayer.com/product/42411",
+   "product": "Tangela",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-043-08",
+   "use": true,
+   "tcgToday": 1.58,
+   "tcgDec12": 1.59,
+   "url": "https://www.tcgplayer.com/product/575800",
+   "product": "Sentret",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0489",
+   "use": true,
+   "tcgToday": 0.87,
+   "tcgDec12": 0.79,
+   "url": "https://www.tcgplayer.com/product/654510",
+   "product": "Mega Signal - 171/132",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0253",
+   "use": false,
+   "tcgToday": 0.36,
+   "tcgDec12": 0.32,
+   "url": "https://www.tcgplayer.com/product/44462",
+   "product": "Gambler",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0254",
+   "use": false,
+   "tcgToday": 0.36,
+   "tcgDec12": 0.32,
+   "url": "https://www.tcgplayer.com/product/44462",
+   "product": "Gambler",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0046",
+   "use": true,
+   "tcgToday": 0.97,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/42407",
+   "product": "Sandshrew",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0189",
+   "use": true,
+   "tcgToday": 0.97,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/42407",
+   "product": "Sandshrew",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0238",
+   "use": false,
+   "tcgToday": 0.32,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42439",
+   "product": "Switch",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0245",
+   "use": false,
+   "tcgToday": 0.32,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42439",
+   "product": "Switch",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0394",
+   "use": true,
+   "tcgToday": 1.04,
+   "tcgDec12": 0.92,
+   "url": "https://www.tcgplayer.com/product/633010",
+   "product": "Cetitan ex - 210/182",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0490",
+   "use": true,
+   "tcgToday": 0.71,
+   "tcgDec12": 0.63,
+   "url": "https://www.tcgplayer.com/product/676070",
+   "product": "Cheren",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0172",
+   "use": true,
+   "tcgToday": 0.45,
+   "tcgDec12": 0.46,
+   "url": "https://www.tcgplayer.com/product/45161",
+   "product": "Oddish",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0126",
+   "use": true,
+   "tcgToday": 0.68,
+   "tcgDec12": 0.64,
+   "url": "https://www.tcgplayer.com/product/44457",
+   "product": "Slowpoke",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0395",
+   "use": true,
+   "tcgToday": 1.11,
+   "tcgDec12": 1.14,
+   "url": "https://www.tcgplayer.com/product/662221",
+   "product": "Rotom ex - 111/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-045-02",
+   "use": true,
+   "tcgToday": 0.56,
+   "tcgDec12": 0.57,
+   "url": "https://www.tcgplayer.com/product/575779",
+   "product": "Berry",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0125",
+   "use": true,
+   "tcgToday": 0.81,
+   "tcgDec12": 0.73,
+   "url": "https://www.tcgplayer.com/product/42392",
+   "product": "Drowzee",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-16",
+   "use": true,
+   "tcgToday": 1.14,
+   "tcgDec12": 1.09,
+   "url": "https://www.tcgplayer.com/product/186003",
+   "product": "Ludicolo",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-08",
+   "use": true,
+   "tcgToday": 0.78,
+   "tcgDec12": 0.86,
+   "url": "https://www.tcgplayer.com/product/186012",
+   "product": "Magikarp (Holo Common)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0079",
+   "use": true,
+   "tcgToday": 1.49,
+   "tcgDec12": 1.21,
+   "url": "https://www.tcgplayer.com/product/42391",
+   "product": "Doduo",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0131",
+   "use": true,
+   "tcgToday": 0.45,
+   "tcgDec12": 0.5,
+   "url": "https://www.tcgplayer.com/product/42348",
+   "product": "Lightning Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0132",
+   "use": true,
+   "tcgToday": 0.45,
+   "tcgDec12": 0.5,
+   "url": "https://www.tcgplayer.com/product/42348",
+   "product": "Lightning Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0236",
+   "use": false,
+   "tcgToday": 0.31,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42438",
+   "product": "Potion",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0247",
+   "use": false,
+   "tcgToday": 0.31,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42438",
+   "product": "Potion",
+   "finish": "Normal",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0233",
+   "use": false,
+   "tcgToday": 0.3,
+   "tcgDec12": 0.3,
+   "url": "https://www.tcgplayer.com/product/44464",
+   "product": "Mysterious Fossil",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0244",
+   "use": false,
+   "tcgToday": 0.3,
+   "tcgDec12": 0.3,
+   "url": "https://www.tcgplayer.com/product/44464",
+   "product": "Mysterious Fossil",
+   "finish": "Unlimited",
+   "why": "levels differ"
+  },
+  {
+   "id": "RAW-0116",
+   "use": true,
+   "tcgToday": 0.73,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/42410",
+   "product": "Staryu",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0117",
+   "use": true,
+   "tcgToday": 0.73,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/42410",
+   "product": "Staryu",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0140",
+   "use": true,
+   "tcgToday": 0.71,
+   "tcgDec12": 0.56,
+   "url": "https://www.tcgplayer.com/product/42414",
+   "product": "Weedle",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0141",
+   "use": true,
+   "tcgToday": 0.71,
+   "tcgDec12": 0.56,
+   "url": "https://www.tcgplayer.com/product/42414",
+   "product": "Weedle",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0234",
+   "use": true,
+   "tcgToday": 0.39,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42437",
+   "product": "Gust of Wind",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0243",
+   "use": true,
+   "tcgToday": 0.39,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42437",
+   "product": "Gust of Wind",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0194",
+   "use": true,
+   "tcgToday": 0.44,
+   "tcgDec12": 0.38,
+   "url": "https://www.tcgplayer.com/product/45158",
+   "product": "Mankey",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0200",
+   "use": true,
+   "tcgToday": 0.44,
+   "tcgDec12": 0.38,
+   "url": "https://www.tcgplayer.com/product/45158",
+   "product": "Mankey",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-064-18",
+   "use": true,
+   "tcgToday": 1.02,
+   "tcgDec12": 0.94,
+   "url": "https://www.tcgplayer.com/product/44460",
+   "product": "Mr. Fuji",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0526",
+   "use": true,
+   "tcgToday": 0.61,
+   "tcgDec12": 0.69,
+   "url": "https://www.tcgplayer.com/product/692118",
+   "product": "Mega Feraligatr ex - 036",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-064-09",
+   "use": true,
+   "tcgToday": 0.78,
+   "tcgDec12": 0.93,
+   "url": "https://www.tcgplayer.com/product/44440",
+   "product": "Kingler",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-058-20",
+   "use": true,
+   "tcgToday": 0.38,
+   "tcgDec12": 0.36,
+   "url": "https://www.tcgplayer.com/product/45160",
+   "product": "Nidoran F",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0225",
+   "use": true,
+   "tcgToday": 0.33,
+   "tcgDec12": 0.34,
+   "url": "https://www.tcgplayer.com/product/44461",
+   "product": "Energy Search",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0235",
+   "use": true,
+   "tcgToday": 0.33,
+   "tcgDec12": 0.34,
+   "url": "https://www.tcgplayer.com/product/44461",
+   "product": "Energy Search",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0242",
+   "use": true,
+   "tcgToday": 0.33,
+   "tcgDec12": 0.34,
+   "url": "https://www.tcgplayer.com/product/44461",
+   "product": "Energy Search",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-061-06",
+   "use": true,
+   "tcgToday": 1.39,
+   "tcgDec12": 1.32,
+   "url": "https://www.tcgplayer.com/product/45150",
+   "product": "Tauros",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0527",
+   "use": true,
+   "tcgToday": 0.49,
+   "tcgDec12": 0.51,
+   "url": "https://www.tcgplayer.com/product/692119",
+   "product": "Mega Emboar ex - 035",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0218",
+   "use": true,
+   "tcgToday": 0.89,
+   "tcgDec12": 1.24,
+   "url": "https://www.tcgplayer.com/product/42405",
+   "product": "Ponyta",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0222",
+   "use": true,
+   "tcgToday": 0.89,
+   "tcgDec12": 1.24,
+   "url": "https://www.tcgplayer.com/product/42405",
+   "product": "Ponyta",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0173",
+   "use": true,
+   "tcgToday": 0.44,
+   "tcgDec12": 0.36,
+   "url": "https://www.tcgplayer.com/product/45155",
+   "product": "Exeggcute",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-061-04",
+   "use": true,
+   "tcgToday": 0.63,
+   "tcgDec12": 0.57,
+   "url": "https://www.tcgplayer.com/product/42397",
+   "product": "Magnemite",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0214",
+   "use": true,
+   "tcgToday": 0.91,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/42413",
+   "product": "Vulpix",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0215",
+   "use": true,
+   "tcgToday": 0.91,
+   "tcgDec12": 0.85,
+   "url": "https://www.tcgplayer.com/product/42413",
+   "product": "Vulpix",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0251",
+   "use": true,
+   "tcgToday": 0.34,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/42434",
+   "product": "Super Potion",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-044-02",
+   "use": true,
+   "tcgToday": 1.19,
+   "tcgDec12": 1.24,
+   "url": "https://www.tcgplayer.com/product/575804",
+   "product": "Spinarak",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0113",
+   "use": true,
+   "tcgToday": 0.53,
+   "tcgDec12": 0.46,
+   "url": "https://www.tcgplayer.com/product/44453",
+   "product": "Krabby",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0224",
+   "use": true,
+   "tcgToday": 0.77,
+   "tcgDec12": 1.01,
+   "url": "https://www.tcgplayer.com/product/45159",
+   "product": "Meowth",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0064",
+   "use": true,
+   "tcgToday": 0.78,
+   "tcgDec12": 0.77,
+   "url": "https://www.tcgplayer.com/product/42406",
+   "product": "Rattata",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0107",
+   "use": true,
+   "tcgToday": 0.47,
+   "tcgDec12": 0.43,
+   "url": "https://www.tcgplayer.com/product/44451",
+   "product": "Horsea",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-052-17",
+   "use": true,
+   "tcgToday": 0.66,
+   "tcgDec12": 0.72,
+   "url": "https://www.tcgplayer.com/product/575721",
+   "product": "Ekans",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0104",
+   "use": true,
+   "tcgToday": 0.42,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42350",
+   "product": "Water Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0105",
+   "use": true,
+   "tcgToday": 0.42,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42350",
+   "product": "Water Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0106",
+   "use": true,
+   "tcgToday": 0.42,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42350",
+   "product": "Water Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0129",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0130",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0134",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0136",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0137",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0138",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0139",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42443",
+   "product": "Grass Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0250",
+   "use": true,
+   "tcgToday": 0.54,
+   "tcgDec12": 0.55,
+   "url": "https://www.tcgplayer.com/product/42427",
+   "product": "Energy Retrieval",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0120",
+   "use": true,
+   "tcgToday": 0.45,
+   "tcgDec12": 0.45,
+   "url": "https://www.tcgplayer.com/product/44458",
+   "product": "Tentacool",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0191",
+   "use": true,
+   "tcgToday": 0.49,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/44449",
+   "product": "Geodude",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0192",
+   "use": true,
+   "tcgToday": 0.49,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/44449",
+   "product": "Geodude",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0198",
+   "use": true,
+   "tcgToday": 0.49,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/44449",
+   "product": "Geodude",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0354",
+   "use": true,
+   "tcgToday": 0.26,
+   "tcgDec12": 0.32,
+   "url": "https://www.tcgplayer.com/product/250318",
+   "product": "Professor's Research [Professor Oak]",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0353",
+   "use": true,
+   "tcgToday": 0.48,
+   "tcgDec12": 0.56,
+   "url": "https://www.tcgplayer.com/product/704812",
+   "product": "Morpeko ex - 055/084",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0193",
+   "use": true,
+   "tcgToday": 0.58,
+   "tcgDec12": 0.42,
+   "url": "https://www.tcgplayer.com/product/42396",
+   "product": "Machop",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0240",
+   "use": true,
+   "tcgToday": 0.38,
+   "tcgDec12": 0.37,
+   "url": "https://www.tcgplayer.com/product/42435",
+   "product": "Bill",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0248",
+   "use": true,
+   "tcgToday": 0.38,
+   "tcgDec12": 0.37,
+   "url": "https://www.tcgplayer.com/product/42435",
+   "product": "Bill",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0525",
+   "use": true,
+   "tcgToday": 0.73,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/676064",
+   "product": "Stunfisk ex - 252/217",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0162",
+   "use": true,
+   "tcgToday": 0.5,
+   "tcgDec12": 0.53,
+   "url": "https://www.tcgplayer.com/product/44450",
+   "product": "Grimer",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0378",
+   "use": true,
+   "tcgToday": 0.67,
+   "tcgDec12": 0.75,
+   "url": "https://www.tcgplayer.com/product/662218",
+   "product": "Punk Helmet - 121/094",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0153",
+   "use": true,
+   "tcgToday": 0.59,
+   "tcgDec12": 0.42,
+   "url": "https://www.tcgplayer.com/product/44448",
+   "product": "Ekans",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0154",
+   "use": true,
+   "tcgToday": 0.59,
+   "tcgDec12": 0.42,
+   "url": "https://www.tcgplayer.com/product/44448",
+   "product": "Ekans",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0163",
+   "use": true,
+   "tcgToday": 0.59,
+   "tcgDec12": 0.42,
+   "url": "https://www.tcgplayer.com/product/44448",
+   "product": "Ekans",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0164",
+   "use": true,
+   "tcgToday": 0.59,
+   "tcgDec12": 0.42,
+   "url": "https://www.tcgplayer.com/product/44448",
+   "product": "Ekans",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0122",
+   "use": true,
+   "tcgToday": 0.54,
+   "tcgDec12": 0.58,
+   "url": "https://www.tcgplayer.com/product/42349",
+   "product": "Psychic Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0123",
+   "use": true,
+   "tcgToday": 0.54,
+   "tcgDec12": 0.58,
+   "url": "https://www.tcgplayer.com/product/42349",
+   "product": "Psychic Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0124",
+   "use": true,
+   "tcgToday": 0.54,
+   "tcgDec12": 0.58,
+   "url": "https://www.tcgplayer.com/product/42349",
+   "product": "Psychic Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0362",
+   "use": true,
+   "tcgToday": 1.07,
+   "tcgDec12": 0.73,
+   "url": "https://www.tcgplayer.com/product/550185",
+   "product": "Bloodmoon Ursaluna ex - 141/167",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0480",
+   "use": true,
+   "tcgToday": 0.62,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/623608",
+   "product": "Ruffian - 181/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0487",
+   "use": true,
+   "tcgToday": 0.62,
+   "tcgDec12": 0.61,
+   "url": "https://www.tcgplayer.com/product/623608",
+   "product": "Ruffian - 181/159",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0255",
+   "use": true,
+   "tcgToday": 0.38,
+   "tcgDec12": 0.35,
+   "url": "https://www.tcgplayer.com/product/44463",
+   "product": "Recycle",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0174",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0175",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0176",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0177",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0179",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0180",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0181",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0182",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0183",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0184",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0185",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0186",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0187",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.39,
+   "url": "https://www.tcgplayer.com/product/42441",
+   "product": "Fighting Energy",
+   "finish": "Normal",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0156",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.44,
+   "url": "https://www.tcgplayer.com/product/45152",
+   "product": "Bellsprout",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0157",
+   "use": true,
+   "tcgToday": 0.43,
+   "tcgDec12": 0.44,
+   "url": "https://www.tcgplayer.com/product/45152",
+   "product": "Bellsprout",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-059-07",
+   "use": true,
+   "tcgToday": 0.87,
+   "tcgDec12": 0.73,
+   "url": "https://www.tcgplayer.com/product/45140",
+   "product": "Gloom",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-11",
+   "use": true,
+   "tcgToday": 0.37,
+   "tcgDec12": 0.38,
+   "url": "https://www.tcgplayer.com/product/186023",
+   "product": "Snubbull (Holo Common)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-065-07",
+   "use": true,
+   "tcgToday": 0.29,
+   "tcgDec12": 0.29,
+   "url": "https://www.tcgplayer.com/product/45167",
+   "product": "Poke Ball",
+   "finish": "Unlimited",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0357",
+   "use": true,
+   "tcgToday": 0.27,
+   "tcgDec12": 0.26,
+   "url": "https://www.tcgplayer.com/product/250297",
+   "product": "Cosmoem",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "RAW-0358",
+   "use": true,
+   "tcgToday": 0.28,
+   "tcgDec12": 0.25,
+   "url": "https://www.tcgplayer.com/product/250310",
+   "product": "Xerneas",
+   "finish": "Holofoil",
+   "why": "agreed"
+  },
+  {
+   "id": "VINT-054-09",
+   "use": true,
+   "tcgToday": 0.25,
+   "tcgDec12": 0.25,
+   "url": "https://www.tcgplayer.com/product/186004",
+   "product": "Morelull (Holo Common)",
+   "finish": "Holofoil",
+   "why": "agreed"
+  }
+ ]
+}

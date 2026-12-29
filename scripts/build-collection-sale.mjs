@@ -241,11 +241,14 @@ ${MENU}
       <div class="cs-how">
         <h2>How the prices work</h2>
         <ul>
-          <li><b>Market value</b> is what the item sells for right now: the PriceCharting or TCGplayer market price
-            for that exact card, edition, language and grade. It is a reference point for your offer, not an asking price.</li>
-          <li><b>Re-checked</b> means the price was looked up again for that exact item on ${esc(fd(S.built))}:
-            ${S.checked.toLocaleString()} of the ${S.items.toLocaleString()} items, every card, slab and sealed product, one by one.
-            <b>Estimate</b> marks the other ${(S.items - S.checked).toLocaleString()}, where the exact printing, finish or set
+          <li><b>Market value</b> is the PriceCharting or TCGplayer market price for that exact card, edition, language
+            and grade, or the median of recent sales. It is a reference point for your offer, not an asking price.</li>
+          <li><b>Updated ${esc(fd(S.updated))}.</b> ${S.repriced.toLocaleString()} items carry the TCGplayer market price from that
+            day, including most of the sealed product. The rest keep the value looked up on ${esc(fd(S.built))}: graded slabs,
+            items TCGplayer does not price, and cards where it runs well away from the earlier value or recent sales. The date is on every item.</li>
+          <li><b>TCGplayer now</b> is its market price on ${esc(fd(S.updated))}, shown next to the older values so you can compare.
+            On older cards it often runs higher than recent eBay sales, so those cards keep the lower value.</li>
+          <li><b>Estimate</b> marks ${(S.items - S.checked).toLocaleString()} items where the exact printing, finish or set
             could not be confirmed from the photos. Those are priced at the most likely version, usually the cheaper one,
             and the pricing note on each says what would change it.</li>
           <li><b>See source</b> opens the page the price was read from. <b>Sold comps</b> are real completed sales of the

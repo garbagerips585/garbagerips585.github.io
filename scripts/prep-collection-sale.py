@@ -347,6 +347,26 @@ if os.path.exists(_mf):
             if "unit" in mfix:
                 it["status"], it["checked"] = "checked", CHECKED
 
+# 5. The newest TCGplayer read (reprice-<date>.json; its _readme has the rule).
+UPDATED, n_reprice = CHECKED, 0
+for _rf in sorted(glob.glob(os.path.join(VDIR, "reprice-*.json"))):
+    _rp = json.load(open(_rf))
+    UPDATED, n_reprice = _rp["date"], 0
+    _by = {it["id"]: it for it in items}
+    for row in _rp["rows"]:
+        it = _by.get(row["id"])
+        if not it:
+            continue
+        it["tcg"], it["tcgNow"], it["tcgNowD"] = row["url"], row["tcgToday"], UPDATED
+        if row["use"]:
+            it["unit"], it["basis"] = row["tcgToday"], "TCGplayer market price"
+            it["src"], it["srcName"] = row["url"], "TCGplayer"
+            it["status"], it["checked"] = "checked", UPDATED
+            # A note that explains the older figure no longer describes this one.
+            if "$" in it["note"] or re.search(r"guide|median|PriceCharting", it["note"], re.I):
+                it["note"] = ""
+            n_reprice += 1
+
 for it in items:
     it["total"] = round((it["unit"] or 0) * it["qty"], 2)
 
@@ -366,6 +386,9 @@ summary = {
     "byCat": {k: {"units": v[0], "value": round(v[1], 2)} for k, v in sorted(by_cat.items(), key=lambda t: -t[1][1])},
     "workbookTotal": round(sum((num(m["Total value USD"]) or 0) for m in master), 2),
     "built": CHECKED,
+    "updated": UPDATED,
+    "repriced": n_reprice,
+    "withTcg": sum(1 for x in items if x.get("tcgNow")),
 }
 os.makedirs(OUT, exist_ok=True)
 json.dump({"summary": summary, "items": items}, open(os.path.join(OUT, "items.json"), "w"),
@@ -467,7 +490,8 @@ def setup(ws, color=PAGE):
     ws.sheet_properties.tabColor = color
 
 
-asof = datetime.date.fromisoformat(CHECKED).strftime('%B %-d, %Y')
+asof = datetime.date.fromisoformat(UPDATED).strftime('%B %-d, %Y')
+first = datetime.date.fromisoformat(CHECKED).strftime('%B %-d, %Y')
 PAGE_URL = "https://garbagerips.com/collection-sale.html"
 EMAIL = json.load(open(os.path.join(OUT, "config.json"))).get("email", "")
 
@@ -490,7 +514,7 @@ s["C2"].font = Font(name="Arial Black", size=22, color=INK)
 s["C2"].alignment = Alignment(vertical="bottom")
 s["C3"] = "PERSONAL COLLECTION"
 s["C3"].font = Font(name="Arial Black", size=16, color=PINK_S)
-s["C5"] = f"Vendor catalog. Prices as of {asof}."
+s["C5"] = f"Vendor catalog. Prices updated {asof}."
 s["C5"].font = Font(name=F, size=10, color=INK2)
 s["C6"] = f"{len(items)} items: raw cards, graded slabs and sealed product. Rochester, NY."
 s["C6"].font = Font(name=F, size=10, color=INK2)
@@ -578,7 +602,8 @@ r += 3
 s.cell(row=r, column=2, value="HOW TO READ THIS FILE").font = Font(name="Arial Black", size=12, color=INK)
 notes = [
     ("Catalog", "One row per item with its front and back photo. Use the filter arrows in the header row to sort or filter by value, category, set, language, grade or price status."),
-    ("Price status", f"\"Re-checked\" means the price was looked up again for that exact card, edition, language and grade on {asof}. \"Estimate\" marks the few items whose exact printing, finish or set could not be confirmed from photos; the Pricing note says what would change it."),
+    ("Price status", f"\"Re-checked\" means the price was looked up for that exact card, edition, language and grade. The Price date column says when: {n_reprice} items carry the TCGplayer market price from {asof}, and the rest keep their {first} value. \"Estimate\" marks the few items whose exact printing, finish or set could not be confirmed from the photos; they are priced at the most likely version, and the pricing note says what would change it."),
+    ("TCGplayer market", f"What TCGplayer listed as the market price on {asof}. On older cards it often runs higher than recent eBay sales, so those cards keep the lower {first} value and this column is there to compare."),
     ("Price source", "The page the market value was read from. Click it to check the number yourself."),
     ("Sold comps", "Real completed sales of the same item. Last sold, low, median and high come from them. Every sale is on the Sold Comps tab with its link."),
     ("Market value", "A reference point for negotiation, not an asking price."),
@@ -610,20 +635,20 @@ c_ = x.create_sheet("Catalog")
 setup(c_, PAGE)
 cols = ["ID", "Front photo", "Back photo", "Category", "Item", "Set", "Card #", "Year", "Language",
         "Variant / edition", "Condition / grade", "Qty", "Unit value", "Market value (total)", "Price status",
-        "Price basis", "Price source", "Sold comps", "Last sold", "Last sold date", "Low", "Median", "High",
-        "PriceCharting", "TCGplayer", "eBay sold search", "Cert #", "Pricing note", "Sealed contents"]
-widths = [13, 20, 20, 13, 30, 28, 10, 7, 10, 30, 18, 6, 12, 14, 12, 26, 16, 9, 11, 12, 10, 10, 10, 15, 13, 15, 13, 55, 55]
+        "Price basis", "Price date", "Price source", "Sold comps", "Last sold", "Last sold date", "Low", "Median", "High",
+        "PriceCharting", f"TCGplayer market, {datetime.date.fromisoformat(UPDATED).strftime('%b %-d')}", "TCGplayer", "eBay sold search", "Cert #", "Pricing note", "Sealed contents"]
+widths = [13, 20, 20, 13, 30, 28, 10, 7, 10, 30, 18, 6, 12, 14, 12, 26, 12, 16, 9, 11, 12, 10, 10, 10, 15, 13, 13, 15, 13, 55, 55]
 header(c_, 1, cols, widths)
 CW, RH = col_px(20), 147   # photo column px, row px (110 pt), as in the master
-WRAP = {5, 6, 10, 11, 16, 28, 29}
+WRAP = {5, 6, 10, 11, 16, 30, 31}
 for n_, it in enumerate(items):
     r = n_ + 2
     c_.row_dimensions[r].height = 110
     vals = [it["id"], None, None, it["cat"], it["name"], it["set"], it["no"], it["year"], it["lang"], it["variant"],
             it["grade"] or it["cond"], it["qty"], it["unit"], it["total"],
-            "Re-checked" if it["status"] == "checked" else "Estimate", it["basis"], None,
+            "Re-checked" if it["status"] == "checked" else "Estimate", it["basis"], it["checked"], None,
             it["nComps"] or None, it["last"]["p"] if it["last"] else None, it["last"]["d"] if it["last"] else None,
-            it["lo"], it["med"], it["hi"], None, None, None, None, it["note"],
+            it["lo"], it["med"], it["hi"], None, it.get("tcgNow"), None, None, None, it["note"],
             (it["contents"]["what"] + (" Released " + it["contents"]["released"] + "." if it["contents"]["released"] else "")) if it["contents"] else None]
     for col, v in enumerate(vals, 1):
         cell = c_.cell(row=r, column=col, value=v)
@@ -634,25 +659,25 @@ for n_, it in enumerate(items):
                                    horizontal="center" if widths[col - 1] <= 12 and col not in WRAP else None)
     c_.cell(row=r, column=1).font = Font(name=F, size=10, bold=True, color=INK)
     c_.cell(row=r, column=5).font = Font(name=F, size=11, bold=True, color=INK)
-    for col in (13, 19, 21, 22, 23):
+    for col in (13, 20, 22, 23, 24, 26):
         c_.cell(row=r, column=col).number_format = MONEY
     c_.cell(row=r, column=14).number_format = MONEY
     c_.cell(row=r, column=14).font = PRICE
     if it["status"] != "checked":
         c_.cell(row=r, column=15).font = Font(name=F, size=10, bold=True, color=PINK_S)
-    for col in (16, 28, 29):
+    for col in (16, 17, 30, 31):
         c_.cell(row=r, column=col).font = DIM
-    link(c_.cell(row=r, column=17), it["src"], it["srcName"] or "Source")
-    link(c_.cell(row=r, column=24), it["pc"], "PriceCharting")
-    link(c_.cell(row=r, column=25), it["tcg"], "TCGplayer")
-    link(c_.cell(row=r, column=26), it["ebaySearch"], "eBay sold")
+    link(c_.cell(row=r, column=18), it["src"], it["srcName"] or "Source")
+    link(c_.cell(row=r, column=25), it["pc"], "PriceCharting")
+    link(c_.cell(row=r, column=27), it["tcg"], "TCGplayer")
+    link(c_.cell(row=r, column=28), it["ebaySearch"], "eBay sold")
     if it["cert"]:
         cu = ("https://www.psacard.com/cert/" + it["cert"]) if it["grade"].startswith("PSA") else \
              ("https://www.cgccards.com/certlookup/" + it["cert"] + "/") if it["grade"].startswith("CGC") else None
         if cu:
-            link(c_.cell(row=r, column=27), cu, it["cert"])
+            link(c_.cell(row=r, column=29), cu, it["cert"])
         else:
-            c_.cell(row=r, column=27, value=it["cert"])
+            c_.cell(row=r, column=29, value=it["cert"])
     for side, col in (("front", 2), ("back", 3)):
         shot = SHOTS.get(it["id"], {}).get(side)
         if shot:
@@ -717,4 +742,4 @@ e_.freeze_panes = "A2"
 x.save(os.path.join(OUT, "Garbage-Rips-585-Collection.xlsx"))
 print(f"items {len(items)}  total ${total:,.2f} (workbook ${summary['workbookTotal']:,.2f})  "
       f"re-checked {summary['checked']} (${summary['checkedValue']:,.2f})  with comps {summary['withComps']}  "
-      f"comps {summary['comps']}  median-priced {n_median}  dup-aligned {n_dupfix}  audit fixes {n_audit}  dropped wrong links {len(wrong_link)}  shared TCGplayer links dropped {len(shared_tcg)}")
+      f"comps {summary['comps']}  repriced {n_reprice} on {UPDATED}  median-priced {n_median}  dup-aligned {n_dupfix}  audit fixes {n_audit}  dropped wrong links {len(wrong_link)}  shared TCGplayer links dropped {len(shared_tcg)}")
