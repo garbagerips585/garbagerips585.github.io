@@ -1,13 +1,32 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 376498,
-    "subscribers": 479,
-    "videos": 449,
-    "readAt": "2026-12-28"
+    "views": 377718,
+    "subscribers": 480,
+    "videos": 450,
+    "readAt": "2026-12-29"
   },
-  "syncedAt": "2026-12-28",
+  "syncedAt": "2026-12-29",
   "videos": [
+    {
+      "id": "o6ZfGCp0g9E",
+      "title": "This Connecting Art Saved Delta Reign Bundle Pack #3!",
+      "path": "rip/this-connecting-art-saved-delta-reign-bundle-pack-3-o6ZfGCp0g9E.html",
+      "published": "2026-12-29",
+      "publishedAt": "2026-12-29T11:37:29Z",
+      "duration": 24,
+      "views": 201,
+      "vertical": true,
+      "short": true,
+      "sets": [
+        "delta-reign"
+      ],
+      "products": [
+        "bundle"
+      ],
+      "pulls": [],
+      "label": "Delta Reign Booster Bundle"
+    },
     {
       "id": "lTycdO3gfR0",
       "title": "I Only Pulled HALF of This Classic LEGEND Card?!",
@@ -15,7 +34,7 @@
       "published": "2026-12-28",
       "publishedAt": "2026-12-28T14:34:10Z",
       "duration": 30,
-      "views": 913,
+      "views": 1003,
       "vertical": true,
       "short": true,
       "sets": [
@@ -34,7 +53,7 @@
       "published": "2026-12-27",
       "publishedAt": "2026-12-27T16:54:28Z",
       "duration": 21,
-      "views": 839,
+      "views": 1001,
       "vertical": true,
       "short": true,
       "sets": [
@@ -53,7 +72,7 @@
       "published": "2026-12-26",
       "publishedAt": "2026-12-26T19:07:23Z",
       "duration": 26,
-      "views": 1096,
+      "views": 1099,
       "vertical": true,
       "short": true,
       "sets": [
@@ -78,7 +97,7 @@
       "published": "2026-12-25",
       "publishedAt": "2026-12-25T12:34:21Z",
       "duration": 23,
-      "views": 13,
+      "views": 18,
       "vertical": true,
       "short": true,
       "sets": [
@@ -103,7 +122,7 @@
       "published": "2026-12-24",
       "publishedAt": "2026-12-24T19:05:06Z",
       "duration": 22,
-      "views": 999,
+      "views": 1006,
       "vertical": true,
       "short": true,
       "sets": [
@@ -126,7 +145,7 @@
       "published": "2026-12-23",
       "publishedAt": "2026-12-23T12:22:15Z",
       "duration": 20,
-      "views": 1047,
+      "views": 1056,
       "vertical": true,
       "short": true,
       "sets": [
@@ -558,7 +577,7 @@
       "published": "2026-12-05",
       "publishedAt": "2026-12-05T12:28:23Z",
       "duration": 22,
-      "views": 1051,
+      "views": 1055,
       "vertical": true,
       "short": true,
       "sets": [
@@ -896,7 +915,7 @@
       "published": "2026-11-21",
       "publishedAt": "2026-11-21T13:45:29Z",
       "duration": 27,
-      "views": 1148,
+      "views": 1150,
       "vertical": true,
       "short": true,
       "sets": [
@@ -992,7 +1011,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 1024,
+      "views": 1027,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1184,7 +1203,7 @@
       "published": "2026-11-09",
       "publishedAt": "2026-11-09T11:04:25Z",
       "duration": 28,
-      "views": 1073,
+      "views": 1074,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3040,7 +3059,7 @@
       "published": "2026-08-26",
       "publishedAt": "2026-08-26T12:28:00Z",
       "duration": 20,
-      "views": 1239,
+      "views": 1240,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3915,7 +3934,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1096,
+      "views": 1104,
       "vertical": true,
       "short": true,
       "sets": [
@@ -6547,7 +6566,7 @@
       "published": "2026-06-21",
       "publishedAt": "2026-06-21T11:20:39Z",
       "duration": 21,
-      "views": 1488,
+      "views": 1489,
       "vertical": true,
       "short": true,
       "sets": [
@@ -7043,7 +7062,7 @@
       "published": "2026-06-14",
       "publishedAt": "2026-06-14T11:26:11Z",
       "duration": 17,
-      "views": 887,
+      "views": 889,
       "vertical": true,
       "short": true,
       "sets": [
@@ -10061,7 +10080,7 @@
       "published": "2026-05-02",
       "publishedAt": "2026-05-02T23:53:01Z",
       "duration": 19,
-      "views": 691,
+      "views": 692,
       "vertical": true,
       "short": true,
       "sets": [

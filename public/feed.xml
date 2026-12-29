@@ -5,13 +5,22 @@
   <id>https://garbagerips.com/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://garbagerips.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://garbagerips.com/videos.html"/>
-  <updated>2026-12-28T14:34:10Z</updated>
+  <updated>2026-12-29T11:37:29Z</updated>
   <author>
     <name>Garbage Rips 585</name>
     <uri>https://garbagerips.com/</uri>
   </author>
   <icon>https://garbagerips.com/favicon-32.png</icon>
   <logo>https://garbagerips.com/assets/og-image.jpg</logo>
+  <entry>
+    <title>This Connecting Art Saved Delta Reign Bundle Pack #3!</title>
+    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/this-connecting-art-saved-delta-reign-bundle-pack-3-o6ZfGCp0g9E.html"/>
+    <id>https://garbagerips.com/rip/this-connecting-art-saved-delta-reign-bundle-pack-3-o6ZfGCp0g9E.html</id>
+    <published>2026-12-29T11:37:29Z</published>
+    <updated>2026-12-29T11:37:29Z</updated>
+    <summary>Back in the bulk bin on pack three! 🗑️🎨 Continuing through the Pokémon Delta Reign Booster Bundle on Pack #3 straight to Rochester, NY!</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
+  </entry>
   <entry>
     <title>I Only Pulled HALF of This Classic LEGEND Card?!</title>
     <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/i-only-pulled-half-of-this-classic-legend-card-lTycdO3gfR0.html"/>
@@ -272,14 +281,5 @@
     <updated>2026-11-30T11:54:31Z</updated>
     <summary>Back to feeding the bin on pack two! 🗑️💀 Moving along with the Pokémon 30th Celebration Sylveon ex Box on Pack #2 straight to Rochester, NY!</summary>
     <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-30th-celebration.jpg?v=2"/>
-  </entry>
-  <entry>
-    <title>Final Pack Struck Out: Cool Connecting Art Saves the Day! 🎨👀</title>
-    <link rel="alternate" type="text/html" href="https://garbagerips.com/rip/final-pack-struck-out-cool-connecting-art-saves-the-day-Gd6UpGZk1_o.html"/>
-    <id>https://garbagerips.com/rip/final-pack-struck-out-cool-connecting-art-saves-the-day-Gd6UpGZk1_o.html</id>
-    <published>2026-11-29T11:52:06Z</published>
-    <updated>2026-11-29T11:52:06Z</updated>
-    <summary>Closing out the box on pack nine! 🗑️🎨 Wrapping up the brand-new Pokémon Delta Reign Elite Trainer Box with the final pack straight to Rochester, NY!</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://garbagerips.com/assets/og-delta-reign.jpg?v=2"/>
   </entry>
 </feed>
