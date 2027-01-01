@@ -1,12 +1,12 @@
 {
   "channelId": "UCnpEGJ2G_0af1YRyW2euIZQ",
   "channel": {
-    "views": 378789,
+    "views": 378856,
     "subscribers": 480,
     "videos": 450,
-    "readAt": "2026-12-31"
+    "readAt": "2027-01-01"
   },
-  "syncedAt": "2026-12-31",
+  "syncedAt": "2027-01-01",
   "videos": [
     {
       "id": "o6ZfGCp0g9E",
@@ -15,7 +15,7 @@
       "published": "2026-12-29",
       "publishedAt": "2026-12-29T11:37:29Z",
       "duration": 24,
-      "views": 881,
+      "views": 898,
       "vertical": true,
       "short": true,
       "sets": [
@@ -34,7 +34,7 @@
       "published": "2026-12-28",
       "publishedAt": "2026-12-28T14:34:10Z",
       "duration": 30,
-      "views": 1085,
+      "views": 1090,
       "vertical": true,
       "short": true,
       "sets": [
@@ -53,7 +53,7 @@
       "published": "2026-12-27",
       "publishedAt": "2026-12-27T16:54:28Z",
       "duration": 21,
-      "views": 1017,
+      "views": 1019,
       "vertical": true,
       "short": true,
       "sets": [
@@ -122,7 +122,7 @@
       "published": "2026-12-24",
       "publishedAt": "2026-12-24T19:05:06Z",
       "duration": 22,
-      "views": 1007,
+      "views": 1010,
       "vertical": true,
       "short": true,
       "sets": [
@@ -145,7 +145,7 @@
       "published": "2026-12-23",
       "publishedAt": "2026-12-23T12:22:15Z",
       "duration": 20,
-      "views": 1066,
+      "views": 1068,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1011,7 +1011,7 @@
       "published": "2026-11-17",
       "publishedAt": "2026-11-17T11:36:22Z",
       "duration": 25,
-      "views": 1030,
+      "views": 1031,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1460,7 +1460,7 @@
       "published": "2026-10-29",
       "publishedAt": "2026-10-29T10:38:21Z",
       "duration": 22,
-      "views": 317,
+      "views": 319,
       "vertical": true,
       "short": true,
       "sets": [
@@ -1578,7 +1578,7 @@
       "published": "2026-10-24",
       "publishedAt": "2026-10-24T12:57:15Z",
       "duration": 27,
-      "views": 1144,
+      "views": 1145,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3305,7 +3305,7 @@
       "published": "2026-08-19",
       "publishedAt": "2026-08-19T13:34:36Z",
       "duration": 20,
-      "views": 1166,
+      "views": 1169,
       "vertical": true,
       "short": true,
       "sets": [
@@ -3934,7 +3934,7 @@
       "published": "2026-08-01",
       "publishedAt": "2026-08-01T10:00:30Z",
       "duration": 24,
-      "views": 1110,
+      "views": 1112,
       "vertical": true,
       "short": true,
       "sets": [
@@ -10389,7 +10389,7 @@
       "published": "2026-04-28",
       "publishedAt": "2026-04-28T10:30:37Z",
       "duration": 32,
-      "views": 1010,
+      "views": 1012,
       "vertical": true,
       "short": true,
       "sets": [
