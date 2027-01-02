@@ -184,7 +184,7 @@ Grab a fork. Let's rip.
 41 sets opened
 45 set guides
 Jan 2026 first rip
-Last updated January 1, 2027.
+Last updated January 2, 2027.
 
 #### Start with these
 - The biggest pull I Just Pulled a $1,000 Card! 😱🐸
@@ -1263,7 +1263,7 @@ $39.99
 PSA, no membership
 $17.00
 Cheapest of these five (CGC)
-179/198
+178/199
 Cards that clear the PSA fee
 December 22, 2026
 Fees last checked
@@ -1317,39 +1317,39 @@ Put in what your card sells for raw and what it sells for in a PSA 10. The raw p
 Fill both boxes and the answer appears here.
 Real cards
 
-### 179 of 198 cards clear the fee
+### 178 of 199 cards clear the fee
 Every card from our sets where we hold both a raw price and a PSA 10 price, with $40 plus about $15 shipping subtracted. This is the upside, not the expectation: every figure below assumes the card comes back a 10, and nothing here says how likely that is.
 
 #### Worth it, best first
-- Umbreon ex Prismatic Evolutions - 161 $1,004.60 raw $4,125.00 PSA 10 Pokemon Price Tracker, Dec 29, 2026 +$3,065.41 after fees
-- Magikarp Paldea Evolved - 203 $294.91 raw $3,104.15 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$2,754.25 after fees
-- Mega Charizard Y ex Ascended Heroes - 294 $191.78 raw $1,926.25 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$1,679.48 after fees
+- Umbreon ex Prismatic Evolutions - 161 $1,004.60 raw $4,125.00 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$3,065.41 after fees
+- Magikarp Paldea Evolved - 203 $288.39 raw $3,104.15 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$2,760.77 after fees
+- Volcarona Black Bolt - 100 $43.45 raw $2,209.57 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$2,111.13 after fees
+- Mega Charizard Y ex Ascended Heroes - 294 $190.75 raw $1,926.25 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$1,680.51 after fees
 - Mega Charizard X ex Phantasmal Flames - 130 $175.11 raw $1,870.00 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$1,639.90 after fees
 - Mew ex Paldean Fates - 232 $737.84 raw $2,337.49 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$1,544.66 after fees
-- Seismitoad Black Bolt - 105 $166.84 raw $1,369.97 PSA 10 Pokemon Price Tracker, Dec 29, 2026 +$1,148.14 after fees
+- Seismitoad Black Bolt - 105 $165.39 raw $1,331.12 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$1,110.74 after fees
 - Mega Darkrai ex Pitch Black - 120 $111.67 raw $1,225.99 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$1,059.33 after fees
-- Maushold Paldea Evolved - 226 $87.14 raw $1,102.50 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$960.37 after fees
+- Maushold Paldea Evolved - 226 $88.20 raw $1,102.50 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$959.31 after fees
 - Ralts Scarlet & Violet - 211 $40.03 raw $890.52 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$795.50 after fees
-- Charizard ex 151 - 199 $304.31 raw $1,125.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$765.70 after fees
+- Charizard ex 151 - 199 $300.10 raw $1,125.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$769.91 after fees
 - Slowpoke Scarlet & Violet - 204 $40.89 raw $829.50 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$733.62 after fees
-- Pikachu ex Ascended Heroes - 276 $535.76 raw $1,284.99 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$694.24 after fees
-- Mega Dragonite ex Ascended Heroes - 295 $108.24 raw $854.99 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$691.76 after fees
-- Mega Greninja ex Chaos Rising - 122 $106.14 raw $847.50 PSA 10 Pokemon Price Tracker, Dec 30, 2026 +$686.37 after fees
+- Mega Dragonite ex Ascended Heroes - 295 $107.26 raw $854.99 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$692.74 after fees
+- Pikachu ex Ascended Heroes - 276 $559.90 raw $1,284.99 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$670.10 after fees
 - Mega Charizard X ex Phantasmal Flames - 125 $505.18 raw $1,200.00 PSA 10 Pokemon Price Tracker, Jan 1, 2027 +$639.83 after fees
-- Oshawott White Flare - 105 $68.01 raw $760.00 PSA 10 Pokemon Price Tracker, Dec 29, 2026 +$637.00 after fees
-- Raichu Paldea Evolved - 211 $82.85 raw $765.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$627.16 after fees
-- Pikachu Paldean Fates - 131 $68.82 raw $700.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$576.19 after fees
-- Mega Gengar ex Ascended Heroes - 284 $633.77 raw $1,255.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$566.24 after fees
-- Tyranitar Paldea Evolved - 222 $62.92 raw $676.37 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$558.46 after fees
-Showing the top 20 of 179.
+- Raichu Paldea Evolved - 211 $83.22 raw $765.00 PSA 10 Pokemon Price Tracker, Dec 31, 2026 +$626.79 after fees
+- Oshawott White Flare - 105 $68.01 raw $728.50 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$605.50 after fees
+- Sylveon ex Prismatic Evolutions - 156 $338.42 raw $980.00 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$586.59 after fees
+- Mega Greninja ex Chaos Rising - 122 $106.14 raw $742.50 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$581.37 after fees
+- Vaporeon ex Prismatic Evolutions - 149 $184.42 raw $816.50 PSA 10 Pokemon Price Tracker, Jan 2, 2027 +$577.09 after fees
+Showing the top 20 of 178.
 
 #### Not worth it at PSA's current price
-- N's Plan Black Bolt - 170 $48.00 raw $72.70 PSA 10 Pokemon Price Tracker, Dec 29, 2026 -$30.29 after fees
 - AZ's Tranquility Chaos Rising - 120 $16.25 raw $43.00 PSA 10 Pokemon Price Tracker, Dec 30, 2026 -$28.24 after fees
+- N's Plan Black Bolt - 170 $48.27 raw $77.50 PSA 10 Pokemon Price Tracker, Jan 2, 2027 -$25.76 after fees
 - Dawn Phantasmal Flames - 129 $14.98 raw $48.03 PSA 10 Pokemon Price Tracker, Jan 1, 2027 -$21.94 after fees
 - Melmetal VMAX Pokémon GO - 80 $11.18 raw $46.00 PSA 10 Pokemon Price Tracker, Jan 1, 2027 -$20.17 after fees
-- Mega Lopunny ex Phantasmal Flames - 128 $11.74 raw $47.50 PSA 10 Pokemon Price Tracker, Dec 29, 2026 -$19.23 after fees
 - Mega Kangaskhan ex Mega Evolution - 182 $65.59 raw $102.00 PSA 10 Pokemon Price Tracker, Dec 30, 2026 -$18.58 after fees
+- Mega Lopunny ex Phantasmal Flames - 128 $11.74 raw $50.00 PSA 10 Pokemon Price Tracker, Jan 2, 2027 -$16.73 after fees
 - Jacinthe Perfect Order - 122 $16.23 raw $54.49 PSA 10 Pokemon Price Tracker, Dec 31, 2026 -$16.73 after fees
 - Mega Sharpedo ex Phantasmal Flames - 127 $16.04 raw $54.66 PSA 10 Pokemon Price Tracker, Jan 1, 2027 -$16.37 after fees
 - Galvantula ex Stellar Crown - 168 $17.76 raw $56.92 PSA 10 Pokemon Price Tracker, Dec 30, 2026 -$15.83 after fees
@@ -1366,7 +1366,7 @@ These are cards where the PSA 10 sells for less than the raw card plus the fee. 
 - If the gap between raw and PSA 10 is smaller than the fee, there is no version of this that pays.
 All of this assumes a 10. That is the assumption doing the most work here, and it is the one most likely to be wrong. Front centering has to be about 55/45 before PSA or CGC will call a card a 10, one print line is the whole difference between a 9 and a 10 on a holo, and your worst attribute caps the grade no matter how good the rest is. Will it grade? goes through what each company actually publishes, and it is worth ten minutes before you spend the fee.
 If it is from 1999, check the printing first. A Base Set card can be a 1st Edition, a Shadowless or an Unlimited, the three are worth wildly different amounts, and the difference is a small stamp and a shadow that is either there or is not. 1st Edition, Shadowless or Unlimited? shows both marks magnified on a real card.
-Fees and turnarounds read on December 22, 2026 and they change often, sometimes with two weeks' notice, so click through before you send anything. Raw prices are TCGplayer market prices for an ungraded copy, via TCGdex, read December 29, 2026. They are the same figures the rest of this site quotes. PSA 10 figures are graded sales from Pokemon Price Tracker, dated beside each one, and only for cards with at least ten recorded PSA 10 sales. The two prices come from two different sources read on different days, so treat each sum as close, not exact. Card scans are TCGdex's, mirrored here at the size the rows draw them. No affiliate links and no recommendation: we are not paid by any grading company and which one is right depends on your card and your patience. Not financial advice, just subtraction.
+Fees and turnarounds read on December 22, 2026 and they change often, sometimes with two weeks' notice, so click through before you send anything. Raw prices are TCGplayer market prices for an ungraded copy, via TCGdex, read January 2, 2027. They are the same figures the rest of this site quotes. PSA 10 figures are graded sales from Pokemon Price Tracker, dated beside each one, and only for cards with at least ten recorded PSA 10 sales. The two prices come from two different sources read on different days, so treat each sum as close, not exact. Card scans are TCGdex's, mirrored here at the size the rows draw them. No affiliate links and no recommendation: we are not paid by any grading company and which one is right depends on your card and your patience. Not financial advice, just subtraction.
 
 ### The two questions this page gets asked
 
@@ -1374,7 +1374,7 @@ Fees and turnarounds read on December 22, 2026 and they change often, sometimes 
 PSA's cheapest tier without a membership is $40 per card as of December 22, 2026. The cheapest of the five is CGC at about $17. Add roughly $15 a card for shipping and insurance.
 
 #### Is it worth grading my Pokemon card?
-Only if the gap between the raw price and the PSA 10 price is bigger than the fee, and only if the card is genuinely mint. Of 198 cards we hold both prices for, 179 would clear PSA's current fee and 19 would not. Those figures are all for a 10, and a 9 is worth far less, so treat them as the best case.
+Only if the gap between the raw price and the PSA 10 price is bigger than the fee, and only if the card is genuinely mint. Of 199 cards we hold both prices for, 178 would clear PSA's current fee and 21 would not. Those figures are all for a 10, and a 9 is worth far less, so treat them as the best case.
 
 ---
 
@@ -1595,7 +1595,7 @@ Cards in each pack. These are mini packs of 3 cards, not booster packs. Zero boo
 No sourced price for this one.
 How sure we are. Zero booster packs, despite the word Bundle in the name. The mini-pack count has moved too, from forty in 2022 to thirty-five in 2024, and no newer edition has appeared. If a listing calls this a bundle and quotes six packs, it is confusing it with the Booster Bundle.
 Trick or Trade BOOster Bundle (2024)pokemon.com Trick or Trade BOOster Bundle (2022)pokemon.com All read August 15, 2026
-Product photos are TCGplayer's, from the nightly price pull read January 1, 2027. We are not a shop and we do not sell any of this. There is no in-house photography, so a photo only exists here where TCGplayer lists the exact product the count on that row was read off, and the pictured box's own pack count is the number beside it. Most come out of the per-set price pull. The ones sold outside any expansion, like the tins and the calendar, and the ones whose set listing is a different box from the one the research read, are each pinned by hand instead. 1 of the 23 rows has a hatched box instead, Stacking Tin: TCGplayer lists it across several years and publishes no release date, so picking one would put a photograph of an unknown number beside a sourced one.
+Product photos are TCGplayer's, from the nightly price pull read January 2, 2027. We are not a shop and we do not sell any of this. There is no in-house photography, so a photo only exists here where TCGplayer lists the exact product the count on that row was read off, and the pictured box's own pack count is the number beside it. Most come out of the per-set price pull. The ones sold outside any expansion, like the tins and the calendar, and the ones whose set listing is a different box from the one the research read, are each pinned by hand instead. 1 of the 23 rows has a hatched box instead, Stacking Tin: TCGplayer lists it across several years and publishes no release date, so picking one would put a photograph of an unknown number beside a sourced one.
 All of it on one screen
 
 ### The whole list, no pictures
@@ -4943,7 +4943,7 @@ This is the part no other Eevee page can tell you. Every one of the nine has its
 - Eevee $142 165 printings across 95 sets
 - Jolteon $130 68 printings across 52 sets
 Umbreon tops it at $1,005, and Eevee is the most printed of the nine at 165 cards across 95 sets. Tap a name for the whole wall of scans.
-Card counts come from the TCGdex card database. Prices are TCGplayer market prices for an ungraded copy, via TCGdex, read December 29, 2026. They come from the same index the species pages print from, so this page and those cannot disagree about one Pokemon. Prices move daily, so treat these as a ballpark rather than a quote. Where a card comes as a normal, holo and reverse holo at different prices, the figure is the priciest of them.
+Card counts come from the TCGdex card database. Prices are TCGplayer market prices for an ungraded copy, via TCGdex, read January 2, 2027. They come from the same index the species pages print from, so this page and those cannot disagree about one Pokemon. Prices move daily, so treat these as a ballpark rather than a quote. Where a card comes as a normal, holo and reverse holo at different prices, the figure is the priciest of them.
 
 ### Keep going
 Eevee is the hardest line to draw and far from the only interesting one. The full evolution chart has all 541 chains with the condition on every arrow, filterable by what it takes: every trade evolution, every held item, every one that needs a time of day.
@@ -4964,7 +4964,7 @@ Four sources with four different read dates, so each is named with its own rathe
 - The conditions. PokeAPI (pokeapi.co), read August 17, 2026. 553 routes across 541 chains, of which 19 are Eevee's. The item, move, place and game names are the source's own English names.
 - The species facts. The National Pokedex, also pokeapi.co, read August 13, 2026. Genus, type, generation, height and weight are structured fields. No Pokedex entry is quoted anywhere on this page: that text is copyrighted and our copy of the Pokedex deliberately does not store it, so every sentence here is written from the fields.
 - The artwork. Official artwork from the PokeAPI sprite repository, mirrored to this site at 256px and served from here rather than hotlinked, read August 20, 2026.
-- The cards. The TCGdex card database for the printing and set counts, read December 29, 2026. The prices are TCGplayer market prices for an ungraded copy, via TCGdex, read December 29, 2026.
+- The cards. The TCGdex card database for the printing and set counts, read January 2, 2027. The prices are TCGplayer market prices for an ungraded copy, via TCGdex, read January 2, 2027.
 The framing paragraphs are ours and say nothing the conditions above them do not. Pokemon and Pokemon names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc. This is a fan site and nothing on it is affiliated with or endorsed by them. The arrows and fork marks are our own drawings.
 
 ---
@@ -5013,7 +5013,7 @@ Boxes opened
 Hits
 40
 58%40 of 69 answered rips
-Best card Jirachi ex$26.72 30th Celebration Best PSA 10 Dawn$48.03 Phantasmal Flames PSA 10 from Pokemon Price Tracker, Jan 1, 2027
+Best card Jirachi ex$26.24 30th Celebration Best PSA 10 Dawn$48.03 Phantasmal Flames PSA 10 from Pokemon Price Tracker, Jan 1, 2027
 
 #### Elite Trainer Box Pitch Black shown
 Rips
@@ -5025,7 +5025,7 @@ Boxes opened
 Hits
 28
 38.9%28 of 72 answered rips
-Best card Mega Greninja ex$106 Chaos Rising Best PSA 10 Mega Greninja ex$848 Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 30, 2026
+Best card Mega Greninja ex$106 Chaos Rising Best PSA 10 Mega Greninja ex$743 Chaos Rising PSA 10 from Pokemon Price Tracker, Jan 2, 2027
 
 #### Booster Bundle Pitch Black shown
 Rips
@@ -5049,7 +5049,7 @@ Boxes opened
 Hits
 21
 70%21 of 30 answered rips
-Best card Mewtwo ex$31.36 30th Celebration
+Best card Mewtwo ex$32.34 30th Celebration
 
 #### Collection Box Prismatic Evolutions shown
 Rips
@@ -5061,7 +5061,7 @@ Boxes opened
 Hits
 19
 86.4%19 of 22 answered rips
-Best card Gengar (Prime)$39.14 30th Celebration
+Best card Gengar (Prime)$40.06 30th Celebration
 
 #### Tin Prismatic Evolutions shown
 Rips
@@ -5073,7 +5073,7 @@ Boxes opened
 Hits
 14
 82.4%14 of 17 answered rips
-Best card Panpour$9.71 Black Bolt
+Best card Panpour$9.75 Black Bolt
 
 #### Japanese Booster Pack Abyss Eye (JP) shown
 Rips
@@ -5095,7 +5095,7 @@ Boxes opened
 Hits
 4
 4 of 8 answered rips - too few for a rate
-Best card N$7.77 30th Celebration
+Best card N$8.62 30th Celebration
 
 #### Poke Ball Tin Poke Ball Tin shown
 Rips
@@ -5107,7 +5107,7 @@ Boxes opened
 Hits
 3
 3 of 6 answered rips - too few for a rate
-Best card Shiinotic$3.56 Surging Sparks
+Best card Shiinotic$3.91 Surging Sparks
 
 #### UPC 151 shown
 Rips
@@ -5142,12 +5142,12 @@ Hits
 Best card nothing from this one carries a market price yet
 
 ### The best cards, three ways
-"Best" is not one thing. The first two land on the same card at the moment, which is not the usual case and will not stay true: they are two different measurements and the ungraded top and the graded top come apart as soon as a cheaper card with a strong graded price turns up. Ungraded figures are TCGplayer market prices for an ungraded copy, via TCGdex, read December 30, 2026. PSA 10 figures come from pokemonpricetracker.com, read between Dec 29, 2026 and Jan 1, 2027, and are a different measurement from the ungraded market price above.
+"Best" is not one thing. The first two land on the same card at the moment, which is not the usual case and will not stay true: they are two different measurements and the ungraded top and the graded top come apart as soon as a cheaper card with a strong graded price turns up. Ungraded figures are TCGplayer market prices for an ungraded copy, via TCGdex, read December 30, 2026. PSA 10 figures come from pokemonpricetracker.com, read between Dec 30, 2026 and Jan 2, 2027, and are a different measurement from the ungraded market price above.
 Best card, ungraded $106 Mega Greninja ex, Chaos Rising
 The highest market price among the 279 of 288 cards in the rip log that carry one. It came out of elite trainer box, at least 462 packs into the channel.
-Best card, PSA 10 $848 Mega Greninja ex, Chaos Rising PSA 10 from Pokemon Price Tracker, Dec 30, 2026
+Best card, PSA 10 $743 Mega Greninja ex, Chaos Rising PSA 10 from Pokemon Price Tracker, Jan 2, 2027
 A different question from the one beside it, and it rests on a much smaller set: 6 of the 288 cards in the rip log have a graded figure at all. Nothing here has been graded. This is what a 10 sells for.
-Best return a rip at least $10.49 Collection Box
+Best return a rip at least $10.59 Collection Box
 Market price of every priced card out of it, over its 22 answered rips. At least is load bearing: a card with no market price counts as nothing in that sum, so the figure is a floor and can only climb. Only kinds with 12 or more answered rips are eligible.
 
 ### Does it matter which pack
